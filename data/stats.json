@@ -1,0 +1,93 @@
+{
+  "updated": "2026-12-09",
+  "total": {
+    "checked": 1041,
+    "reachable": 927,
+    "listed": 366,
+    "llmsTxt": 517,
+    "llmsGenerated": 133,
+    "businessRecord": 597,
+    "declaredAction": 18,
+    "bookingProvider": 95,
+    "blocksAi": 83
+  },
+  "industries": {
+    "dental": {
+      "checked": 137,
+      "reachable": 114,
+      "listed": 36,
+      "llmsTxt": 37,
+      "llmsGenerated": 17,
+      "businessRecord": 91,
+      "declaredAction": 4,
+      "bookingProvider": 16,
+      "blocksAi": 19
+    },
+    "legal": {
+      "checked": 28,
+      "reachable": 21,
+      "listed": 8,
+      "llmsTxt": 10,
+      "llmsGenerated": 3,
+      "businessRecord": 17,
+      "declaredAction": 0,
+      "bookingProvider": 1,
+      "blocksAi": 1
+    },
+    "home-services": {
+      "checked": 30,
+      "reachable": 23,
+      "listed": 12,
+      "llmsTxt": 11,
+      "llmsGenerated": 0,
+      "businessRecord": 15,
+      "declaredAction": 0,
+      "bookingProvider": 5,
+      "blocksAi": 0
+    },
+    "health-and-wellness": {
+      "checked": 139,
+      "reachable": 124,
+      "listed": 36,
+      "llmsTxt": 41,
+      "llmsGenerated": 16,
+      "businessRecord": 87,
+      "declaredAction": 3,
+      "bookingProvider": 7,
+      "blocksAi": 13
+    },
+    "restaurants-and-hospitality": {
+      "checked": 28,
+      "reachable": 16,
+      "listed": 2,
+      "llmsTxt": 2,
+      "llmsGenerated": 0,
+      "businessRecord": 3,
+      "declaredAction": 0,
+      "bookingProvider": 5,
+      "blocksAi": 2
+    },
+    "agencies-and-consultants": {
+      "checked": 127,
+      "reachable": 122,
+      "listed": 45,
+      "llmsTxt": 56,
+      "llmsGenerated": 27,
+      "businessRecord": 101,
+      "declaredAction": 0,
+      "bookingProvider": 18,
+      "blocksAi": 19
+    },
+    "saas-and-dev-tools": {
+      "checked": 552,
+      "reachable": 507,
+      "listed": 227,
+      "llmsTxt": 360,
+      "llmsGenerated": 70,
+      "businessRecord": 283,
+      "declaredAction": 11,
+      "bookingProvider": 43,
+      "blocksAi": 29
+    }
+  }
+}
