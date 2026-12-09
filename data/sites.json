@@ -319,7 +319,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:21.966Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "48.club": {
   "industry": "saas-and-dev-tools",
@@ -2434,7 +2439,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:13.576Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 68,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "aiscribbles.com": {
   "industry": "saas-and-dev-tools",
@@ -3795,7 +3805,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:39.551Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "animalz.co": {
   "industry": "agencies-and-consultants",
@@ -6628,7 +6643,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:30.541Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "azumuta.com": {
   "industry": "saas-and-dev-tools",
@@ -7412,7 +7432,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:45.400Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 49,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "benzinga.com": {
   "industry": "saas-and-dev-tools",
@@ -7722,7 +7747,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:10.869Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 81,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "better-auth.com": {
   "industry": "saas-and-dev-tools",
@@ -7870,7 +7900,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:41.881Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 67,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "beyondwords.io": {
   "industry": "saas-and-dev-tools",
@@ -8053,7 +8088,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:54.620Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "bhosted.nl": {
   "industry": "saas-and-dev-tools",
@@ -9114,7 +9154,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:23.938Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 64,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "blueoxweb.com": {
   "industry": "agencies-and-consultants",
@@ -9578,7 +9623,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:39.002Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 75,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "booqable.com": {
   "industry": "saas-and-dev-tools",
@@ -10063,7 +10113,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:49.234Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 74,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "brandfetch.com": {
   "industry": "saas-and-dev-tools",
@@ -10311,7 +10366,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:20.326Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 73,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "briargatedental.com": {
   "industry": "dental",
@@ -11408,7 +11468,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:45.062Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "butlr.io": {
   "industry": "saas-and-dev-tools",
@@ -11905,7 +11970,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:16.347Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "cambridgepsych.org": {
   "industry": "health-and-wellness",
@@ -12696,7 +12766,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:44.855Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "castledental.com": {
   "industry": "dental",
@@ -13954,7 +14029,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:42.730Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "chicagocounseling.com": {
   "industry": "health-and-wellness",
@@ -14403,7 +14483,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:39.204Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 68,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "cincinnaticounseling.org": {
   "industry": "health-and-wellness",
@@ -16522,7 +16607,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:11.864Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 28,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "cobalthorizons.com": {
   "industry": "saas-and-dev-tools",
@@ -17299,7 +17389,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:08.252Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "comet.com": {
   "industry": "saas-and-dev-tools",
@@ -17871,7 +17966,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:37.967Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 67,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "consentik.com": {
   "industry": "saas-and-dev-tools",
@@ -19822,7 +19922,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:18.506Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 78,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "danielvoelk.de": {
   "industry": "saas-and-dev-tools",
@@ -20508,7 +20613,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:52.551Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 68,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "ddclr.com": {
   "industry": "dental",
@@ -20603,7 +20713,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:37.994Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "de.fi": {
   "industry": "saas-and-dev-tools",
@@ -21102,7 +21217,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:42.393Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "dentalcoknox.com": {
   "industry": "dental",
@@ -21202,7 +21322,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:56.394Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "dentalfone.com": {
   "industry": "agencies-and-consultants",
@@ -21297,7 +21422,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:12.383Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 74,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "dentalhealthpartners.com": {
   "industry": "dental",
@@ -21744,7 +21874,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:13.236Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 58,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "dentistinlittlerockar.com": {
   "industry": "dental",
@@ -21939,7 +22074,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:06.227Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 79,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "dentologie.com": {
   "industry": "dental",
@@ -22370,7 +22510,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:48.347Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "developer.onetrust.com": {
   "industry": "saas-and-dev-tools",
@@ -23013,7 +23158,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:55.717Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 65,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "dilworthcounseling.com": {
   "industry": "health-and-wellness",
@@ -23194,7 +23344,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:05.584Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "distinctivedentistryeugene.com": {
   "industry": "dental",
@@ -24377,7 +24532,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:09.366Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 79,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "donobu.com": {
   "industry": "saas-and-dev-tools",
@@ -27526,7 +27686,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:00.558Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "eywa.fi": {
   "industry": "saas-and-dev-tools",
@@ -27786,7 +27951,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:09.703Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 75,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "facets.cloud": {
   "industry": "saas-and-dev-tools",
@@ -28259,7 +28429,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:54.220Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "fenwick.com": {
   "industry": "legal",
@@ -28822,7 +28997,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:05.028Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 59,
+   "grade": null,
+   "findings": null,
+   "scannedAt": "2026-12-09T14:45:13Z"
+  }
  },
  "flamingoagency.com": {
   "industry": "agencies-and-consultants",

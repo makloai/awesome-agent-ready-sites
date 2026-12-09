@@ -9,7 +9,10 @@
     "businessRecord": 597,
     "declaredAction": 18,
     "bookingProvider": 95,
-    "blocksAi": 83
+    "blocksAi": 82,
+    "blockedByRobots": 32,
+    "blockedByServer": 70,
+    "sitemap": 862
   },
   "industries": {
     "dental": {
@@ -21,7 +24,10 @@
       "businessRecord": 91,
       "declaredAction": 4,
       "bookingProvider": 16,
-      "blocksAi": 19
+      "blocksAi": 19,
+      "blockedByRobots": 7,
+      "blockedByServer": 19,
+      "sitemap": 109
     },
     "legal": {
       "checked": 28,
@@ -32,7 +38,10 @@
       "businessRecord": 17,
       "declaredAction": 0,
       "bookingProvider": 1,
-      "blocksAi": 1
+      "blocksAi": 1,
+      "blockedByRobots": 0,
+      "blockedByServer": 1,
+      "sitemap": 21
     },
     "home-services": {
       "checked": 30,
@@ -43,7 +52,10 @@
       "businessRecord": 15,
       "declaredAction": 0,
       "bookingProvider": 5,
-      "blocksAi": 0
+      "blocksAi": 0,
+      "blockedByRobots": 0,
+      "blockedByServer": 0,
+      "sitemap": 23
     },
     "health-and-wellness": {
       "checked": 139,
@@ -54,7 +66,10 @@
       "businessRecord": 87,
       "declaredAction": 3,
       "bookingProvider": 7,
-      "blocksAi": 13
+      "blocksAi": 13,
+      "blockedByRobots": 2,
+      "blockedByServer": 12,
+      "sitemap": 122
     },
     "restaurants-and-hospitality": {
       "checked": 28,
@@ -65,7 +80,10 @@
       "businessRecord": 3,
       "declaredAction": 0,
       "bookingProvider": 5,
-      "blocksAi": 2
+      "blocksAi": 2,
+      "blockedByRobots": 0,
+      "blockedByServer": 2,
+      "sitemap": 12
     },
     "agencies-and-consultants": {
       "checked": 127,
@@ -76,7 +94,10 @@
       "businessRecord": 101,
       "declaredAction": 0,
       "bookingProvider": 18,
-      "blocksAi": 19
+      "blocksAi": 19,
+      "blockedByRobots": 7,
+      "blockedByServer": 17,
+      "sitemap": 120
     },
     "saas-and-dev-tools": {
       "checked": 552,
@@ -87,7 +108,10 @@
       "businessRecord": 283,
       "declaredAction": 11,
       "bookingProvider": 43,
-      "blocksAi": 29
+      "blocksAi": 28,
+      "blockedByRobots": 16,
+      "blockedByServer": 19,
+      "sitemap": 455
     }
   }
 }

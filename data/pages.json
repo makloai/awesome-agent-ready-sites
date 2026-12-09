@@ -1,0 +1,2480 @@
+{
+ "updated": "2026-12-09",
+ "repo": "https://github.com/makloai/awesome-agent-ready-sites",
+ "total": {
+  "checked": 1041,
+  "reachable": 927,
+  "listed": 366,
+  "pct": {
+   "businessRecord": 64,
+   "declaredAction": 2,
+   "bookingProvider": 10,
+   "blocksAi": 9,
+   "blockedByRobots": 3,
+   "blockedByServer": 8,
+   "llmsTxt": 56,
+   "llmsGenerated": 26,
+   "sitemap": 93
+  },
+  "counts": {
+   "checked": 1041,
+   "reachable": 927,
+   "listed": 366,
+   "llmsTxt": 517,
+   "llmsGenerated": 133,
+   "businessRecord": 597,
+   "declaredAction": 18,
+   "bookingProvider": 95,
+   "blocksAi": 82,
+   "blockedByRobots": 32,
+   "blockedByServer": 70,
+   "sitemap": 862
+  }
+ },
+ "industries": {
+  "dental": {
+   "name": "Dental",
+   "checked": 137,
+   "reachable": 114,
+   "listed": 36,
+   "pct": {
+    "businessRecord": 80,
+    "declaredAction": 4,
+    "bookingProvider": 14,
+    "blocksAi": 17,
+    "blockedByRobots": 6,
+    "blockedByServer": 17,
+    "llmsTxt": 32,
+    "llmsGenerated": 46,
+    "sitemap": 96
+   },
+   "counts": {
+    "checked": 137,
+    "reachable": 114,
+    "listed": 36,
+    "llmsTxt": 37,
+    "llmsGenerated": 17,
+    "businessRecord": 91,
+    "declaredAction": 4,
+    "bookingProvider": 16,
+    "blocksAi": 19,
+    "blockedByRobots": 7,
+    "blockedByServer": 19,
+    "sitemap": 109
+   },
+   "businessTypes": [
+    [
+     "Dentist",
+     61
+    ],
+    [
+     "Organization",
+     24
+    ],
+    [
+     "LocalBusiness",
+     7
+    ],
+    [
+     "MedicalOrganization",
+     2
+    ],
+    [
+     "MedicalBusiness",
+     1
+    ]
+   ],
+   "fieldCoverage": [
+    [
+     "address",
+     77
+    ],
+    [
+     "telephone",
+     76
+    ],
+    [
+     "openingHours",
+     66
+    ],
+    [
+     "geo",
+     53
+    ],
+    [
+     "priceRange",
+     46
+    ],
+    [
+     "areaServed",
+     32
+    ],
+    [
+     "aggregateRating",
+     16
+    ],
+    [
+     "sameAs",
+     69
+    ],
+    [
+     "description",
+     37
+    ],
+    [
+     "image",
+     76
+    ]
+   ],
+   "providers": [
+    [
+     "Flex Dental",
+     7
+    ],
+    [
+     "LocalMed",
+     2
+    ],
+    [
+     "NexHealth",
+     2
+    ],
+    [
+     "Cal.com",
+     1
+    ],
+    [
+     "Weave",
+     1
+    ],
+    [
+     "Zocdoc",
+     1
+    ],
+    [
+     "Acuity",
+     1
+    ],
+    [
+     "Calendly",
+     1
+    ]
+   ],
+   "examples": [
+    {
+     "name": "Capital Dental",
+     "domain": "mycapitaldental.com",
+     "url": "https://www.mycapitaldental.com",
+     "industry": "dental",
+     "businessType": "Dentist",
+     "fields": 17,
+     "actions": [
+      "ReserveAction"
+     ],
+     "providers": [
+      "Flex Dental"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#capital-dental"
+    },
+    {
+     "name": "Bowers & Oki Family Dentistry",
+     "domain": "bowersandoki.com",
+     "url": "https://www.bowersandoki.com",
+     "industry": "dental",
+     "businessType": "Dentist",
+     "fields": 11,
+     "actions": [],
+     "providers": [
+      "Flex Dental"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 74,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#bowers--oki-family-dentistry"
+    },
+    {
+     "name": "James Dental",
+     "domain": "jamesdentaldsm.com",
+     "url": "https://jamesdentaldsm.com",
+     "industry": "dental",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [
+      "ScheduleAction"
+     ],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#james-dental"
+    },
+    {
+     "name": "Lindgren Dental",
+     "domain": "lindgrendentalomaha.com",
+     "url": "https://lindgrendentalomaha.com",
+     "industry": "dental",
+     "businessType": "Dentist",
+     "fields": 11,
+     "actions": [],
+     "providers": [
+      "Flex Dental"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#lindgren-dental"
+    },
+    {
+     "name": "Parkway Dental",
+     "domain": "parkwaydentalnm.com",
+     "url": "https://www.parkwaydentalnm.com",
+     "industry": "dental",
+     "businessType": "Dentist",
+     "fields": 16,
+     "actions": [],
+     "providers": [
+      "NexHealth"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#parkway-dental"
+    },
+    {
+     "name": "Sheyenne Dental",
+     "domain": "sheyennedental.com",
+     "url": "https://sheyennedental.com",
+     "industry": "dental",
+     "businessType": "Organization",
+     "fields": 6,
+     "actions": [
+      "ScheduleAction"
+     ],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#sheyenne-dental"
+    }
+   ],
+   "sampleJsonLd": {
+    "from": "Capital Dental",
+    "domain": "mycapitaldental.com",
+    "json": "{\n  \"@type\": \"Dentist\",\n  \"name\": \"Capital Dental\",\n  \"url\": \"https://www.mycapitaldental.com/\",\n  \"telephone\": \"+14024200999\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"@id\": \"https://www.mycapitaldental.com/#address\",\n    \"streetAddress\": \"5609 S 27th St\",\n    \"addressLocality\": \"Lincoln\",\n    \"addressRegion\": \"NE\",\n    \"postalCode\": \"68512\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"@id\": \"https://www.mycapitaldental.com/#geo\",\n    \"latitude\": 40.7562512,\n    \"longitude\": -96.6833655\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"17:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Friday\",\n      \"opens\": \"08:00\",\n      \"closes\": \"15:00\"\n    }\n  ],\n  \"openingHours\": [\n    \"Mo-Th 08:00-17:00\",\n    \"Fr 08:00-15:00\"\n  ],\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"@id\": \"https://www.mycapitaldental.com/#lincoln\",\n      \"name\": \"Lincoln\",\n      \"containedInPlace\": {\n        \"@type\": \"State\",\n        \"name\": \"Nebraska\"\n      }\n    }\n  ],\n  \"medicalSpecialty\": \"Dentistry\",\n  \"potentialAction\": {\n    \"@type\": \"ReserveAction\",\n    \"target\": {\n      \"@type\": \"EntryPoint\",\n      \"urlTemplate\": \"https://www.flexbook.me/mycapital/dentalwebsite/1\",\n      \"actionPlatform\": [\n        \"https://schema.org/DesktopWebPlatform\",\n        \"https://schema.org/MobileWebPlatform\"\n      ]\n    },\n    \"result\": {\n      \"@type\": \"Reservation\",\n      \"name\": \"Book Appointment\"\n    }\n  }\n}"
+   }
+  },
+  "legal": {
+   "name": "Legal",
+   "checked": 28,
+   "reachable": 21,
+   "listed": 8,
+   "pct": {
+    "businessRecord": 81,
+    "declaredAction": 0,
+    "bookingProvider": 5,
+    "blocksAi": 5,
+    "blockedByRobots": 0,
+    "blockedByServer": 5,
+    "llmsTxt": 48,
+    "llmsGenerated": 30,
+    "sitemap": 100
+   },
+   "counts": {
+    "checked": 28,
+    "reachable": 21,
+    "listed": 8,
+    "llmsTxt": 10,
+    "llmsGenerated": 3,
+    "businessRecord": 17,
+    "declaredAction": 0,
+    "bookingProvider": 1,
+    "blocksAi": 1,
+    "blockedByRobots": 0,
+    "blockedByServer": 1,
+    "sitemap": 21
+   },
+   "businessTypes": [
+    [
+     "Organization",
+     9
+    ],
+    [
+     "LegalService",
+     8
+    ],
+    [
+     "Corporation",
+     1
+    ]
+   ],
+   "fieldCoverage": [
+    [
+     "address",
+     67
+    ],
+    [
+     "telephone",
+     44
+    ],
+    [
+     "openingHours",
+     17
+    ],
+    [
+     "geo",
+     11
+    ],
+    [
+     "priceRange",
+     22
+    ],
+    [
+     "areaServed",
+     50
+    ],
+    [
+     "aggregateRating",
+     22
+    ],
+    [
+     "sameAs",
+     94
+    ],
+    [
+     "description",
+     56
+    ],
+    [
+     "image",
+     39
+    ]
+   ],
+   "providers": [
+    [
+     "Calendly",
+     1
+    ]
+   ],
+   "examples": [
+    {
+     "name": "Dolman Law Group",
+     "domain": "dolmanlaw.com",
+     "url": "https://www.dolmanlaw.com",
+     "industry": "legal",
+     "businessType": "LegalService",
+     "fields": 13,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 79,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#dolman-law-group"
+    },
+    {
+     "name": "Dansker &amp; Aspromonte Associates LLP",
+     "domain": "dandalaw.com",
+     "url": "https://www.dandalaw.com",
+     "industry": "legal",
+     "businessType": "LegalService",
+     "fields": 9,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 78,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#dansker-amp-aspromonte-associates-llp"
+    },
+    {
+     "name": "LawRank",
+     "domain": "lawrank.com",
+     "url": "https://lawrank.com",
+     "industry": "legal",
+     "businessType": null,
+     "fields": 0,
+     "actions": [],
+     "providers": [
+      "Calendly"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#lawrank"
+    },
+    {
+     "name": "Morgan & Morgan",
+     "domain": "forthepeople.com",
+     "url": "https://www.forthepeople.com",
+     "industry": "legal",
+     "businessType": "LegalService",
+     "fields": 11,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#morgan--morgan"
+    },
+    {
+     "name": "Ramos Law",
+     "domain": "ramoslaw.com",
+     "url": "https://www.ramoslaw.com",
+     "industry": "legal",
+     "businessType": "LegalService",
+     "fields": 12,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#ramos-law"
+    },
+    {
+     "name": "Sweet James Accident Attorneys",
+     "domain": "sweetjames.com",
+     "url": "https://sweetjames.com",
+     "industry": "legal",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#sweet-james-accident-attorneys"
+    }
+   ],
+   "sampleJsonLd": {
+    "from": "Dolman Law Group",
+    "domain": "dolmanlaw.com",
+    "json": "{\n  \"@type\": \"LegalService\",\n  \"name\": \"Dolman Law Group\",\n  \"url\": \"https://www.dolmanlaw.com\",\n  \"telephone\": \"727-451-6900\",\n  \"priceRange\": \"Free initial consultation\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"800 N Belcher Rd\",\n    \"addressLocality\": \"Clearwater\",\n    \"addressRegion\": \"FL\",\n    \"postalCode\": \"33765\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 27.973783484861325,\n    \"longitude\": -82.74661981896956\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\",\n        \"Saturday\",\n        \"Sunday\"\n      ],\n      \"opens\": \"00:00\",\n      \"closes\": \"23:59\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/Dolman-Law-Group-Accident-Injury-Lawyers-PA-102197802513455/\",\n    \"https://x.com/dolmanlaw\",\n    \"https://www.linkedin.com/company/dolman-law-group/\"\n  ]\n}"
+   }
+  },
+  "home-services": {
+   "name": "Home services",
+   "checked": 30,
+   "reachable": 23,
+   "listed": 12,
+   "pct": {
+    "businessRecord": 65,
+    "declaredAction": 0,
+    "bookingProvider": 22,
+    "blocksAi": 0,
+    "blockedByRobots": 0,
+    "blockedByServer": 0,
+    "llmsTxt": 48,
+    "llmsGenerated": 0,
+    "sitemap": 100
+   },
+   "counts": {
+    "checked": 30,
+    "reachable": 23,
+    "listed": 12,
+    "llmsTxt": 11,
+    "llmsGenerated": 0,
+    "businessRecord": 15,
+    "declaredAction": 0,
+    "bookingProvider": 5,
+    "blocksAi": 0,
+    "blockedByRobots": 0,
+    "blockedByServer": 0,
+    "sitemap": 23
+   },
+   "businessTypes": [
+    [
+     "Organization",
+     17
+    ],
+    [
+     "Corporation",
+     1
+    ],
+    [
+     "LocalBusiness",
+     1
+    ],
+    [
+     "HVACBusiness",
+     1
+    ]
+   ],
+   "fieldCoverage": [
+    [
+     "address",
+     40
+    ],
+    [
+     "telephone",
+     45
+    ],
+    [
+     "openingHours",
+     10
+    ],
+    [
+     "geo",
+     5
+    ],
+    [
+     "priceRange",
+     5
+    ],
+    [
+     "areaServed",
+     10
+    ],
+    [
+     "aggregateRating",
+     5
+    ],
+    [
+     "sameAs",
+     70
+    ],
+    [
+     "description",
+     45
+    ],
+    [
+     "image",
+     20
+    ]
+   ],
+   "providers": [
+    [
+     "ServiceTitan",
+     4
+    ],
+    [
+     "Cal.com",
+     1
+    ]
+   ],
+   "examples": [
+    {
+     "name": "Horizon",
+     "domain": "horizonservices.com",
+     "url": "https://www.horizonservices.com",
+     "industry": "home-services",
+     "businessType": "Organization",
+     "fields": 6,
+     "actions": [],
+     "providers": [
+      "ServiceTitan"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#horizon"
+    },
+    {
+     "name": "Aire Serv",
+     "domain": "aireserv.com",
+     "url": "https://www.aireserv.com",
+     "industry": "home-services",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 68,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#aire-serv"
+    },
+    {
+     "name": "Four Seasons Heating, Air Conditioning, Plumbing, Electric",
+     "domain": "fourseasonsheatingcooling.com",
+     "url": "https://www.fourseasonsheatingcooling.com",
+     "industry": "home-services",
+     "businessType": "LocalBusiness",
+     "fields": 11,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#four-seasons-heating-air-conditioning-plumbing-electric"
+    },
+    {
+     "name": "Mr. Electric",
+     "domain": "mrelectric.com",
+     "url": "https://mrelectric.com",
+     "industry": "home-services",
+     "businessType": "Organization",
+     "fields": 6,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#mr-electric"
+    },
+    {
+     "name": "Mr. Handyman",
+     "domain": "mrhandyman.com",
+     "url": "https://www.mrhandyman.com",
+     "industry": "home-services",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#mr-handyman"
+    },
+    {
+     "name": "Mr. Rooter Plumbing",
+     "domain": "mrrooter.com",
+     "url": "https://www.mrrooter.com",
+     "industry": "home-services",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#mr-rooter-plumbing"
+    }
+   ],
+   "sampleJsonLd": {
+    "from": "Horizon",
+    "domain": "horizonservices.com",
+    "json": "{\n  \"@type\": \"Organization\",\n  \"name\": \"Horizon\",\n  \"url\": \"https://www.horizonservices.com\",\n  \"sameAs\": [\n    \"https://www.facebook.com/HorizonServices/\",\n    \"https://twitter.com/horizonservices\",\n    \"https://www.instagram.com/horizonservices/\"\n  ]\n}"
+   }
+  },
+  "health-and-wellness": {
+   "name": "Health and wellness",
+   "checked": 139,
+   "reachable": 124,
+   "listed": 36,
+   "pct": {
+    "businessRecord": 70,
+    "declaredAction": 2,
+    "bookingProvider": 6,
+    "blocksAi": 10,
+    "blockedByRobots": 2,
+    "blockedByServer": 10,
+    "llmsTxt": 33,
+    "llmsGenerated": 39,
+    "sitemap": 98
+   },
+   "counts": {
+    "checked": 139,
+    "reachable": 124,
+    "listed": 36,
+    "llmsTxt": 41,
+    "llmsGenerated": 16,
+    "businessRecord": 87,
+    "declaredAction": 3,
+    "bookingProvider": 7,
+    "blocksAi": 13,
+    "blockedByRobots": 2,
+    "blockedByServer": 12,
+    "sitemap": 122
+   },
+   "businessTypes": [
+    [
+     "Organization",
+     48
+    ],
+    [
+     "LocalBusiness",
+     22
+    ],
+    [
+     "MedicalBusiness",
+     7
+    ],
+    [
+     "MedicalOrganization",
+     7
+    ],
+    [
+     "ProfessionalService",
+     5
+    ],
+    [
+     "MedicalClinic",
+     4
+    ]
+   ],
+   "fieldCoverage": [
+    [
+     "address",
+     66
+    ],
+    [
+     "telephone",
+     58
+    ],
+    [
+     "openingHours",
+     30
+    ],
+    [
+     "geo",
+     16
+    ],
+    [
+     "priceRange",
+     20
+    ],
+    [
+     "areaServed",
+     23
+    ],
+    [
+     "aggregateRating",
+     7
+    ],
+    [
+     "sameAs",
+     64
+    ],
+    [
+     "description",
+     34
+    ],
+    [
+     "image",
+     61
+    ]
+   ],
+   "providers": [
+    [
+     "Jane",
+     3
+    ],
+    [
+     "Acuity",
+     2
+    ],
+    [
+     "Cal.com",
+     1
+    ],
+    [
+     "Square Appointments",
+     1
+    ]
+   ],
+   "examples": [
+    {
+     "name": "Through Therapy Collective",
+     "domain": "throughtherapy.com",
+     "url": "https://www.throughtherapy.com",
+     "industry": "health-and-wellness",
+     "businessType": "LocalBusiness",
+     "fields": 10,
+     "actions": [
+      "ContactAction",
+      "ReserveAction"
+     ],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#through-therapy-collective"
+    },
+    {
+     "name": "Beyond Your Valley",
+     "domain": "beyondyourvalley.com",
+     "url": "https://www.beyondyourvalley.com",
+     "industry": "health-and-wellness",
+     "businessType": "MedicalClinic",
+     "fields": 16,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 71,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#beyond-your-valley"
+    },
+    {
+     "name": "BetterHelp",
+     "domain": "betterhelp.com",
+     "url": "https://www.betterhelp.com",
+     "industry": "health-and-wellness",
+     "businessType": "MedicalOrganization",
+     "fields": 5,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 67,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#betterhelp"
+    },
+    {
+     "name": "The Compassion Practice",
+     "domain": "compassionify.com",
+     "url": "https://compassionify.com",
+     "industry": "health-and-wellness",
+     "businessType": "ProfessionalService",
+     "fields": 14,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 67,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#the-compassion-practice"
+    },
+    {
+     "name": "[solidcore]",
+     "domain": "solidcore.co",
+     "url": "https://solidcore.co",
+     "industry": "health-and-wellness",
+     "businessType": "Organization",
+     "fields": 6,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#solidcore"
+    },
+    {
+     "name": "Growth Oriented Counseling & Consulting (GOCaC)",
+     "domain": "gocac.org",
+     "url": "https://www.gocac.org",
+     "industry": "health-and-wellness",
+     "businessType": "LocalBusiness",
+     "fields": 5,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#growth-oriented-counseling--consulting-gocac"
+    }
+   ],
+   "sampleJsonLd": {
+    "from": "Through Therapy Collective",
+    "domain": "throughtherapy.com",
+    "json": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Through Therapy Collective\",\n  \"url\": \"https://www.throughtherapy.com/\",\n  \"telephone\": \"+16125098629\",\n  \"address\": [\n    {\n      \"@type\": \"PostalAddress\",\n      \"streetAddress\": \"3217 Hennepin Ave S suite 3\",\n      \"addressLocality\": \"Minneapolis\",\n      \"addressRegion\": \"MN\",\n      \"postalCode\": \"55408\",\n      \"addressCountry\": \"US\"\n    },\n    {\n      \"@type\": \"PostalAddress\",\n      \"streetAddress\": \"1032 Grand Ave Suite 100\",\n      \"addressLocality\": \"St Paul\",\n      \"addressRegion\": \"MN\",\n      \"postalCode\": \"55105\",\n      \"addressCountry\": \"US\"\n    }\n  ],\n  \"geo\": [\n    {\n      \"@type\": \"GeoCoordinates\",\n      \"latitude\": 44.9441276,\n      \"longitude\": -93.2980415\n    },\n    {\n      \"@type\": \"GeoCoordinates\",\n      \"latitude\": 44.9397101,\n      \"longitude\": -93.1436505\n    }\n  ],\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\"\n      ],\n      \"opens\": \"09:00\",\n      \"closes\": \"18:00\"\n    }\n  ],\n  \"potentialAction\": [\n    {\n      \"@type\": \"ContactAction\",\n      \"name\": \"Contact\",\n      \"target\": \"https://www.throughtherapy.com/contact\"\n    },\n    {\n      \"@type\": \"ReserveAction\",\n      \"name\": \"Make an Appointment\",\n      \"target\": \"https://www.throughtherapy.com/contact\"\n    }\n  ]\n}"
+   }
+  },
+  "restaurants-and-hospitality": {
+   "name": "Restaurants and hospitality",
+   "checked": 28,
+   "reachable": 16,
+   "listed": 2,
+   "pct": {
+    "businessRecord": 19,
+    "declaredAction": 0,
+    "bookingProvider": 31,
+    "blocksAi": 13,
+    "blockedByRobots": 0,
+    "blockedByServer": 13,
+    "llmsTxt": 13,
+    "llmsGenerated": 0,
+    "sitemap": 75
+   },
+   "counts": {
+    "checked": 28,
+    "reachable": 16,
+    "listed": 2,
+    "llmsTxt": 2,
+    "llmsGenerated": 0,
+    "businessRecord": 3,
+    "declaredAction": 0,
+    "bookingProvider": 5,
+    "blocksAi": 2,
+    "blockedByRobots": 0,
+    "blockedByServer": 2,
+    "sitemap": 12
+   },
+   "businessTypes": [
+    [
+     "Organization",
+     4
+    ],
+    [
+     "LocalBusiness",
+     1
+    ],
+    [
+     "OnlineStore",
+     1
+    ]
+   ],
+   "fieldCoverage": [
+    [
+     "address",
+     0
+    ],
+    [
+     "telephone",
+     0
+    ],
+    [
+     "openingHours",
+     0
+    ],
+    [
+     "geo",
+     0
+    ],
+    [
+     "priceRange",
+     0
+    ],
+    [
+     "areaServed",
+     0
+    ],
+    [
+     "aggregateRating",
+     0
+    ],
+    [
+     "sameAs",
+     50
+    ],
+    [
+     "description",
+     17
+    ],
+    [
+     "image",
+     50
+    ]
+   ],
+   "providers": [
+    [
+     "OpenTable",
+     3
+    ],
+    [
+     "Resy",
+     3
+    ],
+    [
+     "SevenRooms",
+     1
+    ]
+   ],
+   "examples": [
+    {
+     "name": "Sweetgreen",
+     "domain": "sweetgreen.com",
+     "url": "https://www.sweetgreen.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "Organization",
+     "fields": 4,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#sweetgreen"
+    },
+    {
+     "name": "The Hoxton",
+     "domain": "thehoxton.com",
+     "url": "https://thehoxton.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [
+      "OpenTable",
+      "Resy",
+      "SevenRooms"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#the-hoxton"
+    }
+   ],
+   "sampleJsonLd": null
+  },
+  "agencies-and-consultants": {
+   "name": "Agencies and consultants",
+   "checked": 127,
+   "reachable": 122,
+   "listed": 45,
+   "pct": {
+    "businessRecord": 83,
+    "declaredAction": 0,
+    "bookingProvider": 15,
+    "blocksAi": 16,
+    "blockedByRobots": 6,
+    "blockedByServer": 14,
+    "llmsTxt": 46,
+    "llmsGenerated": 48,
+    "sitemap": 98
+   },
+   "counts": {
+    "checked": 127,
+    "reachable": 122,
+    "listed": 45,
+    "llmsTxt": 56,
+    "llmsGenerated": 27,
+    "businessRecord": 101,
+    "declaredAction": 0,
+    "bookingProvider": 18,
+    "blocksAi": 19,
+    "blockedByRobots": 7,
+    "blockedByServer": 17,
+    "sitemap": 120
+   },
+   "businessTypes": [
+    [
+     "Organization",
+     45
+    ],
+    [
+     "ProfessionalService",
+     42
+    ],
+    [
+     "LocalBusiness",
+     21
+    ],
+    [
+     "HomeAndConstructionBusiness",
+     1
+    ]
+   ],
+   "fieldCoverage": [
+    [
+     "address",
+     70
+    ],
+    [
+     "telephone",
+     65
+    ],
+    [
+     "openingHours",
+     39
+    ],
+    [
+     "geo",
+     26
+    ],
+    [
+     "priceRange",
+     39
+    ],
+    [
+     "areaServed",
+     46
+    ],
+    [
+     "aggregateRating",
+     12
+    ],
+    [
+     "sameAs",
+     71
+    ],
+    [
+     "description",
+     63
+    ],
+    [
+     "image",
+     69
+    ]
+   ],
+   "providers": [
+    [
+     "Calendly",
+     9
+    ],
+    [
+     "Cal.com",
+     8
+    ],
+    [
+     "TidyCal",
+     2
+    ],
+    [
+     "Acuity",
+     1
+    ],
+    [
+     "NexHealth",
+     1
+    ]
+   ],
+   "examples": [
+    {
+     "name": "7 Gold Agency",
+     "domain": "sevengoldagency.com",
+     "url": "https://www.sevengoldagency.com",
+     "industry": "agencies-and-consultants",
+     "businessType": "Organization",
+     "fields": 6,
+     "actions": [],
+     "providers": [
+      "Calendly"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#7-gold-agency"
+    },
+    {
+     "name": "Dentalfone",
+     "domain": "dentalfone.com",
+     "url": "https://www.dentalfone.com",
+     "industry": "agencies-and-consultants",
+     "businessType": "ProfessionalService",
+     "fields": 13,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 74,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#dentalfone"
+    },
+    {
+     "name": "Bungalow Web Design",
+     "domain": "bungalowwebdesign.com",
+     "url": "https://bungalowwebdesign.com",
+     "industry": "agencies-and-consultants",
+     "businessType": "ProfessionalService",
+     "fields": 11,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 71,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#bungalow-web-design"
+    },
+    {
+     "name": "323 Design",
+     "domain": "323design.com",
+     "url": "https://323design.com",
+     "industry": "agencies-and-consultants",
+     "businessType": "LocalBusiness",
+     "fields": 14,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 70,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#323-design"
+    },
+    {
+     "name": "Directive",
+     "domain": "directive.com",
+     "url": "https://www.directive.com",
+     "industry": "agencies-and-consultants",
+     "businessType": "LocalBusiness",
+     "fields": 6,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 69,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#directive"
+    },
+    {
+     "name": "Cinch Web Design",
+     "domain": "cinchwebdesign.com",
+     "url": "https://www.cinchwebdesign.com",
+     "industry": "agencies-and-consultants",
+     "businessType": "ProfessionalService",
+     "fields": 11,
+     "actions": [],
+     "providers": [
+      "Cal.com"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 68,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#cinch-web-design"
+    }
+   ],
+   "sampleJsonLd": {
+    "from": "7 Gold Agency",
+    "domain": "sevengoldagency.com",
+    "json": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"7 Gold Agency\",\n  \"url\": \"https://www.sevengoldagency.com/\",\n  \"telephone\": \"+33481095053\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"Résidence Les Floribondas, 6 Impasse des Floribondas\",\n    \"postalCode\": \"06150\",\n    \"addressLocality\": \"Cannes\",\n    \"addressCountry\": \"FR\"\n  }\n}"
+   }
+  },
+  "saas-and-dev-tools": {
+   "name": "SaaS and developer tools",
+   "checked": 552,
+   "reachable": 507,
+   "listed": 227,
+   "pct": {
+    "businessRecord": 56,
+    "declaredAction": 2,
+    "bookingProvider": 8,
+    "blocksAi": 6,
+    "blockedByRobots": 3,
+    "blockedByServer": 4,
+    "llmsTxt": 71,
+    "llmsGenerated": 19,
+    "sitemap": 90
+   },
+   "counts": {
+    "checked": 552,
+    "reachable": 507,
+    "listed": 227,
+    "llmsTxt": 360,
+    "llmsGenerated": 70,
+    "businessRecord": 283,
+    "declaredAction": 11,
+    "bookingProvider": 43,
+    "blocksAi": 28,
+    "blockedByRobots": 16,
+    "blockedByServer": 19,
+    "sitemap": 455
+   },
+   "businessTypes": [
+    [
+     "Organization",
+     276
+    ],
+    [
+     "SoftwareApplication",
+     17
+    ],
+    [
+     "Corporation",
+     10
+    ],
+    [
+     "LocalBusiness",
+     10
+    ],
+    [
+     "WebApplication",
+     6
+    ],
+    [
+     "ProfessionalService",
+     5
+    ]
+   ],
+   "fieldCoverage": [
+    [
+     "address",
+     33
+    ],
+    [
+     "telephone",
+     9
+    ],
+    [
+     "openingHours",
+     5
+    ],
+    [
+     "geo",
+     4
+    ],
+    [
+     "priceRange",
+     5
+    ],
+    [
+     "areaServed",
+     6
+    ],
+    [
+     "aggregateRating",
+     5
+    ],
+    [
+     "sameAs",
+     77
+    ],
+    [
+     "description",
+     58
+    ],
+    [
+     "image",
+     25
+    ]
+   ],
+   "providers": [
+    [
+     "Cal.com",
+     23
+    ],
+    [
+     "Calendly",
+     19
+    ],
+    [
+     "SavvyCal",
+     1
+    ],
+    [
+     "HubSpot Meetings",
+     1
+    ],
+    [
+     "Weave",
+     1
+    ]
+   ],
+   "examples": [
+    {
+     "name": "AnyTrack",
+     "domain": "anytrack.io",
+     "url": "https://anytrack.io",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Corporation",
+     "fields": 6,
+     "actions": [
+      "RegisterAction"
+     ],
+     "providers": [
+      "Calendly"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#anytrack"
+    },
+    {
+     "name": "Formo",
+     "domain": "formo.so",
+     "url": "https://formo.so",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 7,
+     "actions": [
+      "RegisterAction"
+     ],
+     "providers": [
+      "Cal.com"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#formo"
+    },
+    {
+     "name": "Amplemarket",
+     "domain": "amplemarket.com",
+     "url": "https://www.amplemarket.com",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 6,
+     "actions": [
+      "RegisterAction"
+     ],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#amplemarket"
+    },
+    {
+     "name": "Avo",
+     "domain": "avohq.io",
+     "url": "https://avohq.io",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [
+      "Cal.com",
+      "SavvyCal"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#avo"
+    },
+    {
+     "name": "Axiom",
+     "domain": "axiom.co",
+     "url": "https://axiom.co",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [
+      "Cal.com"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#axiom"
+    },
+    {
+     "name": "Birdie",
+     "domain": "birdie.so",
+     "url": "https://www.birdie.so",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 8,
+     "actions": [],
+     "providers": [
+      "Calendly"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#birdie"
+    }
+   ],
+   "sampleJsonLd": {
+    "from": "AnyTrack",
+    "domain": "anytrack.io",
+    "json": "{\n  \"@type\": \"Corporation\",\n  \"name\": \"AnyTrack\",\n  \"url\": \"https://anytrack.io\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"Sunset Road\",\n    \"addressLocality\": \"Newark\",\n    \"addressRegion\": \"Delaware\",\n    \"postalCode\": \"19702\",\n    \"addressCountry\": \"US\"\n  },\n  \"sameAs\": [\n    \"https://www.facebook.com/try.anytrack\",\n    \"https://twitter.com/anytrackio\",\n    \"https://www.linkedin.com/company/anytrack-io\"\n  ]\n}"
+   }
+  }
+ },
+ "providers": {
+  "cal-com": {
+   "name": "Cal.com",
+   "sites": 34,
+   "counts": {
+    "businessRecord": 26,
+    "declaredAction": 1,
+    "aiAllowed": 29,
+    "llmsTxt": 31
+   },
+   "industries": [
+    [
+     "saas-and-dev-tools",
+     23
+    ],
+    [
+     "agencies-and-consultants",
+     8
+    ],
+    [
+     "health-and-wellness",
+     1
+    ],
+    [
+     "dental",
+     1
+    ],
+    [
+     "home-services",
+     1
+    ]
+   ],
+   "pct": {
+    "businessRecord": 76,
+    "declaredAction": 3,
+    "aiAllowed": 85,
+    "llmsTxt": 91
+   },
+   "examples": [
+    {
+     "name": "Formo",
+     "domain": "formo.so",
+     "url": "https://formo.so",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 7,
+     "actions": [
+      "RegisterAction"
+     ],
+     "providers": [
+      "Cal.com"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#formo"
+    },
+    {
+     "name": "Avo",
+     "domain": "avohq.io",
+     "url": "https://avohq.io",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [
+      "Cal.com",
+      "SavvyCal"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#avo"
+    },
+    {
+     "name": "Axiom",
+     "domain": "axiom.co",
+     "url": "https://axiom.co",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [
+      "Cal.com"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#axiom"
+    },
+    {
+     "name": "BotTalk",
+     "domain": "bottalk.io",
+     "url": "https://bottalk.io",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 6,
+     "actions": [],
+     "providers": [
+      "Cal.com"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#bottalk"
+    },
+    {
+     "name": "Chatbase",
+     "domain": "chatbase.co",
+     "url": "https://www.chatbase.co",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 6,
+     "actions": [],
+     "providers": [
+      "Cal.com"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#chatbase"
+    }
+   ]
+  },
+  "calendly": {
+   "name": "Calendly",
+   "sites": 30,
+   "counts": {
+    "businessRecord": 18,
+    "declaredAction": 1,
+    "aiAllowed": 28,
+    "llmsTxt": 20
+   },
+   "industries": [
+    [
+     "saas-and-dev-tools",
+     19
+    ],
+    [
+     "agencies-and-consultants",
+     9
+    ],
+    [
+     "legal",
+     1
+    ],
+    [
+     "dental",
+     1
+    ]
+   ],
+   "pct": {
+    "businessRecord": 60,
+    "declaredAction": 3,
+    "aiAllowed": 93,
+    "llmsTxt": 67
+   },
+   "examples": [
+    {
+     "name": "AnyTrack",
+     "domain": "anytrack.io",
+     "url": "https://anytrack.io",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Corporation",
+     "fields": 6,
+     "actions": [
+      "RegisterAction"
+     ],
+     "providers": [
+      "Calendly"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#anytrack"
+    },
+    {
+     "name": "7 Gold Agency",
+     "domain": "sevengoldagency.com",
+     "url": "https://www.sevengoldagency.com",
+     "industry": "agencies-and-consultants",
+     "businessType": "Organization",
+     "fields": 6,
+     "actions": [],
+     "providers": [
+      "Calendly"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#7-gold-agency"
+    },
+    {
+     "name": "Birdie",
+     "domain": "birdie.so",
+     "url": "https://www.birdie.so",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 8,
+     "actions": [],
+     "providers": [
+      "Calendly"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#birdie"
+    },
+    {
+     "name": "Brandfetch",
+     "domain": "brandfetch.com",
+     "url": "https://brandfetch.com",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 4,
+     "actions": [],
+     "providers": [
+      "Calendly"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#brandfetch"
+    },
+    {
+     "name": "Cosmic",
+     "domain": "cosmicjs.com",
+     "url": "https://www.cosmicjs.com",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [
+      "Calendly"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#cosmic"
+    }
+   ]
+  },
+  "flex-dental": {
+   "name": "Flex Dental",
+   "sites": 7,
+   "counts": {
+    "businessRecord": 6,
+    "declaredAction": 1,
+    "aiAllowed": 7,
+    "llmsTxt": 4
+   },
+   "industries": [
+    [
+     "dental",
+     7
+    ]
+   ],
+   "pct": {
+    "businessRecord": 86,
+    "declaredAction": 14,
+    "aiAllowed": 100,
+    "llmsTxt": 57
+   },
+   "examples": [
+    {
+     "name": "Capital Dental",
+     "domain": "mycapitaldental.com",
+     "url": "https://www.mycapitaldental.com",
+     "industry": "dental",
+     "businessType": "Dentist",
+     "fields": 17,
+     "actions": [
+      "ReserveAction"
+     ],
+     "providers": [
+      "Flex Dental"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#capital-dental"
+    },
+    {
+     "name": "Bowers & Oki Family Dentistry",
+     "domain": "bowersandoki.com",
+     "url": "https://www.bowersandoki.com",
+     "industry": "dental",
+     "businessType": "Dentist",
+     "fields": 11,
+     "actions": [],
+     "providers": [
+      "Flex Dental"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 74,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#bowers--oki-family-dentistry"
+    },
+    {
+     "name": "Lindgren Dental",
+     "domain": "lindgrendentalomaha.com",
+     "url": "https://lindgrendentalomaha.com",
+     "industry": "dental",
+     "businessType": "Dentist",
+     "fields": 11,
+     "actions": [],
+     "providers": [
+      "Flex Dental"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#lindgren-dental"
+    },
+    {
+     "name": "Dental Care of Spokane",
+     "domain": "dentalcareofspokane.com",
+     "url": "https://www.dentalcareofspokane.com",
+     "industry": "dental",
+     "businessType": "Dentist",
+     "fields": 11,
+     "actions": [],
+     "providers": [
+      "Flex Dental"
+     ],
+     "llmsTxt": false,
+     "fectoScore": 70,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#dental-care-of-spokane"
+    },
+    {
+     "name": "Desert Ridge Dental",
+     "domain": "desertridgedental.com",
+     "url": "https://www.desertridgedental.com",
+     "industry": "dental",
+     "businessType": "Dentist",
+     "fields": 9,
+     "actions": [],
+     "providers": [
+      "Flex Dental"
+     ],
+     "llmsTxt": false,
+     "fectoScore": 69,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#desert-ridge-dental"
+    }
+   ]
+  },
+  "servicetitan": {
+   "name": "ServiceTitan",
+   "sites": 4,
+   "counts": {
+    "businessRecord": 3,
+    "declaredAction": 0,
+    "aiAllowed": 4,
+    "llmsTxt": 1
+   },
+   "industries": [
+    [
+     "home-services",
+     4
+    ]
+   ],
+   "pct": {
+    "businessRecord": 75,
+    "declaredAction": 0,
+    "aiAllowed": 100,
+    "llmsTxt": 25
+   },
+   "examples": [
+    {
+     "name": "Horizon",
+     "domain": "horizonservices.com",
+     "url": "https://www.horizonservices.com",
+     "industry": "home-services",
+     "businessType": "Organization",
+     "fields": 6,
+     "actions": [],
+     "providers": [
+      "ServiceTitan"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#horizon"
+    },
+    {
+     "name": "bluefrog Plumbing + Drain",
+     "domain": "bluefrogplumbing.com",
+     "url": "https://bluefrogplumbing.com",
+     "industry": "home-services",
+     "businessType": "Organization",
+     "fields": 6,
+     "actions": [],
+     "providers": [
+      "ServiceTitan"
+     ],
+     "llmsTxt": false,
+     "fectoScore": 64,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#bluefrog-plumbing--drain"
+    },
+    {
+     "name": "George Brazil Air Conditioning & Heating",
+     "domain": "georgebrazilhvac.com",
+     "url": "https://georgebrazilhvac.com",
+     "industry": "home-services",
+     "businessType": "HVACBusiness",
+     "fields": 14,
+     "actions": [],
+     "providers": [
+      "ServiceTitan"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#george-brazil-air-conditioning--heating"
+    }
+   ]
+  },
+  "acuity": {
+   "name": "Acuity",
+   "sites": 4,
+   "counts": {
+    "businessRecord": 2,
+    "declaredAction": 0,
+    "aiAllowed": 2,
+    "llmsTxt": 1
+   },
+   "industries": [
+    [
+     "health-and-wellness",
+     2
+    ],
+    [
+     "dental",
+     1
+    ],
+    [
+     "agencies-and-consultants",
+     1
+    ]
+   ],
+   "pct": {
+    "businessRecord": 50,
+    "declaredAction": 0,
+    "aiAllowed": 50,
+    "llmsTxt": 25
+   },
+   "examples": [
+    {
+     "name": "Self Love Therapy",
+     "domain": "self-love-therapyllc.com",
+     "url": "https://www.self-love-therapyllc.com",
+     "industry": "health-and-wellness",
+     "businessType": null,
+     "fields": 0,
+     "actions": [],
+     "providers": [
+      "Acuity"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#self-love-therapy"
+    },
+    {
+     "name": "Career Coaching in Nashville, TN",
+     "domain": "thriveconsult.org",
+     "url": "https://www.thriveconsult.org",
+     "industry": "agencies-and-consultants",
+     "businessType": "Organization",
+     "fields": 4,
+     "actions": [],
+     "providers": [
+      "Acuity"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#career-coaching-in-nashville-tn"
+    }
+   ]
+  },
+  "opentable": {
+   "name": "OpenTable",
+   "sites": 3,
+   "counts": {
+    "businessRecord": 1,
+    "declaredAction": 0,
+    "aiAllowed": 3,
+    "llmsTxt": 0
+   },
+   "industries": [
+    [
+     "restaurants-and-hospitality",
+     3
+    ]
+   ],
+   "pct": {
+    "businessRecord": 33,
+    "declaredAction": 0,
+    "aiAllowed": 100,
+    "llmsTxt": 0
+   },
+   "examples": [
+    {
+     "name": "The Hoxton",
+     "domain": "thehoxton.com",
+     "url": "https://thehoxton.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [
+      "OpenTable",
+      "Resy",
+      "SevenRooms"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#the-hoxton"
+    }
+   ]
+  },
+  "resy": {
+   "name": "Resy",
+   "sites": 3,
+   "counts": {
+    "businessRecord": 1,
+    "declaredAction": 0,
+    "aiAllowed": 3,
+    "llmsTxt": 0
+   },
+   "industries": [
+    [
+     "restaurants-and-hospitality",
+     3
+    ]
+   ],
+   "pct": {
+    "businessRecord": 33,
+    "declaredAction": 0,
+    "aiAllowed": 100,
+    "llmsTxt": 0
+   },
+   "examples": [
+    {
+     "name": "The Hoxton",
+     "domain": "thehoxton.com",
+     "url": "https://thehoxton.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [
+      "OpenTable",
+      "Resy",
+      "SevenRooms"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#the-hoxton"
+    }
+   ]
+  },
+  "nexhealth": {
+   "name": "NexHealth",
+   "sites": 3,
+   "counts": {
+    "businessRecord": 3,
+    "declaredAction": 0,
+    "aiAllowed": 2,
+    "llmsTxt": 3
+   },
+   "industries": [
+    [
+     "dental",
+     2
+    ],
+    [
+     "agencies-and-consultants",
+     1
+    ]
+   ],
+   "pct": {
+    "businessRecord": 100,
+    "declaredAction": 0,
+    "aiAllowed": 67,
+    "llmsTxt": 100
+   },
+   "examples": [
+    {
+     "name": "Parkway Dental",
+     "domain": "parkwaydentalnm.com",
+     "url": "https://www.parkwaydentalnm.com",
+     "industry": "dental",
+     "businessType": "Dentist",
+     "fields": 16,
+     "actions": [],
+     "providers": [
+      "NexHealth"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#parkway-dental"
+    },
+    {
+     "name": "Coast Dental",
+     "domain": "coastdental.com",
+     "url": "https://www.coastdental.com",
+     "industry": "dental",
+     "businessType": "Dentist",
+     "fields": 11,
+     "actions": [],
+     "providers": [
+      "NexHealth"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 28,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#coast-dental"
+    }
+   ]
+  },
+  "jane": {
+   "name": "Jane",
+   "sites": 3,
+   "counts": {
+    "businessRecord": 3,
+    "declaredAction": 0,
+    "aiAllowed": 2,
+    "llmsTxt": 0
+   },
+   "industries": [
+    [
+     "health-and-wellness",
+     3
+    ]
+   ],
+   "pct": {
+    "businessRecord": 100,
+    "declaredAction": 0,
+    "aiAllowed": 67,
+    "llmsTxt": 0
+   },
+   "examples": [
+    {
+     "name": "KORA Aesthetics",
+     "domain": "koraaesthetics.com",
+     "url": "https://koraaesthetics.com",
+     "industry": "health-and-wellness",
+     "businessType": "Organization",
+     "fields": 13,
+     "actions": [],
+     "providers": [
+      "Jane"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#kora-aesthetics"
+    },
+    {
+     "name": "Psychotherapists In Los Angeles → Highland Park Holistic Therapy",
+     "domain": "highlandparktherapy.com",
+     "url": "https://www.highlandparktherapy.com",
+     "industry": "health-and-wellness",
+     "businessType": "Organization",
+     "fields": 4,
+     "actions": [],
+     "providers": [
+      "Jane"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#psychotherapists-in-los-angeles--highland-park-holistic-therapy"
+    }
+   ]
+  },
+  "localmed": {
+   "name": "LocalMed",
+   "sites": 2,
+   "counts": {
+    "businessRecord": 2,
+    "declaredAction": 0,
+    "aiAllowed": 2,
+    "llmsTxt": 0
+   },
+   "industries": [
+    [
+     "dental",
+     2
+    ]
+   ],
+   "pct": {
+    "businessRecord": 100,
+    "declaredAction": 0,
+    "aiAllowed": 100,
+    "llmsTxt": 0
+   },
+   "examples": [
+    {
+     "name": "Brunelli Dental Partners",
+     "domain": "bestrenodentists.com",
+     "url": "https://bestrenodentists.com",
+     "industry": "dental",
+     "businessType": "Dentist",
+     "fields": 8,
+     "actions": [],
+     "providers": [
+      "LocalMed"
+     ],
+     "llmsTxt": false,
+     "fectoScore": 81,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#brunelli-dental-partners"
+    },
+    {
+     "name": "Colorado Dental Group",
+     "domain": "coloradodentalgroup.com",
+     "url": "https://coloradodentalgroup.com",
+     "industry": "dental",
+     "businessType": "Dentist",
+     "fields": 8,
+     "actions": [],
+     "providers": [
+      "LocalMed"
+     ],
+     "llmsTxt": false,
+     "fectoScore": 70,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#colorado-dental-group"
+    }
+   ]
+  },
+  "weave": {
+   "name": "Weave",
+   "sites": 2,
+   "counts": {
+    "businessRecord": 2,
+    "declaredAction": 0,
+    "aiAllowed": 2,
+    "llmsTxt": 1
+   },
+   "industries": [
+    [
+     "saas-and-dev-tools",
+     1
+    ],
+    [
+     "dental",
+     1
+    ]
+   ],
+   "pct": {
+    "businessRecord": 100,
+    "declaredAction": 0,
+    "aiAllowed": 100,
+    "llmsTxt": 50
+   },
+   "examples": [
+    {
+     "name": "marimo",
+     "domain": "marimo.io",
+     "url": "https://marimo.io",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [
+      "Weave"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#marimo"
+    },
+    {
+     "name": "Oakmont Family Dental",
+     "domain": "oakmontfamilydental.com",
+     "url": "https://www.oakmontfamilydental.com",
+     "industry": "dental",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [
+      "Weave"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#oakmont-family-dental"
+    }
+   ]
+  },
+  "tidycal": {
+   "name": "TidyCal",
+   "sites": 2,
+   "counts": {
+    "businessRecord": 1,
+    "declaredAction": 0,
+    "aiAllowed": 1,
+    "llmsTxt": 1
+   },
+   "industries": [
+    [
+     "agencies-and-consultants",
+     2
+    ]
+   ],
+   "pct": {
+    "businessRecord": 50,
+    "declaredAction": 0,
+    "aiAllowed": 50,
+    "llmsTxt": 50
+   },
+   "examples": [
+    {
+     "name": "The Lyon Brand",
+     "domain": "thelyonbrand.com",
+     "url": "https://www.thelyonbrand.com",
+     "industry": "agencies-and-consultants",
+     "businessType": null,
+     "fields": 0,
+     "actions": [],
+     "providers": [
+      "Cal.com",
+      "TidyCal"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#the-lyon-brand"
+    }
+   ]
+  },
+  "savvycal": {
+   "name": "SavvyCal",
+   "sites": 1,
+   "counts": {
+    "businessRecord": 1,
+    "declaredAction": 0,
+    "aiAllowed": 1,
+    "llmsTxt": 1
+   },
+   "industries": [
+    [
+     "saas-and-dev-tools",
+     1
+    ]
+   ],
+   "pct": {
+    "businessRecord": 100,
+    "declaredAction": 0,
+    "aiAllowed": 100,
+    "llmsTxt": 100
+   },
+   "examples": [
+    {
+     "name": "Avo",
+     "domain": "avohq.io",
+     "url": "https://avohq.io",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [
+      "Cal.com",
+      "SavvyCal"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#avo"
+    }
+   ]
+  },
+  "hubspot-meetings": {
+   "name": "HubSpot Meetings",
+   "sites": 1,
+   "counts": {
+    "businessRecord": 1,
+    "declaredAction": 0,
+    "aiAllowed": 1,
+    "llmsTxt": 1
+   },
+   "industries": [
+    [
+     "saas-and-dev-tools",
+     1
+    ]
+   ],
+   "pct": {
+    "businessRecord": 100,
+    "declaredAction": 0,
+    "aiAllowed": 100,
+    "llmsTxt": 100
+   },
+   "examples": [
+    {
+     "name": "Chargeblast",
+     "domain": "chargeblast.com",
+     "url": "https://www.chargeblast.com",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 4,
+     "actions": [],
+     "providers": [
+      "HubSpot Meetings"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#chargeblast"
+    }
+   ]
+  },
+  "square-appointments": {
+   "name": "Square Appointments",
+   "sites": 1,
+   "counts": {
+    "businessRecord": 0,
+    "declaredAction": 0,
+    "aiAllowed": 1,
+    "llmsTxt": 0
+   },
+   "industries": [
+    [
+     "health-and-wellness",
+     1
+    ]
+   ],
+   "pct": {
+    "businessRecord": 0,
+    "declaredAction": 0,
+    "aiAllowed": 100,
+    "llmsTxt": 0
+   },
+   "examples": []
+  },
+  "zocdoc": {
+   "name": "Zocdoc",
+   "sites": 1,
+   "counts": {
+    "businessRecord": 1,
+    "declaredAction": 0,
+    "aiAllowed": 1,
+    "llmsTxt": 0
+   },
+   "industries": [
+    [
+     "dental",
+     1
+    ]
+   ],
+   "pct": {
+    "businessRecord": 100,
+    "declaredAction": 0,
+    "aiAllowed": 100,
+    "llmsTxt": 0
+   },
+   "examples": [
+    {
+     "name": "Osuna Dental Care",
+     "domain": "osunadentalcare.com",
+     "url": "https://osunadentalcare.com",
+     "industry": "dental",
+     "businessType": "Dentist",
+     "fields": 14,
+     "actions": [],
+     "providers": [
+      "Zocdoc"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#osuna-dental-care"
+    }
+   ]
+  },
+  "sevenrooms": {
+   "name": "SevenRooms",
+   "sites": 1,
+   "counts": {
+    "businessRecord": 1,
+    "declaredAction": 0,
+    "aiAllowed": 1,
+    "llmsTxt": 0
+   },
+   "industries": [
+    [
+     "restaurants-and-hospitality",
+     1
+    ]
+   ],
+   "pct": {
+    "businessRecord": 100,
+    "declaredAction": 0,
+    "aiAllowed": 100,
+    "llmsTxt": 0
+   },
+   "examples": [
+    {
+     "name": "The Hoxton",
+     "domain": "thehoxton.com",
+     "url": "https://thehoxton.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [
+      "OpenTable",
+      "Resy",
+      "SevenRooms"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#the-hoxton"
+    }
+   ]
+  }
+ },
+ "history": [
+  {
+   "date": "2026-12-09",
+   "industries": {
+    "dental": {
+     "reachable": 114,
+     "businessRecord": 80,
+     "declaredAction": 4,
+     "bookingProvider": 14,
+     "blocksAi": 17,
+     "blockedByRobots": 6,
+     "blockedByServer": 17,
+     "llmsTxt": 32,
+     "llmsGenerated": 46,
+     "sitemap": 96
+    },
+    "legal": {
+     "reachable": 21,
+     "businessRecord": 81,
+     "declaredAction": 0,
+     "bookingProvider": 5,
+     "blocksAi": 5,
+     "blockedByRobots": 0,
+     "blockedByServer": 5,
+     "llmsTxt": 48,
+     "llmsGenerated": 30,
+     "sitemap": 100
+    },
+    "home-services": {
+     "reachable": 23,
+     "businessRecord": 65,
+     "declaredAction": 0,
+     "bookingProvider": 22,
+     "blocksAi": 0,
+     "blockedByRobots": 0,
+     "blockedByServer": 0,
+     "llmsTxt": 48,
+     "llmsGenerated": 0,
+     "sitemap": 100
+    },
+    "health-and-wellness": {
+     "reachable": 124,
+     "businessRecord": 70,
+     "declaredAction": 2,
+     "bookingProvider": 6,
+     "blocksAi": 10,
+     "blockedByRobots": 2,
+     "blockedByServer": 10,
+     "llmsTxt": 33,
+     "llmsGenerated": 39,
+     "sitemap": 98
+    },
+    "restaurants-and-hospitality": {
+     "reachable": 16,
+     "businessRecord": 19,
+     "declaredAction": 0,
+     "bookingProvider": 31,
+     "blocksAi": 13,
+     "blockedByRobots": 0,
+     "blockedByServer": 13,
+     "llmsTxt": 13,
+     "llmsGenerated": 0,
+     "sitemap": 75
+    },
+    "agencies-and-consultants": {
+     "reachable": 122,
+     "businessRecord": 83,
+     "declaredAction": 0,
+     "bookingProvider": 15,
+     "blocksAi": 16,
+     "blockedByRobots": 6,
+     "blockedByServer": 14,
+     "llmsTxt": 46,
+     "llmsGenerated": 48,
+     "sitemap": 98
+    },
+    "saas-and-dev-tools": {
+     "reachable": 507,
+     "businessRecord": 56,
+     "declaredAction": 2,
+     "bookingProvider": 8,
+     "blocksAi": 6,
+     "blockedByRobots": 3,
+     "blockedByServer": 4,
+     "llmsTxt": 71,
+     "llmsGenerated": 19,
+     "sitemap": 90
+    }
+   }
+  }
+ ]
+}

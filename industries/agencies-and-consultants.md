@@ -61,8 +61,163 @@ Informations d'interprétation :
 
 ---
 
+### [Dentalfone](https://www.dentalfone.com)
+`dentalfone.com` · Fecto score 74/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ ProfessionalService (13 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 106 lines, 72 links</summary>
+
+~~~markdown
+# Dentalfone
+
+> Dentalfone is a U.S. dental marketing agency founded in January 2013 and based in Cocoa Beach, FL. It builds custom websites with an app-like mobile interface for dentists, dental specialists and DSOs, and runs their SEO, Google Ads, social media, reviews, branding, photography and video.
+
+## Key facts
+
+- Founded: January 2013
+- Headquarters: 3000 N Atlantic Ave., Suite 107, Cocoa Beach, FL 32931
+- Phone: 855-385-3663
+- Hours (Eastern): Mon 10am - 5pm, Tue 10am - 5pm, Wed 10am - 5pm, Thu 10am - 5pm, Fri 10am - 4pm, Sat Closed, Sun Closed
+- Serves: general dentists, endodontists, oral surgeons, orthodontists, pediatric dentists, periodontists, prosthodontists, DSOs and dental groups across the United States
+- Leadership: Scott Hawley (CEO), Michael Dodd (Director of Sales), Robert Messinger (Director of Client Strategy)
+- Website: https://www.dentalfone.com
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Dentalfone",
+  "url": "https://www.dentalfone.com",
+  "telephone": "+18553853663",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3000 N Atlantic Ave., Suite 107",
+    "addressLocality": "Cocoa Beach",
+    "addressRegion": "FL",
+    "postalCode": "32931",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 28.3457546,
+    "longitude": -80.6090626
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "https://schema.org/Monday",
+      "opens": "10:00",
+      "closes": "17:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "https://schema.org/Tuesday",
+      "opens": "10:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": {
+    "@type": "Country",
+    "name": "United States"
+  },
+  "sameAs": [
+    "https://www.facebook.com/Dentalfone/",
+    "https://www.instagram.com/dentalfone/",
+    "https://x.com/dentalfone"
+  ]
+}
+```
+</details>
+
+[Full report for dentalfone.com](https://fecto.ai/report/dentalfone.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Bungalow Web Design](https://bungalowwebdesign.com)
+`bungalowwebdesign.com` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ ProfessionalService (11 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 96 lines, 81 links</summary>
+
+~~~markdown
+# Bungalow Web Design
+
+> We Help Small Businesses Attract New Customers
+
+
+## Posts
+
+- [Who Owns Your Website? A 10-Minute Check for Business Owners](https://bungalowwebdesign.com/who-owns-your-website/): Paying for a website and owning a website are two different things. Most business owners find that out on a bad day. The designer stops answering texts.
+- [How to Write Content for a Website (With Examples!)](https://bungalowwebdesign.com/how-to-write-content-for-a-website-with-examples/): Your customers are having a conversation in their head, and the businesses that win are the ones who know how to listen. "Write how you talk" is probably the most common copywriting advice you'll hear when learning how to write content for a website. And it's not wrong.
+- [3 Website Changes That Can Double Your Revenue in 2025 (5-Minute Read)](https://bungalowwebdesign.com/website-design-tips/): Have you ever felt a pang of envy when you see what a competitor charges for the same exact service? You live in the same town. Have the same experience. But you’re over here charging $3K while they’re charging twice that. What gives? It’s all about how they’re using psychology to communicate value with their website. And now you can do it too, without hiring a big-bucks marketing consultant. After building 100+ websites, these are the 3 website design tips we’ve identified that help businesses charge
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "ProfessionalService",
+  "name": "Bungalow Web Design",
+  "url": "https://bungalowwebdesign.com/",
+  "telephone": "+1-813-596-9141",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Tampa",
+    "addressRegion": "FL",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "18:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "Place",
+      "name": "Tampa Bay Area, Florida"
+    },
+    {
+      "@type": "City",
+      "name": "Tampa, Florida"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/bungalowwebdesign",
+    "https://twitter.com/BungalowTPA",
+    "https://www.instagram.com/bungalowwebdesign/"
+  ]
+}
+```
+</details>
+
+[Full report for bungalowwebdesign.com](https://fecto.ai/report/bungalowwebdesign.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [323 Design](https://323design.com)
-`323design.com`
+`323design.com` · Fecto score 70/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -144,30 +299,34 @@ Our work is creative, our pricing is transparent and affordable, and our team is
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for 323design.com](https://fecto.ai/report/323design.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
-### [Bungalow Web Design](https://bungalowwebdesign.com)
-`bungalowwebdesign.com`
+### [Directive](https://www.directive.com)
+`directive.com` · Fecto score 69/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ ProfessionalService (11 fields) | — | — | allowed |
+| ✅ | ✅ LocalBusiness (6 fields) | — | link only | allowed |
 
-<details><summary>llms.txt · custom summary · 96 lines, 81 links</summary>
+<details><summary>llms.txt · custom summary · 66 lines, 36 links</summary>
 
 ~~~markdown
-# Bungalow Web Design
+# Directive
 
-> We Help Small Businesses Attract New Customers
+> Directive is a technology consulting firm specializing in technology implementation and management for businesses.
 
+## Home
 
-## Posts
+- [Directive Homepage](https://www.directive.com/): A brief overview of the services Directive offers, as well as the information available in the latest blogs.
 
-- [Who Owns Your Website? A 10-Minute Check for Business Owners](https://bungalowwebdesign.com/who-owns-your-website/): Paying for a website and owning a website are two different things. Most business owners find that out on a bad day. The designer stops answering texts.
-- [How to Write Content for a Website (With Examples!)](https://bungalowwebdesign.com/how-to-write-content-for-a-website-with-examples/): Your customers are having a conversation in their head, and the businesses that win are the ones who know how to listen. "Write how you talk" is probably the most common copywriting advice you'll hear when learning how to write content for a website. And it's not wrong.
-- [3 Website Changes That Can Double Your Revenue in 2025 (5-Minute Read)](https://bungalowwebdesign.com/website-design-tips/): Have you ever felt a pang of envy when you see what a competitor charges for the same exact service? You live in the same town. Have the same experience. But you’re over here charging $3K while they’re charging twice that. What gives? It’s all about how they’re using psychology to communicate value with their website. And now you can do it too, without hiring a big-bucks marketing consultant. After building 100+ websites, these are the 3 website design tips we’ve identified that help businesses charge
+## About Us
+
+- [Who Are We?](https://www.directive.com/about/who-are-we.html): An overview of who Directive is as a company.
+- [What do we do?](https://www.directive.com/about/what-do-we-do.html): A list of the available services with Directive.
+- [Where Are We Located?](https://www.directive.com/about/where-are-we-located.html): A map and directions to the Directive offices in Oneonta, NY.
+- [Testimonials](https://www.directive.com/about/testimonial.html): Written testimonials from Directive's clients.
 ~~~
 </details>
 
@@ -175,55 +334,34 @@ Our work is creative, our pricing is transparent and affordable, and our team is
 
 ```json
 {
-  "@type": "ProfessionalService",
-  "name": "Bungalow Web Design",
-  "url": "https://bungalowwebdesign.com/",
-  "telephone": "+1-813-596-9141",
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Directive",
+  "url": "https://www.directive.com/",
+  "telephone": "888-546-4384",
   "address": {
     "@type": "PostalAddress",
-    "addressLocality": "Tampa",
-    "addressRegion": "FL",
-    "addressCountry": "US"
+    "streetAddress": "330 Pony Farm Road",
+    "addressCountry": "US",
+    "addressLocality": "Oneonta",
+    "addressRegion": "NY",
+    "postalCode": "13820"
   },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "09:00",
-      "closes": "18:00"
-    }
-  ],
-  "areaServed": [
-    {
-      "@type": "Place",
-      "name": "Tampa Bay Area, Florida"
-    },
-    {
-      "@type": "City",
-      "name": "Tampa, Florida"
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/bungalowwebdesign",
-    "https://twitter.com/BungalowTPA",
-    "https://www.instagram.com/bungalowwebdesign/"
-  ]
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "42.431224",
+    "longitude": "-75.12728199999998"
+  }
 }
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for directive.com](https://fecto.ai/report/directive.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [Cinch Web Design](https://www.cinchwebdesign.com)
-`cinchwebdesign.com`
+`cinchwebdesign.com` · Fecto score 68/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -296,12 +434,12 @@ Our work is creative, our pricing is transparent and affordable, and our team is
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for cinchwebdesign.com](https://fecto.ai/report/cinchwebdesign.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [DD.NYC®](https://dd.nyc)
-`dd.nyc`
+`dd.nyc` · Fecto score 68/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -352,93 +490,12 @@ Founded in 2015. Combined team experience: 50+ years.
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Dentalfone](https://www.dentalfone.com)
-`dentalfone.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ ProfessionalService (13 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 106 lines, 72 links</summary>
-
-~~~markdown
-# Dentalfone
-
-> Dentalfone is a U.S. dental marketing agency founded in January 2013 and based in Cocoa Beach, FL. It builds custom websites with an app-like mobile interface for dentists, dental specialists and DSOs, and runs their SEO, Google Ads, social media, reviews, branding, photography and video.
-
-## Key facts
-
-- Founded: January 2013
-- Headquarters: 3000 N Atlantic Ave., Suite 107, Cocoa Beach, FL 32931
-- Phone: 855-385-3663
-- Hours (Eastern): Mon 10am - 5pm, Tue 10am - 5pm, Wed 10am - 5pm, Thu 10am - 5pm, Fri 10am - 4pm, Sat Closed, Sun Closed
-- Serves: general dentists, endodontists, oral surgeons, orthodontists, pediatric dentists, periodontists, prosthodontists, DSOs and dental groups across the United States
-- Leadership: Scott Hawley (CEO), Michael Dodd (Director of Sales), Robert Messinger (Director of Client Strategy)
-- Website: https://www.dentalfone.com
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Dentalfone",
-  "url": "https://www.dentalfone.com",
-  "telephone": "+18553853663",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "3000 N Atlantic Ave., Suite 107",
-    "addressLocality": "Cocoa Beach",
-    "addressRegion": "FL",
-    "postalCode": "32931",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 28.3457546,
-    "longitude": -80.6090626
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "https://schema.org/Monday",
-      "opens": "10:00",
-      "closes": "17:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "https://schema.org/Tuesday",
-      "opens": "10:00",
-      "closes": "17:00"
-    }
-  ],
-  "areaServed": {
-    "@type": "Country",
-    "name": "United States"
-  },
-  "sameAs": [
-    "https://www.facebook.com/Dentalfone/",
-    "https://www.instagram.com/dentalfone/",
-    "https://x.com/dentalfone"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for dd.nyc](https://fecto.ai/report/dd.nyc?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [Digital Rabbit](https://www.digitalrabbitkc.com)
-`digitalrabbitkc.com`
+`digitalrabbitkc.com` · Fecto score 65/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -490,69 +547,12 @@ Digital Rabbit KC provides custom website design, search engine optimization (SE
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Directive](https://www.directive.com)
-`directive.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (6 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 66 lines, 36 links</summary>
-
-~~~markdown
-# Directive
-
-> Directive is a technology consulting firm specializing in technology implementation and management for businesses.
-
-## Home
-
-- [Directive Homepage](https://www.directive.com/): A brief overview of the services Directive offers, as well as the information available in the latest blogs.
-
-## About Us
-
-- [Who Are We?](https://www.directive.com/about/who-are-we.html): An overview of who Directive is as a company.
-- [What do we do?](https://www.directive.com/about/what-do-we-do.html): A list of the available services with Directive.
-- [Where Are We Located?](https://www.directive.com/about/where-are-we-located.html): A map and directions to the Directive offices in Oneonta, NY.
-- [Testimonials](https://www.directive.com/about/testimonial.html): Written testimonials from Directive's clients.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Directive",
-  "url": "https://www.directive.com/",
-  "telephone": "888-546-4384",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "330 Pony Farm Road",
-    "addressCountry": "US",
-    "addressLocality": "Oneonta",
-    "addressRegion": "NY",
-    "postalCode": "13820"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "42.431224",
-    "longitude": "-75.12728199999998"
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for digitalrabbitkc.com](https://fecto.ai/report/digitalrabbitkc.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [Fixmywebs](https://fixmywebs.com)
-`fixmywebs.com`
+`fixmywebs.com` · Fecto score 59/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -598,7 +598,7 @@ Phone: +1 (510) 216-7072
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for fixmywebs.com](https://fecto.ai/report/fixmywebs.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1962,8 +1962,139 @@ WebFX has driven over $10 billion in client revenue, delivers data-driven strate
 
 ---
 
+### [Faceted Media](https://facetedmedia.com)
+`facetedmedia.com` · Fecto score 75/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (14 fields) | ✅ ReadAction | link only | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 61 lines, 36 links</summary>
+
+~~~markdown
+# Faceted Media Digital Marketing \+ Web Design: Data Driven Google SEO \& Ads Experts \| Tech \+ Creative All in One Marketing Agency
+
+> Denver's most well\-loved digital agency is Faceted Media, owned by Kimberly Hogate with 15\+ yrs of experience\. Happy clients, clear results\.
+
+Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [SEO \| Google Ads Management \| Small Business Marketing \| Creative \| Social \| Web \+ Tech Support](https://facetedmedia.com/)
+- [Book a Free Consult](https://facetedmedia.com/book/)
+- [Our Services \+ Pricing](https://facetedmedia.com/investment/)
+- [Faceted Media Marketing: Small Business Website Building and Marketing Help](https://facetedmedia.com/services/)
+- [Faceted Media For Curious \+ Determined Start\-Ups](https://facetedmedia.com/start-ups/)
+
+## Posts
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Faceted Media",
+  "url": "https://facetedmedia.com",
+  "telephone": "+17205157190",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3000 Lawrence St.",
+    "addressLocality": "Denver",
+    "addressRegion": "CO",
+    "postalCode": "80205",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "39.7575",
+    "longitude": "-104.9861"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "reviewCount": "63",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "sameAs": [
+    "https://facetedmedia.com",
+    "https://www.instagram.com/faceted.media/",
+    "https://facetedmediamagazine.com"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://facetedmedia.com/`
+
+[Full report for facetedmedia.com](https://fecto.ai/report/facetedmedia.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Peter Boolkah](https://boolkah.com)
+`boolkah.com` · Fecto score 75/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ ProfessionalService (11 fields) | — | ✅ Calendly | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "ProfessionalService",
+    "Organization"
+  ],
+  "name": "Peter Boolkah",
+  "url": "https://boolkah.com",
+  "telephone": "+44 203 7709 700",
+  "priceRange": "£££ - £££££",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Elizabeth House, 28 Baddow Road, Chelmsford, Essex, CM2 0DG, United Kingdom",
+    "addressLocality": "Chelmsford",
+    "addressRegion": "Essex",
+    "postalCode": "CM2 0DG",
+    "addressCountry": "GB"
+  },
+  "openingHours": [
+    "Mo,Tu,We,Th,Fr 09:00-17:00"
+  ],
+  "sameAs": [
+    "https://www.facebook.com/Boolkah/"
+  ]
+}
+```
+</details>
+
+[Full report for boolkah.com](https://fecto.ai/report/boolkah.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Breakthrough Local SEO](https://www.breakthroughlocal.com)
-`breakthroughlocal.com`
+`breakthroughlocal.com` · Fecto score 73/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -2052,7 +2183,7 @@ Breakthrough Local is an SEO Agency helping businesses in Portland, OR with Loca
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for breakthroughlocal.com](https://fecto.ai/report/breakthroughlocal.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2078,96 +2209,6 @@ Breakthrough Local is an SEO Agency helping businesses in Portland, OR with Loca
 }
 ```
 </details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Faceted Media](https://facetedmedia.com)
-`facetedmedia.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (14 fields) | ✅ ReadAction | link only | allowed |
-
-<details><summary>llms.txt · generated by Yoast SEO · 61 lines, 36 links</summary>
-
-~~~markdown
-# Faceted Media Digital Marketing \+ Web Design: Data Driven Google SEO \& Ads Experts \| Tech \+ Creative All in One Marketing Agency
-
-> Denver's most well\-loved digital agency is Faceted Media, owned by Kimberly Hogate with 15\+ yrs of experience\. Happy clients, clear results\.
-
-Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
-
-## Pages
-- [SEO \| Google Ads Management \| Small Business Marketing \| Creative \| Social \| Web \+ Tech Support](https://facetedmedia.com/)
-- [Book a Free Consult](https://facetedmedia.com/book/)
-- [Our Services \+ Pricing](https://facetedmedia.com/investment/)
-- [Faceted Media Marketing: Small Business Website Building and Marketing Help](https://facetedmedia.com/services/)
-- [Faceted Media For Curious \+ Determined Start\-Ups](https://facetedmedia.com/start-ups/)
-
-## Posts
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Faceted Media",
-  "url": "https://facetedmedia.com",
-  "telephone": "+17205157190",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "3000 Lawrence St.",
-    "addressLocality": "Denver",
-    "addressRegion": "CO",
-    "postalCode": "80205",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "39.7575",
-    "longitude": "-104.9861"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "09:00",
-      "closes": "17:00"
-    }
-  ],
-  "areaServed": {
-    "@type": "Place",
-    "name": "United States"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5",
-    "reviewCount": "63",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
-  "sameAs": [
-    "https://facetedmedia.com",
-    "https://www.instagram.com/faceted.media/",
-    "https://facetedmediamagazine.com"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://facetedmedia.com/`
 
 [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
@@ -2449,47 +2490,6 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
   "telephone": "3038347380",
   "address": "4710 Table Mesa Drive\nBoulder, CO, 80305\nUnited States",
   "sameAs": []
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Peter Boolkah](https://boolkah.com)
-`boolkah.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ ProfessionalService (11 fields) | — | ✅ Calendly | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "ProfessionalService",
-    "Organization"
-  ],
-  "name": "Peter Boolkah",
-  "url": "https://boolkah.com",
-  "telephone": "+44 203 7709 700",
-  "priceRange": "£££ - £££££",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Elizabeth House, 28 Baddow Road, Chelmsford, Essex, CM2 0DG, United Kingdom",
-    "addressLocality": "Chelmsford",
-    "addressRegion": "Essex",
-    "postalCode": "CM2 0DG",
-    "addressCountry": "GB"
-  },
-  "openingHours": [
-    "Mo,Tu,We,Th,Fr 09:00-17:00"
-  ],
-  "sameAs": [
-    "https://www.facebook.com/Boolkah/"
-  ]
 }
 ```
 </details>

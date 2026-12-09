@@ -29,7 +29,9 @@ const yes = (v) => (v ? "✅" : "—");
 
 export function statsFor(sites) {
   const ok = sites.filter((s) => s.site.reachable);
-  const blocked = ok.filter((s) => Object.values(s.site.robots).includes("blocked") || s.site.claudeBotStatus >= 400 || s.site.claudeBotStatus === 0);
+  const byRobots = (s) => Object.values(s.site.robots).includes("blocked");
+  const byServer = (s) => s.site.claudeBotStatus >= 400;
+  const blocked = ok.filter((s) => byRobots(s) || byServer(s));
   return {
     checked: sites.length,
     reachable: ok.length,
@@ -40,6 +42,9 @@ export function statsFor(sites) {
     declaredAction: ok.filter((s) => s.signals.declaredAction).length,
     bookingProvider: ok.filter((s) => s.site.booking.providers.length > 0).length,
     blocksAi: blocked.length,
+    blockedByRobots: ok.filter(byRobots).length,
+    blockedByServer: ok.filter(byServer).length,
+    sitemap: ok.filter((s) => s.site.sitemap).length,
   };
 }
 
@@ -146,6 +151,104 @@ export function render(db, root) {
   ].join("\n");
   writeFileSync(`${root}README.md`, readme);
   writeFileSync(`${root}data/stats.json`, JSON.stringify(stats, null, 2) + "\n");
+  writePages(all, stats, root, today);
+}
+
+// ---------- data/pages.json: the compact feed fecto.ai's report pages read ----------
+
+const FIELDS = ["address", "telephone", "openingHours", "geo", "priceRange", "areaServed", "aggregateRating", "sameAs", "description", "image"];
+export const providerSlug = (name) => name.toLowerCase().replace(/\.com$/, "-com").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const p100 = (n, d) => (d ? Math.round((n / d) * 100) : 0);
+const counter = (items) => Object.entries(items.reduce((m, k) => ((m[k] = (m[k] ?? 0) + 1), m), {})).sort((a, b) => b[1] - a[1]);
+
+function percents(st) {
+  return {
+    businessRecord: p100(st.businessRecord, st.reachable),
+    declaredAction: p100(st.declaredAction, st.reachable),
+    bookingProvider: p100(st.bookingProvider, st.reachable),
+    blocksAi: p100(st.blocksAi, st.reachable),
+    blockedByRobots: p100(st.blockedByRobots, st.reachable),
+    blockedByServer: p100(st.blockedByServer, st.reachable),
+    llmsTxt: p100(st.llmsTxt, st.reachable),
+    llmsGenerated: p100(st.llmsGenerated, st.llmsTxt),
+    sitemap: p100(st.sitemap, st.reachable),
+  };
+}
+
+function example(s) {
+  return {
+    name: nameOf(s),
+    domain: s.site.domain,
+    url: s.site.url,
+    industry: s.industry,
+    businessType: s.site.jsonLd.business?.type ?? null,
+    fields: s.site.jsonLd.business?.fields.length ?? 0,
+    actions: [...new Set(s.site.jsonLd.actions.filter((a) => /Reserve|Schedule|Order|Buy|Book|Quote|Contact|Apply|Register/i.test(a.type)).map((a) => a.type))].slice(0, 3),
+    providers: s.site.booking.providers.slice(0, 3),
+    llmsTxt: s.signals.llmsTxt,
+    fectoScore: s.fecto?.score ?? null,
+    repo: `https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/${s.industry}.md#${anchor(nameOf(s))}`,
+  };
+}
+
+function writePages(all, stats, root, today) {
+  const historyPath = `${root}data/history.json`;
+  let history = [];
+  try { history = JSON.parse(readFileSync(historyPath, "utf8")); } catch {}
+  const snap = { date: today, industries: Object.fromEntries(Object.entries(stats.industries).map(([k, st]) => [k, { reachable: st.reachable, ...percents(st) }])) };
+  history = [...history.filter((h) => h.date !== today), snap].sort((a, b) => a.date.localeCompare(b.date)).slice(-120);
+  writeFileSync(historyPath, JSON.stringify(history, null, 1) + "\n");
+
+  const industries = {};
+  for (const [slug, meta] of Object.entries(INDUSTRIES)) {
+    const sites = all.filter((s) => s.industry === slug);
+    const ok = sites.filter((s) => s.site.reachable);
+    const withRecord = ok.filter((s) => s.site.jsonLd.business);
+    const listed = sites.filter((s) => s.listed).sort(order);
+    const best = listed.find((s) => s.site.jsonLd.business && s.site.jsonLd.business.fields.length >= 6);
+    const st = stats.industries[slug];
+    industries[slug] = {
+      name: meta.name,
+      checked: st.checked, reachable: st.reachable, listed: st.listed,
+      pct: percents(st),
+      counts: st,
+      businessTypes: counter(withRecord.map((s) => s.site.jsonLd.business.type)).slice(0, 6),
+      fieldCoverage: FIELDS.map((f) => [f, p100(withRecord.filter((s) => s.site.jsonLd.business.fields.includes(f) || (f === "openingHours" && s.site.jsonLd.business.fields.includes("openingHoursSpecification"))).length, withRecord.length)]),
+      providers: counter(ok.flatMap((s) => [...new Set(s.site.booking.providers)])).slice(0, 8),
+      examples: listed.slice(0, 6).map(example),
+      sampleJsonLd: best ? { from: nameOf(best), domain: best.site.domain, json: best.site.jsonLd.business.excerpt } : null,
+    };
+  }
+
+  const providers = {};
+  const ok = all.filter((s) => s.site.reachable);
+  for (const [name] of counter(ok.flatMap((s) => [...new Set(s.site.booking.providers)]))) {
+    const using = ok.filter((s) => s.site.booking.providers.includes(name));
+    const n = (f) => using.filter(f).length;
+    providers[providerSlug(name)] = {
+      name,
+      sites: using.length,
+      counts: { businessRecord: n((s) => s.signals.businessRecord), declaredAction: n((s) => s.signals.declaredAction), aiAllowed: n((s) => s.signals.aiCrawlersAllowed), llmsTxt: n((s) => s.signals.llmsTxt) },
+      industries: counter(using.map((s) => s.industry)),
+      pct: {
+        businessRecord: p100(using.filter((s) => s.signals.businessRecord).length, using.length),
+        declaredAction: p100(using.filter((s) => s.signals.declaredAction).length, using.length),
+        aiAllowed: p100(using.filter((s) => s.signals.aiCrawlersAllowed).length, using.length),
+        llmsTxt: p100(using.filter((s) => s.signals.llmsTxt).length, using.length),
+      },
+      examples: using.filter((s) => s.listed).sort(order).slice(0, 5).map(example),
+    };
+  }
+
+  const pages = {
+    updated: today,
+    repo: "https://github.com/makloai/awesome-agent-ready-sites",
+    total: { checked: stats.total.checked, reachable: stats.total.reachable, listed: stats.total.listed, pct: percents(stats.total), counts: stats.total },
+    industries,
+    providers,
+    history,
+  };
+  writeFileSync(`${root}data/pages.json`, JSON.stringify(pages, null, 1) + "\n");
 }
 
 const anchor = (t) => t.toLowerCase().replace(/[^\p{L}\p{N}\s-]/gu, "").trim().replace(/\s/g, "-");

@@ -42,17 +42,17 @@ These are the sites in [`data/candidates`](data/candidates), not a random sample
 | Site | Industry | llms.txt | Business record | Declared action | Booking path |
 |---|---|:-:|:-:|:-:|:-:|
 | [Capital Dental](industries/dental.md#capital-dental) | Dental | ✅ | ✅ | ✅ | Flex Dental |
-| [7 Gold Agency](industries/agencies-and-consultants.md#7-gold-agency) | Agencies and consultants | ✅ | ✅ | — | Calendly |
 | [Bowers & Oki Family Dentistry](industries/dental.md#bowers--oki-family-dentistry) | Dental | ✅ | ✅ | — | Flex Dental |
+| [7 Gold Agency](industries/agencies-and-consultants.md#7-gold-agency) | Agencies and consultants | ✅ | ✅ | — | Calendly |
 | [Horizon](industries/home-services.md#horizon) | Home services | ✅ | ✅ | — | ServiceTitan |
 | [James Dental](industries/dental.md#james-dental) | Dental | ✅ | ✅ | ✅ | — |
 | [Lindgren Dental](industries/dental.md#lindgren-dental) | Dental | ✅ | ✅ | — | Flex Dental |
 | [Parkway Dental](industries/dental.md#parkway-dental) | Dental | ✅ | ✅ | — | NexHealth |
 | [Sheyenne Dental](industries/dental.md#sheyenne-dental) | Dental | ✅ | ✅ | ✅ | — |
 | [Through Therapy Collective](industries/health-and-wellness.md#through-therapy-collective) | Health and wellness | ✅ | ✅ | ✅ | — |
-| [\[solidcore\]](industries/health-and-wellness.md#solidcore) | Health and wellness | ✅ | ✅ | — | — |
-| [323 Design](industries/agencies-and-consultants.md#323-design) | Agencies and consultants | ✅ | ✅ | — | — |
-| [Aire Serv](industries/home-services.md#aire-serv) | Home services | ✅ | ✅ | — | — |
+| [Dentist in Reno NV](industries/dental.md#dentist-in-reno-nv) | Dental | ✅ | ✅ | — | — |
+| [Dolman Law Group](industries/legal.md#dolman-law-group) | Legal | ✅ | ✅ | — | — |
+| [Dansker &amp; Aspromonte Associates LLP](industries/legal.md#dansker-amp-aspromonte-associates-llp) | Legal | ✅ | ✅ | — | — |
 
 ## Newly listed
 

@@ -10,8 +10,87 @@ Updated 2026-12-09 · 28 sites checked · 8 listed · [back to the list](../READ
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
+### [Dolman Law Group](https://www.dolmanlaw.com)
+`dolmanlaw.com` · Fecto score 79/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LegalService (13 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · custom summary · 58 lines, 45 links</summary>
+
+~~~markdown
+# Dolman Law Group
+
+> Personal injury, trauma law and mass tort lawyers with offices in Clearwater, Florida and San Antonio, Texas, representing clients nationwide. Free, confidential case review.
+
+Selected pages from dolmanlaw.com, the website of Dolman Law Group. Every link below is a live page on this site.
+
+## Core pages
+- [Florida Personal Injury & Mass Tort Lawyers](https://www.dolmanlaw.com/): Personal injury, trauma law and mass tort lawyers with offices in Clearwater, Florida and San Antonio, Texas, representing clients nationwide. Free, confidential case review.
+- [About Us](https://www.dolmanlaw.com/about-us/): Personal injury, trauma law and mass tort lawyers with offices in Clearwater, Florida and San Antonio, Texas, representing clients nationwide.
+- [Our Attorneys](https://www.dolmanlaw.com/about-us/our-attorneys/): Meet the attorneys of Dolman Law Group: personal injury, sexual abuse and mass tort lawyers in Clearwater, Florida and San Antonio, Texas.
+- [Contact Us](https://www.dolmanlaw.com/contact-us/): Free case review from Dolman Law Group. Talking with us is free and commits you to nothing. Reach our personal injury, trauma law or mass tort team.
+- [Personal Injury Attorney Locations](https://www.dolmanlaw.com/locations/): Personal injury attorney locations for Dolman Law Group. Let our team fight for the compensation you deserve.
+- [Frequently Asked Questi
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "LegalService",
+  "name": "Dolman Law Group",
+  "url": "https://www.dolmanlaw.com",
+  "telephone": "727-451-6900",
+  "priceRange": "Free initial consultation",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "800 N Belcher Rd",
+    "addressLocality": "Clearwater",
+    "addressRegion": "FL",
+    "postalCode": "33765",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 27.973783484861325,
+    "longitude": -82.74661981896956
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/Dolman-Law-Group-Accident-Injury-Lawyers-PA-102197802513455/",
+    "https://x.com/dolmanlaw",
+    "https://www.linkedin.com/company/dolman-law-group/"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://www.dolmanlaw.com/`
+
+[Full report for dolmanlaw.com](https://fecto.ai/report/dolmanlaw.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Dansker &amp; Aspromonte Associates LLP](https://www.dandalaw.com)
-`dandalaw.com`
+`dandalaw.com` · Fecto score 78/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -92,86 +171,7 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Dolman Law Group](https://www.dolmanlaw.com)
-`dolmanlaw.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LegalService (13 fields) | ✅ ReadAction | — | allowed |
-
-<details><summary>llms.txt · custom summary · 58 lines, 45 links</summary>
-
-~~~markdown
-# Dolman Law Group
-
-> Personal injury, trauma law and mass tort lawyers with offices in Clearwater, Florida and San Antonio, Texas, representing clients nationwide. Free, confidential case review.
-
-Selected pages from dolmanlaw.com, the website of Dolman Law Group. Every link below is a live page on this site.
-
-## Core pages
-- [Florida Personal Injury & Mass Tort Lawyers](https://www.dolmanlaw.com/): Personal injury, trauma law and mass tort lawyers with offices in Clearwater, Florida and San Antonio, Texas, representing clients nationwide. Free, confidential case review.
-- [About Us](https://www.dolmanlaw.com/about-us/): Personal injury, trauma law and mass tort lawyers with offices in Clearwater, Florida and San Antonio, Texas, representing clients nationwide.
-- [Our Attorneys](https://www.dolmanlaw.com/about-us/our-attorneys/): Meet the attorneys of Dolman Law Group: personal injury, sexual abuse and mass tort lawyers in Clearwater, Florida and San Antonio, Texas.
-- [Contact Us](https://www.dolmanlaw.com/contact-us/): Free case review from Dolman Law Group. Talking with us is free and commits you to nothing. Reach our personal injury, trauma law or mass tort team.
-- [Personal Injury Attorney Locations](https://www.dolmanlaw.com/locations/): Personal injury attorney locations for Dolman Law Group. Let our team fight for the compensation you deserve.
-- [Frequently Asked Questi
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "LegalService",
-  "name": "Dolman Law Group",
-  "url": "https://www.dolmanlaw.com",
-  "telephone": "727-451-6900",
-  "priceRange": "Free initial consultation",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "800 N Belcher Rd",
-    "addressLocality": "Clearwater",
-    "addressRegion": "FL",
-    "postalCode": "33765",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 27.973783484861325,
-    "longitude": -82.74661981896956
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "opens": "00:00",
-      "closes": "23:59"
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/Dolman-Law-Group-Accident-Injury-Lawyers-PA-102197802513455/",
-    "https://x.com/dolmanlaw",
-    "https://www.linkedin.com/company/dolman-law-group/"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://www.dolmanlaw.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for dandalaw.com](https://fecto.ai/report/dandalaw.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

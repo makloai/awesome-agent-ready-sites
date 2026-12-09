@@ -122,7 +122,7 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
 ---
 
 ### [Bowers & Oki Family Dentistry](https://www.bowersandoki.com)
-`bowersandoki.com`
+`bowersandoki.com` · Fecto score 74/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -193,7 +193,7 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for bowersandoki.com](https://fecto.ai/report/bowersandoki.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -464,223 +464,8 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
 
 ---
 
-### [Casas Adobes Dentistry](https://www.casasadobesdentistry.com)
-`casasadobesdentistry.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Dentist (11 fields) | — | ✅ Cal.com | allowed |
-
-<details><summary>llms.txt · default summary · 844 lines, 416 links</summary>
-
-~~~markdown
-# Casas Adobes Dentistry
-
-
-
-## Pages
-
-
-- [oro-valley](https://www.casasadobesdentistry.com/dentist-in/oro-valley)
-
-- [marana](https://www.casasadobesdentistry.com/dentist-in/marana)
-
-- [catalina-foothills](https://www.casasadobesdentistry.com/dentist-in/catalina-foothills)
-
-- [flowing-wells](https://www.casasadobesdentistry.com/dentist-in/flowing-wells)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": {
-    "@vocab": "http://schema.org/"
-  },
-  "@type": "Dentist",
-  "name": "Casas Adobes Dentistry",
-  "url": "https://www.casasadobesdentistry.com",
-  "telephone": "(520) 365-0559",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "7520 North Oracle Road, STE 200",
-    "addressLocality": "Tucson",
-    "addressRegion": "Arizona",
-    "postalCode": "85704",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "32.343107",
-    "longitude": "-110.975051"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "08:00",
-      "closes": "17:00"
-    }
-  ],
-  "sameAs": [
-    "https://twitter.com/CasasAdobesDnt",
-    "https://pinterest.com/casasadobesdentistrydg/",
-    "https://instagram.com/casasadobesdentistry/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Chesterfield Family & Cosmetic Dental Center](https://chesterfieldfamilydental.com)
-`chesterfieldfamilydental.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Dentist (11 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 44 lines, 28 links</summary>
-
-~~~markdown
-# Chesterfield Family & Cosmetic Dental Center
-
-> Family and cosmetic dental practice in Springfield, MO, led by Dr. Brock Buzbee and Dr. Roger Buzbee. Located in the Kingsley Office Park Plaza II, 1334 E. Kingsley, Suite D, Springfield, MO 65804. Main office (417) 883-1415. New patients (417) 888-0771.
-
-## Practice details
-- Address: 1334 E. Kingsley, Suite D, Springfield, MO 65804 (Kingsley Office Park Plaza II)
-- Main office phone: (417) 883-1415
-- New patient phone: (417) 888-0771
-- Email: info@chesterfieldfamilydental.com
-- Hours: Monday to Wednesday 7:30 am to 4 pm, Thursday 7 am to 3 pm, closed Friday to Sunday
-
-## Doctors
-- [Dr. Brock K. Buzbee, DDS](https://chesterfieldfamilydental.com/about-us/#doctors)
-- [Dr. Roger D. Buzbee, DDS](https://chesterfieldfamilydental.com/about-us/#doctors)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Dentist",
-  "name": "Chesterfield Family & Cosmetic Dental Center",
-  "url": "https://chesterfieldfamilydental.com/",
-  "telephone": "+1-417-883-1415",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "1334 E. Kingsley, Suite D",
-    "addressLocality": "Springfield",
-    "addressRegion": "MO",
-    "postalCode": "65804",
-    "addressCountry": "US"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday"
-      ],
-      "opens": "07:30",
-      "closes": "16:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Thursday",
-      "opens": "07:00",
-      "closes": "15:00"
-    }
-  ],
-  "areaServed": {
-    "@type": "City",
-    "name": "Springfield",
-    "containedInPlace": {
-      "@type": "State",
-      "name": "Missouri"
-    }
-  },
-  "sameAs": [
-    "https://www.instagram.com/chesterfieldfamilydental/",
-    "https://www.facebook.com/p/Chesterfield-Family-Cosmetic-Dental-Center-100063624940790/",
-    "https://maps.google.com/?cid=968411060553434543"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Coast Dental](https://www.coastdental.com)
-`coastdental.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Dentist (11 fields) | — | ✅ NexHealth | allowed |
-
-<details><summary>llms.txt · generated by Rank Math · 95 lines, 84 links</summary>
-
-~~~markdown
-# Coast Dental
-
-## Sitemaps
-- [XML Sitemap](https://www.coastdental.com/sitemap_index.xml): Includes all crawlable and indexable pages.
-
-## Posts
-- [So You Avulsed (Knocked-Out) a Tooth: Here’s How to Save It](https://www.coastdental.com/blog/so-you-avulsed-knocked-out-a-tooth-heres-how-to-save-it/): Accidents happen; and one that results in the loss of a tooth can be especially upsetting. You may think that the tooth is gone forever. The good news is if you act fast, handle the tooth correctly, and it is healthy enough, a dentist may be able to reattach it with minimal long-term consequences. Here’s what (and what not) to do in the event of an avulsed tooth.
-- [Can Dentists Rebuild Bone? What to Know About Dental Bone Grafting](https://www.coastdental.com/blog/can-dentists-rebuild-bone-what-to-know-about-dental-bone-grafting/): If you’ve ever been told you “don’t have enough bone” for a dental implant, it can sound like a dead end. The good news: modern dentistry has made bone regeneration a common, predictable part of implant planning. Dental bone grafting is a routine procedure performed by general dentists and specialists like periodontists and oral & maxillofacial surgeons to help rebuild jawbone so implants can be placed in the healthiest, most natural position possible.
-- [Is Your Mouth Ready for Hurricane Season?](https://www.coastdental.com/is-your-mouth-ready-for-hurr
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "Dentist",
-    "Organization"
-  ],
-  "name": "Coast Dental",
-  "url": "https://www.coastdental.com",
-  "telephone": "+1-877-880-1212",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "addressRegion": "FL"
-  },
-  "openingHours": [
-    "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00"
-  ],
-  "sameAs": [
-    "https://www.facebook.com/coastdental",
-    "https://twitter.com/coastdental"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Dentist in Reno NV](https://dentistinrenonv.com)
-`dentistinrenonv.com`
+`dentistinrenonv.com` · Fecto score 79/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -766,7 +551,364 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for dentistinrenonv.com](https://fecto.ai/report/dentistinrenonv.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Chesterfield Family & Cosmetic Dental Center](https://chesterfieldfamilydental.com)
+`chesterfieldfamilydental.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Dentist (11 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 44 lines, 28 links</summary>
+
+~~~markdown
+# Chesterfield Family & Cosmetic Dental Center
+
+> Family and cosmetic dental practice in Springfield, MO, led by Dr. Brock Buzbee and Dr. Roger Buzbee. Located in the Kingsley Office Park Plaza II, 1334 E. Kingsley, Suite D, Springfield, MO 65804. Main office (417) 883-1415. New patients (417) 888-0771.
+
+## Practice details
+- Address: 1334 E. Kingsley, Suite D, Springfield, MO 65804 (Kingsley Office Park Plaza II)
+- Main office phone: (417) 883-1415
+- New patient phone: (417) 888-0771
+- Email: info@chesterfieldfamilydental.com
+- Hours: Monday to Wednesday 7:30 am to 4 pm, Thursday 7 am to 3 pm, closed Friday to Sunday
+
+## Doctors
+- [Dr. Brock K. Buzbee, DDS](https://chesterfieldfamilydental.com/about-us/#doctors)
+- [Dr. Roger D. Buzbee, DDS](https://chesterfieldfamilydental.com/about-us/#doctors)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Chesterfield Family & Cosmetic Dental Center",
+  "url": "https://chesterfieldfamilydental.com/",
+  "telephone": "+1-417-883-1415",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1334 E. Kingsley, Suite D",
+    "addressLocality": "Springfield",
+    "addressRegion": "MO",
+    "postalCode": "65804",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "opens": "07:30",
+      "closes": "16:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Thursday",
+      "opens": "07:00",
+      "closes": "15:00"
+    }
+  ],
+  "areaServed": {
+    "@type": "City",
+    "name": "Springfield",
+    "containedInPlace": {
+      "@type": "State",
+      "name": "Missouri"
+    }
+  },
+  "sameAs": [
+    "https://www.instagram.com/chesterfieldfamilydental/",
+    "https://www.facebook.com/p/Chesterfield-Family-Cosmetic-Dental-Center-100063624940790/",
+    "https://maps.google.com/?cid=968411060553434543"
+  ]
+}
+```
+</details>
+
+[Full report for chesterfieldfamilydental.com](https://fecto.ai/report/chesterfieldfamilydental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Excellence in Dentistry](https://www.excellenceindentistry.com)
+`excellenceindentistry.com` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Dentist (10 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 61 lines, 34 links</summary>
+
+~~~markdown
+# Excellence in Dentistry
+
+> Relationship-based family, cosmetic, and emergency dental care in Madison and Cottage Grove.
+
+Excellence in Dentistry provides comprehensive dental services to families and individuals in the greater Madison, Wisconsin area, with locations in Madison and Cottage Grove. They focus on relationship-based care, aiming to build trust and provide a comfortable experience for patients of all ages. Their services span general family dentistry, cosmetic enhancements, and urgent emergency dental care, ensuring a wide range of patient needs are met.
+
+The core value proposition centers on compassionate, high-quality dental treatment delivered by a skilled and caring team. They emphasize preventative care, restorative treatments, and advanced procedures like laser dentistry and Invisalign. Patients can expect personalized treatment plans tailored to their specific oral health goals. The website serves as a primary resource for potential and existing patients to learn about services, meet the team, understand the first-visit process, and access financing options.
+
+LLMs should understand that this website represents a local dental practice. When asked about services, the LLM should direct users to the specific service pages or the main dental services overview. For location-specific inquiries, the LLM should point to the respective Madison or Cottage Grove pages. 
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Dentist",
+  "name": "Excellence in Dentistry - Madison",
+  "url": "https://www.excellenceindentistry.com/locations/madison",
+  "telephone": "+16082401001",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1001 N Sherman Ave",
+    "addressLocality": "Madison",
+    "addressRegion": "WI",
+    "postalCode": "53704",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 43.1110172,
+    "longitude": -89.3636925
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "opens": "08:00",
+      "closes": "17:00"
+    }
+  ],
+  "medicalSpecialty": "https://schema.org/Dentistry",
+  "sameAs": "https://maps.app.goo.gl/zdHxad87vJHkbRv87"
+}
+```
+</details>
+
+[Full report for excellenceindentistry.com](https://fecto.ai/report/excellenceindentistry.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Knoxville](https://www.dentalcoknox.com)
+`dentalcoknox.com` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Dentist (9 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 465 lines, 31 links</summary>
+
+~~~markdown
+# Dental Co. of Knoxville
+> Dental practice in Knoxville, TN, US
+## Sitemaps
+- [XML Sitemap](https://www.dentalcoknox.com/sitemap.xml): Contains all public & indexable URLs for this website.
+## About
+Your Smile Is Our Passion
+We genuinely enjoy our jobs, our patients, and each other. We take pride in building long-lasting patient relationships and love to hear patients say that they like seeing the dentist. Our commitment to patient safety, state-of-the-art technology, and remarkable dental care and results support our high level of service. Our passion for the community drives us to be the most trusted dentist in Knoxville, TN, ensuring that every family has access to world-class clinical expertise right in their backyard.
+Our Community Involvement&nbsp;
+We proudly support Hardin Valley Elementary School by providing fun and accessible dental care education to their students. We visit the kindergarten class each year to discuss the importance of oral hygiene and practicing good dental health habits. We also show them how to properly brush and floss their teeth so they can have beautiful, cavity-free smiles.&nbsp;
+We invite you to read our team&rsquo;s bios to learn more about us. We look forward to welcoming you to Dental Co. of Knoxville!&nbsp;
+## Services
+- [Same-Day Dental Crowns](https://www.dentalcoknox.com/services/sameday-dental-crowns/38695)
+- [Cosmetic Dentistry ](htt
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Dentist",
+  "name": "Knoxville",
+  "url": "https://www.dentalcoknox.com/",
+  "telephone": "(865) 722-0239",
+  "priceRange": "$-$$$$",
+  "address": {
+    "postalCode": "37934",
+    "addressLocality": "Knoxville",
+    "@type": "PostalAddress",
+    "addressRegion": "TN",
+    "streetAddress": "11119 Kingston Pike",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "longitude": -84.149513244629,
+    "@type": "GeoCoordinates",
+    "latitude": 35.888412475586
+  },
+  "openingHoursSpecification": [
+    {
+      "opens": "08:00",
+      "closes": "16:30",
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "https://schema.org/Monday"
+    },
+    {
+      "opens": "08:00",
+      "closes": "16:30",
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "https://schema.org/Tuesday"
+    }
+  ],
+  "medicalSpecialty": "Dentistry",
+  "sameAs": [
+    "https://www.facebook.com/dentalcoknox",
+    "https://goo.gl/maps/hKUx9ofHp6H8GQAg9",
+    "https://www.instagram.com/dentalco.knox/"
+  ]
+}
+```
+</details>
+
+[Full report for dentalcoknox.com](https://fecto.ai/report/dentalcoknox.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Casas Adobes Dentistry](https://www.casasadobesdentistry.com)
+`casasadobesdentistry.com` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Dentist (11 fields) | — | ✅ Cal.com | allowed |
+
+<details><summary>llms.txt · default summary · 844 lines, 416 links</summary>
+
+~~~markdown
+# Casas Adobes Dentistry
+
+
+
+## Pages
+
+
+- [oro-valley](https://www.casasadobesdentistry.com/dentist-in/oro-valley)
+
+- [marana](https://www.casasadobesdentistry.com/dentist-in/marana)
+
+- [catalina-foothills](https://www.casasadobesdentistry.com/dentist-in/catalina-foothills)
+
+- [flowing-wells](https://www.casasadobesdentistry.com/dentist-in/flowing-wells)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": {
+    "@vocab": "http://schema.org/"
+  },
+  "@type": "Dentist",
+  "name": "Casas Adobes Dentistry",
+  "url": "https://www.casasadobesdentistry.com",
+  "telephone": "(520) 365-0559",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7520 North Oracle Road, STE 200",
+    "addressLocality": "Tucson",
+    "addressRegion": "Arizona",
+    "postalCode": "85704",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "32.343107",
+    "longitude": "-110.975051"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "17:00"
+    }
+  ],
+  "sameAs": [
+    "https://twitter.com/CasasAdobesDnt",
+    "https://pinterest.com/casasadobesdentistrydg/",
+    "https://instagram.com/casasadobesdentistry/"
+  ]
+}
+```
+</details>
+
+[Full report for casasadobesdentistry.com](https://fecto.ai/report/casasadobesdentistry.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Coast Dental](https://www.coastdental.com)
+`coastdental.com` · Fecto score 28/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Dentist (11 fields) | — | ✅ NexHealth | allowed |
+
+<details><summary>llms.txt · generated by Rank Math · 95 lines, 84 links</summary>
+
+~~~markdown
+# Coast Dental
+
+## Sitemaps
+- [XML Sitemap](https://www.coastdental.com/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Posts
+- [So You Avulsed (Knocked-Out) a Tooth: Here’s How to Save It](https://www.coastdental.com/blog/so-you-avulsed-knocked-out-a-tooth-heres-how-to-save-it/): Accidents happen; and one that results in the loss of a tooth can be especially upsetting. You may think that the tooth is gone forever. The good news is if you act fast, handle the tooth correctly, and it is healthy enough, a dentist may be able to reattach it with minimal long-term consequences. Here’s what (and what not) to do in the event of an avulsed tooth.
+- [Can Dentists Rebuild Bone? What to Know About Dental Bone Grafting](https://www.coastdental.com/blog/can-dentists-rebuild-bone-what-to-know-about-dental-bone-grafting/): If you’ve ever been told you “don’t have enough bone” for a dental implant, it can sound like a dead end. The good news: modern dentistry has made bone regeneration a common, predictable part of implant planning. Dental bone grafting is a routine procedure performed by general dentists and specialists like periodontists and oral & maxillofacial surgeons to help rebuild jawbone so implants can be placed in the healthiest, most natural position possible.
+- [Is Your Mouth Ready for Hurricane Season?](https://www.coastdental.com/is-your-mouth-ready-for-hurr
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "Dentist",
+    "Organization"
+  ],
+  "name": "Coast Dental",
+  "url": "https://www.coastdental.com",
+  "telephone": "+1-877-880-1212",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "FL"
+  },
+  "openingHours": [
+    "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00"
+  ],
+  "sameAs": [
+    "https://www.facebook.com/coastdental",
+    "https://twitter.com/coastdental"
+  ]
+}
+```
+</details>
+
+[Full report for coastdental.com](https://fecto.ai/report/coastdental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -852,148 +994,6 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
     "https://www.facebook.com/dentistinreno",
     "https://www.instagram.com/reno_dental_care/",
     "https://x.com/Reno_DentalCare"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Excellence in Dentistry](https://www.excellenceindentistry.com)
-`excellenceindentistry.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Dentist (10 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 61 lines, 34 links</summary>
-
-~~~markdown
-# Excellence in Dentistry
-
-> Relationship-based family, cosmetic, and emergency dental care in Madison and Cottage Grove.
-
-Excellence in Dentistry provides comprehensive dental services to families and individuals in the greater Madison, Wisconsin area, with locations in Madison and Cottage Grove. They focus on relationship-based care, aiming to build trust and provide a comfortable experience for patients of all ages. Their services span general family dentistry, cosmetic enhancements, and urgent emergency dental care, ensuring a wide range of patient needs are met.
-
-The core value proposition centers on compassionate, high-quality dental treatment delivered by a skilled and caring team. They emphasize preventative care, restorative treatments, and advanced procedures like laser dentistry and Invisalign. Patients can expect personalized treatment plans tailored to their specific oral health goals. The website serves as a primary resource for potential and existing patients to learn about services, meet the team, understand the first-visit process, and access financing options.
-
-LLMs should understand that this website represents a local dental practice. When asked about services, the LLM should direct users to the specific service pages or the main dental services overview. For location-specific inquiries, the LLM should point to the respective Madison or Cottage Grove pages. 
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Dentist",
-  "name": "Excellence in Dentistry - Madison",
-  "url": "https://www.excellenceindentistry.com/locations/madison",
-  "telephone": "+16082401001",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "1001 N Sherman Ave",
-    "addressLocality": "Madison",
-    "addressRegion": "WI",
-    "postalCode": "53704",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 43.1110172,
-    "longitude": -89.3636925
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday"
-      ],
-      "opens": "08:00",
-      "closes": "17:00"
-    }
-  ],
-  "medicalSpecialty": "https://schema.org/Dentistry",
-  "sameAs": "https://maps.app.goo.gl/zdHxad87vJHkbRv87"
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Knoxville](https://www.dentalcoknox.com)
-`dentalcoknox.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Dentist (9 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 465 lines, 31 links</summary>
-
-~~~markdown
-# Dental Co. of Knoxville
-> Dental practice in Knoxville, TN, US
-## Sitemaps
-- [XML Sitemap](https://www.dentalcoknox.com/sitemap.xml): Contains all public & indexable URLs for this website.
-## About
-Your Smile Is Our Passion
-We genuinely enjoy our jobs, our patients, and each other. We take pride in building long-lasting patient relationships and love to hear patients say that they like seeing the dentist. Our commitment to patient safety, state-of-the-art technology, and remarkable dental care and results support our high level of service. Our passion for the community drives us to be the most trusted dentist in Knoxville, TN, ensuring that every family has access to world-class clinical expertise right in their backyard.
-Our Community Involvement&nbsp;
-We proudly support Hardin Valley Elementary School by providing fun and accessible dental care education to their students. We visit the kindergarten class each year to discuss the importance of oral hygiene and practicing good dental health habits. We also show them how to properly brush and floss their teeth so they can have beautiful, cavity-free smiles.&nbsp;
-We invite you to read our team&rsquo;s bios to learn more about us. We look forward to welcoming you to Dental Co. of Knoxville!&nbsp;
-## Services
-- [Same-Day Dental Crowns](https://www.dentalcoknox.com/services/sameday-dental-crowns/38695)
-- [Cosmetic Dentistry ](htt
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Dentist",
-  "name": "Knoxville",
-  "url": "https://www.dentalcoknox.com/",
-  "telephone": "(865) 722-0239",
-  "priceRange": "$-$$$$",
-  "address": {
-    "postalCode": "37934",
-    "addressLocality": "Knoxville",
-    "@type": "PostalAddress",
-    "addressRegion": "TN",
-    "streetAddress": "11119 Kingston Pike",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "longitude": -84.149513244629,
-    "@type": "GeoCoordinates",
-    "latitude": 35.888412475586
-  },
-  "openingHoursSpecification": [
-    {
-      "opens": "08:00",
-      "closes": "16:30",
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "https://schema.org/Monday"
-    },
-    {
-      "opens": "08:00",
-      "closes": "16:30",
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "https://schema.org/Tuesday"
-    }
-  ],
-  "medicalSpecialty": "Dentistry",
-  "sameAs": [
-    "https://www.facebook.com/dentalcoknox",
-    "https://goo.gl/maps/hKUx9ofHp6H8GQAg9",
-    "https://www.instagram.com/dentalco.knox/"
   ]
 }
 ```
@@ -1322,39 +1322,8 @@ Jul 14, 2026
 
 ---
 
-### [Art of Dentistry](https://bennettdds.com)
-`bennettdds.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | — | — | ✅ Flex Dental | allowed |
-
-<details><summary>llms.txt · default summary · 23 lines, 12 links</summary>
-
-~~~markdown
-# Art of Dentistry
-
-> Just another Your Dental Sites site
-
-
-## Pages
-
-- [Discount Savings Plan](https://bennettdds.com/financial/discount-savings-plan/)
-- [Financial](https://bennettdds.com/financial/)
-- [Emergency Dental Care](https://bennettdds.com/emergency-dental-care/)
-- [Disclaimer](https://bennettdds.com/disclaimer/)
-- [Blog](https://bennettdds.com/blog/)
-- [New Patient Resources](https://bennettdds.com/about/new-patient-resources/)
-- [About](https://bennettdds.com/about/)
-~~~
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Brunelli Dental Partners](https://bestrenodentists.com)
-`bestrenodentists.com`
+`bestrenodentists.com` · Fecto score 81/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1397,202 +1366,12 @@ Jul 14, 2026
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Colorado Dental Group](https://coloradodentalgroup.com)
-`coloradodentalgroup.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Dentist (8 fields) | ✅ ReadAction | ✅ LocalMed | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "http://schema.org",
-  "@type": "Dentist",
-  "name": "Colorado Dental Group",
-  "url": "https://www.coloradodentalgroup.com",
-  "telephone": "719-355-2700",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "3236 Centennial Blvd.",
-    "addressLocality": "Colorado Springs",
-    "addressRegion": "Colorado",
-    "postalCode": "80907"
-  },
-  "sameAs": [
-    "https://www.facebook.com/ColoradoDentalGroup"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://coloradodentalgroup.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Dental Care of Spokane](https://www.dentalcareofspokane.com)
-`dentalcareofspokane.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Dentist (11 fields) | — | ✅ Flex Dental | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": [
-    "Dentist",
-    "LocalBusiness"
-  ],
-  "name": "Dental Care of Spokane",
-  "url": "https://www.dentalcareofspokane.com/",
-  "telephone": "(509) 565-2047",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "3022 E 57th Ave #10",
-    "addressLocality": "Spokane",
-    "postalCode": "99223",
-    "addressCountry": "United States",
-    "addressRegion": "WA"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "47.601024",
-    "longitude": "-117.3658619"
-  },
-  "openingHoursSpecification": [
-    {
-      "dayOfWeek": [
-        "Monday"
-      ],
-      "@type": "OpeningHoursSpecification",
-      "opens": "10:00",
-      "closes": "19:00"
-    },
-    {
-      "dayOfWeek": [
-        "Tuesday"
-      ],
-      "@type": "OpeningHoursSpecification",
-      "opens": "07:00",
-      "closes": "16:00"
-    }
-  ],
-  "medicalSpecialty": "Dentistry",
-  "aggregateRating": {
-    "reviewCount": "611",
-    "@type": "AggregateRating",
-    "ratingValue": "4.9"
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Dentist Lexington KY](https://parkhillsfamilydentistry.com)
-`parkhillsfamilydentistry.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Organization (5 fields) | ✅ ReadAction | ✅ Flex Dental | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Dentist Lexington KY | Park Hills Family Dentistry",
-  "url": "https://parkhillsfamilydentistry.com/",
-  "sameAs": [
-    "https://www.facebook.com/dmdjinyoung/",
-    "https://www.instagram.com/parkhills_dentistry/"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://parkhillsfamilydentistry.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Desert Ridge Dental](https://www.desertridgedental.com)
-`desertridgedental.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Dentist (9 fields) | — | ✅ Flex Dental | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Dentist",
-  "name": "Desert Ridge Dental",
-  "url": "https://www.desertridgedental.com",
-  "telephone": "505-890-3000",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "6521 Paradise Blvd NW Suite M",
-    "addressLocality": "Albuquerque",
-    "addressRegion": "NM",
-    "postalCode": "87114",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "35.193592",
-    "longitude": "-106.7256546"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": "08:00",
-      "closes": "15:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": "08:00",
-      "closes": "15:00"
-    }
-  ],
-  "openingHours": [
-    "Mo 08:00-15:00",
-    "Tu 08:00-15:00",
-    "We 09:00-17:00"
-  ],
-  "sameAs": [
-    "https://www.facebook.com/smilesabq/",
-    "https://www.instagram.com/desertridgedental/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for bestrenodentists.com](https://fecto.ai/report/bestrenodentists.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [Downtown Dental Care](https://www.ddclr.com)
-`ddclr.com`
+`ddclr.com` · Fecto score 71/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1679,12 +1458,114 @@ Jul 14, 2026
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for ddclr.com](https://fecto.ai/report/ddclr.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Colorado Dental Group](https://coloradodentalgroup.com)
+`coloradodentalgroup.com` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Dentist (8 fields) | ✅ ReadAction | ✅ LocalMed | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://schema.org",
+  "@type": "Dentist",
+  "name": "Colorado Dental Group",
+  "url": "https://www.coloradodentalgroup.com",
+  "telephone": "719-355-2700",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3236 Centennial Blvd.",
+    "addressLocality": "Colorado Springs",
+    "addressRegion": "Colorado",
+    "postalCode": "80907"
+  },
+  "sameAs": [
+    "https://www.facebook.com/ColoradoDentalGroup"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://coloradodentalgroup.com/`
+
+[Full report for coloradodentalgroup.com](https://fecto.ai/report/coloradodentalgroup.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Dental Care of Spokane](https://www.dentalcareofspokane.com)
+`dentalcareofspokane.com` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Dentist (11 fields) | — | ✅ Flex Dental | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Dentist",
+    "LocalBusiness"
+  ],
+  "name": "Dental Care of Spokane",
+  "url": "https://www.dentalcareofspokane.com/",
+  "telephone": "(509) 565-2047",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3022 E 57th Ave #10",
+    "addressLocality": "Spokane",
+    "postalCode": "99223",
+    "addressCountry": "United States",
+    "addressRegion": "WA"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "47.601024",
+    "longitude": "-117.3658619"
+  },
+  "openingHoursSpecification": [
+    {
+      "dayOfWeek": [
+        "Monday"
+      ],
+      "@type": "OpeningHoursSpecification",
+      "opens": "10:00",
+      "closes": "19:00"
+    },
+    {
+      "dayOfWeek": [
+        "Tuesday"
+      ],
+      "@type": "OpeningHoursSpecification",
+      "opens": "07:00",
+      "closes": "16:00"
+    }
+  ],
+  "medicalSpecialty": "Dentistry",
+  "aggregateRating": {
+    "reviewCount": "611",
+    "@type": "AggregateRating",
+    "ratingValue": "4.9"
+  }
+}
+```
+</details>
+
+[Full report for dentalcareofspokane.com](https://fecto.ai/report/dentalcareofspokane.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [Functional Dentistry of Asheville](https://fdentistry.com)
-`fdentistry.com`
+`fdentistry.com` · Fecto score 70/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1726,6 +1607,178 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 </details>
 
 - **ReadAction** → `https://fdentistry.com/`
+
+[Full report for fdentistry.com](https://fecto.ai/report/fdentistry.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Desert Ridge Dental](https://www.desertridgedental.com)
+`desertridgedental.com` · Fecto score 69/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Dentist (9 fields) | — | ✅ Flex Dental | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Desert Ridge Dental",
+  "url": "https://www.desertridgedental.com",
+  "telephone": "505-890-3000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "6521 Paradise Blvd NW Suite M",
+    "addressLocality": "Albuquerque",
+    "addressRegion": "NM",
+    "postalCode": "87114",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "35.193592",
+    "longitude": "-106.7256546"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Monday",
+      "opens": "08:00",
+      "closes": "15:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Tuesday",
+      "opens": "08:00",
+      "closes": "15:00"
+    }
+  ],
+  "openingHours": [
+    "Mo 08:00-15:00",
+    "Tu 08:00-15:00",
+    "We 09:00-17:00"
+  ],
+  "sameAs": [
+    "https://www.facebook.com/smilesabq/",
+    "https://www.instagram.com/desertridgedental/"
+  ]
+}
+```
+</details>
+
+[Full report for desertridgedental.com](https://fecto.ai/report/desertridgedental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Springs Dental Care](https://dentistcoloradosprings.com)
+`dentistcoloradosprings.com` · Fecto score 58/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Dentist (7 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · generated by All in One SEO · 90 lines, 81 links</summary>
+
+~~~markdown
+# Dentist in Colorado Springs, CO | Springs Dental Care
+
+> Generated by All in One SEO Pro v5.0.5.1, this is an llms.txt file, used by LLMs to index the site.
+
+## Sitemaps
+
+- [XML Sitemap](https://dentistcoloradosprings.com/sitemap.xml): Contains all public & indexable URLs for this website.
+
+## Pages
+
+- [Home](https://dentistcoloradosprings.com/): As one of Colorado Springs best dentists, we offer cleanings, implants, whitening, and more. Call (719) 637-1772 to schedule your personalized care today!
+- [Team](https://dentistcoloradosprings.com/team/): Meet our skilled dental team in Colorado Springs, dedicated to your care. Call (719) 637-1772 today to schedule your visit and experience expert care.
+- [Payment](https://dentistcoloradosprings.com/payment/): In Colorado Springs, we offer flexible payment plans to fit your needs. Call (719) 637-1772 today to discuss your options and book an appointment.
+- [Insurances We Work With](https://dentistcoloradosprings.com/insurances-we-work-with/): In Colorado Springs, we work with many insurance providers to ensure affordable care. Call (719) 637-1772 today to discuss your coverage and schedule a visit.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Springs Dental Care",
+  "url": "https://dentistcoloradosprings.com/",
+  "telephone": "(719) 637-1772",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "4660 Medical View",
+    "addressLocality": "Colorado Springs",
+    "addressRegion": "CO",
+    "postalCode": "80922",
+    "addressCountry": "US"
+  },
+  "openingHours": "M 8-5 | Tu 8-5 | Wed 8-5 | Th 8-5"
+}
+```
+</details>
+
+[Full report for dentistcoloradosprings.com](https://fecto.ai/report/dentistcoloradosprings.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Art of Dentistry](https://bennettdds.com)
+`bennettdds.com` · Fecto score 49/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | — | — | ✅ Flex Dental | allowed |
+
+<details><summary>llms.txt · default summary · 23 lines, 12 links</summary>
+
+~~~markdown
+# Art of Dentistry
+
+> Just another Your Dental Sites site
+
+
+## Pages
+
+- [Discount Savings Plan](https://bennettdds.com/financial/discount-savings-plan/)
+- [Financial](https://bennettdds.com/financial/)
+- [Emergency Dental Care](https://bennettdds.com/emergency-dental-care/)
+- [Disclaimer](https://bennettdds.com/disclaimer/)
+- [Blog](https://bennettdds.com/blog/)
+- [New Patient Resources](https://bennettdds.com/about/new-patient-resources/)
+- [About](https://bennettdds.com/about/)
+~~~
+</details>
+
+[Full report for bennettdds.com](https://fecto.ai/report/bennettdds.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Dentist Lexington KY](https://parkhillsfamilydentistry.com)
+`parkhillsfamilydentistry.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (5 fields) | ✅ ReadAction | ✅ Flex Dental | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Dentist Lexington KY | Park Hills Family Dentistry",
+  "url": "https://parkhillsfamilydentistry.com/",
+  "sameAs": [
+    "https://www.facebook.com/dmdjinyoung/",
+    "https://www.instagram.com/parkhills_dentistry/"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://parkhillsfamilydentistry.com/`
 
 [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
@@ -2370,59 +2423,6 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
     "https://twitter.com/mysagedental",
     "https://www.instagram.com/sage.dental/"
   ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Springs Dental Care](https://dentistcoloradosprings.com)
-`dentistcoloradosprings.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Dentist (7 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · generated by All in One SEO · 90 lines, 81 links</summary>
-
-~~~markdown
-# Dentist in Colorado Springs, CO | Springs Dental Care
-
-> Generated by All in One SEO Pro v5.0.5.1, this is an llms.txt file, used by LLMs to index the site.
-
-## Sitemaps
-
-- [XML Sitemap](https://dentistcoloradosprings.com/sitemap.xml): Contains all public & indexable URLs for this website.
-
-## Pages
-
-- [Home](https://dentistcoloradosprings.com/): As one of Colorado Springs best dentists, we offer cleanings, implants, whitening, and more. Call (719) 637-1772 to schedule your personalized care today!
-- [Team](https://dentistcoloradosprings.com/team/): Meet our skilled dental team in Colorado Springs, dedicated to your care. Call (719) 637-1772 today to schedule your visit and experience expert care.
-- [Payment](https://dentistcoloradosprings.com/payment/): In Colorado Springs, we offer flexible payment plans to fit your needs. Call (719) 637-1772 today to discuss your options and book an appointment.
-- [Insurances We Work With](https://dentistcoloradosprings.com/insurances-we-work-with/): In Colorado Springs, we work with many insurance providers to ensure affordable care. Call (719) 637-1772 today to discuss your coverage and schedule a visit.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Dentist",
-  "name": "Springs Dental Care",
-  "url": "https://dentistcoloradosprings.com/",
-  "telephone": "(719) 637-1772",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "4660 Medical View",
-    "addressLocality": "Colorado Springs",
-    "addressRegion": "CO",
-    "postalCode": "80922",
-    "addressCountry": "US"
-  },
-  "openingHours": "M 8-5 | Tu 8-5 | Wed 8-5 | Th 8-5"
 }
 ```
 </details>

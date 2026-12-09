@@ -113,113 +113,8 @@ up-to-date site content - no scraping required.
 
 ---
 
-### [\[solidcore\]](https://solidcore.co)
-`solidcore.co`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 61 lines, 21 links</summary>
-
-~~~markdown
-# [solidcore]
-
-> [solidcore] is a national fitness brand offering high-intensity, low-impact Pilates-inspired strength training workouts on custom-built reformer machines. The workout targets slow-twitch muscle fibers through slow, controlled movements to build core strength, muscular endurance, and sculpted definition while delivering transformative physical and mental results. [solidcore] operates 200+ studio locations across 25+ states in the United States and serves clients ranging from beginners to advanced fitness enthusiasts.
-
-[solidcore] is known for its signature blue-lit studios, certified coaches, and community-driven approach to fitness.
-
-## About [solidcore]
-
-- [Home](https://solidcore.co/): Main landing page with class booking and current promotions
-- [Corporate Team](https://solidcore.co/corporate-team): Meet the leadership team behind [solidcore], including CEO Bryan Myers
-- [Job Openings & Careers](https://solidcore.co/job-openings): Career opportunities for coaches and corporate positions
-
-## Classes & Workouts
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "[solidcore]",
-  "url": "https://solidcore.co/",
-  "sameAs": [
-    "https://www.instagram.com/solidcore",
-    "https://www.facebook.com/solidcorestudio",
-    "https://www.linkedin.com/company/solidcore/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [BetterHelp](https://www.betterhelp.com)
-`betterhelp.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ MedicalOrganization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 49 lines, 25 links</summary>
-
-~~~markdown
-# BetterHelp
-
-> Get matched easily with a licensed, board-accredited therapist. More than 32000 therapists with 477 million+ counseling sessions are ready to help you!
-
-## Platform & Service Information
-
-- [BetterHelp | Professional Therapy With A Licensed Therapist](https://www.betterhelp.com/): Get matched easily with a licensed, board-accredited therapist. More than 32000 therapists with 477 million+ counseling sessions are ready to help you!
-- [FAQ - Get Answers To Common Questions About Therapy | BetterHelp](https://www.betterhelp.com/faq/): Review our frequently asked questions section to learn about our services, how we help our customers, and your available options to get help with life's issues.
-- [BetterHelp | How Does BetterHelp Work?](https://www.betterhelp.com/how-does-betterhelp-work/): How does BetterHelp work? Explore features like journaling, worksheets, and progress tracking. Learn how we match you to the right therapist for you.
-- [BetterHelp Pricing: What Does It Cost? | BetterHelp](https://www.betterhelp.com/advice/general/how-much-does-betterhelp-cost/): How much does BetterHelp cost? Sessions with a licensed therapist on the BetterHelp platform can range from $70 to $100 per week.
-- [How To Change Therapists on BetterHelp | BetterHelp](https://www.betterhelp.com/advice/therapy/switching-mental-health-providers-how-to-change-therapists-on-betterhelp/): Lea
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "http://schema.org",
-  "@type": "MedicalOrganization",
-  "name": "BetterHelp",
-  "url": "https://www.betterhelp.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "3155 Olsen Dr.",
-    "addressLocality": "San Jose",
-    "addressRegion": "CA",
-    "postalCode": "95117",
-    "addressCountry": "USA"
-  },
-  "sameAs": [
-    "https://www.facebook.com/BetterHelp/",
-    "https://twitter.com/betterhelp",
-    "https://www.instagram.com/betterhelp/?hl=en"
-  ],
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": "https://www.betterhelp.com/advice_search/?search={search_term}",
-    "query-input": "required name=search_term"
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Beyond Your Valley](https://www.beyondyourvalley.com)
-`beyondyourvalley.com`
+`beyondyourvalley.com` · Fecto score 71/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -326,6 +221,211 @@ up-to-date site content - no scraping required.
       }
     ]
   }
+}
+```
+</details>
+
+[Full report for beyondyourvalley.com](https://fecto.ai/report/beyondyourvalley.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [BetterHelp](https://www.betterhelp.com)
+`betterhelp.com` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ MedicalOrganization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 49 lines, 25 links</summary>
+
+~~~markdown
+# BetterHelp
+
+> Get matched easily with a licensed, board-accredited therapist. More than 32000 therapists with 477 million+ counseling sessions are ready to help you!
+
+## Platform & Service Information
+
+- [BetterHelp | Professional Therapy With A Licensed Therapist](https://www.betterhelp.com/): Get matched easily with a licensed, board-accredited therapist. More than 32000 therapists with 477 million+ counseling sessions are ready to help you!
+- [FAQ - Get Answers To Common Questions About Therapy | BetterHelp](https://www.betterhelp.com/faq/): Review our frequently asked questions section to learn about our services, how we help our customers, and your available options to get help with life's issues.
+- [BetterHelp | How Does BetterHelp Work?](https://www.betterhelp.com/how-does-betterhelp-work/): How does BetterHelp work? Explore features like journaling, worksheets, and progress tracking. Learn how we match you to the right therapist for you.
+- [BetterHelp Pricing: What Does It Cost? | BetterHelp](https://www.betterhelp.com/advice/general/how-much-does-betterhelp-cost/): How much does BetterHelp cost? Sessions with a licensed therapist on the BetterHelp platform can range from $70 to $100 per week.
+- [How To Change Therapists on BetterHelp | BetterHelp](https://www.betterhelp.com/advice/therapy/switching-mental-health-providers-how-to-change-therapists-on-betterhelp/): Lea
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://schema.org",
+  "@type": "MedicalOrganization",
+  "name": "BetterHelp",
+  "url": "https://www.betterhelp.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3155 Olsen Dr.",
+    "addressLocality": "San Jose",
+    "addressRegion": "CA",
+    "postalCode": "95117",
+    "addressCountry": "USA"
+  },
+  "sameAs": [
+    "https://www.facebook.com/BetterHelp/",
+    "https://twitter.com/betterhelp",
+    "https://www.instagram.com/betterhelp/?hl=en"
+  ],
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.betterhelp.com/advice_search/?search={search_term}",
+    "query-input": "required name=search_term"
+  }
+}
+```
+</details>
+
+[Full report for betterhelp.com](https://fecto.ai/report/betterhelp.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [The Compassion Practice](https://compassionify.com)
+`compassionify.com` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ ProfessionalService (14 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 76 lines, 50 links</summary>
+
+~~~markdown
+# The Compassion Practice
+
+> Manhattan-based private therapy practice and training center specializing in Compassion Focused Therapy (CFT). The practice helps clients build self-compassion, inner peace, and lasting mental health through evidence-based therapeutic methods, careful client-therapist matching, and genuine human connection. Serves clients in-person in New York City and virtually. Free consultations available.
+
+Key facts: Location: 303 5th Ave, Suite 1002, New York, NY 10016. Phone: (347) 391-0086. Email: reception@compassionify.com. Google rating: 5.0 stars (24 reviews). Offers both in-person (Manhattan) and virtual therapy. Free initial consultation available.
+
+## Main Pages
+
+- [Home](https://compassionify.com): practice overview and services
+- [Our Approach](https://compassionify.com/#approach): the practice's therapeutic philosophy
+- [Who We Serve](https://compassionify.com/#who-we-serve): the clients and concerns served
+- [Book a Free Consultation](https://compassionify.com/contact-us/): schedule a free initial consultation
+- [Blog](https://compassionify.com/blog/): articles on mental health and therapy
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "The Compassion Practice",
+  "url": "https://compassionify.com/",
+  "telephone": "+1-347-391-0086",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "303 5th Ave Suite 1002",
+    "addressLocality": "New York",
+    "addressRegion": "NY",
+    "postalCode": "10016",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 40.746631,
+    "longitude": -73.985484
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "20:00"
+    }
+  ],
+  "areaServed": {
+    "@type": "City",
+    "name": "New York"
+  },
+  "sameAs": [
+    "https://www.instagram.com/the_compassion_practice/"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Mental Health Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Psychotherapy"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Compassion Focused Therapy"
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Full report for compassionify.com](https://fecto.ai/report/compassionify.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [\[solidcore\]](https://solidcore.co)
+`solidcore.co`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 61 lines, 21 links</summary>
+
+~~~markdown
+# [solidcore]
+
+> [solidcore] is a national fitness brand offering high-intensity, low-impact Pilates-inspired strength training workouts on custom-built reformer machines. The workout targets slow-twitch muscle fibers through slow, controlled movements to build core strength, muscular endurance, and sculpted definition while delivering transformative physical and mental results. [solidcore] operates 200+ studio locations across 25+ states in the United States and serves clients ranging from beginners to advanced fitness enthusiasts.
+
+[solidcore] is known for its signature blue-lit studios, certified coaches, and community-driven approach to fitness.
+
+## About [solidcore]
+
+- [Home](https://solidcore.co/): Main landing page with class booking and current promotions
+- [Corporate Team](https://solidcore.co/corporate-team): Meet the leadership team behind [solidcore], including CEO Bryan Myers
+- [Job Openings & Careers](https://solidcore.co/job-openings): Career opportunities for coaches and corporate positions
+
+## Classes & Workouts
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "[solidcore]",
+  "url": "https://solidcore.co/",
+  "sameAs": [
+    "https://www.instagram.com/solidcore",
+    "https://www.facebook.com/solidcorestudio",
+    "https://www.linkedin.com/company/solidcore/"
+  ]
 }
 ```
 </details>
@@ -997,106 +1097,6 @@ up-to-date site content - no scraping required.
 
 ---
 
-### [The Compassion Practice](https://compassionify.com)
-`compassionify.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ ProfessionalService (14 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 76 lines, 50 links</summary>
-
-~~~markdown
-# The Compassion Practice
-
-> Manhattan-based private therapy practice and training center specializing in Compassion Focused Therapy (CFT). The practice helps clients build self-compassion, inner peace, and lasting mental health through evidence-based therapeutic methods, careful client-therapist matching, and genuine human connection. Serves clients in-person in New York City and virtually. Free consultations available.
-
-Key facts: Location: 303 5th Ave, Suite 1002, New York, NY 10016. Phone: (347) 391-0086. Email: reception@compassionify.com. Google rating: 5.0 stars (24 reviews). Offers both in-person (Manhattan) and virtual therapy. Free initial consultation available.
-
-## Main Pages
-
-- [Home](https://compassionify.com): practice overview and services
-- [Our Approach](https://compassionify.com/#approach): the practice's therapeutic philosophy
-- [Who We Serve](https://compassionify.com/#who-we-serve): the clients and concerns served
-- [Book a Free Consultation](https://compassionify.com/contact-us/): schedule a free initial consultation
-- [Blog](https://compassionify.com/blog/): articles on mental health and therapy
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "The Compassion Practice",
-  "url": "https://compassionify.com/",
-  "telephone": "+1-347-391-0086",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "303 5th Ave Suite 1002",
-    "addressLocality": "New York",
-    "addressRegion": "NY",
-    "postalCode": "10016",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 40.746631,
-    "longitude": -73.985484
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday"
-      ],
-      "opens": "08:00",
-      "closes": "20:00"
-    }
-  ],
-  "areaServed": {
-    "@type": "City",
-    "name": "New York"
-  },
-  "sameAs": [
-    "https://www.instagram.com/the_compassion_practice/"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Mental Health Services",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Psychotherapy"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Compassion Focused Therapy"
-        }
-      }
-    ]
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [The Joint Chiropractic](https://www.thejoint.com)
 `thejoint.com`
 
@@ -1272,7 +1272,7 @@ up-to-date site content - no scraping required.
 ---
 
 ### [Anchor Therapy, LLC](https://www.anchortherapy.org)
-`anchortherapy.org`
+`anchortherapy.org` · Fecto score 71/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1332,12 +1332,60 @@ up-to-date site content - no scraping required.
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for anchortherapy.org](https://fecto.ai/report/anchortherapy.org?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Calm and Sense Therapy](https://calmandsense.org)
+`calmandsense.org` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · generated by Rank Math · 67 lines, 58 links</summary>
+
+~~~markdown
+# Calm and Sense Therapy
+
+## Sitemaps
+- [XML Sitemap](https://calmandsense.org/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Posts
+- [Anxiety, Burnout, or Trauma](https://calmandsense.org/counseling-blog/anxiety-or-burnout-or-trauma/): Is it anxiety? Burnout? A response to trauma?
+- [Teens Are Seeking Mental Health Support in 2026](https://calmandsense.org/counseling-blog/why-teens-are-seeking-mental-health-in-new-jersey/): Today's adolescents are navigating a world that moves faster than ever before. Academic expectations continue to rise. Social media creates constant opportunities for comparison. Family dynamics are changing. Technology keeps teens connected around the clock, often leaving little room to decompress. While adolescence has always been a time of growth and self-discovery, the challenges facing teens in 2026 have become increasingly complex.
+- [How to Manage PTSD in 2026](https://calmandsense.org/counseling-blog/how-to-manage-ptsd-in-2026/): Post-Traumatic Stress Disorder can develop in ways many people don’t expect. While PTSD is often associated with combat or military service, trauma can come from many different experiences. Car accidents, interpersonal violence, childhood adversity, tragic public events, environmental disasters like wildfires, or even prolonged workplace stress can leave lasting emotional and neurological effects.
+- [To
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "CommunityHealth",
+    "Organization"
+  ],
+  "name": "Calm and Sense Therapy",
+  "url": "https://calmandsense.org",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "31U Mountain Blvd #104, Warren, NJ 07059"
+  },
+  "openingHours": [
+    "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00"
+  ]
+}
+```
+</details>
+
+[Full report for calmandsense.org](https://fecto.ai/report/calmandsense.org?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [AZ Therapy Quest LLC](https://aztherapyquest.com)
-`aztherapyquest.com`
+`aztherapyquest.com` · Fecto score 69/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1389,55 +1437,7 @@ AZ Therapy Quest LLC serves clients in Phoenix, Deer Valley, North Phoenix, Glen
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Calm and Sense Therapy](https://calmandsense.org)
-`calmandsense.org`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | — | — | allowed |
-
-<details><summary>llms.txt · generated by Rank Math · 67 lines, 58 links</summary>
-
-~~~markdown
-# Calm and Sense Therapy
-
-## Sitemaps
-- [XML Sitemap](https://calmandsense.org/sitemap_index.xml): Includes all crawlable and indexable pages.
-
-## Posts
-- [Anxiety, Burnout, or Trauma](https://calmandsense.org/counseling-blog/anxiety-or-burnout-or-trauma/): Is it anxiety? Burnout? A response to trauma?
-- [Teens Are Seeking Mental Health Support in 2026](https://calmandsense.org/counseling-blog/why-teens-are-seeking-mental-health-in-new-jersey/): Today's adolescents are navigating a world that moves faster than ever before. Academic expectations continue to rise. Social media creates constant opportunities for comparison. Family dynamics are changing. Technology keeps teens connected around the clock, often leaving little room to decompress. While adolescence has always been a time of growth and self-discovery, the challenges facing teens in 2026 have become increasingly complex.
-- [How to Manage PTSD in 2026](https://calmandsense.org/counseling-blog/how-to-manage-ptsd-in-2026/): Post-Traumatic Stress Disorder can develop in ways many people don’t expect. While PTSD is often associated with combat or military service, trauma can come from many different experiences. Car accidents, interpersonal violence, childhood adversity, tragic public events, environmental disasters like wildfires, or even prolonged workplace stress can leave lasting emotional and neurological effects.
-- [To
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "CommunityHealth",
-    "Organization"
-  ],
-  "name": "Calm and Sense Therapy",
-  "url": "https://calmandsense.org",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "31U Mountain Blvd #104, Warren, NJ 07059"
-  },
-  "openingHours": [
-    "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for aztherapyquest.com](https://fecto.ai/report/aztherapyquest.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

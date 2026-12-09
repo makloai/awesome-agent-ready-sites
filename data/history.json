@@ -1,0 +1,91 @@
+[
+ {
+  "date": "2026-12-09",
+  "industries": {
+   "dental": {
+    "reachable": 114,
+    "businessRecord": 80,
+    "declaredAction": 4,
+    "bookingProvider": 14,
+    "blocksAi": 17,
+    "blockedByRobots": 6,
+    "blockedByServer": 17,
+    "llmsTxt": 32,
+    "llmsGenerated": 46,
+    "sitemap": 96
+   },
+   "legal": {
+    "reachable": 21,
+    "businessRecord": 81,
+    "declaredAction": 0,
+    "bookingProvider": 5,
+    "blocksAi": 5,
+    "blockedByRobots": 0,
+    "blockedByServer": 5,
+    "llmsTxt": 48,
+    "llmsGenerated": 30,
+    "sitemap": 100
+   },
+   "home-services": {
+    "reachable": 23,
+    "businessRecord": 65,
+    "declaredAction": 0,
+    "bookingProvider": 22,
+    "blocksAi": 0,
+    "blockedByRobots": 0,
+    "blockedByServer": 0,
+    "llmsTxt": 48,
+    "llmsGenerated": 0,
+    "sitemap": 100
+   },
+   "health-and-wellness": {
+    "reachable": 124,
+    "businessRecord": 70,
+    "declaredAction": 2,
+    "bookingProvider": 6,
+    "blocksAi": 10,
+    "blockedByRobots": 2,
+    "blockedByServer": 10,
+    "llmsTxt": 33,
+    "llmsGenerated": 39,
+    "sitemap": 98
+   },
+   "restaurants-and-hospitality": {
+    "reachable": 16,
+    "businessRecord": 19,
+    "declaredAction": 0,
+    "bookingProvider": 31,
+    "blocksAi": 13,
+    "blockedByRobots": 0,
+    "blockedByServer": 13,
+    "llmsTxt": 13,
+    "llmsGenerated": 0,
+    "sitemap": 75
+   },
+   "agencies-and-consultants": {
+    "reachable": 122,
+    "businessRecord": 83,
+    "declaredAction": 0,
+    "bookingProvider": 15,
+    "blocksAi": 16,
+    "blockedByRobots": 6,
+    "blockedByServer": 14,
+    "llmsTxt": 46,
+    "llmsGenerated": 48,
+    "sitemap": 98
+   },
+   "saas-and-dev-tools": {
+    "reachable": 507,
+    "businessRecord": 56,
+    "declaredAction": 2,
+    "bookingProvider": 8,
+    "blocksAi": 6,
+    "blockedByRobots": 3,
+    "blockedByServer": 4,
+    "llmsTxt": 71,
+    "llmsGenerated": 19,
+    "sitemap": 90
+   }
+  }
+ }
+]

@@ -58,7 +58,7 @@ Horizon Services focuses on residential air conditioning, heating, plumbing, and
 ---
 
 ### [Aire Serv](https://www.aireserv.com)
-`aireserv.com`
+`aireserv.com` · Fecto score 68/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -102,7 +102,7 @@ Aire Serv helps homeowners and businesses with heating repair and installation, 
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for aireserv.com](https://fecto.ai/report/aireserv.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -529,7 +529,7 @@ Last updated: November 5, 2026. Company metrics and recognitions below include t
 ---
 
 ### [bluefrog Plumbing + Drain](https://bluefrogplumbing.com)
-`bluefrogplumbing.com`
+`bluefrogplumbing.com` · Fecto score 64/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -547,7 +547,7 @@ Last updated: November 5, 2026. Company metrics and recognitions below include t
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for bluefrogplumbing.com](https://fecto.ai/report/bluefrogplumbing.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
