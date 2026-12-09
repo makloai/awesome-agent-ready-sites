@@ -197,54 +197,8 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
 
 ---
 
-### [James Dental](https://jamesdentaldsm.com)
-`jamesdentaldsm.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | ✅ ReadAction, ScheduleAction | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 41 lines, 31 links</summary>
-
-~~~markdown
-# James Dental
-
-> Where Your Smile Meets Exceptional Care
-
-
-## Pages
-
-- [Nitrous Oxide](https://jamesdentaldsm.com/nitrous-oxide/)
-- [Root Canal Treatment](https://jamesdentaldsm.com/root-canal-treatment/)
-- [Membership](https://jamesdentaldsm.com/membership/)
-- [Fluoride Treatment](https://jamesdentaldsm.com/fluoride-treatment/)
-- [Same-Day Dental Crowns](https://jamesdentaldsm.com/same-day-dental-crowns/)
-- [Dental Bridges](https://jamesdentaldsm.com/dental-bridges/)
-- [Tooth-Colored Fillings](https://jamesdentaldsm.com/tooth-colored-fillings/)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "James Dental",
-  "url": "https://jamesdentaldsm.com",
-  "telephone": "(515) 850 5131"
-}
-```
-</details>
-
-- **ReadAction** → `https://jamesdentaldsm.com/`
-- **ScheduleAction** → `https://patient.portal.archy.com/p/93823c0a-431b-4dc1-8d37-6b0043c95581/self-booking`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Lindgren Dental](https://lindgrendentalomaha.com)
-`lindgrendentalomaha.com`
+`lindgrendentalomaha.com` · Fecto score 69/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -304,7 +258,53 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for lindgrendentalomaha.com](https://fecto.ai/report/lindgrendentalomaha.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [James Dental](https://jamesdentaldsm.com)
+`jamesdentaldsm.com` · Fecto score 65/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | ✅ ReadAction, ScheduleAction | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 41 lines, 31 links</summary>
+
+~~~markdown
+# James Dental
+
+> Where Your Smile Meets Exceptional Care
+
+
+## Pages
+
+- [Nitrous Oxide](https://jamesdentaldsm.com/nitrous-oxide/)
+- [Root Canal Treatment](https://jamesdentaldsm.com/root-canal-treatment/)
+- [Membership](https://jamesdentaldsm.com/membership/)
+- [Fluoride Treatment](https://jamesdentaldsm.com/fluoride-treatment/)
+- [Same-Day Dental Crowns](https://jamesdentaldsm.com/same-day-dental-crowns/)
+- [Dental Bridges](https://jamesdentaldsm.com/dental-bridges/)
+- [Tooth-Colored Fillings](https://jamesdentaldsm.com/tooth-colored-fillings/)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "James Dental",
+  "url": "https://jamesdentaldsm.com",
+  "telephone": "(515) 850 5131"
+}
+```
+</details>
+
+- **ReadAction** → `https://jamesdentaldsm.com/`
+- **ScheduleAction** → `https://patient.portal.archy.com/p/93823c0a-431b-4dc1-8d37-6b0043c95581/self-booking`
+
+[Full report for jamesdentaldsm.com](https://fecto.ai/report/jamesdentaldsm.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -859,6 +859,88 @@ We invite you to read our team&rsquo;s bios to learn more about us. We look forw
 
 ---
 
+### [Lemon Tree Dental](https://www.lemontreedentalgvl.com)
+`lemontreedentalgvl.com` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Dentist (11 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 55 lines, 38 links</summary>
+
+~~~markdown
+# Lemon Tree Dental
+
+> Lemon Tree Dental is a family dental office in Greenville, SC, offering preventive, cosmetic, restorative and implant dentistry. New patients are welcome.
+
+- Address: 56 Bear Dr, Greenville, SC 29605, United States
+- Phone: (864) 295-1119
+- Hours: Monday to Thursday, 8:00 AM to 5:00 PM; Friday to Sunday closed
+- Dentists: Dr. J. Davis Lemon, DMD and Dr. Grant M. Smith, DDS
+- Website: https://www.lemontreedentalgvl.com/
+
+## Main pages
+- [Home](https://www.lemontreedentalgvl.com/): Greenville, SC dental office
+- [Book an Appointment](https://www.lemontreedentalgvl.com/book-an-appointment/): Request a visit online
+- [Contact](https://www.lemontreedentalgvl.com/contact/): Address, phone, hours and map
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Lemon Tree Dental",
+  "url": "https://www.lemontreedentalgvl.com/",
+  "telephone": "+18642951119",
+  "priceRange": "$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "56 Bear Dr",
+    "addressLocality": "Greenville",
+    "addressRegion": "SC",
+    "postalCode": "29605",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 34.8154818,
+    "longitude": -82.4210813
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Monday",
+      "opens": "08:00",
+      "closes": "17:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Tuesday",
+      "opens": "08:00",
+      "closes": "17:00"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "reviewCount": "197"
+  },
+  "sameAs": [
+    "https://www.facebook.com/people/Lemon-Tree-Dental/61552130408054/",
+    "https://www.instagram.com/lemontreedentalgvl/",
+    "https://www.google.com/maps?cid=4712274894312480033"
+  ]
+}
+```
+</details>
+
+[Full report for lemontreedentalgvl.com](https://fecto.ai/report/lemontreedentalgvl.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Coast Dental](https://www.coastdental.com)
 `coastdental.com` · Fecto score 28/100
 
@@ -994,88 +1076,6 @@ We invite you to read our team&rsquo;s bios to learn more about us. We look forw
     "https://www.facebook.com/dentistinreno",
     "https://www.instagram.com/reno_dental_care/",
     "https://x.com/Reno_DentalCare"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Lemon Tree Dental](https://www.lemontreedentalgvl.com)
-`lemontreedentalgvl.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Dentist (11 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 55 lines, 38 links</summary>
-
-~~~markdown
-# Lemon Tree Dental
-
-> Lemon Tree Dental is a family dental office in Greenville, SC, offering preventive, cosmetic, restorative and implant dentistry. New patients are welcome.
-
-- Address: 56 Bear Dr, Greenville, SC 29605, United States
-- Phone: (864) 295-1119
-- Hours: Monday to Thursday, 8:00 AM to 5:00 PM; Friday to Sunday closed
-- Dentists: Dr. J. Davis Lemon, DMD and Dr. Grant M. Smith, DDS
-- Website: https://www.lemontreedentalgvl.com/
-
-## Main pages
-- [Home](https://www.lemontreedentalgvl.com/): Greenville, SC dental office
-- [Book an Appointment](https://www.lemontreedentalgvl.com/book-an-appointment/): Request a visit online
-- [Contact](https://www.lemontreedentalgvl.com/contact/): Address, phone, hours and map
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Dentist",
-  "name": "Lemon Tree Dental",
-  "url": "https://www.lemontreedentalgvl.com/",
-  "telephone": "+18642951119",
-  "priceRange": "$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "56 Bear Dr",
-    "addressLocality": "Greenville",
-    "addressRegion": "SC",
-    "postalCode": "29605",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 34.8154818,
-    "longitude": -82.4210813
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": "08:00",
-      "closes": "17:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": "08:00",
-      "closes": "17:00"
-    }
-  ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5",
-    "reviewCount": "197"
-  },
-  "sameAs": [
-    "https://www.facebook.com/people/Lemon-Tree-Dental/61552130408054/",
-    "https://www.instagram.com/lemontreedentalgvl/",
-    "https://www.google.com/maps?cid=4712274894312480033"
   ]
 }
 ```
@@ -1367,6 +1367,86 @@ Jul 14, 2026
 </details>
 
 [Full report for bestrenodentists.com](https://fecto.ai/report/bestrenodentists.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Kelly Dentistry](https://kellydentistryrochester.com)
+`kellydentistryrochester.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Dentist (13 fields) | — | — | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 32 lines, 17 links</summary>
+
+~~~markdown
+# Kelly Dentistry: Family Dentist Rochester \| Dental Clinic
+
+> Looking for a trusted dentist in Rochester, MN? Kelly Dentistry offers same\-day crowns, root canals, and personalized care\.
+
+Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [Treatment](https://kellydentistryrochester.com/treatment/)
+- [Dentist in Rochester, MN \| Kelly Dentistry](https://kellydentistryrochester.com/)
+- [Dental X\-Rays](https://kellydentistryrochester.com/dental-x-rays/)
+- [Contact Us](https://kellydentistryrochester.com/contact-us/)
+- [About Us](https://kellydentistryrochester.com/about-us/)
+
+## Posts
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Kelly Dentistry",
+  "url": "https://kellydentistryrochester.com/",
+  "telephone": "+1-507-280-7557",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2475 Georgetowne Dr. NW",
+    "addressLocality": "Rochester",
+    "addressRegion": "MN",
+    "postalCode": "55901",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 44.0792059,
+    "longitude": -92.5018808
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Monday",
+      "opens": "08:00",
+      "closes": "16:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Tuesday",
+      "opens": "08:00",
+      "closes": "16:00"
+    }
+  ],
+  "areaServed": {
+    "@type": "City",
+    "name": "Rochester"
+  },
+  "sameAs": [
+    "https://www.google.com/maps/place/Kelly+Dentistry/@44.0792059,-92.5018808,17z/data=!4m6!3m5!1s0x87f76062bdf78051:0xe09c3b97a95a04f4!8m2!3d44.0792059!4d-92.4993005!16s%2Fg%2F1td2hgrk?hl=en-US&entry=ttu&g_ep=EgoyMDI2MDQwMS4wIKXMDSoASAFQAw%3D%3D",
+    "https://www.facebook.com/profile.php?id=100054208345005"
+  ]
+}
+```
+</details>
+
+[Full report for kellydentistryrochester.com](https://fecto.ai/report/kellydentistryrochester.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1756,36 +1836,8 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 
 ---
 
-### [Dentist Lexington KY](https://parkhillsfamilydentistry.com)
-`parkhillsfamilydentistry.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Organization (5 fields) | ✅ ReadAction | ✅ Flex Dental | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Dentist Lexington KY | Park Hills Family Dentistry",
-  "url": "https://parkhillsfamilydentistry.com/",
-  "sameAs": [
-    "https://www.facebook.com/dmdjinyoung/",
-    "https://www.instagram.com/parkhills_dentistry/"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://parkhillsfamilydentistry.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Harrison Dental Boise](https://harrisondentalboise.com)
-`harrisondentalboise.com`
+`harrisondentalboise.com` · Fecto score 28/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1859,6 +1911,34 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 ```
 </details>
 
+[Full report for harrisondentalboise.com](https://fecto.ai/report/harrisondentalboise.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Dentist Lexington KY](https://parkhillsfamilydentistry.com)
+`parkhillsfamilydentistry.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (5 fields) | ✅ ReadAction | ✅ Flex Dental | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Dentist Lexington KY | Park Hills Family Dentistry",
+  "url": "https://parkhillsfamilydentistry.com/",
+  "sameAs": [
+    "https://www.facebook.com/dmdjinyoung/",
+    "https://www.instagram.com/parkhills_dentistry/"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://parkhillsfamilydentistry.com/`
+
 [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
@@ -1919,86 +1999,6 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
   "sameAs": [
     "https://www.facebook.com/thehealthysmiles/",
     "https://www.instagram.com/healthysmilesomaha/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Kelly Dentistry](https://kellydentistryrochester.com)
-`kellydentistryrochester.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Dentist (13 fields) | — | — | allowed |
-
-<details><summary>llms.txt · generated by Yoast SEO · 32 lines, 17 links</summary>
-
-~~~markdown
-# Kelly Dentistry: Family Dentist Rochester \| Dental Clinic
-
-> Looking for a trusted dentist in Rochester, MN? Kelly Dentistry offers same\-day crowns, root canals, and personalized care\.
-
-Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
-
-## Pages
-- [Treatment](https://kellydentistryrochester.com/treatment/)
-- [Dentist in Rochester, MN \| Kelly Dentistry](https://kellydentistryrochester.com/)
-- [Dental X\-Rays](https://kellydentistryrochester.com/dental-x-rays/)
-- [Contact Us](https://kellydentistryrochester.com/contact-us/)
-- [About Us](https://kellydentistryrochester.com/about-us/)
-
-## Posts
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Dentist",
-  "name": "Kelly Dentistry",
-  "url": "https://kellydentistryrochester.com/",
-  "telephone": "+1-507-280-7557",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "2475 Georgetowne Dr. NW",
-    "addressLocality": "Rochester",
-    "addressRegion": "MN",
-    "postalCode": "55901",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 44.0792059,
-    "longitude": -92.5018808
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": "08:00",
-      "closes": "16:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": "08:00",
-      "closes": "16:00"
-    }
-  ],
-  "areaServed": {
-    "@type": "City",
-    "name": "Rochester"
-  },
-  "sameAs": [
-    "https://www.google.com/maps/place/Kelly+Dentistry/@44.0792059,-92.5018808,17z/data=!4m6!3m5!1s0x87f76062bdf78051:0xe09c3b97a95a04f4!8m2!3d44.0792059!4d-92.4993005!16s%2Fg%2F1td2hgrk?hl=en-US&entry=ttu&g_ep=EgoyMDI2MDQwMS4wIKXMDSoASAFQAw%3D%3D",
-    "https://www.facebook.com/profile.php?id=100054208345005"
   ]
 }
 ```

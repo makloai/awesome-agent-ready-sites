@@ -3,7 +3,7 @@
  "repo": "https://github.com/makloai/awesome-agent-ready-sites",
  "total": {
   "checked": 1041,
-  "reachable": 927,
+  "reachable": 928,
   "listed": 366,
   "pct": {
    "businessRecord": 64,
@@ -18,17 +18,17 @@
   },
   "counts": {
    "checked": 1041,
-   "reachable": 927,
+   "reachable": 928,
    "listed": 366,
    "llmsTxt": 517,
    "llmsGenerated": 133,
    "businessRecord": 597,
    "declaredAction": 18,
    "bookingProvider": 95,
-   "blocksAi": 82,
+   "blocksAi": 83,
    "blockedByRobots": 32,
-   "blockedByServer": 70,
-   "sitemap": 862
+   "blockedByServer": 71,
+   "sitemap": 863
   }
  },
  "industries": {
@@ -194,21 +194,6 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#bowers--oki-family-dentistry"
     },
     {
-     "name": "James Dental",
-     "domain": "jamesdentaldsm.com",
-     "url": "https://jamesdentaldsm.com",
-     "industry": "dental",
-     "businessType": "Organization",
-     "fields": 5,
-     "actions": [
-      "ScheduleAction"
-     ],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#james-dental"
-    },
-    {
      "name": "Lindgren Dental",
      "domain": "lindgrendentalomaha.com",
      "url": "https://lindgrendentalomaha.com",
@@ -220,8 +205,23 @@
       "Flex Dental"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 69,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#lindgren-dental"
+    },
+    {
+     "name": "James Dental",
+     "domain": "jamesdentaldsm.com",
+     "url": "https://jamesdentaldsm.com",
+     "industry": "dental",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [
+      "ScheduleAction"
+     ],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 65,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#james-dental"
     },
     {
      "name": "Parkway Dental",
@@ -380,6 +380,19 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#dansker-amp-aspromonte-associates-llp"
     },
     {
+     "name": "Morgan & Morgan",
+     "domain": "forthepeople.com",
+     "url": "https://www.forthepeople.com",
+     "industry": "legal",
+     "businessType": "LegalService",
+     "fields": 11,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 72,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#morgan--morgan"
+    },
+    {
      "name": "LawRank",
      "domain": "lawrank.com",
      "url": "https://lawrank.com",
@@ -391,21 +404,8 @@
       "Calendly"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 71,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#lawrank"
-    },
-    {
-     "name": "Morgan & Morgan",
-     "domain": "forthepeople.com",
-     "url": "https://www.forthepeople.com",
-     "industry": "legal",
-     "businessType": "LegalService",
-     "fields": 11,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#morgan--morgan"
     },
     {
      "name": "Ramos Law",
@@ -553,8 +553,21 @@
       "ServiceTitan"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 76,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#horizon"
+    },
+    {
+     "name": "Four Seasons Heating, Air Conditioning, Plumbing, Electric",
+     "domain": "fourseasonsheatingcooling.com",
+     "url": "https://www.fourseasonsheatingcooling.com",
+     "industry": "home-services",
+     "businessType": "LocalBusiness",
+     "fields": 11,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 70,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#four-seasons-heating-air-conditioning-plumbing-electric"
     },
     {
      "name": "Aire Serv",
@@ -568,19 +581,6 @@
      "llmsTxt": true,
      "fectoScore": 68,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#aire-serv"
-    },
-    {
-     "name": "Four Seasons Heating, Air Conditioning, Plumbing, Electric",
-     "domain": "fourseasonsheatingcooling.com",
-     "url": "https://www.fourseasonsheatingcooling.com",
-     "industry": "home-services",
-     "businessType": "LocalBusiness",
-     "fields": 11,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#four-seasons-heating-air-conditioning-plumbing-electric"
     },
     {
      "name": "Mr. Electric",
@@ -801,17 +801,17 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#the-compassion-practice"
     },
     {
-     "name": "[solidcore]",
-     "domain": "solidcore.co",
-     "url": "https://solidcore.co",
+     "name": "Indy Therapy and Counseling",
+     "domain": "indytc.com",
+     "url": "https://www.indytc.com",
      "industry": "health-and-wellness",
-     "businessType": "Organization",
-     "fields": 6,
+     "businessType": "LocalBusiness",
+     "fields": 5,
      "actions": [],
      "providers": [],
      "llmsTxt": true,
-     "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#solidcore"
+     "fectoScore": 60,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#indy-therapy-and-counseling"
     },
     {
      "name": "Growth Oriented Counseling & Consulting (GOCaC)",
@@ -823,7 +823,7 @@
      "actions": [],
      "providers": [],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 51,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#growth-oriented-counseling--consulting-gocac"
     }
    ],
@@ -1096,6 +1096,19 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#7-gold-agency"
     },
     {
+     "name": "Gravity Dental Marketing",
+     "domain": "gravitydental.com",
+     "url": "https://gravitydental.com",
+     "industry": "agencies-and-consultants",
+     "businessType": "ProfessionalService",
+     "fields": 9,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 75,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#gravity-dental-marketing"
+    },
+    {
      "name": "Dentalfone",
      "domain": "dentalfone.com",
      "url": "https://www.dentalfone.com",
@@ -1109,58 +1122,45 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#dentalfone"
     },
     {
-     "name": "Bungalow Web Design",
-     "domain": "bungalowwebdesign.com",
-     "url": "https://bungalowwebdesign.com",
+     "name": "Gulf Coast Web Design & Marketing",
+     "domain": "gulfcoast.dev",
+     "url": "https://www.gulfcoast.dev",
      "industry": "agencies-and-consultants",
      "businessType": "ProfessionalService",
-     "fields": 11,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": 71,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#bungalow-web-design"
-    },
-    {
-     "name": "323 Design",
-     "domain": "323design.com",
-     "url": "https://323design.com",
-     "industry": "agencies-and-consultants",
-     "businessType": "LocalBusiness",
-     "fields": 14,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": 70,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#323-design"
-    },
-    {
-     "name": "Directive",
-     "domain": "directive.com",
-     "url": "https://www.directive.com",
-     "industry": "agencies-and-consultants",
-     "businessType": "LocalBusiness",
-     "fields": 6,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": 69,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#directive"
-    },
-    {
-     "name": "Cinch Web Design",
-     "domain": "cinchwebdesign.com",
-     "url": "https://www.cinchwebdesign.com",
-     "industry": "agencies-and-consultants",
-     "businessType": "ProfessionalService",
-     "fields": 11,
+     "fields": 13,
      "actions": [],
      "providers": [
       "Cal.com"
      ],
      "llmsTxt": true,
-     "fectoScore": 68,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#cinch-web-design"
+     "fectoScore": 74,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#gulf-coast-web-design--marketing"
+    },
+    {
+     "name": "JLB",
+     "domain": "jlbworks.com",
+     "url": "https://jlbworks.com",
+     "industry": "agencies-and-consultants",
+     "businessType": "Organization",
+     "fields": 11,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 74,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#jlb"
+    },
+    {
+     "name": "Kansas City Web Design Pros",
+     "domain": "kansascitywebdesignpros.com",
+     "url": "https://kansascitywebdesignpros.com",
+     "industry": "agencies-and-consultants",
+     "businessType": "LocalBusiness",
+     "fields": 9,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 73,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#kansas-city-web-design-pros"
     }
    ],
    "sampleJsonLd": {
@@ -1172,7 +1172,7 @@
   "saas-and-dev-tools": {
    "name": "SaaS and developer tools",
    "checked": 552,
-   "reachable": 507,
+   "reachable": 508,
    "listed": 227,
    "pct": {
     "businessRecord": 56,
@@ -1187,17 +1187,17 @@
    },
    "counts": {
     "checked": 552,
-    "reachable": 507,
+    "reachable": 508,
     "listed": 227,
     "llmsTxt": 360,
     "llmsGenerated": 70,
     "businessRecord": 283,
     "declaredAction": 11,
     "bookingProvider": 43,
-    "blocksAi": 28,
+    "blocksAi": 29,
     "blockedByRobots": 16,
-    "blockedByServer": 19,
-    "sitemap": 455
+    "blockedByServer": 20,
+    "sitemap": 456
    },
    "businessTypes": [
     [
@@ -1691,7 +1691,7 @@
       "Flex Dental"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 69,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#lindgren-dental"
     },
     {
@@ -1760,8 +1760,23 @@
       "ServiceTitan"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 76,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#horizon"
+    },
+    {
+     "name": "George Brazil Air Conditioning & Heating",
+     "domain": "georgebrazilhvac.com",
+     "url": "https://georgebrazilhvac.com",
+     "industry": "home-services",
+     "businessType": "HVACBusiness",
+     "fields": 14,
+     "actions": [],
+     "providers": [
+      "ServiceTitan"
+     ],
+     "llmsTxt": false,
+     "fectoScore": 77,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#george-brazil-air-conditioning--heating"
     },
     {
      "name": "bluefrog Plumbing + Drain",
@@ -1777,21 +1792,6 @@
      "llmsTxt": false,
      "fectoScore": 64,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#bluefrog-plumbing--drain"
-    },
-    {
-     "name": "George Brazil Air Conditioning & Heating",
-     "domain": "georgebrazilhvac.com",
-     "url": "https://georgebrazilhvac.com",
-     "industry": "home-services",
-     "businessType": "HVACBusiness",
-     "fields": 14,
-     "actions": [],
-     "providers": [
-      "ServiceTitan"
-     ],
-     "llmsTxt": false,
-     "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#george-brazil-air-conditioning--heating"
     }
    ]
   },
@@ -2031,7 +2031,7 @@
       "Jane"
      ],
      "llmsTxt": false,
-     "fectoScore": null,
+     "fectoScore": 80,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#kora-aesthetics"
     },
     {
@@ -2046,7 +2046,7 @@
       "Jane"
      ],
      "llmsTxt": false,
-     "fectoScore": null,
+     "fectoScore": 67,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#psychotherapists-in-los-angeles--highland-park-holistic-therapy"
     }
    ]
@@ -2463,7 +2463,7 @@
      "sitemap": 98
     },
     "saas-and-dev-tools": {
-     "reachable": 507,
+     "reachable": 508,
      "businessRecord": 56,
      "declaredAction": 2,
      "bookingProvider": 8,

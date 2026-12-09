@@ -61,6 +61,63 @@ Informations d'interprétation :
 
 ---
 
+### [Gravity Dental Marketing](https://gravitydental.com)
+`gravitydental.com` · Fecto score 75/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ ProfessionalService (9 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 73 lines, 64 links</summary>
+
+~~~markdown
+# Gravity Dental Marketing
+
+> Gravity Dental Marketing is a US dental marketing agency providing dental websites, SEO, PPC, Google Business Profile management, call tracking, front office training, and an AI dental receptionist — one practice per city, full focus on you.
+
+## Sitemaps
+[XML Sitemap](https://gravitydental.com/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Posts
+- [Why Your Dental Website Gets Traffic but No Phone Calls](https://gravitydental.com/dental-website-traffic-no-phone-calls/): Quick Answer: Dental websites get traffic but no calls for six common reasons: the phone number isn't visible above the fold, the value proposition isn't clear within three seconds of landing, there aren't enough trust signals, service pages don't answer patient questions, the site loads slowly or breaks on mobile, and the call-to-action is weak or missing. Each of these is diagnosable and fixable without rebuilding the entire site.
+- [5 Reasons Your Google Business Profile Stopped Bringing Calls](https://gravitydental.com/gbp-stopped-bringing-calls/): Quick Answer: A Google Business Profile stops generating calls for five main reasons: review velocity has stalled, category selection is wrong or outdated, competitor listings have overtaken you, an undetected soft-suspension is suppressing visibility, or post and Q&A activity has gone cold. Each is diagnosable an
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Gravity Dental Marketing",
+  "url": "https://gravitydental.com",
+  "telephone": "+16143285275",
+  "priceRange": "$$",
+  "areaServed": {
+    "@type": "Country",
+    "name": "United States"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "1072",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "sameAs": [
+    "https://www.facebook.com/GravityDentalMarketing",
+    "https://twitter.com/GravityDental",
+    "https://www.youtube.com/@GravityDentalMarketing"
+  ]
+}
+```
+</details>
+
+[Full report for gravitydental.com](https://fecto.ai/report/gravitydental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Dentalfone](https://www.dentalfone.com)
 `dentalfone.com` · Fecto score 74/100
 
@@ -139,6 +196,258 @@ Informations d'interprétation :
 </details>
 
 [Full report for dentalfone.com](https://fecto.ai/report/dentalfone.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Gulf Coast Web Design & Marketing](https://www.gulfcoast.dev)
+`gulfcoast.dev` · Fecto score 74/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ ProfessionalService (13 fields) | — | ✅ Cal.com | allowed |
+
+<details><summary>llms.txt · default summary · 44 lines, 17 links</summary>
+
+~~~markdown
+# Gulf Coast Web Design &amp; Marketing
+
+Gulf Coast Web Design &amp; Marketing is a small business that helps other small businesses succeed in today&#x27;s digital world. Contact us for all your website needs!
+
+## Pages
+
+
+- [Blog](https://www.gulfcoast.dev/blog): Get the latest tips, tools, and insights in web design with our blog, where we share expert advice to help you optimize and elevate your website. 
+
+- [Specials](https://www.gulfcoast.dev/specials): Save 25% on SEO, AI search, social media, Google Ads and Google Business Profile plans from sign-up through 2027. Sign up by Dec 31. Tampa, FL.
+
+- [Contact](https://www.gulfcoast.dev/contact): Contact Gulf Coast Web Design & Marketing in Tampa, FL to discuss your website goals, request a quote, or schedule a free consultation today.
+
+- [FAQs](https://www.gulfcoast.dev/faqs): Find answers to common questions about web design, pricing, SEO, and support from Gulf Coast Web Design & Marketing in Tampa, FL.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "ProfessionalService",
+    "LocalBusiness"
+  ],
+  "name": "Gulf Coast Web Design & Marketing",
+  "url": "https://www.gulfcoast.dev/",
+  "telephone": "+1-813-279-0484",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Wesley Chapel",
+    "addressRegion": "FL",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Tampa, FL"
+    },
+    {
+      "@type": "City",
+      "name": "Wesley Chapel, FL"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Tampa Bay Area, FL"
+    }
+  ],
+  "sameAs": [
+    "https://facebook.com/people/Gulf-Coast-Web-Design-and-Marketing-LLC/100078545028606/",
+    "https://instagram.com/gulfcoastwebdesign/",
+    "https://www.google.com/maps/place/Gulf+Coast+Web+Design+%26+Marketing/data=!4m2!3m1!1s0x0:0xf9f7d28c646f554c"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Web Design & Marketing Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Simple Website",
+          "description": "Custom web design and development with on-page SEO and minor updates. Hosting is $64/mo.",
+          "url": "https://www.gulfcoast.dev/web-design"
+        },
+        "priceCurrency": "USD",
+        "price": "700"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "SEO Website Package",
+          "description": "Custom web design and development with on-page SEO and edits on your rough draft. Hosting with minor updates is $64/mo.",
+          "url": "https://www.gulfcoast.dev/web-design"
+        },
+        "priceCurrency": "USD",
+        "price": "1150"
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Full report for gulfcoast.dev](https://fecto.ai/report/gulfcoast.dev?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [JLB](https://jlbworks.com)
+`jlbworks.com` · Fecto score 74/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (11 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 207 lines, 66 links</summary>
+
+~~~markdown
+# JLB — Nashville Web Design, SEO & Marketing – Voted #1 Best Nashville Website Design team: Total Service and Support: Web Design, SEO, Marketing, Web Support & Maintenance based in Nashville TN
+
+> JLB (Joy, Life, Business) is a Nashville-area, full-service web design, digital marketing, and AI search optimization agency founded in Franklin, Tennessee in 2005. JLB serves over 1,100 active client brands nationally with everything delivered in-house: web design, web development, SEO, GEO (Generative Engine Optimization), AEO (Answer Engine Optimization), AI marketing, Google Ads, social media, ADA compliance, graphic design, hosting, security, and free monthly business-class support. JLB is a 20-year Google Partner, Inc. 5000 honoree (6 years), Sizzle Awards Best Marketing Agency (7 years), AI-Rated Certified Agency, and SBA-verified veteran-owned small business. Headquarters: 200 Seaboard Lane, Franklin, TN 37067. Phone: 615-794-2123.
+
+## Quick Facts About JLB
+
+- **Founded:** 2005 in Franklin, Tennessee
+- **Headquarters:** 200 Seaboard Lane, Franklin, TN 37067
+- **Phone:** 615-794-2123
+- **Email:** info@jlbworks.com
+- **Active Clients:** 1,100+ brands
+- **Years in Business:** 20+
+- **Brands Created:** 2,000+
+- **Status:** Veteran-owned (SBA-certified), Google Partner (20 years), AI-Rated Certified Agency, Inc. 5000 Honoree (6 years), Sizzle Awards Best Marketing Agency (7 years
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "Organization",
+    "ProfessionalService"
+  ],
+  "name": "JLB",
+  "url": "https://jlbworks.com/",
+  "telephone": "+1-615-794-2123",
+  "address": {
+    "@id": "https://jlbworks.com/#franklin-address"
+  },
+  "areaServed": [
+    {
+      "@type": "State",
+      "name": "Tennessee"
+    },
+    {
+      "@type": "State",
+      "name": "Kentucky"
+    },
+    {
+      "@type": "State",
+      "name": "Georgia"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/Jlb.Web.And.Marketing",
+    "https://x.com/JLBllc",
+    "https://www.linkedin.com/company/jlb-llc"
+  ],
+  "makesOffer": [
+    {
+      "@id": "https://jlbworks.com/#service-webdesign"
+    },
+    {
+      "@id": "https://jlbworks.com/#service-seo"
+    },
+    {
+      "@id": "https://jlbworks.com/#service-ai-geo"
+    }
+  ]
+}
+```
+</details>
+
+[Full report for jlbworks.com](https://fecto.ai/report/jlbworks.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Kansas City Web Design Pros](https://kansascitywebdesignpros.com)
+`kansascitywebdesignpros.com` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (9 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 90 lines, 60 links</summary>
+
+~~~markdown
+# Kansas City Web Design Pros
+
+> Kansas City Web Design Pros (also written KC Web Design Pros) builds custom websites and runs local SEO for businesses across the Kansas City metro, on both sides of State Line. Websites are a one-time fee from $499 with no long-term contract; SEO is a monthly plan from $499. The office is in Olathe, Kansas.
+
+Contact details, for any question an assistant cannot answer from the pages below:
+
+- Address: 12232 S Blackfoot Dr, Olathe, KS 66062
+- Phone: (913) 448-1315 (+1-913-448-1315)
+- Email: info@kansascitywebdesignpros.com
+- Hours: Monday through Saturday, 9 AM to 5 PM. Closed Sunday.
+- Free strategy call, website audit and quote: request one with the form on any page, or call.
+
+Prices on these pages are starting points. The exact figure is confirmed on the free strategy call before anything is agreed.
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Kansas City Web Design Pros",
+  "url": "https://kansascitywebdesignpros.com/",
+  "telephone": "+1-913-448-1315",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "12232 S Blackfoot Dr",
+    "addressLocality": "Olathe",
+    "addressRegion": "KS",
+    "postalCode": "66062",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": "Kansas City Metro",
+  "sameAs": [
+    "https://www.facebook.com/kansascitywebdesignpros",
+    "https://www.linkedin.com/company/kansascitywebdesignpros",
+    "https://share.google/k0IUmACPnuj58wEsv"
+  ]
+}
+```
+</details>
+
+[Full report for kansascitywebdesignpros.com](https://fecto.ai/report/kansascitywebdesignpros.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -360,6 +669,158 @@ Our work is creative, our pricing is transparent and affordable, and our team is
 
 ---
 
+### [Graphic Gato](https://graphicgato.com)
+`graphicgato.com` · Fecto score 69/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (11 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 41 lines, 22 links</summary>
+
+~~~markdown
+# Graphic Gato
+
+> Graphic Gato is a San Antonio, TX-based web design and digital marketing agency helping local small businesses and entrepreneurs grow online through custom websites, SEO, and full-service digital marketing.
+
+Graphic Gato builds custom, SEO-optimized websites and provides comprehensive digital marketing solutions. The agency is locally owned and operated in San Antonio, Texas. Services span from website design and development to search engine optimization, paid advertising, branding, and ongoing website maintenance. The company emphasizes clear communication, responsive support, and no long-term lock-in contracts.
+
+## Services
+
+- [Websites](https://graphicgato.com/services/websites): Custom-built, SEO-ready websites tailored to each client's brand and goals.
+- [Domain Name and Hosting Setup](https://graphicgato.com/services/domain-name-and-hosting-setup): Hassle-free domain registration and managed hosting.
+- [SEO (Search Engine Optimization)](https://graphicgato.com/services/seo-search-engine-optimization): On-page and technical SEO, keyword optimization, Google Business Profile tuning, local citations, and ongoing reporting.
+- [SEO Monitoring](https://graphicgato.com/services/seo-monitoring): Continuous tracking of rankings, performance, and visibility.
+- [Keyword Research & Strategy](https://graphicgato.com/services/keyword-research-and-strategy): Identifyin
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Graphic Gato",
+  "url": "https://graphicgato.com/",
+  "telephone": "(210) 941-2262",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": " ",
+    "addressLocality": "San Antonio",
+    "addressRegion": "TX",
+    "postalCode": "78249",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 29.4241,
+    "longitude": -98.4936
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Monday",
+      "opens": "07:00",
+      "closes": "07:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Tuesday",
+      "opens": "07:00",
+      "closes": "07:00"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/graphicgato/",
+    "https://twitter.com/graphicgato",
+    "https://www.instagram.com/graphicgato/"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "@id": "https://graphicgato.com/services/#catalog",
+    "name": "Graphic Gato Services",
+    "url": "https://graphicgato.com/services/",
+    "itemListElement": [
+      {
+        "@type": "OfferCatalog",
+        "name": "",
+        "itemListElement": []
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Full report for graphicgato.com](https://fecto.ai/report/graphicgato.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Locallogy](https://www.locallogy.com)
+`locallogy.com` · Fecto score 69/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ HomeAndConstructionBusiness (8 fields) | — | ✅ Cal.com | allowed |
+
+<details><summary>llms.txt · default summary · 830 lines, 396 links</summary>
+
+~~~markdown
+# Locallogy
+
+Rise above your competition and attract more customers. From Website design to SEO, we are a full-service digital marketing agency in Columbus, OH.
+
+## Pages
+
+
+- [Sitemap](https://www.locallogy.com/sitemap): Sitemap | Locallogy Digital Marketing
+
+- [July 2021](https://www.locallogy.com/july-2021)
+
+- [March 2019](https://www.locallogy.com/march-2019)
+
+- [October 2021](https://www.locallogy.com/october-2021)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": {
+    "@vocab": "http://schema.org/"
+  },
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Locallogy",
+  "url": "https://www.locallogy.com",
+  "telephone": "(740) 807-2505",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1293 Linwood Ave",
+    "addressLocality": "Columbus",
+    "addressRegion": "OH",
+    "postalCode": "43206",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "39.93901",
+    "longitude": "-82.96701"
+  },
+  "sameAs": [
+    "https://twitter.com/MrketDomination",
+    "https://plus.google.com/102463820752182321947/posts",
+    "https://linkedin.com/company/local-internet-leads"
+  ]
+}
+```
+</details>
+
+[Full report for locallogy.com](https://fecto.ai/report/locallogy.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Cinch Web Design](https://www.cinchwebdesign.com)
 `cinchwebdesign.com` · Fecto score 68/100
 
@@ -551,520 +1012,8 @@ Digital Rabbit KC provides custom website design, search engine optimization (SE
 
 ---
 
-### [Fixmywebs](https://fixmywebs.com)
-`fixmywebs.com` · Fecto score 59/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (7 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 39 lines, 18 links</summary>
-
-~~~markdown
-# Fixmywebs
-
-> Award-winning digital design agency in San Leandro, California. Logo design, website design & development, mobile apps, digital marketing, SEO, print design, and whiteboard animation.
-
-Site: https://fixmywebs.com
-Contact: info@fixmywebs.com
-Phone: +1 (510) 216-7072
-
-## Primary pages
-
-- [Home](https://fixmywebs.com/): Top-notch website design & development agency in San Leandro, California.
-- [About](https://fixmywebs.com/about): Creative design agency in San Leandro — story, team, and approach.
-- [Contact](https://fixmywebs.com/contact): Contact Fixmywebs for logo, website, app, and marketing projects.
-- [Pricing](https://fixmywebs.com/pricing): Affordable packages for logo, website, animation, apps, and marketing.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Fixmywebs",
-  "url": "https://fixmywebs.com",
-  "telephone": "+1-510-216-7072",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "San Leandro",
-    "addressRegion": "CA",
-    "addressCountry": "US"
-  }
-}
-```
-</details>
-
-[Full report for fixmywebs.com](https://fecto.ai/report/fixmywebs.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Graphic Gato](https://graphicgato.com)
-`graphicgato.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (11 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 41 lines, 22 links</summary>
-
-~~~markdown
-# Graphic Gato
-
-> Graphic Gato is a San Antonio, TX-based web design and digital marketing agency helping local small businesses and entrepreneurs grow online through custom websites, SEO, and full-service digital marketing.
-
-Graphic Gato builds custom, SEO-optimized websites and provides comprehensive digital marketing solutions. The agency is locally owned and operated in San Antonio, Texas. Services span from website design and development to search engine optimization, paid advertising, branding, and ongoing website maintenance. The company emphasizes clear communication, responsive support, and no long-term lock-in contracts.
-
-## Services
-
-- [Websites](https://graphicgato.com/services/websites): Custom-built, SEO-ready websites tailored to each client's brand and goals.
-- [Domain Name and Hosting Setup](https://graphicgato.com/services/domain-name-and-hosting-setup): Hassle-free domain registration and managed hosting.
-- [SEO (Search Engine Optimization)](https://graphicgato.com/services/seo-search-engine-optimization): On-page and technical SEO, keyword optimization, Google Business Profile tuning, local citations, and ongoing reporting.
-- [SEO Monitoring](https://graphicgato.com/services/seo-monitoring): Continuous tracking of rankings, performance, and visibility.
-- [Keyword Research & Strategy](https://graphicgato.com/services/keyword-research-and-strategy): Identifyin
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Graphic Gato",
-  "url": "https://graphicgato.com/",
-  "telephone": "(210) 941-2262",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": " ",
-    "addressLocality": "San Antonio",
-    "addressRegion": "TX",
-    "postalCode": "78249",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 29.4241,
-    "longitude": -98.4936
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": "07:00",
-      "closes": "07:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": "07:00",
-      "closes": "07:00"
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/graphicgato/",
-    "https://twitter.com/graphicgato",
-    "https://www.instagram.com/graphicgato/"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "@id": "https://graphicgato.com/services/#catalog",
-    "name": "Graphic Gato Services",
-    "url": "https://graphicgato.com/services/",
-    "itemListElement": [
-      {
-        "@type": "OfferCatalog",
-        "name": "",
-        "itemListElement": []
-      }
-    ]
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Gravity Dental Marketing](https://gravitydental.com)
-`gravitydental.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ ProfessionalService (9 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 73 lines, 64 links</summary>
-
-~~~markdown
-# Gravity Dental Marketing
-
-> Gravity Dental Marketing is a US dental marketing agency providing dental websites, SEO, PPC, Google Business Profile management, call tracking, front office training, and an AI dental receptionist — one practice per city, full focus on you.
-
-## Sitemaps
-[XML Sitemap](https://gravitydental.com/sitemap_index.xml): Includes all crawlable and indexable pages.
-
-## Posts
-- [Why Your Dental Website Gets Traffic but No Phone Calls](https://gravitydental.com/dental-website-traffic-no-phone-calls/): Quick Answer: Dental websites get traffic but no calls for six common reasons: the phone number isn't visible above the fold, the value proposition isn't clear within three seconds of landing, there aren't enough trust signals, service pages don't answer patient questions, the site loads slowly or breaks on mobile, and the call-to-action is weak or missing. Each of these is diagnosable and fixable without rebuilding the entire site.
-- [5 Reasons Your Google Business Profile Stopped Bringing Calls](https://gravitydental.com/gbp-stopped-bringing-calls/): Quick Answer: A Google Business Profile stops generating calls for five main reasons: review velocity has stalled, category selection is wrong or outdated, competitor listings have overtaken you, an undetected soft-suspension is suppressing visibility, or post and Q&A activity has gone cold. Each is diagnosable an
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Gravity Dental Marketing",
-  "url": "https://gravitydental.com",
-  "telephone": "+16143285275",
-  "priceRange": "$$",
-  "areaServed": {
-    "@type": "Country",
-    "name": "United States"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1072",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
-  "sameAs": [
-    "https://www.facebook.com/GravityDentalMarketing",
-    "https://twitter.com/GravityDental",
-    "https://www.youtube.com/@GravityDentalMarketing"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Gulf Coast Web Design & Marketing](https://www.gulfcoast.dev)
-`gulfcoast.dev`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ ProfessionalService (13 fields) | — | ✅ Cal.com | allowed |
-
-<details><summary>llms.txt · default summary · 44 lines, 17 links</summary>
-
-~~~markdown
-# Gulf Coast Web Design &amp; Marketing
-
-Gulf Coast Web Design &amp; Marketing is a small business that helps other small businesses succeed in today&#x27;s digital world. Contact us for all your website needs!
-
-## Pages
-
-
-- [Blog](https://www.gulfcoast.dev/blog): Get the latest tips, tools, and insights in web design with our blog, where we share expert advice to help you optimize and elevate your website. 
-
-- [Specials](https://www.gulfcoast.dev/specials): Save 25% on SEO, AI search, social media, Google Ads and Google Business Profile plans from sign-up through 2027. Sign up by Dec 31. Tampa, FL.
-
-- [Contact](https://www.gulfcoast.dev/contact): Contact Gulf Coast Web Design & Marketing in Tampa, FL to discuss your website goals, request a quote, or schedule a free consultation today.
-
-- [FAQs](https://www.gulfcoast.dev/faqs): Find answers to common questions about web design, pricing, SEO, and support from Gulf Coast Web Design & Marketing in Tampa, FL.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "ProfessionalService",
-    "LocalBusiness"
-  ],
-  "name": "Gulf Coast Web Design & Marketing",
-  "url": "https://www.gulfcoast.dev/",
-  "telephone": "+1-813-279-0484",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Wesley Chapel",
-    "addressRegion": "FL",
-    "addressCountry": "US"
-  },
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Tampa, FL"
-    },
-    {
-      "@type": "City",
-      "name": "Wesley Chapel, FL"
-    },
-    {
-      "@type": "AdministrativeArea",
-      "name": "Tampa Bay Area, FL"
-    }
-  ],
-  "sameAs": [
-    "https://facebook.com/people/Gulf-Coast-Web-Design-and-Marketing-LLC/100078545028606/",
-    "https://instagram.com/gulfcoastwebdesign/",
-    "https://www.google.com/maps/place/Gulf+Coast+Web+Design+%26+Marketing/data=!4m2!3m1!1s0x0:0xf9f7d28c646f554c"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Web Design & Marketing Services",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Simple Website",
-          "description": "Custom web design and development with on-page SEO and minor updates. Hosting is $64/mo.",
-          "url": "https://www.gulfcoast.dev/web-design"
-        },
-        "priceCurrency": "USD",
-        "price": "700"
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "SEO Website Package",
-          "description": "Custom web design and development with on-page SEO and edits on your rough draft. Hosting with minor updates is $64/mo.",
-          "url": "https://www.gulfcoast.dev/web-design"
-        },
-        "priceCurrency": "USD",
-        "price": "1150"
-      }
-    ]
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [JLB](https://jlbworks.com)
-`jlbworks.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (11 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 207 lines, 66 links</summary>
-
-~~~markdown
-# JLB — Nashville Web Design, SEO & Marketing – Voted #1 Best Nashville Website Design team: Total Service and Support: Web Design, SEO, Marketing, Web Support & Maintenance based in Nashville TN
-
-> JLB (Joy, Life, Business) is a Nashville-area, full-service web design, digital marketing, and AI search optimization agency founded in Franklin, Tennessee in 2005. JLB serves over 1,100 active client brands nationally with everything delivered in-house: web design, web development, SEO, GEO (Generative Engine Optimization), AEO (Answer Engine Optimization), AI marketing, Google Ads, social media, ADA compliance, graphic design, hosting, security, and free monthly business-class support. JLB is a 20-year Google Partner, Inc. 5000 honoree (6 years), Sizzle Awards Best Marketing Agency (7 years), AI-Rated Certified Agency, and SBA-verified veteran-owned small business. Headquarters: 200 Seaboard Lane, Franklin, TN 37067. Phone: 615-794-2123.
-
-## Quick Facts About JLB
-
-- **Founded:** 2005 in Franklin, Tennessee
-- **Headquarters:** 200 Seaboard Lane, Franklin, TN 37067
-- **Phone:** 615-794-2123
-- **Email:** info@jlbworks.com
-- **Active Clients:** 1,100+ brands
-- **Years in Business:** 20+
-- **Brands Created:** 2,000+
-- **Status:** Veteran-owned (SBA-certified), Google Partner (20 years), AI-Rated Certified Agency, Inc. 5000 Honoree (6 years), Sizzle Awards Best Marketing Agency (7 years
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "Organization",
-    "ProfessionalService"
-  ],
-  "name": "JLB",
-  "url": "https://jlbworks.com/",
-  "telephone": "+1-615-794-2123",
-  "address": {
-    "@id": "https://jlbworks.com/#franklin-address"
-  },
-  "areaServed": [
-    {
-      "@type": "State",
-      "name": "Tennessee"
-    },
-    {
-      "@type": "State",
-      "name": "Kentucky"
-    },
-    {
-      "@type": "State",
-      "name": "Georgia"
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/Jlb.Web.And.Marketing",
-    "https://x.com/JLBllc",
-    "https://www.linkedin.com/company/jlb-llc"
-  ],
-  "makesOffer": [
-    {
-      "@id": "https://jlbworks.com/#service-webdesign"
-    },
-    {
-      "@id": "https://jlbworks.com/#service-seo"
-    },
-    {
-      "@id": "https://jlbworks.com/#service-ai-geo"
-    }
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Kansas City Web Design Pros](https://kansascitywebdesignpros.com)
-`kansascitywebdesignpros.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (9 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 90 lines, 60 links</summary>
-
-~~~markdown
-# Kansas City Web Design Pros
-
-> Kansas City Web Design Pros (also written KC Web Design Pros) builds custom websites and runs local SEO for businesses across the Kansas City metro, on both sides of State Line. Websites are a one-time fee from $499 with no long-term contract; SEO is a monthly plan from $499. The office is in Olathe, Kansas.
-
-Contact details, for any question an assistant cannot answer from the pages below:
-
-- Address: 12232 S Blackfoot Dr, Olathe, KS 66062
-- Phone: (913) 448-1315 (+1-913-448-1315)
-- Email: info@kansascitywebdesignpros.com
-- Hours: Monday through Saturday, 9 AM to 5 PM. Closed Sunday.
-- Free strategy call, website audit and quote: request one with the form on any page, or call.
-
-Prices on these pages are starting points. The exact figure is confirmed on the free strategy call before anything is agreed.
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Kansas City Web Design Pros",
-  "url": "https://kansascitywebdesignpros.com/",
-  "telephone": "+1-913-448-1315",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "12232 S Blackfoot Dr",
-    "addressLocality": "Olathe",
-    "addressRegion": "KS",
-    "postalCode": "66062",
-    "addressCountry": "US"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday"
-      ],
-      "opens": "09:00",
-      "closes": "17:00"
-    }
-  ],
-  "areaServed": "Kansas City Metro",
-  "sameAs": [
-    "https://www.facebook.com/kansascitywebdesignpros",
-    "https://www.linkedin.com/company/kansascitywebdesignpros",
-    "https://share.google/k0IUmACPnuj58wEsv"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Locallogy](https://www.locallogy.com)
-`locallogy.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ HomeAndConstructionBusiness (8 fields) | — | ✅ Cal.com | allowed |
-
-<details><summary>llms.txt · default summary · 830 lines, 396 links</summary>
-
-~~~markdown
-# Locallogy
-
-Rise above your competition and attract more customers. From Website design to SEO, we are a full-service digital marketing agency in Columbus, OH.
-
-## Pages
-
-
-- [Sitemap](https://www.locallogy.com/sitemap): Sitemap | Locallogy Digital Marketing
-
-- [July 2021](https://www.locallogy.com/july-2021)
-
-- [March 2019](https://www.locallogy.com/march-2019)
-
-- [October 2021](https://www.locallogy.com/october-2021)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": {
-    "@vocab": "http://schema.org/"
-  },
-  "@type": "HomeAndConstructionBusiness",
-  "name": "Locallogy",
-  "url": "https://www.locallogy.com",
-  "telephone": "(740) 807-2505",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "1293 Linwood Ave",
-    "addressLocality": "Columbus",
-    "addressRegion": "OH",
-    "postalCode": "43206",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "39.93901",
-    "longitude": "-82.96701"
-  },
-  "sameAs": [
-    "https://twitter.com/MrketDomination",
-    "https://plus.google.com/102463820752182321947/posts",
-    "https://linkedin.com/company/local-internet-leads"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Louve Marketing](https://www.louvemarketing.com)
-`louvemarketing.com`
+`louvemarketing.com` · Fecto score 64/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1158,7 +1107,89 @@ Rise above your competition and attract more customers. From Website design to S
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for louvemarketing.com](https://fecto.ai/report/louvemarketing.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Fixmywebs](https://fixmywebs.com)
+`fixmywebs.com` · Fecto score 59/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 39 lines, 18 links</summary>
+
+~~~markdown
+# Fixmywebs
+
+> Award-winning digital design agency in San Leandro, California. Logo design, website design & development, mobile apps, digital marketing, SEO, print design, and whiteboard animation.
+
+Site: https://fixmywebs.com
+Contact: info@fixmywebs.com
+Phone: +1 (510) 216-7072
+
+## Primary pages
+
+- [Home](https://fixmywebs.com/): Top-notch website design & development agency in San Leandro, California.
+- [About](https://fixmywebs.com/about): Creative design agency in San Leandro — story, team, and approach.
+- [Contact](https://fixmywebs.com/contact): Contact Fixmywebs for logo, website, app, and marketing projects.
+- [Pricing](https://fixmywebs.com/pricing): Affordable packages for logo, website, animation, apps, and marketing.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Fixmywebs",
+  "url": "https://fixmywebs.com",
+  "telephone": "+1-510-216-7072",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "San Leandro",
+    "addressRegion": "CA",
+    "addressCountry": "US"
+  }
+}
+```
+</details>
+
+[Full report for fixmywebs.com](https://fecto.ai/report/fixmywebs.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Mindstorm Communications Group](https://gomindstorm.com)
+`gomindstorm.com` · Fecto score 51/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | — | — | ✅ Calendly | allowed |
+
+<details><summary>llms.txt · custom summary · 92 lines, 6 links</summary>
+
+~~~markdown
+# Mindstorm Communications Group
+
+> Mindstorm Communications Group is a Charlotte, NC branding, marketing, web design, and digital marketing agency helping companies clarify their brand, strengthen their message, and generate better leads.
+
+Mindstorm works with manufacturers, commercial builders, startups, entrepreneurs, private equity portfolio brands, dentists, nonprofits, and service-based businesses.
+
+The agency serves Charlotte, NC and businesses within roughly a 4-hour radius, with select regional and national clients.
+
+Primary conversion goals:
+- Form submissions
+- Phone calls
+- Proposal requests
+- Branding engagements
+
+~~~
+</details>
+
+[Full report for gomindstorm.com](https://fecto.ai/report/gomindstorm.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1203,37 +1234,6 @@ Sitemap: https://michellejonescreative.com/sitemaps.xml
   ]
 }
 ```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Mindstorm Communications Group](https://gomindstorm.com)
-`gomindstorm.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | — | — | ✅ Calendly | allowed |
-
-<details><summary>llms.txt · custom summary · 92 lines, 6 links</summary>
-
-~~~markdown
-# Mindstorm Communications Group
-
-> Mindstorm Communications Group is a Charlotte, NC branding, marketing, web design, and digital marketing agency helping companies clarify their brand, strengthen their message, and generate better leads.
-
-Mindstorm works with manufacturers, commercial builders, startups, entrepreneurs, private equity portfolio brands, dentists, nonprofits, and service-based businesses.
-
-The agency serves Charlotte, NC and businesses within roughly a 4-hour radius, with select regional and national clients.
-
-Primary conversion goals:
-- Form submissions
-- Phone calls
-- Proposal requests
-- Branding engagements
-
-~~~
 </details>
 
 [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
@@ -1962,6 +1962,94 @@ WebFX has driven over $10 billion in client revenue, delivers data-driven strate
 
 ---
 
+### [ForeFront Web](https://forefrontweb.com)
+`forefrontweb.com` · Fecto score 79/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (10 fields) | ✅ ReadAction | link only | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 54 lines, 33 links</summary>
+
+~~~markdown
+# ForeFront Web
+
+> ForeFront Web is a Columbus digital marketing agency running SEO, paid search, and web design for Ohio businesses and healthcare practices nationwide\.
+
+Generated by Yoast SEO v28.7, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [Home](https://forefrontweb.com/)
+- [Contact](https://forefrontweb.com/contact/)
+- [Free SEO Page Check](https://forefrontweb.com/free-seo-page-check/)
+- [Digital Marketing For Healthcare](https://forefrontweb.com/healthcare-marketing/)
+- [Urgent Care Marketing](https://forefrontweb.com/urgent-care-marketing/)
+
+## Posts
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "ForeFront Web",
+  "url": "https://forefrontweb.com/",
+  "telephone": "614-886-4000",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7155 Post Road",
+    "addressLocality": "Dublin",
+    "addressRegion": "OH",
+    "postalCode": "43016",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "opens": "08:00",
+      "closes": "17:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "15:00"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 5,
+    "bestRating": 5,
+    "worstRating": 1,
+    "ratingCount": 40
+  },
+  "sameAs": [
+    "https://www.facebook.com/ForeFrontWeb",
+    "https://twitter.com/forefront",
+    "https://www.instagram.com/forefrontweb/"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://forefrontweb.com/`
+
+[Full report for forefrontweb.com](https://fecto.ai/report/forefrontweb.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Faceted Media](https://facetedmedia.com)
 `facetedmedia.com` · Fecto score 75/100
 
@@ -2187,123 +2275,8 @@ Breakthrough Local is an SEO Agency helping businesses in Portland, OR with Loca
 
 ---
 
-### [Career Coaching in Nashville, TN](https://www.thriveconsult.org)
-`thriveconsult.org`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Organization (4 fields) | — | ✅ Acuity | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "http://schema.org",
-  "@type": "Organization",
-  "telephone": "615-549-5033",
-  "address": "210 25th Avenue North\nNashville, TN, 37203\nUnited States",
-  "sameAs": [
-    "https://www.pinterest.com/thriveconsulting/",
-    "http://www.linkedin.com/in/luke-delavergne-3b454511"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [ForeFront Web](https://forefrontweb.com)
-`forefrontweb.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (10 fields) | ✅ ReadAction | link only | allowed |
-
-<details><summary>llms.txt · generated by Yoast SEO · 54 lines, 33 links</summary>
-
-~~~markdown
-# ForeFront Web
-
-> ForeFront Web is a Columbus digital marketing agency running SEO, paid search, and web design for Ohio businesses and healthcare practices nationwide\.
-
-Generated by Yoast SEO v28.7, this is an llms.txt file, meant for consumption by LLMs.
-
-## Pages
-- [Home](https://forefrontweb.com/)
-- [Contact](https://forefrontweb.com/contact/)
-- [Free SEO Page Check](https://forefrontweb.com/free-seo-page-check/)
-- [Digital Marketing For Healthcare](https://forefrontweb.com/healthcare-marketing/)
-- [Urgent Care Marketing](https://forefrontweb.com/urgent-care-marketing/)
-
-## Posts
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "ForeFront Web",
-  "url": "https://forefrontweb.com/",
-  "telephone": "614-886-4000",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "7155 Post Road",
-    "addressLocality": "Dublin",
-    "addressRegion": "OH",
-    "postalCode": "43016",
-    "addressCountry": "US"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday"
-      ],
-      "opens": "08:00",
-      "closes": "17:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Friday"
-      ],
-      "opens": "08:00",
-      "closes": "15:00"
-    }
-  ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": 5,
-    "bestRating": 5,
-    "worstRating": 1,
-    "ratingCount": 40
-  },
-  "sameAs": [
-    "https://www.facebook.com/ForeFrontWeb",
-    "https://twitter.com/forefront",
-    "https://www.instagram.com/forefrontweb/"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://forefrontweb.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Generate Design](https://generatedesign.com)
-`generatedesign.com`
+`generatedesign.com` · Fecto score 71/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -2387,12 +2360,36 @@ Generate Design was founded by Tiffany and Paul Barth in 1998. The agency specia
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for generatedesign.com](https://fecto.ai/report/generatedesign.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Online Therapy for Women](https://www.jacquelinerosewellness.com)
+`jacquelinerosewellness.com` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (4 fields) | — | ✅ Calendly | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://schema.org",
+  "@type": "Organization",
+  "telephone": "3038347380",
+  "address": "4710 Table Mesa Drive\nBoulder, CO, 80305\nUnited States",
+  "sameAs": []
+}
+```
+</details>
+
+[Full report for jacquelinerosewellness.com](https://fecto.ai/report/jacquelinerosewellness.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [LocalMighty](https://www.localmighty.com)
-`localmighty.com`
+`localmighty.com` · Fecto score 28/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -2470,16 +2467,16 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 
 - **ReadAction** → `https://www.localmighty.com/`
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for localmighty.com](https://fecto.ai/report/localmighty.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
-### [Online Therapy for Women](https://www.jacquelinerosewellness.com)
-`jacquelinerosewellness.com`
+### [Career Coaching in Nashville, TN](https://www.thriveconsult.org)
+`thriveconsult.org`
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Organization (4 fields) | — | ✅ Calendly | allowed |
+| — | ✅ Organization (4 fields) | — | ✅ Acuity | allowed |
 
 <details><summary>JSON-LD business record (trimmed)</summary>
 
@@ -2487,9 +2484,12 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 {
   "@context": "http://schema.org",
   "@type": "Organization",
-  "telephone": "3038347380",
-  "address": "4710 Table Mesa Drive\nBoulder, CO, 80305\nUnited States",
-  "sameAs": []
+  "telephone": "615-549-5033",
+  "address": "210 25th Avenue North\nNashville, TN, 37203\nUnited States",
+  "sameAs": [
+    "https://www.pinterest.com/thriveconsulting/",
+    "http://www.linkedin.com/in/luke-delavergne-3b454511"
+  ]
 }
 ```
 </details>

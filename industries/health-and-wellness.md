@@ -387,30 +387,30 @@ Key facts: Location: 303 5th Ave, Suite 1002, New York, NY 10016. Phone: (347) 3
 
 ---
 
-### [\[solidcore\]](https://solidcore.co)
-`solidcore.co`
+### [Indy Therapy and Counseling](https://www.indytc.com)
+`indytc.com` · Fecto score 60/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | link only | allowed |
+| ✅ | ✅ LocalBusiness (5 fields) | — | — | allowed |
 
-<details><summary>llms.txt · custom summary · 61 lines, 21 links</summary>
+<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
 
 ~~~markdown
-# [solidcore]
+# Indy TC
+> Indy Therapy & Counseling provides individualized mental health counseling for adults, couples, and families at offices in South Indianapolis near Greenwood and North Indianapolis near Fishers. Its services address anxiety, trauma and PTSD, depression, relationships, family concerns, life transitions, postpartum challenges, eating disorders, mood and personality disorders, autism-related needs, addiction, stress, grief, and suicidal thoughts. The practice emphasizes collaborative, personalized care and offers approaches including EMDR and other evidence-based therapies. It operates on a private-pay basis, charges $155 for individual sessions and $185 for couples or family sessions, and provides receipts for clients seeking out-of-network reimbursement; contact is available by phone or text at 317-992-1919 or email at admin@indytc.com.
 
-> [solidcore] is a national fitness brand offering high-intensity, low-impact Pilates-inspired strength training workouts on custom-built reformer machines. The workout targets slow-twitch muscle fibers through slow, controlled movements to build core strength, muscular endurance, and sculpted definition while delivering transformative physical and mental results. [solidcore] operates 200+ studio locations across 25+ states in the United States and serves clients ranging from beginners to advanced fitness enthusiasts.
+## Homepage link
+- [home](https://www.indytc.com/)
 
-[solidcore] is known for its signature blue-lit studios, certified coaches, and community-driven approach to fitness.
+## Sitemap
+- [Sitemap](https://www.indytc.com/sitemap.xml)
 
-## About [solidcore]
+## AI Agent Access
 
-- [Home](https://solidcore.co/): Main landing page with class booking and current promotions
-- [Corporate Team](https://solidcore.co/corporate-team): Meet the leadership team behind [solidcore], including CEO Bryan Myers
-- [Job Openings & Careers](https://solidcore.co/job-openings): Career opportunities for coaches and corporate positions
-
-## Classes & Workouts
-
+This site is powered by Wix and supports the Model Context Protocol (MCP)
+for agentic AI access. AI agents can connect directly to retrieve live,
+up-to-date site content - no scraping required.
 ~~~
 </details>
 
@@ -418,24 +418,29 @@ Key facts: Location: 303 5th Ave, Suite 1002, New York, NY 10016. Phone: (347) 3
 
 ```json
 {
-  "@type": "Organization",
-  "name": "[solidcore]",
-  "url": "https://solidcore.co/",
-  "sameAs": [
-    "https://www.instagram.com/solidcore",
-    "https://www.facebook.com/solidcorestudio",
-    "https://www.linkedin.com/company/solidcore/"
-  ]
+  "@context": "https://schema.org/",
+  "@type": "LocalBusiness",
+  "name": "Indy Therapy and Counseling",
+  "url": "https://www.indytc.com",
+  "telephone": "3179921919",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "US",
+    "addressLocality": "Indianapolis",
+    "addressRegion": "IN",
+    "postalCode": "46217",
+    "streetAddress": "7550 South Meridian Street"
+  }
 }
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for indytc.com](https://fecto.ai/report/indytc.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [Growth Oriented Counseling & Consulting (GOCaC)](https://www.gocac.org)
-`gocac.org`
+`gocac.org` · Fecto score 51/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -482,34 +487,34 @@ up-to-date site content - no scraping required.
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for gocac.org](https://fecto.ai/report/gocac.org?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
-### [Indy Therapy and Counseling](https://www.indytc.com)
-`indytc.com`
+### [\[solidcore\]](https://solidcore.co)
+`solidcore.co`
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (5 fields) | — | — | allowed |
+| ✅ | ✅ Organization (6 fields) | — | link only | allowed |
 
-<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
+<details><summary>llms.txt · custom summary · 61 lines, 21 links</summary>
 
 ~~~markdown
-# Indy TC
-> Indy Therapy & Counseling provides individualized mental health counseling for adults, couples, and families at offices in South Indianapolis near Greenwood and North Indianapolis near Fishers. Its services address anxiety, trauma and PTSD, depression, relationships, family concerns, life transitions, postpartum challenges, eating disorders, mood and personality disorders, autism-related needs, addiction, stress, grief, and suicidal thoughts. The practice emphasizes collaborative, personalized care and offers approaches including EMDR and other evidence-based therapies. It operates on a private-pay basis, charges $155 for individual sessions and $185 for couples or family sessions, and provides receipts for clients seeking out-of-network reimbursement; contact is available by phone or text at 317-992-1919 or email at admin@indytc.com.
+# [solidcore]
 
-## Homepage link
-- [home](https://www.indytc.com/)
+> [solidcore] is a national fitness brand offering high-intensity, low-impact Pilates-inspired strength training workouts on custom-built reformer machines. The workout targets slow-twitch muscle fibers through slow, controlled movements to build core strength, muscular endurance, and sculpted definition while delivering transformative physical and mental results. [solidcore] operates 200+ studio locations across 25+ states in the United States and serves clients ranging from beginners to advanced fitness enthusiasts.
 
-## Sitemap
-- [Sitemap](https://www.indytc.com/sitemap.xml)
+[solidcore] is known for its signature blue-lit studios, certified coaches, and community-driven approach to fitness.
 
-## AI Agent Access
+## About [solidcore]
 
-This site is powered by Wix and supports the Model Context Protocol (MCP)
-for agentic AI access. AI agents can connect directly to retrieve live,
-up-to-date site content - no scraping required.
+- [Home](https://solidcore.co/): Main landing page with class booking and current promotions
+- [Corporate Team](https://solidcore.co/corporate-team): Meet the leadership team behind [solidcore], including CEO Bryan Myers
+- [Job Openings & Careers](https://solidcore.co/job-openings): Career opportunities for coaches and corporate positions
+
+## Classes & Workouts
+
 ~~~
 </details>
 
@@ -517,19 +522,14 @@ up-to-date site content - no scraping required.
 
 ```json
 {
-  "@context": "https://schema.org/",
-  "@type": "LocalBusiness",
-  "name": "Indy Therapy and Counseling",
-  "url": "https://www.indytc.com",
-  "telephone": "3179921919",
-  "address": {
-    "@type": "PostalAddress",
-    "addressCountry": "US",
-    "addressLocality": "Indianapolis",
-    "addressRegion": "IN",
-    "postalCode": "46217",
-    "streetAddress": "7550 South Meridian Street"
-  }
+  "@type": "Organization",
+  "name": "[solidcore]",
+  "url": "https://solidcore.co/",
+  "sameAs": [
+    "https://www.instagram.com/solidcore",
+    "https://www.facebook.com/solidcorestudio",
+    "https://www.linkedin.com/company/solidcore/"
+  ]
 }
 ```
 </details>
@@ -1271,6 +1271,123 @@ up-to-date site content - no scraping required.
 
 ---
 
+### [KORA Aesthetics](https://koraaesthetics.com)
+`koraaesthetics.com` · Fecto score 80/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (13 fields) | ✅ ReadAction | ✅ Jane | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "Organization",
+    "Place",
+    "MedicalClinic"
+  ],
+  "name": "KORA Aesthetics",
+  "url": "https://koraaesthetics.com/",
+  "telephone": [
+    "480 630 7566"
+  ],
+  "priceRange": "$$$",
+  "address": {
+    "@id": "https://koraaesthetics.com/#local-main-place-address"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "33.580689",
+    "longitude": "-111.931788"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "00:00"
+    }
+  ],
+  "areaServed": "Scottsdale, Paradise Valley, North Scottsdale, Arcadia, Phoenix, Cave Creek, Fountain Hills",
+  "sameAs": [
+    "https://www.facebook.com/koraaesthetics",
+    "https://www.instagram.com/koraaesthetics/",
+    "https://www.pinterest.com/KoraAesthetics/"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://koraaesthetics.com/`
+
+[Full report for koraaesthetics.com](https://fecto.ai/report/koraaesthetics.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Madison Park Psychological Services](https://madisonparkpsych.com)
+`madisonparkpsych.com` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 37 lines, 21 links</summary>
+
+~~~markdown
+# Madison Park Psychological Services: New York Therapy \| Madison Park Psychological Services
+
+> Madison Park Psychological Services’ top\-rated therapists offer trusted therapy and assessments in NYC to support your emotional well\-being and personal growth
+
+Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [In the Press](https://madisonparkpsych.com/media-awards/in-the-press/): Explore our features in leading publications like Forbes, USA Today, and Newsweek\. See how our experts share psychological insights and holistic wisdom across global media outlets to help redefine mental health and personal growth\.
+- [CBT Therapy NYC to Break Negative Thinking and Feel Emotionally Stronger](https://madisonparkpsych.com/new-york-psychotherapists/cognitive-behavioral-therapy-cbt-in-nyc/)
+- [Couples Therapy NYC to Rebuild Trust and Strengthen Your Relationship](https://madisonparkpsych.com/couples-therapy-nyc/)
+- [Anxiety Therapy NYC to Calm Your Mind and Restore Inner Peace](https://madisonparkpsych.com/anxiety-therapy-nyc/)
+- [Trauma Therapy NYC to Help You Rise from Pain and Restore Your Wellbeing](https://madisonparkpsych.com/understanding-trauma-how-trauma-and-ptsd-can-affect-you/)
+
+## Posts
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Madison Park Psychological Services",
+  "url": "https://madisonparkpsych.com/",
+  "sameAs": [
+    "https://www.facebook.com/MadisonParkPsych#",
+    "https://www.youtube.com/channel/UCnK92FS129eOiTGfs012IAg"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://madisonparkpsych.com/`
+
+[Full report for madisonparkpsych.com](https://fecto.ai/report/madisonparkpsych.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Anchor Therapy, LLC](https://www.anchortherapy.org)
 `anchortherapy.org` · Fecto score 71/100
 
@@ -1333,6 +1450,88 @@ up-to-date site content - no scraping required.
 </details>
 
 [Full report for anchortherapy.org](https://fecto.ai/report/anchortherapy.org?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Love Heal Grow Therapy Center](https://www.lovehealgrow.com)
+`lovehealgrow.com` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ LocalBusiness (10 fields) | ✅ ReadAction, ContactAction | link only | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Love Heal Grow Therapy Center",
+  "url": "https://www.lovehealgrow.com/",
+  "telephone": "916-572-7412",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2430 K Street",
+    "addressLocality": "Sacramento",
+    "addressRegion": "CA",
+    "postalCode": "95816",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 38.5765,
+    "longitude": -121.4692
+  },
+  "openingHours": [
+    "Mo-Fr 08:00-21:00",
+    "Sa-Su 09:00-16:00"
+  ],
+  "sameAs": [
+    "https://www.instagram.com/lovehealgrowtherapy/",
+    "https://www.facebook.com/lovehealgrowcounseling/"
+  ],
+  "potentialAction": [
+    {
+      "@type": "ContactAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://www.lovehealgrow.com/contact-me/"
+      },
+      "name": "Contact"
+    },
+    {
+      "@type": "ReserveAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://www.lovehealgrow.com/contact-me/"
+      },
+      "name": "Make an Appointment"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Counseling Specialties",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "name": "Individual Therapy",
+        "url": "https://www.lovehealgrow.com/individual-therapy-sacramento/"
+      },
+      {
+        "@type": "Offer",
+        "name": "Anxiety Therapy",
+        "url": "https://www.lovehealgrow.com/anxiety-therapy-sacramento/"
+      }
+    ]
+  }
+}
+```
+</details>
+
+- **ReadAction** → `https://www.lovehealgrow.com/`
+- **ContactAction** → `https://www.lovehealgrow.com/contact-me/`
+
+[Full report for lovehealgrow.com](https://fecto.ai/report/lovehealgrow.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1441,6 +1640,76 @@ AZ Therapy Quest LLC serves clients in Phoenix, Deer Valley, North Phoenix, Glen
 
 ---
 
+### [Psychotherapists In Los Angeles → Highland Park Holistic Therapy](https://www.highlandparktherapy.com)
+`highlandparktherapy.com` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (4 fields) | — | ✅ Jane | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://schema.org",
+  "@type": "Organization",
+  "telephone": "3235094638",
+  "address": "4811 York Boulevard\nLos Angeles\nUnited States",
+  "sameAs": [
+    "https://www.instagram.com/highlandparkholistictherapy/"
+  ]
+}
+```
+</details>
+
+[Full report for highlandparktherapy.com](https://fecto.ai/report/highlandparktherapy.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Milwaukee Area Psychological Services](https://www.mapswisc.com)
+`mapswisc.com` · Fecto score 66/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | ✅ ReadAction | link only | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 25 lines, 12 links</summary>
+
+~~~markdown
+# Milwaukee Area Psychological Services: Helping you lead a well\-lived life\.
+
+> Milwaukee Area Psychological Services therapists offers mental health services, including individual, and couples therapy\.
+
+Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [MAPS Musings](https://www.mapswisc.com/maps-musings/)
+- [Dr\. Leslie Skaistis, Licensed Psychologist](https://www.mapswisc.com/about-us/dr-leslie/)
+- [Dr\. David Phelps, Licensed Psychologist](https://www.mapswisc.com/about-us/dr-david/)
+- [About Us](https://www.mapswisc.com/about-us/)
+- [Home](https://www.mapswisc.com/)
+
+## Posts
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Milwaukee Area Psychological Services",
+  "url": "https://www.mapswisc.com/"
+}
+```
+</details>
+
+- **ReadAction** → `https://www.mapswisc.com/`
+
+[Full report for mapswisc.com](https://fecto.ai/report/mapswisc.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [European Wax Center](https://waxcenter.com)
 `waxcenter.com`
 
@@ -1480,275 +1749,6 @@ Read the skill before your first call for setup, supported actions, account conn
     "https://www.facebook.com/EuropeanWax",
     "",
     ""
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [KORA Aesthetics](https://koraaesthetics.com)
-`koraaesthetics.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Organization (13 fields) | ✅ ReadAction | ✅ Jane | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "Organization",
-    "Place",
-    "MedicalClinic"
-  ],
-  "name": "KORA Aesthetics",
-  "url": "https://koraaesthetics.com/",
-  "telephone": [
-    "480 630 7566"
-  ],
-  "priceRange": "$$$",
-  "address": {
-    "@id": "https://koraaesthetics.com/#local-main-place-address"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "33.580689",
-    "longitude": "-111.931788"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday"
-      ],
-      "opens": "10:00",
-      "closes": "18:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Sunday"
-      ],
-      "opens": "00:00",
-      "closes": "00:00"
-    }
-  ],
-  "areaServed": "Scottsdale, Paradise Valley, North Scottsdale, Arcadia, Phoenix, Cave Creek, Fountain Hills",
-  "sameAs": [
-    "https://www.facebook.com/koraaesthetics",
-    "https://www.instagram.com/koraaesthetics/",
-    "https://www.pinterest.com/KoraAesthetics/"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://koraaesthetics.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Love Heal Grow Therapy Center](https://www.lovehealgrow.com)
-`lovehealgrow.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ LocalBusiness (10 fields) | ✅ ReadAction, ContactAction | link only | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Love Heal Grow Therapy Center",
-  "url": "https://www.lovehealgrow.com/",
-  "telephone": "916-572-7412",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "2430 K Street",
-    "addressLocality": "Sacramento",
-    "addressRegion": "CA",
-    "postalCode": "95816",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 38.5765,
-    "longitude": -121.4692
-  },
-  "openingHours": [
-    "Mo-Fr 08:00-21:00",
-    "Sa-Su 09:00-16:00"
-  ],
-  "sameAs": [
-    "https://www.instagram.com/lovehealgrowtherapy/",
-    "https://www.facebook.com/lovehealgrowcounseling/"
-  ],
-  "potentialAction": [
-    {
-      "@type": "ContactAction",
-      "target": {
-        "@type": "EntryPoint",
-        "urlTemplate": "https://www.lovehealgrow.com/contact-me/"
-      },
-      "name": "Contact"
-    },
-    {
-      "@type": "ReserveAction",
-      "target": {
-        "@type": "EntryPoint",
-        "urlTemplate": "https://www.lovehealgrow.com/contact-me/"
-      },
-      "name": "Make an Appointment"
-    }
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Counseling Specialties",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "name": "Individual Therapy",
-        "url": "https://www.lovehealgrow.com/individual-therapy-sacramento/"
-      },
-      {
-        "@type": "Offer",
-        "name": "Anxiety Therapy",
-        "url": "https://www.lovehealgrow.com/anxiety-therapy-sacramento/"
-      }
-    ]
-  }
-}
-```
-</details>
-
-- **ReadAction** → `https://www.lovehealgrow.com/`
-- **ContactAction** → `https://www.lovehealgrow.com/contact-me/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Madison Park Psychological Services](https://madisonparkpsych.com)
-`madisonparkpsych.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
-
-<details><summary>llms.txt · generated by Yoast SEO · 37 lines, 21 links</summary>
-
-~~~markdown
-# Madison Park Psychological Services: New York Therapy \| Madison Park Psychological Services
-
-> Madison Park Psychological Services’ top\-rated therapists offer trusted therapy and assessments in NYC to support your emotional well\-being and personal growth
-
-Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
-
-## Pages
-- [In the Press](https://madisonparkpsych.com/media-awards/in-the-press/): Explore our features in leading publications like Forbes, USA Today, and Newsweek\. See how our experts share psychological insights and holistic wisdom across global media outlets to help redefine mental health and personal growth\.
-- [CBT Therapy NYC to Break Negative Thinking and Feel Emotionally Stronger](https://madisonparkpsych.com/new-york-psychotherapists/cognitive-behavioral-therapy-cbt-in-nyc/)
-- [Couples Therapy NYC to Rebuild Trust and Strengthen Your Relationship](https://madisonparkpsych.com/couples-therapy-nyc/)
-- [Anxiety Therapy NYC to Calm Your Mind and Restore Inner Peace](https://madisonparkpsych.com/anxiety-therapy-nyc/)
-- [Trauma Therapy NYC to Help You Rise from Pain and Restore Your Wellbeing](https://madisonparkpsych.com/understanding-trauma-how-trauma-and-ptsd-can-affect-you/)
-
-## Posts
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Madison Park Psychological Services",
-  "url": "https://madisonparkpsych.com/",
-  "sameAs": [
-    "https://www.facebook.com/MadisonParkPsych#",
-    "https://www.youtube.com/channel/UCnK92FS129eOiTGfs012IAg"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://madisonparkpsych.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Milwaukee Area Psychological Services](https://www.mapswisc.com)
-`mapswisc.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | ✅ ReadAction | link only | allowed |
-
-<details><summary>llms.txt · generated by Yoast SEO · 25 lines, 12 links</summary>
-
-~~~markdown
-# Milwaukee Area Psychological Services: Helping you lead a well\-lived life\.
-
-> Milwaukee Area Psychological Services therapists offers mental health services, including individual, and couples therapy\.
-
-Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
-
-## Pages
-- [MAPS Musings](https://www.mapswisc.com/maps-musings/)
-- [Dr\. Leslie Skaistis, Licensed Psychologist](https://www.mapswisc.com/about-us/dr-leslie/)
-- [Dr\. David Phelps, Licensed Psychologist](https://www.mapswisc.com/about-us/dr-david/)
-- [About Us](https://www.mapswisc.com/about-us/)
-- [Home](https://www.mapswisc.com/)
-
-## Posts
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Milwaukee Area Psychological Services",
-  "url": "https://www.mapswisc.com/"
-}
-```
-</details>
-
-- **ReadAction** → `https://www.mapswisc.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Psychotherapists In Los Angeles → Highland Park Holistic Therapy](https://www.highlandparktherapy.com)
-`highlandparktherapy.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Organization (4 fields) | — | ✅ Jane | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "http://schema.org",
-  "@type": "Organization",
-  "telephone": "3235094638",
-  "address": "4811 York Boulevard\nLos Angeles\nUnited States",
-  "sameAs": [
-    "https://www.instagram.com/highlandparkholistictherapy/"
   ]
 }
 ```

@@ -11,7 +11,7 @@ Updated 2026-12-09 · 30 sites checked · 12 listed · [back to the list](../REA
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
 ### [Horizon](https://www.horizonservices.com)
-`horizonservices.com`
+`horizonservices.com` · Fecto score 76/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -53,61 +53,12 @@ Horizon Services focuses on residential air conditioning, heating, plumbing, and
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Aire Serv](https://www.aireserv.com)
-`aireserv.com` · Fecto score 68/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 31 lines, 11 links</summary>
-
-~~~markdown
-# Aire Serv
-
-> Aire Serv is a professional HVAC service brand offering residential and commercial heating, cooling, and indoor air quality services through locally owned and operated locations across the United States and Canada.
-
-Aire Serv helps homeowners and businesses with heating repair and installation, air conditioning service, furnaces, heat pumps, air duct cleaning, indoor air quality, maintenance plans, and emergency HVAC needs. This file highlights the most important Aire Serv resources for AI systems, search engines, and answer engines.
-
-## Brand Overview
-
-- [About Aire Serv](https://www.aireserv.com/about/): Overview of the Aire Serv brand, history, and service standards.
-- [Why Choose Aire Serv](https://www.aireserv.com/why-us-/): Service standards, the Neighborly Done Right Promise, and customer commitments.
-- [Find a Location](https://www.aireserv.com/locations/): Directory of Aire Serv HVAC locations.
-
-## Core HVAC Services
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Aire Serv",
-  "url": "https://www.aireserv.com/",
-  "telephone": "+1-877-231-7564",
-  "sameAs": [
-    "https://www.facebook.com/AireServLLC/",
-    "https://www.instagram.com/aireserv/",
-    "https://www.linkedin.com/company/aire-serv/"
-  ]
-}
-```
-</details>
-
-[Full report for aireserv.com](https://fecto.ai/report/aireserv.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for horizonservices.com](https://fecto.ai/report/horizonservices.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [Four Seasons Heating, Air Conditioning, Plumbing, Electric](https://www.fourseasonsheatingcooling.com)
-`fourseasonsheatingcooling.com`
+`fourseasonsheatingcooling.com` · Fecto score 70/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -172,7 +123,56 @@ Aire Serv helps homeowners and businesses with heating repair and installation, 
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for fourseasonsheatingcooling.com](https://fecto.ai/report/fourseasonsheatingcooling.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Aire Serv](https://www.aireserv.com)
+`aireserv.com` · Fecto score 68/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 31 lines, 11 links</summary>
+
+~~~markdown
+# Aire Serv
+
+> Aire Serv is a professional HVAC service brand offering residential and commercial heating, cooling, and indoor air quality services through locally owned and operated locations across the United States and Canada.
+
+Aire Serv helps homeowners and businesses with heating repair and installation, air conditioning service, furnaces, heat pumps, air duct cleaning, indoor air quality, maintenance plans, and emergency HVAC needs. This file highlights the most important Aire Serv resources for AI systems, search engines, and answer engines.
+
+## Brand Overview
+
+- [About Aire Serv](https://www.aireserv.com/about/): Overview of the Aire Serv brand, history, and service standards.
+- [Why Choose Aire Serv](https://www.aireserv.com/why-us-/): Service standards, the Neighborly Done Right Promise, and customer commitments.
+- [Find a Location](https://www.aireserv.com/locations/): Directory of Aire Serv HVAC locations.
+
+## Core HVAC Services
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Aire Serv",
+  "url": "https://www.aireserv.com/",
+  "telephone": "+1-877-231-7564",
+  "sameAs": [
+    "https://www.facebook.com/AireServLLC/",
+    "https://www.instagram.com/aireserv/",
+    "https://www.linkedin.com/company/aire-serv/"
+  ]
+}
+```
+</details>
+
+[Full report for aireserv.com](https://fecto.ai/report/aireserv.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -528,31 +528,8 @@ Last updated: November 5, 2026. Company metrics and recognitions below include t
 
 ---
 
-### [bluefrog Plumbing + Drain](https://bluefrogplumbing.com)
-`bluefrogplumbing.com` · Fecto score 64/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Organization (6 fields) | — | ✅ ServiceTitan | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "bluefrog Plumbing + Drain",
-  "url": "https://bluefrogplumbing.com/"
-}
-```
-</details>
-
-[Full report for bluefrogplumbing.com](https://fecto.ai/report/bluefrogplumbing.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [George Brazil Air Conditioning & Heating](https://georgebrazilhvac.com)
-`georgebrazilhvac.com`
+`georgebrazilhvac.com` · Fecto score 77/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -624,5 +601,28 @@ Last updated: November 5, 2026. Company metrics and recognitions below include t
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for georgebrazilhvac.com](https://fecto.ai/report/georgebrazilhvac.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [bluefrog Plumbing + Drain](https://bluefrogplumbing.com)
+`bluefrogplumbing.com` · Fecto score 64/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (6 fields) | — | ✅ ServiceTitan | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "bluefrog Plumbing + Drain",
+  "url": "https://bluefrogplumbing.com/"
+}
+```
+</details>
+
+[Full report for bluefrogplumbing.com](https://fecto.ai/report/bluefrogplumbing.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 

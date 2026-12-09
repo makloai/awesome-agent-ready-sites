@@ -2,17 +2,17 @@
   "updated": "2026-12-09",
   "total": {
     "checked": 1041,
-    "reachable": 927,
+    "reachable": 928,
     "listed": 366,
     "llmsTxt": 517,
     "llmsGenerated": 133,
     "businessRecord": 597,
     "declaredAction": 18,
     "bookingProvider": 95,
-    "blocksAi": 82,
+    "blocksAi": 83,
     "blockedByRobots": 32,
-    "blockedByServer": 70,
-    "sitemap": 862
+    "blockedByServer": 71,
+    "sitemap": 863
   },
   "industries": {
     "dental": {
@@ -101,17 +101,17 @@
     },
     "saas-and-dev-tools": {
       "checked": 552,
-      "reachable": 507,
+      "reachable": 508,
       "listed": 227,
       "llmsTxt": 360,
       "llmsGenerated": 70,
       "businessRecord": 283,
       "declaredAction": 11,
       "bookingProvider": 43,
-      "blocksAi": 28,
+      "blocksAi": 29,
       "blockedByRobots": 16,
-      "blockedByServer": 19,
-      "sitemap": 455
+      "blockedByServer": 20,
+      "sitemap": 456
     }
   }
 }

@@ -14280,7 +14280,7 @@
  "chipotle.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:03.446Z",
-  "lastChecked": "2026-12-09T13:58:03.446Z",
+  "lastChecked": "2026-12-09T14:45:49.039Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -14322,7 +14322,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:03.446Z"
+   "collectedAt": "2026-12-09T14:45:49.039Z"
   },
   "fecto": null
  },
@@ -15273,7 +15273,7 @@
  "claude.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:00.285Z",
-  "lastChecked": "2026-12-09T13:58:00.285Z",
+  "lastChecked": "2026-12-09T14:45:46.508Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -15328,7 +15328,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:00.285Z"
+   "collectedAt": "2026-12-09T14:45:46.508Z"
   },
   "fecto": null
  },
@@ -22084,7 +22084,7 @@
  "dentologie.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:00.397Z",
-  "lastChecked": "2026-12-09T13:58:00.397Z",
+  "lastChecked": "2026-12-09T14:45:46.647Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -22126,7 +22126,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:00.397Z"
+   "collectedAt": "2026-12-09T14:45:46.647Z"
   },
   "fecto": null
  },
@@ -27463,7 +27463,7 @@
  "everbody.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:02.275Z",
-  "lastChecked": "2026-12-09T13:58:02.275Z",
+  "lastChecked": "2026-12-09T14:45:48.187Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -27505,7 +27505,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:02.275Z"
+   "collectedAt": "2026-12-09T14:45:48.187Z"
   },
   "fecto": null
  },
@@ -29332,7 +29332,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:50.595Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 79,
+   "grade": "good",
+   "findings": 0,
+   "scannedAt": "2026-12-09T14:46:01.058Z"
+  }
  },
  "formengine.io": {
   "industry": "saas-and-dev-tools",
@@ -29651,7 +29656,7 @@
  "forthepeople.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:01.868Z",
-  "lastChecked": "2026-12-09T13:58:01.868Z",
+  "lastChecked": "2026-12-09T14:45:47.846Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:01.868Z",
   "signals": {
@@ -29747,9 +29752,14 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:01.868Z"
+   "collectedAt": "2026-12-09T14:45:47.846Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-09T14:46:04.296Z"
+  }
  },
  "forwardhealth.com": {
   "industry": "health-and-wellness",
@@ -29974,7 +29984,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:25.655Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-09T14:46:08.584Z"
+  }
  },
  "fractionai.xyz": {
   "industry": "saas-and-dev-tools",
@@ -30658,7 +30673,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:13.284Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-09T14:46:19.948Z"
+  }
  },
  "gentilitydental.com": {
   "industry": "dental",
@@ -30810,7 +30830,7 @@
  "georgebrazilhvac.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:03.318Z",
-  "lastChecked": "2026-12-09T13:58:03.318Z",
+  "lastChecked": "2026-12-09T14:45:48.701Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:03.318Z",
   "signals": {
@@ -30906,9 +30926,14 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:03.318Z"
+   "collectedAt": "2026-12-09T14:45:48.701Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 77,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-09T14:46:26.039Z"
+  }
  },
  "getfoundfast.com": {
   "industry": "agencies-and-consultants",
@@ -31824,12 +31849,17 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:10.676Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 51,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-09T14:46:26.989Z"
+  }
  },
  "goettl.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:03.131Z",
-  "lastChecked": "2026-12-09T13:58:03.131Z",
+  "lastChecked": "2026-12-09T14:45:48.837Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -31890,7 +31920,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:03.131Z"
+   "collectedAt": "2026-12-09T14:45:48.837Z"
   },
   "fecto": null
  },
@@ -32140,7 +32170,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:46.310Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 51,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-09T14:46:35.787Z"
+  }
  },
  "goodlocalwebstudio.com": {
   "industry": "agencies-and-consultants",
@@ -32771,7 +32806,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:11.945Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-09T14:46:41.050Z"
+  }
  },
  "graphite-note.com": {
   "industry": "saas-and-dev-tools",
@@ -32990,7 +33030,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:16.943Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 75,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-09T14:46:43.766Z"
+  }
  },
  "greatexpressions.com": {
   "industry": "dental",
@@ -33572,7 +33617,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:47.681Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 74,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-09T14:57:16.055Z"
+  }
  },
  "gumlet.com": {
   "industry": "saas-and-dev-tools",
@@ -33984,7 +34034,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:29.682Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 28,
+   "grade": "poor",
+   "findings": 5,
+   "scannedAt": "2026-12-09T14:57:16.315Z"
+  }
  },
  "headway.co": {
   "industry": "health-and-wellness",
@@ -34746,7 +34801,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:21.887Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 67,
+   "grade": "needs-work",
+   "findings": 2,
+   "scannedAt": "2026-12-09T14:57:17.255Z"
+  }
  },
  "hillarycounseling.com": {
   "industry": "health-and-wellness",
@@ -35469,7 +35529,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:14.954Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 76,
+   "grade": "good",
+   "findings": 0,
+   "scannedAt": "2026-12-09T14:57:19.204Z"
+  }
  },
  "hostingperte.it": {
   "industry": "saas-and-dev-tools",
@@ -36827,7 +36892,7 @@
  "idealimage.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:01.947Z",
-  "lastChecked": "2026-12-09T13:58:01.947Z",
+  "lastChecked": "2026-12-09T14:45:49.709Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -36898,7 +36963,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:01.947Z"
+   "collectedAt": "2026-12-09T14:45:49.709Z"
   },
   "fecto": null
  },
@@ -37628,7 +37693,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:02.135Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 60,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-09T14:57:19.919Z"
+  }
  },
  "infisical.com": {
   "industry": "saas-and-dev-tools",
@@ -40021,7 +40091,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:17.411Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 78,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-09T14:57:21.719Z"
+  }
  },
  "jacquelinerosewellness.com": {
   "industry": "agencies-and-consultants",
@@ -40098,7 +40173,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:49.729Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-09T14:57:22.609Z"
+  }
  },
  "jam.dev": {
   "industry": "saas-and-dev-tools",
@@ -40271,7 +40351,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:27.125Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 65,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-09T14:57:25.084Z"
+  }
  },
  "jasminides.com": {
   "industry": "saas-and-dev-tools",
@@ -40879,7 +40964,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:23.198Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 74,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-09T14:57:27.456Z"
+  }
  },
  "joinmassive.com": {
   "industry": "saas-and-dev-tools",
@@ -41730,7 +41820,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:53.578Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 73,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-09T15:07:58.722Z"
+  }
  },
  "karrier.one": {
   "industry": "saas-and-dev-tools",
@@ -42149,7 +42244,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:08.629Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-09T15:08:02.876Z"
+  }
  },
  "kerberus.com": {
   "industry": "saas-and-dev-tools",
@@ -42797,7 +42897,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:05.861Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 80,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-09T15:08:06.510Z"
+  }
  },
  "kosmosdental.com": {
   "industry": "dental",
@@ -43607,7 +43712,7 @@
  "laseraway.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:03.414Z",
-  "lastChecked": "2026-12-09T13:58:03.414Z",
+  "lastChecked": "2026-12-09T14:45:48.915Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -43677,7 +43782,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:03.414Z"
+   "collectedAt": "2026-12-09T14:45:48.915Z"
   },
   "fecto": null
  },
@@ -44031,7 +44136,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:29.626Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-09T15:08:08.439Z"
+  }
  },
  "leaffilter.com": {
   "industry": "home-services",
@@ -44453,7 +44563,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:02.375Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-09T15:08:13.609Z"
+  }
  },
  "lennox.com": {
   "industry": "home-services",
@@ -45339,7 +45454,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:52.739Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 2,
+   "scannedAt": "2026-12-09T15:08:14.853Z"
+  }
  },
  "linear.app": {
   "industry": "saas-and-dev-tools",
@@ -46517,7 +46637,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:49.381Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-09T15:08:15.343Z"
+  }
  },
  "localmighty.com": {
   "industry": "agencies-and-consultants",
@@ -46624,7 +46749,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:08.308Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 28,
+   "grade": "poor",
+   "findings": 5,
+   "scannedAt": "2026-12-09T15:08:16.102Z"
+  }
  },
  "loglayer.dev": {
   "industry": "saas-and-dev-tools",
@@ -47134,7 +47264,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:29.610Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 64,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-09T15:08:16.966Z"
+  }
  },
  "lovehealgrow.com": {
   "industry": "health-and-wellness",
@@ -47246,7 +47381,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:42.725Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-09T15:19:04.564Z"
+  }
  },
  "lowrydental.com": {
   "industry": "dental",
@@ -47592,7 +47732,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:49.768Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 73,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-09T15:19:10.363Z"
+  }
  },
  "maersk.com": {
   "industry": "saas-and-dev-tools",
@@ -48630,7 +48775,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:07.329Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-09T15:19:18.838Z"
+  }
  },
  "marcloudconsulting.com": {
   "industry": "saas-and-dev-tools",
@@ -54210,7 +54360,7 @@
  "northaustinweb.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:01.153Z",
-  "lastChecked": "2026-12-09T13:58:01.153Z",
+  "lastChecked": "2026-12-09T14:45:48.013Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -54292,7 +54442,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:01.153Z"
+   "collectedAt": "2026-12-09T14:45:48.013Z"
   },
   "fecto": null
  },
@@ -54985,7 +55135,7 @@
  "oakharborwebdesigns.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:00.610Z",
-  "lastChecked": "2026-12-09T13:58:00.610Z",
+  "lastChecked": "2026-12-09T14:45:46.785Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -55043,7 +55193,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:00.610Z"
+   "collectedAt": "2026-12-09T14:45:46.785Z"
   },
   "fecto": null
  },
@@ -55553,7 +55703,7 @@
  "onehourheatandair.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:01.686Z",
-  "lastChecked": "2026-12-09T13:58:01.686Z",
+  "lastChecked": "2026-12-09T14:45:47.858Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:01.686Z",
   "signals": {
@@ -55643,7 +55793,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:01.686Z"
+   "collectedAt": "2026-12-09T14:45:47.858Z"
   },
   "fecto": null
  },
@@ -58111,7 +58261,7 @@
  "perplexity.ai": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:01.563Z",
-  "lastChecked": "2026-12-09T13:58:01.563Z",
+  "lastChecked": "2026-12-09T14:45:47.183Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -58124,9 +58274,9 @@
   "site": {
    "domain": "perplexity.ai",
    "url": "https://www.perplexity.ai",
-   "reachable": false,
-   "status": 403,
-   "title": null,
+   "reachable": true,
+   "status": 200,
+   "title": "Perplexity",
    "claudeBotStatus": 403,
    "llms": {
     "present": false
@@ -58153,7 +58303,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:01.563Z"
+   "collectedAt": "2026-12-09T14:45:47.183Z"
   },
   "fecto": null
  },
@@ -66126,7 +66276,7 @@
  "serviceexperts.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:01.711Z",
-  "lastChecked": "2026-12-09T13:58:01.711Z",
+  "lastChecked": "2026-12-09T14:45:48.089Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -66168,7 +66318,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:01.711Z"
+   "collectedAt": "2026-12-09T14:45:48.089Z"
   },
   "fecto": null
  },
@@ -66469,7 +66619,7 @@
  "shakeshack.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:01.840Z",
-  "lastChecked": "2026-12-09T13:58:01.840Z",
+  "lastChecked": "2026-12-09T14:45:47.901Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -66511,7 +66661,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:01.840Z"
+   "collectedAt": "2026-12-09T14:45:47.901Z"
   },
   "fecto": null
  },
@@ -67468,7 +67618,7 @@
  "skinspirit.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:01.180Z",
-  "lastChecked": "2026-12-09T13:58:01.180Z",
+  "lastChecked": "2026-12-09T14:45:47.271Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -67523,7 +67673,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:01.180Z"
+   "collectedAt": "2026-12-09T14:45:47.271Z"
   },
   "fecto": null
  },
@@ -70572,7 +70722,7 @@
  "sweetgreen.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:01.892Z",
-  "lastChecked": "2026-12-09T13:58:01.892Z",
+  "lastChecked": "2026-12-09T14:45:48.994Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:01.892Z",
   "signals": {
@@ -70642,14 +70792,14 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:01.892Z"
+   "collectedAt": "2026-12-09T14:45:48.994Z"
   },
   "fecto": null
  },
  "sweetjames.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:00.487Z",
-  "lastChecked": "2026-12-09T13:58:00.487Z",
+  "lastChecked": "2026-12-09T14:45:46.526Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:00.487Z",
   "signals": {
@@ -70734,7 +70884,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:00.487Z"
+   "collectedAt": "2026-12-09T14:45:46.526Z"
   },
   "fecto": null
  },
@@ -72593,7 +72743,7 @@
  "tend.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:01.708Z",
-  "lastChecked": "2026-12-09T13:58:01.708Z",
+  "lastChecked": "2026-12-09T14:45:48.468Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -72637,7 +72787,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:01.708Z"
+   "collectedAt": "2026-12-09T14:45:48.468Z"
   },
   "fecto": null
  },
@@ -74249,7 +74399,7 @@
  "thevasolutions.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:03.136Z",
-  "lastChecked": "2026-12-09T13:58:03.136Z",
+  "lastChecked": "2026-12-09T14:45:49.258Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:03.136Z",
   "signals": {
@@ -74344,7 +74494,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:03.136Z"
+   "collectedAt": "2026-12-09T14:45:49.258Z"
   },
   "fecto": null
  },
