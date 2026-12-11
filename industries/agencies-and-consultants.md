@@ -2,7 +2,7 @@
 
 Marketing agencies, coaches and consultants that make their offer and their intro call readable to assistants.
 
-Updated 2026-12-09 · 127 sites checked · 45 listed · [back to the list](../README.md)
+Updated 2026-12-11 · 127 sites checked · 45 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -58,6 +58,315 @@ Informations d'interprétation :
 </details>
 
 [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [NXT GEN WEB](https://nxtgenweb.com)
+`nxtgenweb.com` · Fecto score 82/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ ProfessionalService (10 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 31 lines, 18 links</summary>
+
+~~~markdown
+# NXT GEN WEB
+
+> NXT GEN WEB is a family-owned web design and digital marketing agency founded in 2010 and based in San Antonio, Texas. The agency serves businesses across Texas and throughout the United States.
+
+## Primary services
+- [Web Design](https://nxtgenweb.com/solutions/web-design-agency-san-antonio/)
+- [SEO](https://nxtgenweb.com/solutions/seo-agency-san-antonio/) — includes [Google Business Profile optimization](https://nxtgenweb.com/solutions/google-business-profile-optimization/) for local SEO.
+- [Google Ads / PPC](https://nxtgenweb.com/solutions/google-ads/)
+- [Social Media Marketing](https://nxtgenweb.com/solutions/social-media-marketing/)
+- [Hosting & Maintenance](https://nxtgenweb.com/solutions/hosting-maintenance/)
+- [AI & Business Automation](https://nxtgenweb.com/solutions/ai-business-automation/)
+- [Graphic Design](https://nxtgenweb.com/solutions/graphic-design-agency/)
+- [E-commerce](https://nxtgenweb.com/solutions/ecommerce-web-design/)
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "ProfessionalService",
+  "name": "NXT GEN WEB",
+  "url": "https://nxtgenweb.com/",
+  "telephone": "+12103601643",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "700 N St Mary's St Suite 1400",
+    "addressLocality": "San Antonio",
+    "addressRegion": "TX",
+    "postalCode": "78205",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "07:00",
+      "closes": "21:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "United States"
+    },
+    {
+      "@type": "State",
+      "name": "Texas"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/nxtgenweb",
+    "https://twitter.com/nxtgenweb",
+    "https://www.instagram.com/nxtgenweb/"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Core Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Web Design",
+          "url": "https://nxtgenweb.com/solutions/web-design-agency-san-antonio/",
+          "provider": {
+            "@id": "https://nxtgenweb.com/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "SEO",
+          "url": "https://nxtgenweb.com/solutions/seo-agency-san-antonio/",
+          "provider": {
+            "@id": "https://nxtgenweb.com/#organization"
+          }
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Full report for nxtgenweb.com](https://fecto.ai/report/nxtgenweb.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Next Wave Services](https://www.nextwaveservices.com)
+`nextwaveservices.com` · Fecto score 77/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ ProfessionalService (13 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 21 lines, 10 links</summary>
+
+~~~markdown
+# Next Wave Services
+> This website focuses on providing professional web design services to businesses, emphasizing the importance of a strong online presence for customer trust and lead generation. The site highlights how effective web design can help businesses in various North Carolina communities stand out, communicate their value, and adapt to evolving market expectations. They offer a range of services including custom design, SEO, and website maintenance, aiming to create user-friendly, credible, and conversion-focused online experiences for their clients.
+
+## Homepage link
+- [home](https://www.nextwaveservices.com/)
+
+## Services
+- [Web Design Services](https://www.nextwaveservices.com/services)
+- [Website Maintenance](https://www.nextwaveservices.com/website-maintenance)
+- [SEO Services](https://www.nextwaveservices.com/seo-services)
+- [Brand Guide Services](https://www.nextwaveservices.com/brand-guide-services)
+- [Content Creation Services](https://www.nextwaveservices.com/content-creation-services)
+- [Social Media Services](https://www.nextwaveservices.com/social-media-services)
+- [Free Website Audit](https://www.nextwaveservices.com/free-website-audit)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "ProfessionalService",
+  "name": "Next Wave Services",
+  "url": "https://www.nextwaveservices.com/",
+  "telephone": "+1-888-827-9638",
+  "priceRange": "$749 - $9,997",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "301 S McDowell St, Suite 125-1412",
+    "addressLocality": "Charlotte",
+    "addressRegion": "NC",
+    "postalCode": "28204",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 35.21825977394784,
+    "longitude": -80.8375733288354
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Charlotte",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "North Carolina"
+      }
+    },
+    {
+      "@type": "State",
+      "name": "North Carolina"
+    },
+    {
+      "@type": "State",
+      "name": "South Carolina"
+    }
+  ],
+  "sameAs": [
+    "https://g.page/nextwaveservices",
+    "https://www.facebook.com/NextWaveServices",
+    "https://www.instagram.com/nextwavecharlotte"
+  ]
+}
+```
+</details>
+
+[Full report for nextwaveservices.com](https://fecto.ai/report/nextwaveservices.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Prime Web Design](https://www.primewebdesign.com)
+`primewebdesign.com` · Fecto score 76/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ ProfessionalService (14 fields) | — | ✅ Calendly | allowed |
+
+<details><summary>llms.txt · generated by All in One SEO · 96 lines, 82 links</summary>
+
+~~~markdown
+# Prime Web Design
+
+> Get More of Your Favorite Customers from The Internet
+
+> Generated by All in One SEO v5.0.5.1, this is an llms.txt file, used by LLMs to index the site.
+
+## Sitemaps
+
+- [XML Sitemap](https://www.primewebdesign.com/sitemap.xml): Contains all public & indexable URLs for this website.
+
+## Pages
+
+- [Prime Web Design](https://www.primewebdesign.com/): Prime Web Design is a locally owned San Antonio web design company that helps local businesses get more of their favorite customers from the Internet using expert custom web design and local SEO services.
+- [Website Maintenance San Antonio for Wordpress](https://www.primewebdesign.com/services/web-design/maintenance/): Contract-free website maintenance services in San Antonio for Wordpress websites. Sleep easy knowing your #1 marketing asset is always working.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Prime Web Design",
+  "url": "https://www.primewebdesign.com/",
+  "telephone": "+1-210-920-0705",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "18911 Hardy Oak Blvd, Suite 212",
+    "addressLocality": "San Antonio",
+    "addressRegion": "TX",
+    "postalCode": "78258",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 29.6181843,
+    "longitude": -98.4767441
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "San Antonio",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Texas"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Austin",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Texas"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Dallas",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Texas"
+      }
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "24",
+    "bestRating": "5",
+    "worstRating": "1"
+  }
+}
+```
+</details>
+
+[Full report for primewebdesign.com](https://fecto.ai/report/primewebdesign.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1116,7 +1425,7 @@ Digital Rabbit KC provides custom website design, search engine optimization (SE
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (7 fields) | — | — | allowed |
+| ✅ | ✅ LocalBusiness (10 fields) | — | link only | allowed |
 
 <details><summary>llms.txt · custom summary · 39 lines, 18 links</summary>
 
@@ -1153,7 +1462,31 @@ Phone: +1 (510) 216-7072
     "addressLocality": "San Leandro",
     "addressRegion": "CA",
     "addressCountry": "US"
-  }
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 37.7249,
+    "longitude": -122.1561
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "18:00"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/fixmywebs",
+    "https://twitter.com/FixWebs",
+    "https://www.instagram.com/fixmywebs"
+  ]
 }
 ```
 </details>
@@ -1194,7 +1527,7 @@ Primary conversion goals:
 ---
 
 ### [Michelle Jones Creative LLC](https://michellejonescreative.com)
-`michellejonescreative.com`
+`michellejonescreative.com` · Fecto score 31/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1236,316 +1569,7 @@ Sitemap: https://michellejonescreative.com/sitemaps.xml
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Next Wave Services](https://www.nextwaveservices.com)
-`nextwaveservices.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ ProfessionalService (13 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 21 lines, 10 links</summary>
-
-~~~markdown
-# Next Wave Services
-> This website focuses on providing professional web design services to businesses, emphasizing the importance of a strong online presence for customer trust and lead generation. The site highlights how effective web design can help businesses in various North Carolina communities stand out, communicate their value, and adapt to evolving market expectations. They offer a range of services including custom design, SEO, and website maintenance, aiming to create user-friendly, credible, and conversion-focused online experiences for their clients.
-
-## Homepage link
-- [home](https://www.nextwaveservices.com/)
-
-## Services
-- [Web Design Services](https://www.nextwaveservices.com/services)
-- [Website Maintenance](https://www.nextwaveservices.com/website-maintenance)
-- [SEO Services](https://www.nextwaveservices.com/seo-services)
-- [Brand Guide Services](https://www.nextwaveservices.com/brand-guide-services)
-- [Content Creation Services](https://www.nextwaveservices.com/content-creation-services)
-- [Social Media Services](https://www.nextwaveservices.com/social-media-services)
-- [Free Website Audit](https://www.nextwaveservices.com/free-website-audit)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "ProfessionalService",
-  "name": "Next Wave Services",
-  "url": "https://www.nextwaveservices.com/",
-  "telephone": "+1-888-827-9638",
-  "priceRange": "$749 - $9,997",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "301 S McDowell St, Suite 125-1412",
-    "addressLocality": "Charlotte",
-    "addressRegion": "NC",
-    "postalCode": "28204",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 35.21825977394784,
-    "longitude": -80.8375733288354
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "09:00",
-      "closes": "17:00"
-    }
-  ],
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Charlotte",
-      "containedInPlace": {
-        "@type": "State",
-        "name": "North Carolina"
-      }
-    },
-    {
-      "@type": "State",
-      "name": "North Carolina"
-    },
-    {
-      "@type": "State",
-      "name": "South Carolina"
-    }
-  ],
-  "sameAs": [
-    "https://g.page/nextwaveservices",
-    "https://www.facebook.com/NextWaveServices",
-    "https://www.instagram.com/nextwavecharlotte"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [NXT GEN WEB](https://nxtgenweb.com)
-`nxtgenweb.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ ProfessionalService (10 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 31 lines, 18 links</summary>
-
-~~~markdown
-# NXT GEN WEB
-
-> NXT GEN WEB is a family-owned web design and digital marketing agency founded in 2010 and based in San Antonio, Texas. The agency serves businesses across Texas and throughout the United States.
-
-## Primary services
-- [Web Design](https://nxtgenweb.com/solutions/web-design-agency-san-antonio/)
-- [SEO](https://nxtgenweb.com/solutions/seo-agency-san-antonio/) — includes [Google Business Profile optimization](https://nxtgenweb.com/solutions/google-business-profile-optimization/) for local SEO.
-- [Google Ads / PPC](https://nxtgenweb.com/solutions/google-ads/)
-- [Social Media Marketing](https://nxtgenweb.com/solutions/social-media-marketing/)
-- [Hosting & Maintenance](https://nxtgenweb.com/solutions/hosting-maintenance/)
-- [AI & Business Automation](https://nxtgenweb.com/solutions/ai-business-automation/)
-- [Graphic Design](https://nxtgenweb.com/solutions/graphic-design-agency/)
-- [E-commerce](https://nxtgenweb.com/solutions/ecommerce-web-design/)
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "ProfessionalService",
-  "name": "NXT GEN WEB",
-  "url": "https://nxtgenweb.com/",
-  "telephone": "+12103601643",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "700 N St Mary's St Suite 1400",
-    "addressLocality": "San Antonio",
-    "addressRegion": "TX",
-    "postalCode": "78205",
-    "addressCountry": "US"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "opens": "07:00",
-      "closes": "21:00"
-    }
-  ],
-  "areaServed": [
-    {
-      "@type": "Country",
-      "name": "United States"
-    },
-    {
-      "@type": "State",
-      "name": "Texas"
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/nxtgenweb",
-    "https://twitter.com/nxtgenweb",
-    "https://www.instagram.com/nxtgenweb/"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Core Services",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Web Design",
-          "url": "https://nxtgenweb.com/solutions/web-design-agency-san-antonio/",
-          "provider": {
-            "@id": "https://nxtgenweb.com/#organization"
-          }
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "SEO",
-          "url": "https://nxtgenweb.com/solutions/seo-agency-san-antonio/",
-          "provider": {
-            "@id": "https://nxtgenweb.com/#organization"
-          }
-        }
-      }
-    ]
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Prime Web Design](https://www.primewebdesign.com)
-`primewebdesign.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ ProfessionalService (14 fields) | — | ✅ Calendly | allowed |
-
-<details><summary>llms.txt · generated by All in One SEO · 96 lines, 82 links</summary>
-
-~~~markdown
-# Prime Web Design
-
-> Get More of Your Favorite Customers from The Internet
-
-> Generated by All in One SEO v5.0.5.1, this is an llms.txt file, used by LLMs to index the site.
-
-## Sitemaps
-
-- [XML Sitemap](https://www.primewebdesign.com/sitemap.xml): Contains all public & indexable URLs for this website.
-
-## Pages
-
-- [Prime Web Design](https://www.primewebdesign.com/): Prime Web Design is a locally owned San Antonio web design company that helps local businesses get more of their favorite customers from the Internet using expert custom web design and local SEO services.
-- [Website Maintenance San Antonio for Wordpress](https://www.primewebdesign.com/services/web-design/maintenance/): Contract-free website maintenance services in San Antonio for Wordpress websites. Sleep easy knowing your #1 marketing asset is always working.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Prime Web Design",
-  "url": "https://www.primewebdesign.com/",
-  "telephone": "+1-210-920-0705",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "18911 Hardy Oak Blvd, Suite 212",
-    "addressLocality": "San Antonio",
-    "addressRegion": "TX",
-    "postalCode": "78258",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 29.6181843,
-    "longitude": -98.4767441
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "09:00",
-      "closes": "17:00"
-    }
-  ],
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "San Antonio",
-      "containedInPlace": {
-        "@type": "State",
-        "name": "Texas"
-      }
-    },
-    {
-      "@type": "City",
-      "name": "Austin",
-      "containedInPlace": {
-        "@type": "State",
-        "name": "Texas"
-      }
-    },
-    {
-      "@type": "City",
-      "name": "Dallas",
-      "containedInPlace": {
-        "@type": "State",
-        "name": "Texas"
-      }
-    }
-  ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "24",
-    "bestRating": "5",
-    "worstRating": "1"
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for michellejonescreative.com](https://fecto.ai/report/michellejonescreative.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1777,7 +1801,7 @@ up-to-date site content - no scraping required.
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ ProfessionalService (10 fields) | — | link only | allowed |
 
-<details><summary>llms.txt · custom summary · 439 lines, 416 links</summary>
+<details><summary>llms.txt · custom summary · 441 lines, 418 links</summary>
 
 ~~~markdown
 # Volume Nine
@@ -1787,12 +1811,12 @@ up-to-date site content - no scraping required.
 ## Pages
 
 - [Home](https://www.v9digital.com/): Ready to build a steady stream of traffic and new customers through digital marketing? We've helped hundreds of businesses turn up their revenue - now, it's your opportunity to grow.
+- [A faster, safer website that brings in leads.](https://www.v9digital.com/website-rebuild/): Volume Nine builds new custom websites, improves current ones, or moves your design as is to a faster, more secure platform, with your rankings protected.
 - [Offer: Digital Marketing Checkup](https://www.v9digital.com/checkup/): Get a senior V9 strategist's second opinion on your marketing: a site review, a 45-minute consult and clear takeaways. $499, credited toward any program.
 - [Volume Nine Awards](https://www.v9digital.com/volume-nine-awards/): See the awards and recognition Volume Nine has earned for SEO, AI search and digital marketing work that drives real results for our clients.
 - [Press Page](https://www.v9digital.com/press-page/): Press resources for Volume Nine (V9), the Denver digital marketing agency: company facts, leadership, brand names and media contacts.
 - [How We Use AI](https://www.v9digital.com/about-v9/how-we-use-ai/): AI supports our team, but people stay in charge. Every deliverable is shaped, reviewed, and approved by a real member of the Volume Nine team.
-- [Denver SEO](https://www.v9digital.com/denver-seo/): With decades of SEO experience, we help companies both large and small to maximize their organic search presence in the Denver area. We love Denver and look forward to seeing how we can help local brands.
-- [Services](h
+- [Denver SEO](https://w
 ~~~
 </details>
 
@@ -1959,6 +1983,183 @@ WebFX has driven over $10 billion in client revenue, delivers data-driven strate
 - **ReadAction** → `https://www.webfx.com/`
 
 [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Pittsburgh SEO Services LLC](https://pittsburghseoservices.com)
+`pittsburghseoservices.com` · Fecto score 81/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (13 fields) | ✅ ReadAction | link only | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 102 lines, 61 links</summary>
+
+~~~markdown
+# Pittsburgh SEO Services: Your local Pittsburgh SEO, website design, and digital advertising agency\.
+
+> Family\-owned Pittsburgh SEO agency since 2001\. 500\+ websites built\. SEO, local SEO, web design, Google Ads and AI search optimization\. No long\-term contracts\.
+
+Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [About Us](https://pittsburghseoservices.com/about-us/)
+- [Contact Us](https://pittsburghseoservices.com/contact-us/)
+- [Jonathan Crain](https://pittsburghseoservices.com/jonathan-crain/)
+- [Pittsburgh Local SEO Services](https://pittsburghseoservices.com/services/pittsburgh-local-seo-services/)
+- [Pittsburgh Search Engine Optimization](https://pittsburghseoservices.com/services/pittsburgh-search-engine-optimization/)
+- [Generative Engine Optimization \(GEO\) Services in Pittsburgh](https://pittsburghseoservices.com/generative-engine-optimization-geo-services-in-pittsburgh/)
+- [Pittsburgh Web Design Services](https://pittsburghseoservices.com/services/pittsburgh-web-design-services/)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "Organization",
+    "ProfessionalService"
+  ],
+  "name": "Pittsburgh SEO Services LLC",
+  "url": "https://pittsburghseoservices.com/",
+  "telephone": "+1-412-250-7965",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "198 Win Ridge Dr",
+    "addressLocality": "Coraopolis",
+    "addressRegion": "PA",
+    "postalCode": "15108",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "opens": "07:00",
+    "closes": "17:00"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Pittsburgh"
+    },
+    {
+      "@type": "City",
+      "name": "Moon Township",
+      "url": "https://pittsburghseoservices.com/seo-company-moon-township-pa/",
+      "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "Allegheny County, Pennsylvania"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Cranberry Township",
+      "url": "https://pittsburghseoservices.com/seo-company-cranberry-township-pa/",
+      "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "Butler County, Pennsylvania"
+      }
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "51",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "sameAs": [
+    "https://www.facebook.com/pittsburghseoservice/",
+    "https://x.com/pghseoservices",
+    "https://www.instagram.com/pghseoservices/"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://pittsburghseoservices.com/`
+
+[Full report for pittsburghseoservices.com](https://fecto.ai/report/pittsburghseoservices.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [ProWeb365](https://proweb365.com)
+`proweb365.com` · Fecto score 81/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (13 fields) | ✅ SeekToAction | — | allowed |
+
+<details><summary>llms.txt · generated by Rank Math · 196 lines, 97 links</summary>
+
+~~~markdown
+# ProWeb365
+
+## Sitemaps
+- [XML Sitemap](https://proweb365.com/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Posts
+- [The Minnesota Insurance Claims Blueprint: How to Speak Insurance and Win Direct Jobs](https://proweb365.com/blog/marketing/the-minnesota-insurance-claims-blueprint-how-to-speak-insurance-and-win-direct-jobs/): An expert local contractor understands the technical mechanics of the insurance claims process, protecting both the homeowner's property and the business's bottom line.
+- [The $29 Website Trap: Why Cheap Templates Cost Minnesota Roofers Six Figures](https://proweb365.com/blog/web-design/the-29-dollar-website-trap-why-cheap-templates-cost-minnesota-roofers-six-figures/): For Minnesota roofing contractors, a cheap twenty-nine-dollar-a-month DIY template website is a financial drain costing six figures in lost revenue. While drag-and-drop platforms promise simplicity, their slow load times, restricted search engine optimization capabilities, and generic designs actively repel high-value local leads. Rebuilding on a fast, professional, and AI-crawlable framework like WordPress allows local roofers to triple their conversion rates, command premium pricing, and rank ahead of transient storm chasers. By owning your digital footprint, you capture exclusive direct-to-consumer replacements and secure long-term business equity in the competitive
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "LocalBusiness",
+  "name": "ProWeb365",
+  "url": "https://proweb365.com/",
+  "telephone": "+1-612-590-8080",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1145 County Road B2 West",
+    "addressLocality": "Roseville",
+    "addressRegion": "MN",
+    "postalCode": "55113",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "45.013431",
+    "longitude": "-93.117394"
+  },
+  "openingHours": "Mo-Fr 09:00-17:00",
+  "areaServed": [
+    {
+      "@type": "State",
+      "name": "Minnesota"
+    },
+    {
+      "@type": "City",
+      "name": "Minneapolis"
+    },
+    {
+      "@type": "City",
+      "name": "Saint Paul"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/ProWeb365/",
+    "https://twitter.com/proweb365"
+  ]
+}
+```
+</details>
+
+- **SeekToAction** → `https://www.youtube.com/watch?v=NiP4A41uy8M={seek\_to\_second\_number}`
+
+[Full report for proweb365.com](https://fecto.ai/report/proweb365.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2493,183 +2694,6 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 }
 ```
 </details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Pittsburgh SEO Services LLC](https://pittsburghseoservices.com)
-`pittsburghseoservices.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (13 fields) | ✅ ReadAction | link only | allowed |
-
-<details><summary>llms.txt · generated by Yoast SEO · 102 lines, 61 links</summary>
-
-~~~markdown
-# Pittsburgh SEO Services: Your local Pittsburgh SEO, website design, and digital advertising agency\.
-
-> Family\-owned Pittsburgh SEO agency since 2001\. 500\+ websites built\. SEO, local SEO, web design, Google Ads and AI search optimization\. No long\-term contracts\.
-
-Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
-
-## Pages
-- [About Us](https://pittsburghseoservices.com/about-us/)
-- [Contact Us](https://pittsburghseoservices.com/contact-us/)
-- [Jonathan Crain](https://pittsburghseoservices.com/jonathan-crain/)
-- [Pittsburgh Local SEO Services](https://pittsburghseoservices.com/services/pittsburgh-local-seo-services/)
-- [Pittsburgh Search Engine Optimization](https://pittsburghseoservices.com/services/pittsburgh-search-engine-optimization/)
-- [Generative Engine Optimization \(GEO\) Services in Pittsburgh](https://pittsburghseoservices.com/generative-engine-optimization-geo-services-in-pittsburgh/)
-- [Pittsburgh Web Design Services](https://pittsburghseoservices.com/services/pittsburgh-web-design-services/)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "Organization",
-    "ProfessionalService"
-  ],
-  "name": "Pittsburgh SEO Services LLC",
-  "url": "https://pittsburghseoservices.com/",
-  "telephone": "+1-412-250-7965",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "198 Win Ridge Dr",
-    "addressLocality": "Coraopolis",
-    "addressRegion": "PA",
-    "postalCode": "15108",
-    "addressCountry": "US"
-  },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-    ],
-    "opens": "07:00",
-    "closes": "17:00"
-  },
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Pittsburgh"
-    },
-    {
-      "@type": "City",
-      "name": "Moon Township",
-      "url": "https://pittsburghseoservices.com/seo-company-moon-township-pa/",
-      "containedInPlace": {
-        "@type": "AdministrativeArea",
-        "name": "Allegheny County, Pennsylvania"
-      }
-    },
-    {
-      "@type": "City",
-      "name": "Cranberry Township",
-      "url": "https://pittsburghseoservices.com/seo-company-cranberry-township-pa/",
-      "containedInPlace": {
-        "@type": "AdministrativeArea",
-        "name": "Butler County, Pennsylvania"
-      }
-    }
-  ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "51",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
-  "sameAs": [
-    "https://www.facebook.com/pittsburghseoservice/",
-    "https://x.com/pghseoservices",
-    "https://www.instagram.com/pghseoservices/"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://pittsburghseoservices.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [ProWeb365](https://proweb365.com)
-`proweb365.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (13 fields) | ✅ SeekToAction | — | allowed |
-
-<details><summary>llms.txt · generated by Rank Math · 196 lines, 97 links</summary>
-
-~~~markdown
-# ProWeb365
-
-## Sitemaps
-- [XML Sitemap](https://proweb365.com/sitemap_index.xml): Includes all crawlable and indexable pages.
-
-## Posts
-- [The Minnesota Insurance Claims Blueprint: How to Speak Insurance and Win Direct Jobs](https://proweb365.com/blog/marketing/the-minnesota-insurance-claims-blueprint-how-to-speak-insurance-and-win-direct-jobs/): An expert local contractor understands the technical mechanics of the insurance claims process, protecting both the homeowner's property and the business's bottom line.
-- [The $29 Website Trap: Why Cheap Templates Cost Minnesota Roofers Six Figures](https://proweb365.com/blog/web-design/the-29-dollar-website-trap-why-cheap-templates-cost-minnesota-roofers-six-figures/): For Minnesota roofing contractors, a cheap twenty-nine-dollar-a-month DIY template website is a financial drain costing six figures in lost revenue. While drag-and-drop platforms promise simplicity, their slow load times, restricted search engine optimization capabilities, and generic designs actively repel high-value local leads. Rebuilding on a fast, professional, and AI-crawlable framework like WordPress allows local roofers to triple their conversion rates, command premium pricing, and rank ahead of transient storm chasers. By owning your digital footprint, you capture exclusive direct-to-consumer replacements and secure long-term business equity in the competitive
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "LocalBusiness",
-  "name": "ProWeb365",
-  "url": "https://proweb365.com/",
-  "telephone": "+1-612-590-8080",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "1145 County Road B2 West",
-    "addressLocality": "Roseville",
-    "addressRegion": "MN",
-    "postalCode": "55113",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "45.013431",
-    "longitude": "-93.117394"
-  },
-  "openingHours": "Mo-Fr 09:00-17:00",
-  "areaServed": [
-    {
-      "@type": "State",
-      "name": "Minnesota"
-    },
-    {
-      "@type": "City",
-      "name": "Minneapolis"
-    },
-    {
-      "@type": "City",
-      "name": "Saint Paul"
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/ProWeb365/",
-    "https://twitter.com/proweb365"
-  ]
-}
-```
-</details>
-
-- **SeekToAction** → `https://www.youtube.com/watch?v=NiP4A41uy8M={seek\_to\_second\_number}`
 
 [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 

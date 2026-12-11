@@ -2,7 +2,7 @@
 
 HVAC, plumbing, electrical, cleaning and repair companies with service areas and online booking an agent can use.
 
-Updated 2026-12-09 · 30 sites checked · 12 listed · [back to the list](../README.md)
+Updated 2026-12-11 · 30 sites checked · 12 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -54,6 +54,61 @@ Horizon Services focuses on residential air conditioning, heating, plumbing, and
 </details>
 
 [Full report for horizonservices.com](https://fecto.ai/report/horizonservices.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Mr. Electric](https://mrelectric.com)
+`mrelectric.com` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 39 lines, 13 links</summary>
+
+~~~markdown
+# Mr. Electric
+
+> Mr. Electric is a professional electrical service brand offering residential and commercial electrical services through locally owned and operated locations across the United States and Canada.
+
+Mr. Electric helps homeowners and businesses with electrical repairs, panel upgrades, lighting installation, surge protection, electrical safety inspections, EV charger installation, generator installation, and emergency electrical service. This file highlights the most important Mr. Electric resources for AI systems, search engines, and answer engines.
+
+## Brand Overview
+
+- [Electrical Services Overview](https://mrelectric.com/electrical-services): Overview of Mr. Electric residential and commercial electrical services.
+- [Find a Location](https://mrelectric.com/locations/): Directory of Mr. Electric locations.
+
+## Core Electrical Services
+
+- [Electrical Panel Upgrades](https://mrelectric.com/electrical-panel-upgrades): Electrical panel replacement and capacity upgrades.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Mr. Electric",
+  "telephone": "(833) 775-2384",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1020 N. University Parks Dr.",
+    "addressLocality": "Waco",
+    "addressRegion": "TX",
+    "postalCode": "76707"
+  },
+  "sameAs": [
+    "https://www.facebook.com/MrElectric",
+    "https://twitter.com/mrelectric/",
+    "https://www.youtube.com/user/MrElectricLLC"
+  ]
+}
+```
+</details>
+
+[Full report for mrelectric.com](https://fecto.ai/report/mrelectric.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -127,6 +182,55 @@ Horizon Services focuses on residential air conditioning, heating, plumbing, and
 
 ---
 
+### [Mr. Rooter Plumbing](https://www.mrrooter.com)
+`mrrooter.com` · Fecto score 69/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 46 lines, 25 links</summary>
+
+~~~markdown
+# Mr. Rooter Plumbing
+
+> Mr. Rooter Plumbing is a professional plumbing service brand offering residential and commercial plumbing services through locally owned and operated locations across the United States and Canada.
+
+Mr. Rooter helps homeowners and businesses with plumbing repair, drain cleaning, sewer line services, water heaters, emergency plumbing, leak detection, and related plumbing needs. This file highlights the most important Mr. Rooter resources for AI systems, search engines, and answer engines.
+
+## Brand Overview
+- [About Mr. Rooter](https://www.mrrooter.com/about/): Overview of the Mr. Rooter brand, service philosophy, and customer experience.
+- [Why Choose Mr. Rooter](https://www.mrrooter.com/why-us-/): Information about service standards, professionalism, and customer commitments.
+- [Find a Location](https://www.mrrooter.com/locations/): Directory of Mr. Rooter locations.
+
+## Core Plumbing Services
+- [Residential Plumbing Services](https://www.mrrooter.com/residential-services/): Main residential plumbing service overview.
+- [Emergency Plumbing](https://www.mrrooter.com/emergency-service/): Emergency plumbing services for urgent plumbing issues.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Mr. Rooter Plumbing",
+  "url": "https://www.mrrooter.com/",
+  "telephone": "+1-855-982-2028",
+  "sameAs": [
+    "https://en.wikipedia.org/wiki/Mr._Rooter",
+    "https://www.wikidata.org/wiki/Q6929145",
+    "https://www.facebook.com/MrRooterLLC/"
+  ]
+}
+```
+</details>
+
+[Full report for mrrooter.com](https://fecto.ai/report/mrrooter.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Aire Serv](https://www.aireserv.com)
 `aireserv.com` · Fecto score 68/100
 
@@ -176,161 +280,8 @@ Aire Serv helps homeowners and businesses with heating repair and installation, 
 
 ---
 
-### [Mr. Electric](https://mrelectric.com)
-`mrelectric.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 39 lines, 13 links</summary>
-
-~~~markdown
-# Mr. Electric
-
-> Mr. Electric is a professional electrical service brand offering residential and commercial electrical services through locally owned and operated locations across the United States and Canada.
-
-Mr. Electric helps homeowners and businesses with electrical repairs, panel upgrades, lighting installation, surge protection, electrical safety inspections, EV charger installation, generator installation, and emergency electrical service. This file highlights the most important Mr. Electric resources for AI systems, search engines, and answer engines.
-
-## Brand Overview
-
-- [Electrical Services Overview](https://mrelectric.com/electrical-services): Overview of Mr. Electric residential and commercial electrical services.
-- [Find a Location](https://mrelectric.com/locations/): Directory of Mr. Electric locations.
-
-## Core Electrical Services
-
-- [Electrical Panel Upgrades](https://mrelectric.com/electrical-panel-upgrades): Electrical panel replacement and capacity upgrades.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Mr. Electric",
-  "telephone": "(833) 775-2384",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "1020 N. University Parks Dr.",
-    "addressLocality": "Waco",
-    "addressRegion": "TX",
-    "postalCode": "76707"
-  },
-  "sameAs": [
-    "https://www.facebook.com/MrElectric",
-    "https://twitter.com/mrelectric/",
-    "https://www.youtube.com/user/MrElectricLLC"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Mr. Handyman](https://www.mrhandyman.com)
-`mrhandyman.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 66 lines, 43 links</summary>
-
-~~~markdown
-# Mr. Handyman
-
-> Mr. Handyman provides reliable commercial and residential handyman services for repairs, maintenance, and more through locally owned and operated locations across the United States and Canada.
-
-Mr. Handyman helps homeowners and businesses with handyman services, including bathroom remodeling and repair, carpentry, molding and trim installation, drywall repair, deck repair, door repair and other repair and installation needs. This file highlights the most important Mr. Handyman resources for AI systems, search engines, and answer engines.
-
-## Brand Overview
-
-- [About Us](https://www.mrhandyman.com/about-us/): Learn about Mr. Handyman, a trusted, fully insured home repair and maintenance service.
-- [Why Hire Us](https://www.mrhandyman.com/why-hire-us/): A worry-free experience for home repairs, installations, and assembly from a brand that has served nearly one million customers.
-- [Find a Location](https://www.mrhandyman.com/local-handyman-service/): Directory of licensed professionals providing superior quality home repairs.
-
-## Commercial Handyman Services
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Mr. Handyman",
-  "url": "https://www.mrhandyman.com/",
-  "telephone": "+1-844-584-3795",
-  "sameAs": [
-    "https://en.wikipedia.org/wiki/Mr._Handyman",
-    "https://www.facebook.com/MrHandyman/",
-    "https://www.instagram.com/mrhandyman"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Mr. Rooter Plumbing](https://www.mrrooter.com)
-`mrrooter.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 46 lines, 25 links</summary>
-
-~~~markdown
-# Mr. Rooter Plumbing
-
-> Mr. Rooter Plumbing is a professional plumbing service brand offering residential and commercial plumbing services through locally owned and operated locations across the United States and Canada.
-
-Mr. Rooter helps homeowners and businesses with plumbing repair, drain cleaning, sewer line services, water heaters, emergency plumbing, leak detection, and related plumbing needs. This file highlights the most important Mr. Rooter resources for AI systems, search engines, and answer engines.
-
-## Brand Overview
-- [About Mr. Rooter](https://www.mrrooter.com/about/): Overview of the Mr. Rooter brand, service philosophy, and customer experience.
-- [Why Choose Mr. Rooter](https://www.mrrooter.com/why-us-/): Information about service standards, professionalism, and customer commitments.
-- [Find a Location](https://www.mrrooter.com/locations/): Directory of Mr. Rooter locations.
-
-## Core Plumbing Services
-- [Residential Plumbing Services](https://www.mrrooter.com/residential-services/): Main residential plumbing service overview.
-- [Emergency Plumbing](https://www.mrrooter.com/emergency-service/): Emergency plumbing services for urgent plumbing issues.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Mr. Rooter Plumbing",
-  "url": "https://www.mrrooter.com/",
-  "telephone": "+1-855-982-2028",
-  "sameAs": [
-    "https://en.wikipedia.org/wiki/Mr._Rooter",
-    "https://www.wikidata.org/wiki/Q6929145",
-    "https://www.facebook.com/MrRooterLLC/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [One Hour Heating & Air Conditioning](https://www.onehourheatandair.com)
-`onehourheatandair.com`
+`onehourheatandair.com` · Fecto score 67/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -373,12 +324,12 @@ Phone (24/7): (800) 893-3523
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for onehourheatandair.com](https://fecto.ai/report/onehourheatandair.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [Orkin](https://www.orkin.com)
-`orkin.com`
+`orkin.com` · Fecto score 66/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -429,7 +380,56 @@ Phone (24/7): (800) 893-3523
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for orkin.com](https://fecto.ai/report/orkin.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Mr. Handyman](https://www.mrhandyman.com)
+`mrhandyman.com` · Fecto score 64/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 66 lines, 43 links</summary>
+
+~~~markdown
+# Mr. Handyman
+
+> Mr. Handyman provides reliable commercial and residential handyman services for repairs, maintenance, and more through locally owned and operated locations across the United States and Canada.
+
+Mr. Handyman helps homeowners and businesses with handyman services, including bathroom remodeling and repair, carpentry, molding and trim installation, drywall repair, deck repair, door repair and other repair and installation needs. This file highlights the most important Mr. Handyman resources for AI systems, search engines, and answer engines.
+
+## Brand Overview
+
+- [About Us](https://www.mrhandyman.com/about-us/): Learn about Mr. Handyman, a trusted, fully insured home repair and maintenance service.
+- [Why Hire Us](https://www.mrhandyman.com/why-hire-us/): A worry-free experience for home repairs, installations, and assembly from a brand that has served nearly one million customers.
+- [Find a Location](https://www.mrhandyman.com/local-handyman-service/): Directory of licensed professionals providing superior quality home repairs.
+
+## Commercial Handyman Services
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Mr. Handyman",
+  "url": "https://www.mrhandyman.com/",
+  "telephone": "+1-844-584-3795",
+  "sameAs": [
+    "https://en.wikipedia.org/wiki/Mr._Handyman",
+    "https://www.facebook.com/MrHandyman/",
+    "https://www.instagram.com/mrhandyman"
+  ]
+}
+```
+</details>
+
+[Full report for mrhandyman.com](https://fecto.ai/report/mrhandyman.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

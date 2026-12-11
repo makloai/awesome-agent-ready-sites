@@ -2,16 +2,16 @@
 
 Practices where a patient's assistant can find hours, insurance, services and a way to book.
 
-Updated 2026-12-09 · 137 sites checked · 36 listed · [back to the list](../README.md)
+Updated 2026-12-11 · 137 sites checked · 37 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Dental | 137 | 36 | 32% | 46% | 80% | 4% | 14% | 17% |
+| Dental | 137 | 37 | 33% | 47% | 80% | 4% | 14% | 17% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
 ### [Capital Dental](https://www.mycapitaldental.com)
-`mycapitaldental.com`
+`mycapitaldental.com` · Fecto score 77/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -117,7 +117,115 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
 
 - **ReserveAction** → `https://www.flexbook.me/mycapital/dentalwebsite/1`
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for mycapitaldental.com](https://fecto.ai/report/mycapitaldental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Parkway Dental](https://www.parkwaydentalnm.com)
+`parkwaydentalnm.com` · Fecto score 75/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Dentist (16 fields) | — | ✅ NexHealth | allowed |
+
+<details><summary>llms.txt · custom summary · 80 lines, 50 links</summary>
+
+~~~markdown
+# Parkway Dental
+
+> Parkway Dental is a general and family dental practice in Albuquerque, NM, led by Dr. Michael D. Haight DDS. The pages listed below are the authoritative source for treatment details, patient information, and contact information.
+
+## Practice Information
+
+- Location: Albuquerque, NM
+- Practice Name: Parkway Dental
+- Website: https://www.parkwaydentalnm.com
+- Phone: (505) 298-7479
+- Address: 10409 Montgomery Pkwy NE Ste 201, Albuquerque, NM 87111
+- Service Area: Albuquerque, Corrales, Tijeras, Cedar Crest, Sandia Park, Kirtland AFB, Rio Rancho
+
+## Start Here
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Dentist",
+    "LocalBusiness",
+    "MedicalBusiness"
+  ],
+  "name": "Parkway Dental",
+  "url": "https://www.parkwaydentalnm.com/",
+  "telephone": "(505) 298-7479",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "US",
+    "addressLocality": "Albuquerque",
+    "addressRegion": "NM",
+    "postalCode": "87111",
+    "streetAddress": "10409 Montgomery Pkwy NE, Ste 201"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 35.1366,
+    "longitude": -106.5606
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "closes": "12:00",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "opens": "08:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "closes": "17:00",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "opens": "13:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Albuquerque"
+    },
+    {
+      "@type": "City",
+      "name": "Rio Rancho"
+    },
+    {
+      "@type": "City",
+      "name": "Corrales"
+    }
+  ],
+  "medicalSpecialty": "Dentistry",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "bestRating": "5",
+    "ratingValue": "5",
+    "reviewCount": "581",
+    "worstRating": "1"
+  }
+}
+```
+</details>
+
+[Full report for parkwaydentalnm.com](https://fecto.ai/report/parkwaydentalnm.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -308,114 +416,6 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
 
 ---
 
-### [Parkway Dental](https://www.parkwaydentalnm.com)
-`parkwaydentalnm.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Dentist (16 fields) | — | ✅ NexHealth | allowed |
-
-<details><summary>llms.txt · custom summary · 80 lines, 50 links</summary>
-
-~~~markdown
-# Parkway Dental
-
-> Parkway Dental is a general and family dental practice in Albuquerque, NM, led by Dr. Michael D. Haight DDS. The pages listed below are the authoritative source for treatment details, patient information, and contact information.
-
-## Practice Information
-
-- Location: Albuquerque, NM
-- Practice Name: Parkway Dental
-- Website: https://www.parkwaydentalnm.com
-- Phone: (505) 298-7479
-- Address: 10409 Montgomery Pkwy NE Ste 201, Albuquerque, NM 87111
-- Service Area: Albuquerque, Corrales, Tijeras, Cedar Crest, Sandia Park, Kirtland AFB, Rio Rancho
-
-## Start Here
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": [
-    "Dentist",
-    "LocalBusiness",
-    "MedicalBusiness"
-  ],
-  "name": "Parkway Dental",
-  "url": "https://www.parkwaydentalnm.com/",
-  "telephone": "(505) 298-7479",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "addressCountry": "US",
-    "addressLocality": "Albuquerque",
-    "addressRegion": "NM",
-    "postalCode": "87111",
-    "streetAddress": "10409 Montgomery Pkwy NE, Ste 201"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 35.1366,
-    "longitude": -106.5606
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "closes": "12:00",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday"
-      ],
-      "opens": "08:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "closes": "17:00",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday"
-      ],
-      "opens": "13:00"
-    }
-  ],
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Albuquerque"
-    },
-    {
-      "@type": "City",
-      "name": "Rio Rancho"
-    },
-    {
-      "@type": "City",
-      "name": "Corrales"
-    }
-  ],
-  "medicalSpecialty": "Dentistry",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "bestRating": "5",
-    "ratingValue": "5",
-    "reviewCount": "581",
-    "worstRating": "1"
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Sheyenne Dental](https://sheyennedental.com)
 `sheyennedental.com`
 
@@ -552,6 +552,97 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
 </details>
 
 [Full report for dentistinrenonv.com](https://fecto.ai/report/dentistinrenonv.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Dentist in Reno NV](https://dentistinrenonv.com)
+`renodentalcareandorthodontics.com` · Fecto score 79/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Dentist (11 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 20 lines, 9 links</summary>
+
+~~~markdown
+# Dentist in Reno NV
+
+> Dentist in Reno NV is a family and cosmetic dental practice in Reno, NV offering same-day treatment, transparent pricing, and walk-ins. Located at 8040 S Virginia St, Suite 1, Reno, NV 89511. Call 775-339-9893.
+
+## Key pages
+
+- [Home](https://dentistinrenonv.com/): Practice overview, services, patient reviews
+- [Book an appointment](https://dentistinrenonv.com/book-appointment/): Online scheduling
+- [Services](https://dentistinrenonv.com/#services): Preventative, cosmetic, and restorative dentistry
+- [About the practice](https://dentistinrenonv.com/about/): Team and philosophy
+- [Insurance](https://dentistinrenonv.com/insurance/): Accepted insurance plans, Medicaid & Medicare
+- [Financing](https://dentistinrenonv.com/financing/): Payment plans and financing options
+- [Contact](https://dentistinrenonv.com/contact/): Location, hours, and directions
+- [Pay your bill](https://dentistinrenonv.com/pay-your-bill/): Online payments
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Dentist in Reno NV",
+  "url": "https://dentistinrenonv.com",
+  "telephone": "+17753399893",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "8040 S Virginia St",
+    "addressLocality": "Reno",
+    "addressRegion": "NV",
+    "postalCode": "89511",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 39.476432399468486,
+    "longitude": -119.90964641044987
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Reno"
+    },
+    {
+      "@type": "City",
+      "name": "Sparks"
+    },
+    {
+      "@type": "City",
+      "name": "Sun Valley"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/dentistinreno",
+    "https://www.instagram.com/reno_dental_care/",
+    "https://x.com/Reno_DentalCare"
+  ]
+}
+```
+</details>
+
+[Full report for renodentalcareandorthodontics.com](https://fecto.ai/report/renodentalcareandorthodontics.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -994,97 +1085,6 @@ We invite you to read our team&rsquo;s bios to learn more about us. We look forw
 
 ---
 
-### [Dentist in Reno NV](https://dentistinrenonv.com)
-`renodentalcareandorthodontics.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Dentist (11 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 20 lines, 9 links</summary>
-
-~~~markdown
-# Dentist in Reno NV
-
-> Dentist in Reno NV is a family and cosmetic dental practice in Reno, NV offering same-day treatment, transparent pricing, and walk-ins. Located at 8040 S Virginia St, Suite 1, Reno, NV 89511. Call 775-339-9893.
-
-## Key pages
-
-- [Home](https://dentistinrenonv.com/): Practice overview, services, patient reviews
-- [Book an appointment](https://dentistinrenonv.com/book-appointment/): Online scheduling
-- [Services](https://dentistinrenonv.com/#services): Preventative, cosmetic, and restorative dentistry
-- [About the practice](https://dentistinrenonv.com/about/): Team and philosophy
-- [Insurance](https://dentistinrenonv.com/insurance/): Accepted insurance plans, Medicaid & Medicare
-- [Financing](https://dentistinrenonv.com/financing/): Payment plans and financing options
-- [Contact](https://dentistinrenonv.com/contact/): Location, hours, and directions
-- [Pay your bill](https://dentistinrenonv.com/pay-your-bill/): Online payments
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Dentist",
-  "name": "Dentist in Reno NV",
-  "url": "https://dentistinrenonv.com",
-  "telephone": "+17753399893",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "8040 S Virginia St",
-    "addressLocality": "Reno",
-    "addressRegion": "NV",
-    "postalCode": "89511",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 39.476432399468486,
-    "longitude": -119.90964641044987
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "08:00",
-      "closes": "17:00"
-    }
-  ],
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Reno"
-    },
-    {
-      "@type": "City",
-      "name": "Sparks"
-    },
-    {
-      "@type": "City",
-      "name": "Sun Valley"
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/dentistinreno",
-    "https://www.instagram.com/reno_dental_care/",
-    "https://x.com/Reno_DentalCare"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Skyview Family Dental](https://skyviewfamilydental.com)
 `skyviewfamilydental.com`
 
@@ -1450,6 +1450,98 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 
 ---
 
+### [Perfect Smile Tulsa](https://www.perfectsmiletulsa.com)
+`perfectsmiletulsa.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Dentist (14 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · generated by Rank Math · 146 lines, 123 links</summary>
+
+~~~markdown
+# Perfect Smile Tulsa - Dentist in Tulsa, OK
+
+## Sitemaps
+- [XML Sitemap](https://www.perfectsmiletulsa.com/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Posts
+- [What Happens If You Need Dental Crowns or Fillings During Invisalign Treatment?](https://www.perfectsmiletulsa.com/blog/crowns-fillings-during-invisalign-treatment-tulsa/): You've started your aligners, the first few weeks are going well, and then a routine checkup turns up a cavity. Or maybe a tooth cracks and your dentist says it needs a crown. Many patients in this spot wonder the same thing: Do I have to stop my Invisalign? Will my aligners still fit?
+- [Why Your Invisalign Results Disappear Without a Retainer](https://www.perfectsmiletulsa.com/blog/why-your-invisalign-results-disappear-without-a-retainer/): Find out why your Invisalign results disappear without a retainer in Tulsa. Dr. Mark Davis explains retention, timelines, and how to protect your new smile.
+- [Keep Your Veneers Pristine: The Complete Daily Care Guide](https://www.perfectsmiletulsa.com/blog/keep-your-veneers-pristine-the-complete-daily-care-guide/): Learn how to keep your veneers pristine with our complete daily care guide for Jenks patients. Tips on cleaning, foods to avoid, and maintenance visits.
+- [Why Your Teeth Stains Won’t Whiten (And What Actually Works)](https://www.perfectsmiletulsa.com/blog/why-your-teeth-stain
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Dentist",
+    "LocalBusiness",
+    "Place"
+  ],
+  "name": "Perfect Smile Tulsa - Dentist in Tulsa, OK",
+  "url": "https://www.perfectsmiletulsa.com/",
+  "telephone": "+19187700870",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "5301 S Lewis Ave",
+    "addressLocality": "Tulsa",
+    "addressRegion": "Oklahoma",
+    "postalCode": "74105",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "36.08627752748546",
+    "longitude": "-95.95714891534377"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Monday",
+      "opens": "09:00",
+      "closes": "17:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Tuesday",
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "Place",
+      "name": "Tulsa"
+    },
+    {
+      "@type": "Place",
+      "name": "Jenks"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/perfectsmiletulsa/",
+    "https://www.instagram.com/perfectsmiletulsa/",
+    "https://www.yelp.com/biz/perfect-smile-tulsa"
+  ],
+  "makesOffer": [
+    "Teeth Cleaning",
+    "TMJ Treatment",
+    "Cosmetic Dentistry"
+  ]
+}
+```
+</details>
+
+[Full report for perfectsmiletulsa.com](https://fecto.ai/report/perfectsmiletulsa.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Downtown Dental Care](https://www.ddclr.com)
 `ddclr.com` · Fecto score 71/100
 
@@ -1539,6 +1631,81 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 </details>
 
 [Full report for ddclr.com](https://fecto.ai/report/ddclr.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Nickles Dental Oral Surgery and Family Dentistry](https://www.nicklesdental.com)
+`nicklesdental.com` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (11 fields) | — | — | allowed |
+
+<details><summary>llms.txt · default summary · 1238 lines, 614 links</summary>
+
+~~~markdown
+# Nickles Dental Oral Surgery and Family Dentistry
+
+
+
+## Pages
+
+
+- [cosmetic-dental-services](https://www.nicklesdental.com/what-we-do/cosmetic-dental-services)
+
+- [emergency-dental-services](https://www.nicklesdental.com/what-we-do/emergency-dental-services)
+
+- [general-dentistry-services](https://www.nicklesdental.com/what-we-do/general-dentistry-services)
+
+- [oral-surgery-and-extractions](https://www.nicklesdental.com/what-we-do/oral-surgery-and-extractions)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": {
+    "@vocab": "http://schema.org/"
+  },
+  "@type": "LocalBusiness",
+  "name": "Nickles Dental Oral Surgery and Family Dentistry",
+  "url": "https://www.nicklesdental.com",
+  "telephone": "(864) 244-3211",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1330 North Pleasantburg Drive",
+    "addressLocality": "Greenville",
+    "addressRegion": "SC",
+    "postalCode": "29607",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "34.8759799",
+    "longitude": "-82.3588252"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "opens": "07:00",
+      "closes": "15:00"
+    }
+  ],
+  "sameAs": [
+    "https://instagram.com/nicklesdental91"
+  ]
+}
+```
+</details>
+
+[Full report for nicklesdental.com](https://fecto.ai/report/nicklesdental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1692,6 +1859,220 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 
 ---
 
+### [Healthy Smiles Family Dentistry](https://omahahealthysmiles.com)
+`omahahealthysmiles.com` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Dentist (11 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · default summary · 445 lines, 65 links</summary>
+
+~~~markdown
+# Healthy Smiles Family Dentistry
+
+> Just another Your Dental Sites site
+
+
+## Pages
+
+- [Frequently Asked Questions](https://omahahealthysmiles.com/about/faqs/)
+- [Patient Reviews](https://omahahealthysmiles.com/about/patient-reviews/)
+- [Terms of Use](https://omahahealthysmiles.com/terms-of-use/): WEBSITE TERMS OF USE Last Modified: March 2023 BY USING THE WEBSITE https://omahahealthysmiles. com/ AND ALL ASSOCIATED SITES LINKED TO...
+- [Office Fees](https://omahahealthysmiles.com/financial/office-fees/)
+- [Intraoral Camera](https://omahahealthysmiles.com/intraoral-camera/)
+- [Digital Xrays](https://omahahealthysmiles.com/digital-xrays/)
+- [3 Shape - 3D Scanner](https://omahahealthysmiles.com/3d-scanner/)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Healthy Smiles Family Dentistry",
+  "url": "https://omahahealthysmiles.yourdentalsites.com/",
+  "telephone": "+14024311780",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Omaha",
+    "addressRegion": "NE",
+    "postalCode": "68134",
+    "streetAddress": "10635 Fort Street"
+  },
+  "openingHours": [
+    "Mo 8:00-17:00",
+    "Tu 8:00-17:00",
+    "Th 8:00-17:00"
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.9,
+    "reviewCount": 820
+  },
+  "sameAs": [
+    "https://www.facebook.com/thehealthysmiles/",
+    "https://www.instagram.com/healthysmilesomaha/"
+  ]
+}
+```
+</details>
+
+[Full report for omahahealthysmiles.com](https://fecto.ai/report/omahahealthysmiles.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Osuna Dental Care](https://osunadentalcare.com)
+`osunadentalcare.com` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Dentist (14 fields) | — | ✅ Zocdoc | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Dentist",
+    "LocalBusiness",
+    "MedicalOrganization"
+  ],
+  "name": "Osuna Dental Care",
+  "url": "https://osunadentalcare.com",
+  "telephone": "+15058841989",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "5900 Cubero Dr NE STE B",
+    "addressLocality": "Albuquerque",
+    "addressRegion": "NM",
+    "postalCode": "87109",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 35.1465591,
+    "longitude": -106.5579091
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Friday"
+      ],
+      "opens": "07:00",
+      "closes": "16:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Wednesday",
+      "opens": "07:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Albuquerque"
+    },
+    {
+      "@type": "City",
+      "name": "Rio Rancho"
+    },
+    {
+      "@type": "City",
+      "name": "Los Ranchos De Albuquerque"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "1638",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "sameAs": [
+    "https://maps.app.goo.gl/Ze8KS6RY8Qet3P25A",
+    "https://www.facebook.com/OsunaDentalCare/",
+    "https://www.yelp.com/biz/osuna-dental-care-albuquerque-6"
+  ]
+}
+```
+</details>
+
+[Full report for osunadentalcare.com](https://fecto.ai/report/osunadentalcare.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Rainwater Drake Dental](https://rainwaterdrake.com)
+`rainwaterdrake.com` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Dentist (9 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · generated by Rank Math · 28 lines, 21 links</summary>
+
+~~~markdown
+# Rainwater Drake Dental
+
+## Sitemaps
+- [XML Sitemap](https://rainwaterdrake.com/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Pages
+- [Terms of Service](https://rainwaterdrake.com/terms-of-service/)
+- [Notice of Privacy Practices](https://rainwaterdrake.com/notice-of-privacy-practices/)
+- [Laser Dentistry](https://rainwaterdrake.com/services/laser-dentistry/)
+- [Before And After](https://rainwaterdrake.com/before-after/)
+- [Meet Our West Little Rock Dental Team](https://rainwaterdrake.com/about/staff/)
+- [New Patient Forms](https://rainwaterdrake.com/new-patients/forms/)
+- [New Patients Welcome at Our Little Rock Dental Office](https://rainwaterdrake.com/new-patients/)
+- [Meet Sukhmani Scott, DMD — General Dentist in Little Rock, AR](https://rainwaterdrake.com/about/dr-scott/)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "Dentist",
+    "Organization"
+  ],
+  "name": "Rainwater Drake Dental",
+  "url": "https://rainwaterdrake.com",
+  "telephone": "+15012245511",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "12921 Cantrell Road, Suite 301",
+    "addressLocality": "Little Rock",
+    "addressRegion": "Arkansas (AR)",
+    "postalCode": "72223",
+    "addressCountry": "US"
+  },
+  "openingHours": [
+    "Mo,Tu,We,Th 07:30-16:30",
+    "Fr 08:00-13:00"
+  ],
+  "sameAs": [
+    "https://www.facebook.com/rainwaterdrakedental/",
+    "https://www.yelp.com/biz/drake-hawkins-and-david-rainwater-dds-little-rock",
+    "https://www.instagram.com/hawkinsrainwater/"
+  ]
+}
+```
+</details>
+
+[Full report for rainwaterdrake.com](https://fecto.ai/report/rainwaterdrake.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Desert Ridge Dental](https://www.desertridgedental.com)
 `desertridgedental.com` · Fecto score 69/100
 
@@ -1749,6 +2130,113 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 </details>
 
 [Full report for desertridgedental.com](https://fecto.ai/report/desertridgedental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Gentle Dental of New England](https://www.gentledental.com)
+`gentledental.com` · Fecto score 69/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (8 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · default summary · 133 lines, 117 links</summary>
+
+~~~markdown
+# Find A Dentist | Dental Care Services | Gentle Dental of New England
+
+Find a local dentist near you at one of our 40+ MA & NH locations. Gentle Dental is committed to providing affordable multi-specialty dental care.
+
+## Locations
+- [Arlington](https://www.gentledental.com/dental-offices/ma/arlington): A local dental office providing comprehensive dental services.
+- [Attleboro](https://www.gentledental.com/dental-offices/ma/attleboro): Offers a range of dental care options for patients.
+- [Belmont](https://www.gentledental.com/dental-offices/ma/belmont): Provides multi-specialty dental services in a convenient location.
+- [Beverly](https://www.gentledental.com/dental-offices/ma/beverly): A dental practice focused on patient comfort and care.
+- [Boston](https://www.gentledental.com/dental-offices/ma/boston): Central location offering a variety of dental services.
+- [Boston - Newbury St](https://www.gentledental.com/dental-offices/ma/boston/newbury-st): A specialized dental office in the heart of Boston.
+- [Brighton](https://www.gentledental.com/dental-offices/ma/boston/brighton): Local dental care provider with a focus on community health.
+- [Jamaica Plain](https://www.gentledental.com/dental-offices/ma/boston/jamaica-plain): Offers comprehensive dental services for all ages.
+- [South Boston](https://www.gentledental.com/dental-offices/ma/boston/south-boston): A welcoming dent
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Gentle Dental of New England",
+  "url": "https://www.gentledental.com/",
+  "areaServed": [
+    {
+      "@type": "State",
+      "name": "Massachusetts"
+    },
+    {
+      "@type": "State",
+      "name": "New Hampshire"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/GentleDental",
+    "https://twitter.com/gentledentalne",
+    "https://www.youtube.com/user/GentleDental1"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Dental Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Cosmetic Dentistry"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Emergency Dental Care"
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Full report for gentledental.com](https://fecto.ai/report/gentledental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Oakmont Family Dental](https://www.oakmontfamilydental.com)
+`oakmontfamilydental.com` · Fecto score 69/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (5 fields) | ✅ ReadAction | ✅ Weave | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Oakmont Family Dental",
+  "url": "https://www.oakmontfamilydental.com/",
+  "sameAs": [
+    "https://www.facebook.com/people/Oakmont-Family-Dental/100049261282316/",
+    "https://www.instagram.com/oakmontfamilydental/",
+    "https://www.yelp.com/biz/oakmont-family-dental-eugene"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://www.oakmontfamilydental.com/`
+
+[Full report for oakmontfamilydental.com](https://fecto.ai/report/oakmontfamilydental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1836,6 +2324,34 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 
 ---
 
+### [Dentist Lexington KY](https://parkhillsfamilydentistry.com)
+`parkhillsfamilydentistry.com` · Fecto score 40/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (5 fields) | ✅ ReadAction | ✅ Flex Dental | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Dentist Lexington KY | Park Hills Family Dentistry",
+  "url": "https://parkhillsfamilydentistry.com/",
+  "sameAs": [
+    "https://www.facebook.com/dmdjinyoung/",
+    "https://www.instagram.com/parkhills_dentistry/"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://parkhillsfamilydentistry.com/`
+
+[Full report for parkhillsfamilydentistry.com](https://fecto.ai/report/parkhillsfamilydentistry.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Harrison Dental Boise](https://harrisondentalboise.com)
 `harrisondentalboise.com` · Fecto score 28/100
 
@@ -1912,444 +2428,6 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 </details>
 
 [Full report for harrisondentalboise.com](https://fecto.ai/report/harrisondentalboise.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Dentist Lexington KY](https://parkhillsfamilydentistry.com)
-`parkhillsfamilydentistry.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Organization (5 fields) | ✅ ReadAction | ✅ Flex Dental | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Dentist Lexington KY | Park Hills Family Dentistry",
-  "url": "https://parkhillsfamilydentistry.com/",
-  "sameAs": [
-    "https://www.facebook.com/dmdjinyoung/",
-    "https://www.instagram.com/parkhills_dentistry/"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://parkhillsfamilydentistry.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Healthy Smiles Family Dentistry](https://omahahealthysmiles.com)
-`omahahealthysmiles.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Dentist (11 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · default summary · 445 lines, 65 links</summary>
-
-~~~markdown
-# Healthy Smiles Family Dentistry
-
-> Just another Your Dental Sites site
-
-
-## Pages
-
-- [Frequently Asked Questions](https://omahahealthysmiles.com/about/faqs/)
-- [Patient Reviews](https://omahahealthysmiles.com/about/patient-reviews/)
-- [Terms of Use](https://omahahealthysmiles.com/terms-of-use/): WEBSITE TERMS OF USE Last Modified: March 2023 BY USING THE WEBSITE https://omahahealthysmiles. com/ AND ALL ASSOCIATED SITES LINKED TO...
-- [Office Fees](https://omahahealthysmiles.com/financial/office-fees/)
-- [Intraoral Camera](https://omahahealthysmiles.com/intraoral-camera/)
-- [Digital Xrays](https://omahahealthysmiles.com/digital-xrays/)
-- [3 Shape - 3D Scanner](https://omahahealthysmiles.com/3d-scanner/)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Dentist",
-  "name": "Healthy Smiles Family Dentistry",
-  "url": "https://omahahealthysmiles.yourdentalsites.com/",
-  "telephone": "+14024311780",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Omaha",
-    "addressRegion": "NE",
-    "postalCode": "68134",
-    "streetAddress": "10635 Fort Street"
-  },
-  "openingHours": [
-    "Mo 8:00-17:00",
-    "Tu 8:00-17:00",
-    "Th 8:00-17:00"
-  ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": 4.9,
-    "reviewCount": 820
-  },
-  "sameAs": [
-    "https://www.facebook.com/thehealthysmiles/",
-    "https://www.instagram.com/healthysmilesomaha/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Nickles Dental Oral Surgery and Family Dentistry](https://www.nicklesdental.com)
-`nicklesdental.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (11 fields) | — | — | allowed |
-
-<details><summary>llms.txt · default summary · 1238 lines, 614 links</summary>
-
-~~~markdown
-# Nickles Dental Oral Surgery and Family Dentistry
-
-
-
-## Pages
-
-
-- [cosmetic-dental-services](https://www.nicklesdental.com/what-we-do/cosmetic-dental-services)
-
-- [emergency-dental-services](https://www.nicklesdental.com/what-we-do/emergency-dental-services)
-
-- [general-dentistry-services](https://www.nicklesdental.com/what-we-do/general-dentistry-services)
-
-- [oral-surgery-and-extractions](https://www.nicklesdental.com/what-we-do/oral-surgery-and-extractions)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": {
-    "@vocab": "http://schema.org/"
-  },
-  "@type": "LocalBusiness",
-  "name": "Nickles Dental Oral Surgery and Family Dentistry",
-  "url": "https://www.nicklesdental.com",
-  "telephone": "(864) 244-3211",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "1330 North Pleasantburg Drive",
-    "addressLocality": "Greenville",
-    "addressRegion": "SC",
-    "postalCode": "29607",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "34.8759799",
-    "longitude": "-82.3588252"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday"
-      ],
-      "opens": "07:00",
-      "closes": "15:00"
-    }
-  ],
-  "sameAs": [
-    "https://instagram.com/nicklesdental91"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Oakmont Family Dental](https://www.oakmontfamilydental.com)
-`oakmontfamilydental.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Organization (5 fields) | ✅ ReadAction | ✅ Weave | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Oakmont Family Dental",
-  "url": "https://www.oakmontfamilydental.com/",
-  "sameAs": [
-    "https://www.facebook.com/people/Oakmont-Family-Dental/100049261282316/",
-    "https://www.instagram.com/oakmontfamilydental/",
-    "https://www.yelp.com/biz/oakmont-family-dental-eugene"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://www.oakmontfamilydental.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Osuna Dental Care](https://osunadentalcare.com)
-`osunadentalcare.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Dentist (14 fields) | — | ✅ Zocdoc | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": [
-    "Dentist",
-    "LocalBusiness",
-    "MedicalOrganization"
-  ],
-  "name": "Osuna Dental Care",
-  "url": "https://osunadentalcare.com",
-  "telephone": "+15058841989",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "5900 Cubero Dr NE STE B",
-    "addressLocality": "Albuquerque",
-    "addressRegion": "NM",
-    "postalCode": "87109",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 35.1465591,
-    "longitude": -106.5579091
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Friday"
-      ],
-      "opens": "07:00",
-      "closes": "16:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Wednesday",
-      "opens": "07:00",
-      "closes": "17:00"
-    }
-  ],
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Albuquerque"
-    },
-    {
-      "@type": "City",
-      "name": "Rio Rancho"
-    },
-    {
-      "@type": "City",
-      "name": "Los Ranchos De Albuquerque"
-    }
-  ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1638",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
-  "sameAs": [
-    "https://maps.app.goo.gl/Ze8KS6RY8Qet3P25A",
-    "https://www.facebook.com/OsunaDentalCare/",
-    "https://www.yelp.com/biz/osuna-dental-care-albuquerque-6"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Perfect Smile Tulsa](https://www.perfectsmiletulsa.com)
-`perfectsmiletulsa.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Dentist (14 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · generated by Rank Math · 146 lines, 123 links</summary>
-
-~~~markdown
-# Perfect Smile Tulsa - Dentist in Tulsa, OK
-
-## Sitemaps
-- [XML Sitemap](https://www.perfectsmiletulsa.com/sitemap_index.xml): Includes all crawlable and indexable pages.
-
-## Posts
-- [What Happens If You Need Dental Crowns or Fillings During Invisalign Treatment?](https://www.perfectsmiletulsa.com/blog/crowns-fillings-during-invisalign-treatment-tulsa/): You've started your aligners, the first few weeks are going well, and then a routine checkup turns up a cavity. Or maybe a tooth cracks and your dentist says it needs a crown. Many patients in this spot wonder the same thing: Do I have to stop my Invisalign? Will my aligners still fit?
-- [Why Your Invisalign Results Disappear Without a Retainer](https://www.perfectsmiletulsa.com/blog/why-your-invisalign-results-disappear-without-a-retainer/): Find out why your Invisalign results disappear without a retainer in Tulsa. Dr. Mark Davis explains retention, timelines, and how to protect your new smile.
-- [Keep Your Veneers Pristine: The Complete Daily Care Guide](https://www.perfectsmiletulsa.com/blog/keep-your-veneers-pristine-the-complete-daily-care-guide/): Learn how to keep your veneers pristine with our complete daily care guide for Jenks patients. Tips on cleaning, foods to avoid, and maintenance visits.
-- [Why Your Teeth Stains Won’t Whiten (And What Actually Works)](https://www.perfectsmiletulsa.com/blog/why-your-teeth-stain
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": [
-    "Dentist",
-    "LocalBusiness",
-    "Place"
-  ],
-  "name": "Perfect Smile Tulsa - Dentist in Tulsa, OK",
-  "url": "https://www.perfectsmiletulsa.com/",
-  "telephone": "+19187700870",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "5301 S Lewis Ave",
-    "addressLocality": "Tulsa",
-    "addressRegion": "Oklahoma",
-    "postalCode": "74105",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "36.08627752748546",
-    "longitude": "-95.95714891534377"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": "09:00",
-      "closes": "17:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Tuesday",
-      "opens": "09:00",
-      "closes": "17:00"
-    }
-  ],
-  "areaServed": [
-    {
-      "@type": "Place",
-      "name": "Tulsa"
-    },
-    {
-      "@type": "Place",
-      "name": "Jenks"
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/perfectsmiletulsa/",
-    "https://www.instagram.com/perfectsmiletulsa/",
-    "https://www.yelp.com/biz/perfect-smile-tulsa"
-  ],
-  "makesOffer": [
-    "Teeth Cleaning",
-    "TMJ Treatment",
-    "Cosmetic Dentistry"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Rainwater Drake Dental](https://rainwaterdrake.com)
-`rainwaterdrake.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Dentist (9 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · generated by Rank Math · 28 lines, 21 links</summary>
-
-~~~markdown
-# Rainwater Drake Dental
-
-## Sitemaps
-- [XML Sitemap](https://rainwaterdrake.com/sitemap_index.xml): Includes all crawlable and indexable pages.
-
-## Pages
-- [Terms of Service](https://rainwaterdrake.com/terms-of-service/)
-- [Notice of Privacy Practices](https://rainwaterdrake.com/notice-of-privacy-practices/)
-- [Laser Dentistry](https://rainwaterdrake.com/services/laser-dentistry/)
-- [Before And After](https://rainwaterdrake.com/before-after/)
-- [Meet Our West Little Rock Dental Team](https://rainwaterdrake.com/about/staff/)
-- [New Patient Forms](https://rainwaterdrake.com/new-patients/forms/)
-- [New Patients Welcome at Our Little Rock Dental Office](https://rainwaterdrake.com/new-patients/)
-- [Meet Sukhmani Scott, DMD — General Dentist in Little Rock, AR](https://rainwaterdrake.com/about/dr-scott/)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "Dentist",
-    "Organization"
-  ],
-  "name": "Rainwater Drake Dental",
-  "url": "https://rainwaterdrake.com",
-  "telephone": "+15012245511",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "12921 Cantrell Road, Suite 301",
-    "addressLocality": "Little Rock",
-    "addressRegion": "Arkansas (AR)",
-    "postalCode": "72223",
-    "addressCountry": "US"
-  },
-  "openingHours": [
-    "Mo,Tu,We,Th 07:30-16:30",
-    "Fr 08:00-13:00"
-  ],
-  "sameAs": [
-    "https://www.facebook.com/rainwaterdrakedental/",
-    "https://www.yelp.com/biz/drake-hawkins-and-david-rainwater-dds-little-rock",
-    "https://www.instagram.com/hawkinsrainwater/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

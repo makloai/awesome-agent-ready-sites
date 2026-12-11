@@ -4,7 +4,7 @@ Real websites that AI assistants can read, understand and act on, sorted by indu
 
 A bot re-checks the list every day, so entries come and go as sites change.
 
-**Updated 2026-12-09 · 1041 sites checked · 366 listed**
+**Updated 2026-12-11 · 1041 sites checked · 367 listed**
 
 People now ask ChatGPT, Claude, Gemini and Perplexity to find a dentist, a lawyer or a plumber, and more and more often to book one. The assistant can only recommend what it can read, and can only book what it can find a way to book. Most advice on this is abstract. This list is the concrete version: what the sites that get it right actually publish.
 
@@ -26,14 +26,14 @@ A site is listed when it lets AI crawlers in and shows at least two of the first
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| [Dental](industries/dental.md) | 137 | 36 | 32% | 46% | 80% | 4% | 14% | 17% |
+| [Dental](industries/dental.md) | 137 | 37 | 33% | 47% | 80% | 4% | 14% | 17% |
 | [Legal](industries/legal.md) | 28 | 8 | 48% | 30% | 81% | 0% | 5% | 5% |
 | [Home services](industries/home-services.md) | 30 | 12 | 48% | 0% | 65% | 0% | 22% | 0% |
 | [Health and wellness](industries/health-and-wellness.md) | 139 | 36 | 33% | 39% | 70% | 2% | 6% | 10% |
 | [Restaurants and hospitality](industries/restaurants-and-hospitality.md) | 28 | 2 | 13% | 0% | 19% | 0% | 31% | 13% |
 | [Agencies and consultants](industries/agencies-and-consultants.md) | 127 | 45 | 46% | 48% | 83% | 0% | 15% | 16% |
 | [SaaS and developer tools](industries/saas-and-dev-tools.md) | 552 | 227 | 71% | 19% | 56% | 2% | 8% | 6% |
-| **All** | 1041 | 366 | 56% | 26% | 64% | 2% | 10% | 9% |
+| **All** | 1041 | 367 | 56% | 26% | 64% | 2% | 10% | 9% |
 
 These are the sites in [`data/candidates`](data/candidates), not a random sample. Dental and agency sites are mostly independent businesses in mid-size US cities; SaaS sites come largely from an llms.txt directory, so their llms.txt share runs high. *Auto-generated* is the share of llms.txt files signed by an SEO plugin (Rank Math, Yoast, AIOSEO) or still carrying a default summary.
 
@@ -43,19 +43,20 @@ These are the sites in [`data/candidates`](data/candidates), not a random sample
 |---|---|:-:|:-:|:-:|:-:|
 | [Capital Dental](industries/dental.md#capital-dental) | Dental | ✅ | ✅ | ✅ | Flex Dental |
 | [Horizon](industries/home-services.md#horizon) | Home services | ✅ | ✅ | — | ServiceTitan |
+| [Parkway Dental](industries/dental.md#parkway-dental) | Dental | ✅ | ✅ | — | NexHealth |
 | [Bowers & Oki Family Dentistry](industries/dental.md#bowers--oki-family-dentistry) | Dental | ✅ | ✅ | — | Flex Dental |
 | [Lindgren Dental](industries/dental.md#lindgren-dental) | Dental | ✅ | ✅ | — | Flex Dental |
 | [James Dental](industries/dental.md#james-dental) | Dental | ✅ | ✅ | ✅ | — |
 | [7 Gold Agency](industries/agencies-and-consultants.md#7-gold-agency) | Agencies and consultants | ✅ | ✅ | — | Calendly |
-| [Parkway Dental](industries/dental.md#parkway-dental) | Dental | ✅ | ✅ | — | NexHealth |
 | [Sheyenne Dental](industries/dental.md#sheyenne-dental) | Dental | ✅ | ✅ | ✅ | — |
 | [Through Therapy Collective](industries/health-and-wellness.md#through-therapy-collective) | Health and wellness | ✅ | ✅ | ✅ | — |
+| [NXT GEN WEB](industries/agencies-and-consultants.md#nxt-gen-web) | Agencies and consultants | ✅ | ✅ | — | — |
+| [Puget Sound Psychotherapy and Psychiatry](industries/health-and-wellness.md#puget-sound-psychotherapy-and-psychiatry) | Health and wellness | ✅ | ✅ | — | — |
 | [Dentist in Reno NV](industries/dental.md#dentist-in-reno-nv) | Dental | ✅ | ✅ | — | — |
-| [Dolman Law Group](industries/legal.md#dolman-law-group) | Legal | ✅ | ✅ | — | — |
-| [Dansker &amp; Aspromonte Associates LLP](industries/legal.md#dansker-amp-aspromonte-associates-llp) | Legal | ✅ | ✅ | — | — |
 
 ## Newly listed
 
+- [Gentle Dental of New England](industries/dental.md#gentle-dental-of-new-england) · Dental · 2026-12-11
 - [Securus360](industries/saas-and-dev-tools.md#securus360) · SaaS and developer tools · 2026-12-09
 - [VoiceScriber](industries/saas-and-dev-tools.md#voicescriber) · SaaS and developer tools · 2026-12-09
 - [LiveKit](industries/saas-and-dev-tools.md#livekit) · SaaS and developer tools · 2026-12-09
@@ -63,7 +64,6 @@ These are the sites in [`data/candidates`](data/candidates), not a random sample
 - [Sociality.io](industries/saas-and-dev-tools.md#socialityio) · SaaS and developer tools · 2026-12-09
 - [MilleCheck.ai](industries/saas-and-dev-tools.md#millecheckai) · SaaS and developer tools · 2026-12-09
 - [Landee Industries](industries/saas-and-dev-tools.md#landee-industries) · SaaS and developer tools · 2026-12-09
-- [xSeek](industries/saas-and-dev-tools.md#xseek) · SaaS and developer tools · 2026-12-09
 
 ## Guides
 

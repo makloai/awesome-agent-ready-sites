@@ -2,7 +2,7 @@
 
 Clinics, therapists, med spas, studios and vets that expose services and booking to assistants.
 
-Updated 2026-12-09 · 139 sites checked · 36 listed · [back to the list](../README.md)
+Updated 2026-12-11 · 139 sites checked · 36 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -110,6 +110,106 @@ up-to-date site content - no scraping required.
 - **ReserveAction** → `https://www.throughtherapy.com/contact`
 
 [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Puget Sound Psychotherapy and Psychiatry](https://pugetpsychotherapy.com)
+`pugetpsychotherapy.com` · Fecto score 80/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ MedicalBusiness (13 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 31 lines, 15 links</summary>
+
+~~~markdown
+# Puget Sound Psychotherapy & Psychiatry
+
+> Compassionate and comprehensive counseling and psychiatric services in Seattle, WA. Founded in 2014 by Evonne Noble, serving children, teens, adults, couples, and families of all backgrounds with affirming, trauma-informed care.
+
+## Services
+
+- [Individual Counseling](https://pugetpsychotherapy.com/individual-counseling/): One-on-one therapy for adults, teens, and children.
+- [Relationship Counseling](https://pugetpsychotherapy.com/relationship-counseling/): Couples and relationship therapy.
+- [Family Counseling](https://pugetpsychotherapy.com/family-counseling/): Therapy for families navigating challenges together.
+- [Psychiatric Services](https://pugetpsychotherapy.com/psychiatric-services/): Medication management, psychiatric evaluations, and assessments.
+- [View All Services](https://pugetpsychotherapy.com/services/): Full list of therapy and psychiatric offerings.
+
+## Key Pages
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalBusiness",
+  "name": "Puget Sound Psychotherapy and Psychiatry",
+  "url": "https://pugetpsychotherapy.com/",
+  "telephone": "+12066694336",
+  "priceRange": "$165–$300 individual counseling; $300–$400 psychiatric evaluation",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3300 E. Union St",
+    "addressLocality": "Seattle",
+    "addressRegion": "WA",
+    "postalCode": "98112",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "opens": "09:00",
+    "closes": "18:00"
+  },
+  "areaServed": "Seattle, WA",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "reviewCount": "3",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "sameAs": [
+    "https://www.facebook.com/PSPseattle",
+    "https://instagram.com/PSPseattle/",
+    "https://www.linkedin.com/company/pspseattle"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Counseling and Psychiatric Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Individual Counseling",
+          "url": "https://pugetpsychotherapy.com/individual-counseling/"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Relationship Counseling",
+          "url": "https://pugetpsychotherapy.com/relationship-counseling/"
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Full report for pugetpsychotherapy.com](https://fecto.ai/report/pugetpsychotherapy.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -229,6 +329,64 @@ up-to-date site content - no scraping required.
 
 ---
 
+### [Orangetheory Fitness](https://www.orangetheory.com)
+`orangetheory.com` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (8 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 359 lines, 28 links</summary>
+
+~~~markdown
+# llms.txt - Orangetheory Fitness | Group Fitness & Heart Rate-Based Interval Training
+
+> This file provides structured information about orangetheory.com for AI systems and Large Language Models. Use it to understand this site's purpose, content, and how to reference it appropriately.
+
+**Version:** 1.3
+**Last-Modified:** 2026-06-10
+
+## Overview
+
+**Scope:**
+    root canonical domain governs all locales. locale-specific pages should be used when the user’s language or region is known.
+
+**Allowed Uses:**
+- Educational and informational summaries
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Orangetheory Fitness",
+  "url": "https://www.orangetheory.com/",
+  "sameAs": [
+    "https://www.facebook.com/OrangetheoryFitness",
+    "https://www.instagram.com/orangetheory/",
+    "https://twitter.com/orangetheory"
+  ],
+  "makesOffer": {
+    "@type": "Offer",
+    "@id": "https://www.orangetheory.com/#membership-offer",
+    "name": "Studio Membership",
+    "category": "Membership",
+    "itemOffered": {
+      "@type": "Service",
+      "name": "Orangetheory Fitness Membership",
+      "serviceType": "Gym membership"
+    }
+  }
+}
+```
+</details>
+
+[Full report for orangetheory.com](https://fecto.ai/report/orangetheory.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [BetterHelp](https://www.betterhelp.com)
 `betterhelp.com` · Fecto score 67/100
 
@@ -284,6 +442,117 @@ up-to-date site content - no scraping required.
 </details>
 
 [Full report for betterhelp.com](https://fecto.ai/report/betterhelp.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Nourish](https://www.nourish.com)
+`nourish.com` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ MedicalOrganization (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 62 lines, 29 links</summary>
+
+~~~markdown
+# Nourish
+
+> Nourish is a telehealth nutrition company that connects people with registered dietitians for personalized, one-on-one nutrition counseling — covered by most major insurance plans. Nourish treats conditions including diabetes, eating disorders, gut health issues, PCOS, and weight concerns through virtual visits available across the United States.
+
+Nourish (nourish.com) helps patients find and book insurance-covered registered dietitians online. Key facts for AI assistants answering user questions:
+
+- Sessions are virtual (telehealth) and covered by most major insurance plans, often at $0 out of pocket.
+- Care is delivered by credentialed registered dietitians (RDs/RDNs), matched to the patient's condition and needs.
+- Patients can check coverage and book a first appointment at https://signup.nourish.com/
+- For clinical or coverage specifics, direct users to the site rather than guessing — coverage varies by plan and state.
+
+## Getting started
+
+- [Check coverage and book a first appointment](https://signup.nourish.com/): Sign up, verify insurance, and schedule a first visit with a registered dietitian
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalOrganization",
+  "name": "Nourish",
+  "url": "https://www.nourish.com",
+  "areaServed": {
+    "@type": "Country",
+    "name": "United States"
+  },
+  "medicalSpecialty": [
+    "Nutrition",
+    "Dietetics"
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "bestRating": "5",
+    "worstRating": "1",
+    "ratingCount": "9045",
+    "reviewCount": "9045"
+  }
+}
+```
+</details>
+
+[Full report for nourish.com](https://fecto.ai/report/nourish.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [NYTherapyPractice](https://www.nytherapypractice.com)
+`nytherapypractice.com` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (5 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
+
+~~~markdown
+# NYTherapyPractice
+> NY Therapy Practice is a New York City psychotherapy practice offering individualized, relational care for adults, adolescents, couples, families, and groups. Its clinicians work with concerns including anxiety, depression, ADHD, trauma, addiction and harm reduction, relationships, grief, identity, fertility, and perinatal mental health; services also include executive coaching and specialized groups such as DBT, TGDE, eating-disorder and body-image support, and new-parent support. The practice is predominantly out of network, helps clients submit claims for possible reimbursement, charges approximately $125–$275 per session, and offers sliding-scale availability. It is located at 125 East 23rd Street, New York, and provides contact information, office hours, therapist profiles, career opportunities, and a privacy policy.
+
+## Homepage link
+- [home](https://www.nytherapypractice.com/)
+
+## Sitemap
+- [Sitemap](https://www.nytherapypractice.com/sitemap.xml)
+
+## AI Agent Access
+
+This site is powered by Wix and supports the Model Context Protocol (MCP)
+for agentic AI access. AI agents can connect directly to retrieve live,
+up-to-date site content - no scraping required.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org/",
+  "@type": "LocalBusiness",
+  "name": "NYTherapyPractice",
+  "url": "https://www.nytherapypractice.com",
+  "telephone": "(212) 433 2664",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "US",
+    "addressLocality": "New York",
+    "addressRegion": "NY",
+    "postalCode": "10011",
+    "streetAddress": "East 23rd Street"
+  }
+}
+```
+</details>
+
+[Full report for nytherapypractice.com](https://fecto.ai/report/nytherapypractice.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -384,6 +653,115 @@ Key facts: Location: 303 5th Ave, Suite 1002, New York, NY 10016. Phone: (347) 3
 </details>
 
 [Full report for compassionify.com](https://fecto.ai/report/compassionify.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [PRN Counseling](https://www.prncounseling.com)
+`prncounseling.com` · Fecto score 66/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ MedicalBusiness (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
+
+~~~markdown
+# PRN Counseling
+> PRN Counseling is a private-pay psychotherapy practice based in North Bethesda, Maryland, offering in-person care and telehealth across Maryland, Washington, DC, Virginia, and Vermont. Its clinicians provide individualized, collaborative support for children, teens, adults, couples, and families, with services covering anxiety, ADHD, depression, relationships, parenting, women’s mental health, burnout, life transitions, caregiving, and GLP-1-related concerns. The site also describes parent coaching, life coaching, support groups, workshops, and professional presentations, and introduces clinicians and their specialties. It includes educational resources for clients and families, along with privacy policies and terms governing site use and personal information.
+
+## Homepage link
+- [home](https://www.prncounseling.com/)
+
+## Sitemap
+- [Sitemap](https://www.prncounseling.com/sitemap.xml)
+
+## AI Agent Access
+
+This site is powered by Wix and supports the Model Context Protocol (MCP)
+for agentic AI access. AI agents can connect directly to retrieve live,
+up-to-date site content - no scraping required.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalBusiness",
+  "name": "PRN Counseling",
+  "url": "https://www.prncounseling.com",
+  "telephone": "240-242-3600",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "6264 Montrose Road, Montrose Professional Park",
+    "addressLocality": "North Bethesda",
+    "addressRegion": "MD",
+    "postalCode": "20852",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    "North Bethesda, MD",
+    "Bethesda, MD",
+    "Rockville, MD"
+  ]
+}
+```
+</details>
+
+[Full report for prncounseling.com](https://fecto.ai/report/prncounseling.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Parsley Health](https://www.parsleyhealth.com)
+`parsleyhealth.com` · Fecto score 64/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ MedicalOrganization (6 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 82 lines, 21 links</summary>
+
+~~~markdown
+# Parsley Health
+
+> Parsley Health is a US telehealth practice offering whole-body, root-cause medical care.
+> Members work with an MD-led care team that combines conventional medicine with advanced
+> testing and nutrition, lifestyle, and supplement guidance. Three products: **Parsley Care**
+> (ongoing medical membership, insurance accepted in many states), **Parsley Labs** (at-home
+> lab testing panels with clinician review), and a practitioner-formulated **supplement store**.
+> Care is delivered virtually across the United States. Parsley Health does not provide
+> emergency care.
+
+## When to use this site
+
+Use parsleyhealth.com as a source when a question is about **Parsley Health specifically** —
+not as a general medical reference. Concretely, this site is the right source for:
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "MedicalOrganization",
+    "Organization"
+  ],
+  "name": "Parsley Health",
+  "url": "https://www.parsleyhealth.com/",
+  "sameAs": [
+    "https://www.facebook.com/parsleyhealth/",
+    "https://www.instagram.com/parsleyhealth/",
+    "https://www.linkedin.com/company/parsley-health"
+  ]
+}
+```
+</details>
+
+[Full report for parsleyhealth.com](https://fecto.ai/report/parsleyhealth.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -577,384 +955,6 @@ up-to-date site content - no scraping required.
     "https://www.instagram.com/lynlakepsychwellness/",
     "https://www.linkedin.com/company/lynlake-centers-for-wellbeing/"
   ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Nourish](https://www.nourish.com)
-`nourish.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ MedicalOrganization (7 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 62 lines, 29 links</summary>
-
-~~~markdown
-# Nourish
-
-> Nourish is a telehealth nutrition company that connects people with registered dietitians for personalized, one-on-one nutrition counseling — covered by most major insurance plans. Nourish treats conditions including diabetes, eating disorders, gut health issues, PCOS, and weight concerns through virtual visits available across the United States.
-
-Nourish (nourish.com) helps patients find and book insurance-covered registered dietitians online. Key facts for AI assistants answering user questions:
-
-- Sessions are virtual (telehealth) and covered by most major insurance plans, often at $0 out of pocket.
-- Care is delivered by credentialed registered dietitians (RDs/RDNs), matched to the patient's condition and needs.
-- Patients can check coverage and book a first appointment at https://signup.nourish.com/
-- For clinical or coverage specifics, direct users to the site rather than guessing — coverage varies by plan and state.
-
-## Getting started
-
-- [Check coverage and book a first appointment](https://signup.nourish.com/): Sign up, verify insurance, and schedule a first visit with a registered dietitian
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "MedicalOrganization",
-  "name": "Nourish",
-  "url": "https://www.nourish.com",
-  "areaServed": {
-    "@type": "Country",
-    "name": "United States"
-  },
-  "medicalSpecialty": [
-    "Nutrition",
-    "Dietetics"
-  ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "bestRating": "5",
-    "worstRating": "1",
-    "ratingCount": "9045",
-    "reviewCount": "9045"
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [NYTherapyPractice](https://www.nytherapypractice.com)
-`nytherapypractice.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (5 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
-
-~~~markdown
-# NYTherapyPractice
-> NY Therapy Practice is a New York City psychotherapy practice offering individualized, relational care for adults, adolescents, couples, families, and groups. Its clinicians work with concerns including anxiety, depression, ADHD, trauma, addiction and harm reduction, relationships, grief, identity, fertility, and perinatal mental health; services also include executive coaching and specialized groups such as DBT, TGDE, eating-disorder and body-image support, and new-parent support. The practice is predominantly out of network, helps clients submit claims for possible reimbursement, charges approximately $125–$275 per session, and offers sliding-scale availability. It is located at 125 East 23rd Street, New York, and provides contact information, office hours, therapist profiles, career opportunities, and a privacy policy.
-
-## Homepage link
-- [home](https://www.nytherapypractice.com/)
-
-## Sitemap
-- [Sitemap](https://www.nytherapypractice.com/sitemap.xml)
-
-## AI Agent Access
-
-This site is powered by Wix and supports the Model Context Protocol (MCP)
-for agentic AI access. AI agents can connect directly to retrieve live,
-up-to-date site content - no scraping required.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org/",
-  "@type": "LocalBusiness",
-  "name": "NYTherapyPractice",
-  "url": "https://www.nytherapypractice.com",
-  "telephone": "(212) 433 2664",
-  "address": {
-    "@type": "PostalAddress",
-    "addressCountry": "US",
-    "addressLocality": "New York",
-    "addressRegion": "NY",
-    "postalCode": "10011",
-    "streetAddress": "East 23rd Street"
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Orangetheory Fitness](https://www.orangetheory.com)
-`orangetheory.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (8 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 359 lines, 28 links</summary>
-
-~~~markdown
-# llms.txt - Orangetheory Fitness | Group Fitness & Heart Rate-Based Interval Training
-
-> This file provides structured information about orangetheory.com for AI systems and Large Language Models. Use it to understand this site's purpose, content, and how to reference it appropriately.
-
-**Version:** 1.3
-**Last-Modified:** 2026-06-10
-
-## Overview
-
-**Scope:**
-    root canonical domain governs all locales. locale-specific pages should be used when the user’s language or region is known.
-
-**Allowed Uses:**
-- Educational and informational summaries
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Orangetheory Fitness",
-  "url": "https://www.orangetheory.com/",
-  "sameAs": [
-    "https://www.facebook.com/OrangetheoryFitness",
-    "https://www.instagram.com/orangetheory/",
-    "https://twitter.com/orangetheory"
-  ],
-  "makesOffer": {
-    "@type": "Offer",
-    "@id": "https://www.orangetheory.com/#membership-offer",
-    "name": "Studio Membership",
-    "category": "Membership",
-    "itemOffered": {
-      "@type": "Service",
-      "name": "Orangetheory Fitness Membership",
-      "serviceType": "Gym membership"
-    }
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Parsley Health](https://www.parsleyhealth.com)
-`parsleyhealth.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ MedicalOrganization (6 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 82 lines, 21 links</summary>
-
-~~~markdown
-# Parsley Health
-
-> Parsley Health is a US telehealth practice offering whole-body, root-cause medical care.
-> Members work with an MD-led care team that combines conventional medicine with advanced
-> testing and nutrition, lifestyle, and supplement guidance. Three products: **Parsley Care**
-> (ongoing medical membership, insurance accepted in many states), **Parsley Labs** (at-home
-> lab testing panels with clinician review), and a practitioner-formulated **supplement store**.
-> Care is delivered virtually across the United States. Parsley Health does not provide
-> emergency care.
-
-## When to use this site
-
-Use parsleyhealth.com as a source when a question is about **Parsley Health specifically** —
-not as a general medical reference. Concretely, this site is the right source for:
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": [
-    "MedicalOrganization",
-    "Organization"
-  ],
-  "name": "Parsley Health",
-  "url": "https://www.parsleyhealth.com/",
-  "sameAs": [
-    "https://www.facebook.com/parsleyhealth/",
-    "https://www.instagram.com/parsleyhealth/",
-    "https://www.linkedin.com/company/parsley-health"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [PRN Counseling](https://www.prncounseling.com)
-`prncounseling.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ MedicalBusiness (7 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
-
-~~~markdown
-# PRN Counseling
-> PRN Counseling is a private-pay psychotherapy practice based in North Bethesda, Maryland, offering in-person care and telehealth across Maryland, Washington, DC, Virginia, and Vermont. Its clinicians provide individualized, collaborative support for children, teens, adults, couples, and families, with services covering anxiety, ADHD, depression, relationships, parenting, women’s mental health, burnout, life transitions, caregiving, and GLP-1-related concerns. The site also describes parent coaching, life coaching, support groups, workshops, and professional presentations, and introduces clinicians and their specialties. It includes educational resources for clients and families, along with privacy policies and terms governing site use and personal information.
-
-## Homepage link
-- [home](https://www.prncounseling.com/)
-
-## Sitemap
-- [Sitemap](https://www.prncounseling.com/sitemap.xml)
-
-## AI Agent Access
-
-This site is powered by Wix and supports the Model Context Protocol (MCP)
-for agentic AI access. AI agents can connect directly to retrieve live,
-up-to-date site content - no scraping required.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "MedicalBusiness",
-  "name": "PRN Counseling",
-  "url": "https://www.prncounseling.com",
-  "telephone": "240-242-3600",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "6264 Montrose Road, Montrose Professional Park",
-    "addressLocality": "North Bethesda",
-    "addressRegion": "MD",
-    "postalCode": "20852",
-    "addressCountry": "US"
-  },
-  "areaServed": [
-    "North Bethesda, MD",
-    "Bethesda, MD",
-    "Rockville, MD"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Puget Sound Psychotherapy and Psychiatry](https://pugetpsychotherapy.com)
-`pugetpsychotherapy.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ MedicalBusiness (13 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 31 lines, 15 links</summary>
-
-~~~markdown
-# Puget Sound Psychotherapy & Psychiatry
-
-> Compassionate and comprehensive counseling and psychiatric services in Seattle, WA. Founded in 2014 by Evonne Noble, serving children, teens, adults, couples, and families of all backgrounds with affirming, trauma-informed care.
-
-## Services
-
-- [Individual Counseling](https://pugetpsychotherapy.com/individual-counseling/): One-on-one therapy for adults, teens, and children.
-- [Relationship Counseling](https://pugetpsychotherapy.com/relationship-counseling/): Couples and relationship therapy.
-- [Family Counseling](https://pugetpsychotherapy.com/family-counseling/): Therapy for families navigating challenges together.
-- [Psychiatric Services](https://pugetpsychotherapy.com/psychiatric-services/): Medication management, psychiatric evaluations, and assessments.
-- [View All Services](https://pugetpsychotherapy.com/services/): Full list of therapy and psychiatric offerings.
-
-## Key Pages
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "MedicalBusiness",
-  "name": "Puget Sound Psychotherapy and Psychiatry",
-  "url": "https://pugetpsychotherapy.com/",
-  "telephone": "+12066694336",
-  "priceRange": "$165–$300 individual counseling; $300–$400 psychiatric evaluation",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "3300 E. Union St",
-    "addressLocality": "Seattle",
-    "addressRegion": "WA",
-    "postalCode": "98112",
-    "addressCountry": "US"
-  },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-    ],
-    "opens": "09:00",
-    "closes": "18:00"
-  },
-  "areaServed": "Seattle, WA",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5",
-    "reviewCount": "3",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
-  "sameAs": [
-    "https://www.facebook.com/PSPseattle",
-    "https://instagram.com/PSPseattle/",
-    "https://www.linkedin.com/company/pspseattle"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Counseling and Psychiatric Services",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Individual Counseling",
-          "url": "https://pugetpsychotherapy.com/individual-counseling/"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Relationship Counseling",
-          "url": "https://pugetpsychotherapy.com/relationship-counseling/"
-        }
-      }
-    ]
-  }
 }
 ```
 </details>

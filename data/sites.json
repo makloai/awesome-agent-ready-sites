@@ -4875,7 +4875,7 @@
  "ars.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:05.536Z",
-  "lastChecked": "2026-12-09T13:58:05.536Z",
+  "lastChecked": "2026-12-11T06:38:15.367Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -4967,7 +4967,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:05.536Z"
+   "collectedAt": "2026-12-11T06:38:15.367Z"
   },
   "fecto": null
  },
@@ -5146,12 +5146,12 @@
  "aspendental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:03.969Z",
-  "lastChecked": "2026-12-09T13:58:03.969Z",
+  "lastChecked": "2026-12-11T06:38:15.117Z",
   "listed": false,
   "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": true,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": true
@@ -5159,58 +5159,23 @@
   "site": {
    "domain": "aspendental.com",
    "url": "https://www.aspendental.com",
-   "reachable": true,
-   "status": 200,
-   "title": "Aspen Dental | Find a Dentist Near You for Dental Care",
+   "reachable": false,
+   "status": 403,
+   "title": null,
    "claudeBotStatus": 200,
    "llms": {
     "present": false
    },
    "jsonLd": {
-    "blocks": 2,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "WebPage",
-     "MedicalOrganization",
-     "ContactPoint",
-     "PostalAddress",
-     "Country"
-    ],
-    "business": {
-     "type": "MedicalOrganization",
-     "fields": [
-      "name",
-      "address",
-      "telephone",
-      "sameAs",
-      "areaServed",
-      "url",
-      "logo",
-      "image",
-      "description",
-      "medicalSpecialty",
-      "email"
-     ],
-     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"MedicalOrganization\",\n  \"name\": \"Aspen Dental\",\n  \"url\": \"https://www.aspendental.com/\",\n  \"telephone\": \"+1-800-277-3633\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"800 W. Fulton Market\",\n    \"addressLocality\": \"Chicago\",\n    \"addressRegion\": \"IL\",\n    \"postalCode\": \"60607\",\n    \"addressCountry\": \"US\"\n  },\n  \"areaServed\": {\n    \"@type\": \"Country\",\n    \"name\": \"US\"\n  },\n  \"medicalSpecialty\": [\n    \"https://schema.org/Dentistry\"\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/AspenDental/\",\n    \"https://www.instagram.com/aspendental/\",\n    \"https://www.linkedin.com/company/aspen-dental/\"\n  ]\n}"
-    },
+    "types": [],
+    "business": null,
     "actions": []
    },
    "booking": {
     "providers": [],
-    "links": [
-     {
-      "href": "/schedule-an-appointment/?fc=1038",
-      "label": "Book online"
-     },
-     {
-      "href": "/schedule-an-appointment/?fc=1038",
-      "label": "Book online"
-     },
-     {
-      "href": "/schedule-an-appointment/dentures/?fc=1038",
-      "label": "Book online"
-     }
-    ]
+    "links": []
    },
    "robots": {
     "GPTBot": "allowed",
@@ -5222,8 +5187,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:03.969Z"
+   "sitemap": false,
+   "collectedAt": "2026-12-11T06:38:15.117Z"
   },
   "fecto": null
  },
@@ -10588,7 +10553,7 @@
  "brightnow.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:05.598Z",
-  "lastChecked": "2026-12-09T13:58:05.598Z",
+  "lastChecked": "2026-12-11T06:38:15.700Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -10679,7 +10644,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:05.598Z"
+   "collectedAt": "2026-12-11T06:38:15.700Z"
   },
   "fecto": null
  },
@@ -12214,7 +12179,7 @@
  "carbonenewyork.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:06.034Z",
-  "lastChecked": "2026-12-09T13:58:06.034Z",
+  "lastChecked": "2026-12-11T06:38:15.830Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -12271,7 +12236,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:06.034Z"
+   "collectedAt": "2026-12-11T06:38:15.830Z"
   },
   "fecto": null
  },
@@ -12776,7 +12741,7 @@
  "castledental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:06.935Z",
-  "lastChecked": "2026-12-09T13:58:06.935Z",
+  "lastChecked": "2026-12-11T06:38:16.699Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -12849,7 +12814,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:06.935Z"
+   "collectedAt": "2026-12-11T06:38:16.699Z"
   },
   "fecto": null
  },
@@ -16170,7 +16135,7 @@
  "cloudflare.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:03.806Z",
-  "lastChecked": "2026-12-09T13:58:03.806Z",
+  "lastChecked": "2026-12-11T06:38:14.531Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:03.806Z",
   "signals": {
@@ -16254,7 +16219,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:03.806Z"
+   "collectedAt": "2026-12-11T06:38:14.531Z"
   },
   "fecto": null
  },
@@ -19507,7 +19472,7 @@
  "cursor.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:04.660Z",
-  "lastChecked": "2026-12-09T13:58:04.660Z",
+  "lastChecked": "2026-12-11T06:38:14.643Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:04.660Z",
   "signals": {
@@ -19529,7 +19494,7 @@
     "valid": true,
     "title": "SpaceXSI Docs",
     "summary": "Official SpaceXSI (xAI) developer documentation at https://docs.grok.com — Grok models, REST API reference, SDKs, guides, pricing, and app docs. The API is served at https://api.x.ai.",
-    "links": 591,
+    "links": 597,
     "sections": [
      "API",
      "API Reference",
@@ -19551,7 +19516,7 @@
      "Machine-readable resources",
      "Optional"
     ],
-    "lines": 655,
+    "lines": 661,
     "generator": null,
     "handwritten": true,
     "excerpt": "# SpaceXSI Docs\n\n> Official SpaceXSI (xAI) developer documentation at https://docs.grok.com — Grok models, REST API reference, SDKs, guides, pricing, and app docs. The API is served at https://api.x.ai.\n\nEvery documentation page is available as markdown: append `.md` to its URL, or request the page URL with an `Accept: text/markdown` header.\n\nAdd the programming language you want code examples in to the `Accept-Language` header (for example `Accept-Language: en, python`) to receive only that language’s examples. Pin an SDK with a subtag: `python-xai`, `python-openai`, `javascript-ai-sdk`, `javascript-openai`.\n\n## API\n\n- [Get Started](https://docs.grok.com/developers/quickstart.md)\n- [Get Started — Overview](https://docs.grok.com/overview.md)\n- [Get Started — Grok 4.7](https://docs.grok.com/developers/grok-4-7.md)\n- [Get Started — Models](https://docs.grok.com/developers/models.md)"
@@ -19593,7 +19558,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:04.660Z"
+   "collectedAt": "2026-12-11T06:38:14.643Z"
   },
   "fecto": null
  },
@@ -26255,7 +26220,7 @@
  "elevenlabs.io": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:05.532Z",
-  "lastChecked": "2026-12-09T13:58:05.532Z",
+  "lastChecked": "2026-12-11T06:38:15.150Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:05.532Z",
   "signals": {
@@ -26340,7 +26305,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:05.532Z"
+   "collectedAt": "2026-12-11T06:38:15.150Z"
   },
   "fecto": null
  },
@@ -28920,7 +28885,7 @@
  "fixmywebs.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:05.028Z",
-  "lastChecked": "2026-12-09T13:58:05.028Z",
+  "lastChecked": "2026-12-11T06:38:16.275Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:05.028Z",
   "signals": {
@@ -28955,15 +28920,17 @@
     "excerpt": "# Fixmywebs\n\n> Award-winning digital design agency in San Leandro, California. Logo design, website design & development, mobile apps, digital marketing, SEO, print design, and whiteboard animation.\n\nSite: https://fixmywebs.com\nContact: info@fixmywebs.com\nPhone: +1 (510) 216-7072\n\n## Primary pages\n\n- [Home](https://fixmywebs.com/): Top-notch website design & development agency in San Leandro, California.\n- [About](https://fixmywebs.com/about): Creative design agency in San Leandro — story, team, and approach.\n- [Contact](https://fixmywebs.com/contact): Contact Fixmywebs for logo, website, app, and marketing projects.\n- [Pricing](https://fixmywebs.com/pricing): Affordable packages for logo, website, animation, apps, and marketing."
    },
    "jsonLd": {
-    "blocks": 4,
+    "blocks": 3,
     "parseErrors": 0,
     "types": [
      "Organization",
      "ContactPoint",
      "LocalBusiness",
      "PostalAddress",
+     "GeoCoordinates",
+     "OpeningHoursSpecification",
      "WebSite",
-     "WebPage"
+     "SearchAction"
     ],
     "business": {
      "type": "LocalBusiness",
@@ -28971,18 +28938,31 @@
       "name",
       "address",
       "telephone",
+      "openingHoursSpecification",
+      "geo",
       "priceRange",
+      "sameAs",
       "url",
       "image",
       "email"
      ],
-     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Fixmywebs\",\n  \"url\": \"https://fixmywebs.com\",\n  \"telephone\": \"+1-510-216-7072\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"San Leandro\",\n    \"addressRegion\": \"CA\",\n    \"addressCountry\": \"US\"\n  }\n}"
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Fixmywebs\",\n  \"url\": \"https://fixmywebs.com\",\n  \"telephone\": \"+1-510-216-7072\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"San Leandro\",\n    \"addressRegion\": \"CA\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 37.7249,\n    \"longitude\": -122.1561\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\"\n      ],\n      \"opens\": \"09:00\",\n      \"closes\": \"18:00\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/fixmywebs\",\n    \"https://twitter.com/FixWebs\",\n    \"https://www.instagram.com/fixmywebs\"\n  ]\n}"
     },
-    "actions": []
+    "actions": [
+     {
+      "type": "SearchAction",
+      "target": "https://fixmywebs.com/blogs?q={search_term_string}"
+     }
+    ]
    },
    "booking": {
     "providers": [],
-    "links": []
+    "links": [
+     {
+      "href": "javascript:;",
+      "label": "Request a Quote"
+     }
+    ]
    },
    "robots": {
     "GPTBot": "allowed",
@@ -28995,7 +28975,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:05.028Z"
+   "collectedAt": "2026-12-11T06:38:16.275Z"
   },
   "fecto": {
    "score": 59,
@@ -30765,23 +30745,23 @@
  "gentledental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:07.170Z",
-  "lastChecked": "2026-12-09T13:58:07.170Z",
-  "listed": false,
-  "listedSince": null,
+  "lastChecked": "2026-12-11T06:38:16.962Z",
+  "listed": true,
+  "listedSince": "2026-12-11T06:38:16.962Z",
   "signals": {
    "llmsTxt": true,
-   "businessRecord": false,
+   "businessRecord": true,
    "actionPath": false,
    "declaredAction": false,
-   "aiCrawlersAllowed": false
+   "aiCrawlersAllowed": true
   },
   "site": {
    "domain": "gentledental.com",
-   "url": "https://gentledental.com",
-   "reachable": false,
-   "status": 400,
-   "title": null,
-   "claudeBotStatus": 400,
+   "url": "https://www.gentledental.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Find A Dentist | Dental Care Services | Gentle Dental of New England",
+   "claudeBotStatus": 200,
    "llms": {
     "present": true,
     "valid": true,
@@ -30802,15 +30782,62 @@
     "excerpt": "# Find A Dentist | Dental Care Services | Gentle Dental of New England\n\nFind a local dentist near you at one of our 40+ MA & NH locations. Gentle Dental is committed to providing affordable multi-specialty dental care.\n\n## Locations\n- [Arlington](https://www.gentledental.com/dental-offices/ma/arlington): A local dental office providing comprehensive dental services.\n- [Attleboro](https://www.gentledental.com/dental-offices/ma/attleboro): Offers a range of dental care options for patients.\n- [Belmont](https://www.gentledental.com/dental-offices/ma/belmont): Provides multi-specialty dental services in a convenient location.\n- [Beverly](https://www.gentledental.com/dental-offices/ma/beverly): A dental practice focused on patient comfort and care.\n- [Boston](https://www.gentledental.com/dental-offices/ma/boston): Central location offering a variety of dental services.\n- [Boston - Newbury St](https://www.gentledental.com/dental-offices/ma/boston/newbury-st): A specialized dental office in the heart of Boston.\n- [Brighton](https://www.gentledental.com/dental-offices/ma/boston/brighton): Local dental care provider with a focus on community health.\n- [Jamaica Plain](https://www.gentledental.com/dental-offices/ma/boston/jamaica-plain): Offers comprehensive dental services for all ages.\n- [South Boston](https://www.gentledental.com/dental-offices/ma/boston/south-boston): A welcoming dent"
    },
    "jsonLd": {
-    "blocks": 0,
+    "blocks": 3,
     "parseErrors": 0,
-    "types": [],
-    "business": null,
-    "actions": []
+    "types": [
+     "WebPage",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "FAQPage",
+     "Question",
+     "Answer",
+     "Organization",
+     "ImageObject",
+     "QuantitativeValue",
+     "State",
+     "Brand",
+     "OfferCatalog",
+     "Offer",
+     "Service"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "name",
+      "sameAs",
+      "areaServed",
+      "url",
+      "logo",
+      "image",
+      "description",
+      "hasOfferCatalog"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"Gentle Dental of New England\",\n  \"url\": \"https://www.gentledental.com/\",\n  \"areaServed\": [\n    {\n      \"@type\": \"State\",\n      \"name\": \"Massachusetts\"\n    },\n    {\n      \"@type\": \"State\",\n      \"name\": \"New Hampshire\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/GentleDental\",\n    \"https://twitter.com/gentledentalne\",\n    \"https://www.youtube.com/user/GentleDental1\"\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Dental Services\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Cosmetic Dentistry\"\n        }\n      },\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Emergency Dental Care\"\n        }\n      }\n    ]\n  }\n}"
+    },
+    "actions": [
+     {
+      "type": "SearchAction",
+      "target": "https://www.gentledental.com/search?q={search_term_string}"
+     }
+    ]
    },
    "booking": {
     "providers": [],
-    "links": []
+    "links": [
+     {
+      "href": "/dental-offices",
+      "label": "Book Now"
+     },
+     {
+      "href": "/dental-offices",
+      "label": "Book Now"
+     },
+     {
+      "href": "/dental-offices",
+      "label": "Book Now"
+     }
+    ]
    },
    "robots": {
     "GPTBot": "allowed",
@@ -30823,9 +30850,14 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:07.170Z"
+   "collectedAt": "2026-12-11T06:38:16.962Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-11T06:38:20.856Z"
+  }
  },
  "georgebrazilhvac.com": {
   "industry": "home-services",
@@ -34548,7 +34580,7 @@
  "heydayskincare.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:07.099Z",
-  "lastChecked": "2026-12-09T13:58:07.099Z",
+  "lastChecked": "2026-12-11T06:38:16.896Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -34609,7 +34641,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:07.099Z"
+   "collectedAt": "2026-12-11T06:38:16.896Z"
   },
   "fecto": null
  },
@@ -36135,7 +36167,7 @@
  "hupy.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:04.853Z",
-  "lastChecked": "2026-12-09T13:58:04.853Z",
+  "lastChecked": "2026-12-11T06:38:15.060Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -36197,7 +36229,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:04.853Z"
+   "collectedAt": "2026-12-11T06:38:15.060Z"
   },
   "fecto": null
  },
@@ -42793,7 +42825,7 @@
  "koraaesthetics.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:05.861Z",
-  "lastChecked": "2026-12-09T13:58:05.861Z",
+  "lastChecked": "2026-12-11T06:38:16.267Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:05.861Z",
   "signals": {
@@ -42895,7 +42927,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:05.861Z"
+   "collectedAt": "2026-12-11T06:38:16.267Z"
   },
   "fecto": {
    "score": 80,
@@ -47982,7 +48014,7 @@
  "majorfoodgroup.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:06.966Z",
-  "lastChecked": "2026-12-09T13:58:06.966Z",
+  "lastChecked": "2026-12-11T06:38:16.362Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -48024,7 +48056,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:06.966Z"
+   "collectedAt": "2026-12-11T06:38:16.362Z"
   },
   "fecto": null
  },
@@ -49808,7 +49840,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:10.084Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-11T06:38:23.853Z"
+  }
  },
  "miamipsychology.com": {
   "industry": "health-and-wellness",
@@ -50050,7 +50087,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:35.751Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 31,
+   "grade": "poor",
+   "findings": 5,
+   "scannedAt": "2026-12-11T06:38:24.242Z"
+  }
  },
  "middletondentistry.com": {
   "industry": "dental",
@@ -52034,7 +52076,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:08.847Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-11T06:38:25.480Z"
+  }
  },
  "mrhandyman.com": {
   "industry": "home-services",
@@ -52112,12 +52159,17 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:32.104Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 64,
+   "grade": "needs-work",
+   "findings": 2,
+   "scannedAt": "2026-12-11T06:38:26.798Z"
+  }
  },
  "mrrooter.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:07.353Z",
-  "lastChecked": "2026-12-09T13:58:07.353Z",
+  "lastChecked": "2026-12-11T06:38:16.927Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:07.353Z",
   "signals": {
@@ -52203,9 +52255,14 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:07.353Z"
+   "collectedAt": "2026-12-11T06:38:16.927Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-11T06:38:28.086Z"
+  }
  },
  "musiccitypsych.com": {
   "industry": "health-and-wellness",
@@ -52583,7 +52640,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:49.694Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 77,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-11T06:38:30.033Z"
+  }
  },
  "mydentistpensacola.com": {
   "industry": "dental",
@@ -53712,7 +53774,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:42.053Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 77,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-11T06:38:34.036Z"
+  }
  },
  "nicklesdental.com": {
   "industry": "dental",
@@ -53799,7 +53866,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:59.884Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-11T06:38:34.568Z"
+  }
  },
  "nmsmilecenter.com": {
   "industry": "dental",
@@ -53898,7 +53970,7 @@
  "noburestaurants.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:04.284Z",
-  "lastChecked": "2026-12-09T13:58:04.284Z",
+  "lastChecked": "2026-12-11T06:38:14.889Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -53945,7 +54017,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:04.284Z"
+   "collectedAt": "2026-12-11T06:38:14.889Z"
   },
   "fecto": null
  },
@@ -54783,7 +54855,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:48.373Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 67,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-11T06:49:05.719Z"
+  }
  },
  "nuxt.com": {
   "industry": "saas-and-dev-tools",
@@ -55039,7 +55116,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:09.362Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 82,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-11T06:49:09.585Z"
+  }
  },
  "nytherapypractice.com": {
   "industry": "health-and-wellness",
@@ -55130,7 +55212,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:48.298Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 67,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-11T06:49:10.607Z"
+  }
  },
  "oakharborwebdesigns.com": {
   "industry": "agencies-and-consultants",
@@ -55289,7 +55376,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:57.370Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-11T06:49:14.573Z"
+  }
  },
  "odysseydesignco.com": {
   "industry": "agencies-and-consultants",
@@ -55614,7 +55706,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:52.377Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-11T06:49:15.556Z"
+  }
  },
  "once-ui.com": {
   "industry": "saas-and-dev-tools",
@@ -55795,7 +55892,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:45:47.858Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 67,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-11T06:49:17.222Z"
+  }
  },
  "onemedical.com": {
   "industry": "health-and-wellness",
@@ -56597,7 +56699,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:11.402Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-11T06:49:18.689Z"
+  }
  },
  "orkin.com": {
   "industry": "home-services",
@@ -56693,7 +56800,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:21.773Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-11T06:49:20.211Z"
+  }
  },
  "orm.drizzle.team": {
   "industry": "saas-and-dev-tools",
@@ -57025,7 +57137,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:45.035Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-11T06:49:21.282Z"
+  }
  },
  "ovirank.com": {
   "industry": "saas-and-dev-tools",
@@ -57508,7 +57625,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:16.319Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 40,
+   "grade": "poor",
+   "findings": 5,
+   "scannedAt": "2026-12-11T06:59:57.793Z"
+  }
  },
  "parkwaydentalnm.com": {
   "industry": "dental",
@@ -57616,7 +57738,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:52.698Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 75,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-11T06:59:59.484Z"
+  }
  },
  "parseable.com": {
   "industry": "saas-and-dev-tools",
@@ -57795,7 +57922,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:25.668Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 64,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-11T07:00:01.950Z"
+  }
  },
  "pastaclean.tv": {
   "industry": "saas-and-dev-tools",
@@ -58165,7 +58297,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:24.017Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-11T07:00:11.355Z"
+  }
  },
  "perfectteeth.com": {
   "industry": "dental",
@@ -59129,7 +59266,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:31.222Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 81,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-11T07:00:17.145Z"
+  }
  },
  "pittsburghwebdevelopment.com": {
   "industry": "agencies-and-consultants",
@@ -60027,7 +60169,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:06.981Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 76,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-11T07:00:20.063Z"
+  }
  },
  "prisma.io": {
   "industry": "saas-and-dev-tools",
@@ -60278,7 +60425,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:46.558Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-11T07:00:21.290Z"
+  }
  },
  "prompt-kit.com": {
   "industry": "saas-and-dev-tools",
@@ -60527,7 +60679,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:13.886Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 81,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-11T07:00:26.462Z"
+  }
  },
  "psdentistry.com": {
   "industry": "dental",
@@ -60797,7 +60954,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:27.166Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 80,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-11T07:00:27.971Z"
+  }
  },
  "purebarre.com": {
   "industry": "health-and-wellness",
@@ -61475,7 +61637,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:37.617Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-11T07:11:07.229Z"
+  }
  },
  "ramoslaw.com": {
   "industry": "legal",
@@ -61581,7 +61748,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:11.997Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 79,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-11T07:11:09.533Z"
+  }
  },
  "randomizepro.com": {
   "industry": "saas-and-dev-tools",
@@ -62470,7 +62642,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:03.564Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 79,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-11T07:11:10.155Z"
+  }
  },
  "reown.com": {
   "industry": "saas-and-dev-tools",
@@ -73008,7 +73185,7 @@
  "thebarnesfirm.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:05.055Z",
-  "lastChecked": "2026-12-09T13:58:05.055Z",
+  "lastChecked": "2026-12-11T06:38:15.733Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -73075,7 +73252,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:05.055Z"
+   "collectedAt": "2026-12-11T06:38:15.733Z"
   },
   "fecto": null
  },
@@ -78582,7 +78759,7 @@
  "v9digital.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:06.639Z",
-  "lastChecked": "2026-12-09T13:58:06.639Z",
+  "lastChecked": "2026-12-11T06:38:16.442Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:06.639Z",
   "signals": {
@@ -78604,17 +78781,17 @@
     "valid": true,
     "title": "Volume Nine",
     "summary": "Organic Digital Marketing, Denver",
-    "links": 416,
+    "links": 418,
     "sections": [
      "Pages",
      "Success Stories",
      "Guides",
      "Optional"
     ],
-    "lines": 439,
+    "lines": 441,
     "generator": null,
     "handwritten": true,
-    "excerpt": "# Volume Nine\n\n> Organic Digital Marketing, Denver\n\n## Pages\n\n- [Home](https://www.v9digital.com/): Ready to build a steady stream of traffic and new customers through digital marketing? We've helped hundreds of businesses turn up their revenue - now, it's your opportunity to grow.\n- [Offer: Digital Marketing Checkup](https://www.v9digital.com/checkup/): Get a senior V9 strategist's second opinion on your marketing: a site review, a 45-minute consult and clear takeaways. $499, credited toward any program.\n- [Volume Nine Awards](https://www.v9digital.com/volume-nine-awards/): See the awards and recognition Volume Nine has earned for SEO, AI search and digital marketing work that drives real results for our clients.\n- [Press Page](https://www.v9digital.com/press-page/): Press resources for Volume Nine (V9), the Denver digital marketing agency: company facts, leadership, brand names and media contacts.\n- [How We Use AI](https://www.v9digital.com/about-v9/how-we-use-ai/): AI supports our team, but people stay in charge. Every deliverable is shaped, reviewed, and approved by a real member of the Volume Nine team.\n- [Denver SEO](https://www.v9digital.com/denver-seo/): With decades of SEO experience, we help companies both large and small to maximize their organic search presence in the Denver area. We love Denver and look forward to seeing how we can help local brands.\n- [Services](h"
+    "excerpt": "# Volume Nine\n\n> Organic Digital Marketing, Denver\n\n## Pages\n\n- [Home](https://www.v9digital.com/): Ready to build a steady stream of traffic and new customers through digital marketing? We've helped hundreds of businesses turn up their revenue - now, it's your opportunity to grow.\n- [A faster, safer website that brings in leads.](https://www.v9digital.com/website-rebuild/): Volume Nine builds new custom websites, improves current ones, or moves your design as is to a faster, more secure platform, with your rankings protected.\n- [Offer: Digital Marketing Checkup](https://www.v9digital.com/checkup/): Get a senior V9 strategist's second opinion on your marketing: a site review, a 45-minute consult and clear takeaways. $499, credited toward any program.\n- [Volume Nine Awards](https://www.v9digital.com/volume-nine-awards/): See the awards and recognition Volume Nine has earned for SEO, AI search and digital marketing work that drives real results for our clients.\n- [Press Page](https://www.v9digital.com/press-page/): Press resources for Volume Nine (V9), the Denver digital marketing agency: company facts, leadership, brand names and media contacts.\n- [How We Use AI](https://www.v9digital.com/about-v9/how-we-use-ai/): AI supports our team, but people stay in charge. Every deliverable is shaped, reviewed, and approved by a real member of the Volume Nine team.\n- [Denver SEO](https://w"
    },
    "jsonLd": {
     "blocks": 2,
@@ -78684,7 +78861,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:06.639Z"
+   "collectedAt": "2026-12-11T06:38:16.442Z"
   },
   "fecto": null
  },
@@ -81636,7 +81813,7 @@
  "westerndental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:05.393Z",
-  "lastChecked": "2026-12-09T13:58:05.393Z",
+  "lastChecked": "2026-12-11T06:38:15.839Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -81726,7 +81903,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:05.393Z"
+   "collectedAt": "2026-12-11T06:38:15.839Z"
   },
   "fecto": null
  },
@@ -84230,7 +84407,7 @@
  "zindalaw.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:04.457Z",
-  "lastChecked": "2026-12-09T13:58:04.457Z",
+  "lastChecked": "2026-12-11T06:38:14.459Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -84272,7 +84449,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:04.457Z"
+   "collectedAt": "2026-12-11T06:38:14.459Z"
   },
   "fecto": null
  },

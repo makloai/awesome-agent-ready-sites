@@ -2,7 +2,7 @@
 
 Software companies with llms.txt files and clean structured data. Most of the real llms.txt examples live here.
 
-Updated 2026-12-09 · 552 sites checked · 227 listed · [back to the list](../README.md)
+Updated 2026-12-11 · 552 sites checked · 227 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -3708,7 +3708,7 @@ AI assistants make things up: an outdated fact, an invented citation, or true se
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ Organization (5 fields) | — | — | allowed |
 
-<details><summary>llms.txt · custom summary · 655 lines, 591 links</summary>
+<details><summary>llms.txt · custom summary · 661 lines, 597 links</summary>
 
 ~~~markdown
 # SpaceXSI Docs

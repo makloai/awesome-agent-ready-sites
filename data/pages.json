@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "repo": "https://github.com/makloai/awesome-agent-ready-sites",
  "total": {
   "checked": 1041,
   "reachable": 928,
-  "listed": 366,
+  "listed": 367,
   "pct": {
    "businessRecord": 64,
    "declaredAction": 2,
@@ -19,9 +19,9 @@
   "counts": {
    "checked": 1041,
    "reachable": 928,
-   "listed": 366,
-   "llmsTxt": 517,
-   "llmsGenerated": 133,
+   "listed": 367,
+   "llmsTxt": 518,
+   "llmsGenerated": 134,
    "businessRecord": 597,
    "declaredAction": 18,
    "bookingProvider": 95,
@@ -36,7 +36,7 @@
    "name": "Dental",
    "checked": 137,
    "reachable": 114,
-   "listed": 36,
+   "listed": 37,
    "pct": {
     "businessRecord": 80,
     "declaredAction": 4,
@@ -44,16 +44,16 @@
     "blocksAi": 17,
     "blockedByRobots": 6,
     "blockedByServer": 17,
-    "llmsTxt": 32,
-    "llmsGenerated": 46,
+    "llmsTxt": 33,
+    "llmsGenerated": 47,
     "sitemap": 96
    },
    "counts": {
     "checked": 137,
     "reachable": 114,
-    "listed": 36,
-    "llmsTxt": 37,
-    "llmsGenerated": 17,
+    "listed": 37,
+    "llmsTxt": 38,
+    "llmsGenerated": 18,
     "businessRecord": 91,
     "declaredAction": 4,
     "bookingProvider": 16,
@@ -69,29 +69,29 @@
     ],
     [
      "Organization",
-     24
+     25
     ],
     [
      "LocalBusiness",
      7
     ],
     [
-     "MedicalOrganization",
-     2
+     "MedicalBusiness",
+     1
     ],
     [
-     "MedicalBusiness",
+     "MedicalOrganization",
      1
     ]
    ],
    "fieldCoverage": [
     [
      "address",
-     77
+     76
     ],
     [
      "telephone",
-     76
+     75
     ],
     [
      "openingHours",
@@ -175,8 +175,23 @@
       "Flex Dental"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 77,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#capital-dental"
+    },
+    {
+     "name": "Parkway Dental",
+     "domain": "parkwaydentalnm.com",
+     "url": "https://www.parkwaydentalnm.com",
+     "industry": "dental",
+     "businessType": "Dentist",
+     "fields": 16,
+     "actions": [],
+     "providers": [
+      "NexHealth"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 75,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#parkway-dental"
     },
     {
      "name": "Bowers & Oki Family Dentistry",
@@ -222,21 +237,6 @@
      "llmsTxt": true,
      "fectoScore": 65,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#james-dental"
-    },
-    {
-     "name": "Parkway Dental",
-     "domain": "parkwaydentalnm.com",
-     "url": "https://www.parkwaydentalnm.com",
-     "industry": "dental",
-     "businessType": "Dentist",
-     "fields": 16,
-     "actions": [],
-     "providers": [
-      "NexHealth"
-     ],
-     "llmsTxt": true,
-     "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#parkway-dental"
     },
     {
      "name": "Sheyenne Dental",
@@ -367,6 +367,19 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#dolman-law-group"
     },
     {
+     "name": "Ramos Law",
+     "domain": "ramoslaw.com",
+     "url": "https://www.ramoslaw.com",
+     "industry": "legal",
+     "businessType": "LegalService",
+     "fields": 12,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 79,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#ramos-law"
+    },
+    {
      "name": "Dansker &amp; Aspromonte Associates LLP",
      "domain": "dandalaw.com",
      "url": "https://www.dandalaw.com",
@@ -406,19 +419,6 @@
      "llmsTxt": true,
      "fectoScore": 71,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#lawrank"
-    },
-    {
-     "name": "Ramos Law",
-     "domain": "ramoslaw.com",
-     "url": "https://www.ramoslaw.com",
-     "industry": "legal",
-     "businessType": "LegalService",
-     "fields": 12,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#ramos-law"
     },
     {
      "name": "Sweet James Accident Attorneys",
@@ -557,6 +557,19 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#horizon"
     },
     {
+     "name": "Mr. Electric",
+     "domain": "mrelectric.com",
+     "url": "https://mrelectric.com",
+     "industry": "home-services",
+     "businessType": "Organization",
+     "fields": 6,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 71,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#mr-electric"
+    },
+    {
      "name": "Four Seasons Heating, Air Conditioning, Plumbing, Electric",
      "domain": "fourseasonsheatingcooling.com",
      "url": "https://www.fourseasonsheatingcooling.com",
@@ -568,6 +581,19 @@
      "llmsTxt": true,
      "fectoScore": 70,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#four-seasons-heating-air-conditioning-plumbing-electric"
+    },
+    {
+     "name": "Mr. Rooter Plumbing",
+     "domain": "mrrooter.com",
+     "url": "https://www.mrrooter.com",
+     "industry": "home-services",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 69,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#mr-rooter-plumbing"
     },
     {
      "name": "Aire Serv",
@@ -583,43 +609,19 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#aire-serv"
     },
     {
-     "name": "Mr. Electric",
-     "domain": "mrelectric.com",
-     "url": "https://mrelectric.com",
+     "name": "One Hour Heating & Air Conditioning",
+     "domain": "onehourheatandair.com",
+     "url": "https://www.onehourheatandair.com",
      "industry": "home-services",
      "businessType": "Organization",
-     "fields": 6,
+     "fields": 3,
      "actions": [],
-     "providers": [],
+     "providers": [
+      "Cal.com"
+     ],
      "llmsTxt": true,
-     "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#mr-electric"
-    },
-    {
-     "name": "Mr. Handyman",
-     "domain": "mrhandyman.com",
-     "url": "https://www.mrhandyman.com",
-     "industry": "home-services",
-     "businessType": "Organization",
-     "fields": 5,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#mr-handyman"
-    },
-    {
-     "name": "Mr. Rooter Plumbing",
-     "domain": "mrrooter.com",
-     "url": "https://www.mrrooter.com",
-     "industry": "home-services",
-     "businessType": "Organization",
-     "fields": 5,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#mr-rooter-plumbing"
+     "fectoScore": 67,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#one-hour-heating--air-conditioning"
     }
    ],
    "sampleJsonLd": {
@@ -762,6 +764,19 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#through-therapy-collective"
     },
     {
+     "name": "Puget Sound Psychotherapy and Psychiatry",
+     "domain": "pugetpsychotherapy.com",
+     "url": "https://pugetpsychotherapy.com",
+     "industry": "health-and-wellness",
+     "businessType": "MedicalBusiness",
+     "fields": 13,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 80,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#puget-sound-psychotherapy-and-psychiatry"
+    },
+    {
      "name": "Beyond Your Valley",
      "domain": "beyondyourvalley.com",
      "url": "https://www.beyondyourvalley.com",
@@ -773,6 +788,19 @@
      "llmsTxt": true,
      "fectoScore": 71,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#beyond-your-valley"
+    },
+    {
+     "name": "Orangetheory Fitness",
+     "domain": "orangetheory.com",
+     "url": "https://www.orangetheory.com",
+     "industry": "health-and-wellness",
+     "businessType": "Organization",
+     "fields": 8,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 71,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#orangetheory-fitness"
     },
     {
      "name": "BetterHelp",
@@ -788,43 +816,17 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#betterhelp"
     },
     {
-     "name": "The Compassion Practice",
-     "domain": "compassionify.com",
-     "url": "https://compassionify.com",
+     "name": "Nourish",
+     "domain": "nourish.com",
+     "url": "https://www.nourish.com",
      "industry": "health-and-wellness",
-     "businessType": "ProfessionalService",
-     "fields": 14,
+     "businessType": "MedicalOrganization",
+     "fields": 7,
      "actions": [],
      "providers": [],
      "llmsTxt": true,
      "fectoScore": 67,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#the-compassion-practice"
-    },
-    {
-     "name": "Indy Therapy and Counseling",
-     "domain": "indytc.com",
-     "url": "https://www.indytc.com",
-     "industry": "health-and-wellness",
-     "businessType": "LocalBusiness",
-     "fields": 5,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": 60,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#indy-therapy-and-counseling"
-    },
-    {
-     "name": "Growth Oriented Counseling & Consulting (GOCaC)",
-     "domain": "gocac.org",
-     "url": "https://www.gocac.org",
-     "industry": "health-and-wellness",
-     "businessType": "LocalBusiness",
-     "fields": 5,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": 51,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#growth-oriented-counseling--consulting-gocac"
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#nourish"
     }
    ],
    "sampleJsonLd": {
@@ -1026,11 +1028,11 @@
     ],
     [
      "openingHours",
-     39
+     40
     ],
     [
      "geo",
-     26
+     27
     ],
     [
      "priceRange",
@@ -1046,7 +1048,7 @@
     ],
     [
      "sameAs",
-     71
+     72
     ],
     [
      "description",
@@ -1096,6 +1098,47 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#7-gold-agency"
     },
     {
+     "name": "NXT GEN WEB",
+     "domain": "nxtgenweb.com",
+     "url": "https://nxtgenweb.com",
+     "industry": "agencies-and-consultants",
+     "businessType": "ProfessionalService",
+     "fields": 10,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 82,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#nxt-gen-web"
+    },
+    {
+     "name": "Next Wave Services",
+     "domain": "nextwaveservices.com",
+     "url": "https://www.nextwaveservices.com",
+     "industry": "agencies-and-consultants",
+     "businessType": "ProfessionalService",
+     "fields": 13,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 77,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#next-wave-services"
+    },
+    {
+     "name": "Prime Web Design",
+     "domain": "primewebdesign.com",
+     "url": "https://www.primewebdesign.com",
+     "industry": "agencies-and-consultants",
+     "businessType": "ProfessionalService",
+     "fields": 14,
+     "actions": [],
+     "providers": [
+      "Calendly"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 76,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#prime-web-design"
+    },
+    {
      "name": "Gravity Dental Marketing",
      "domain": "gravitydental.com",
      "url": "https://gravitydental.com",
@@ -1120,47 +1163,6 @@
      "llmsTxt": true,
      "fectoScore": 74,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#dentalfone"
-    },
-    {
-     "name": "Gulf Coast Web Design & Marketing",
-     "domain": "gulfcoast.dev",
-     "url": "https://www.gulfcoast.dev",
-     "industry": "agencies-and-consultants",
-     "businessType": "ProfessionalService",
-     "fields": 13,
-     "actions": [],
-     "providers": [
-      "Cal.com"
-     ],
-     "llmsTxt": true,
-     "fectoScore": 74,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#gulf-coast-web-design--marketing"
-    },
-    {
-     "name": "JLB",
-     "domain": "jlbworks.com",
-     "url": "https://jlbworks.com",
-     "industry": "agencies-and-consultants",
-     "businessType": "Organization",
-     "fields": 11,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": 74,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#jlb"
-    },
-    {
-     "name": "Kansas City Web Design Pros",
-     "domain": "kansascitywebdesignpros.com",
-     "url": "https://kansascitywebdesignpros.com",
-     "industry": "agencies-and-consultants",
-     "businessType": "LocalBusiness",
-     "fields": 9,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": 73,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#kansas-city-web-design-pros"
     }
    ],
    "sampleJsonLd": {
@@ -1661,7 +1663,7 @@
       "Flex Dental"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 77,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#capital-dental"
     },
     {
@@ -1977,7 +1979,7 @@
       "NexHealth"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 75,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#parkway-dental"
     },
     {
@@ -2158,7 +2160,7 @@
       "Weave"
      ],
      "llmsTxt": false,
-     "fectoScore": null,
+     "fectoScore": 69,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#oakmont-family-dental"
     }
    ]
@@ -2339,7 +2341,7 @@
       "Zocdoc"
      ],
      "llmsTxt": false,
-     "fectoScore": null,
+     "fectoScore": 70,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#osuna-dental-care"
     }
    ]
@@ -2400,6 +2402,95 @@
      "blockedByServer": 17,
      "llmsTxt": 32,
      "llmsGenerated": 46,
+     "sitemap": 96
+    },
+    "legal": {
+     "reachable": 21,
+     "businessRecord": 81,
+     "declaredAction": 0,
+     "bookingProvider": 5,
+     "blocksAi": 5,
+     "blockedByRobots": 0,
+     "blockedByServer": 5,
+     "llmsTxt": 48,
+     "llmsGenerated": 30,
+     "sitemap": 100
+    },
+    "home-services": {
+     "reachable": 23,
+     "businessRecord": 65,
+     "declaredAction": 0,
+     "bookingProvider": 22,
+     "blocksAi": 0,
+     "blockedByRobots": 0,
+     "blockedByServer": 0,
+     "llmsTxt": 48,
+     "llmsGenerated": 0,
+     "sitemap": 100
+    },
+    "health-and-wellness": {
+     "reachable": 124,
+     "businessRecord": 70,
+     "declaredAction": 2,
+     "bookingProvider": 6,
+     "blocksAi": 10,
+     "blockedByRobots": 2,
+     "blockedByServer": 10,
+     "llmsTxt": 33,
+     "llmsGenerated": 39,
+     "sitemap": 98
+    },
+    "restaurants-and-hospitality": {
+     "reachable": 16,
+     "businessRecord": 19,
+     "declaredAction": 0,
+     "bookingProvider": 31,
+     "blocksAi": 13,
+     "blockedByRobots": 0,
+     "blockedByServer": 13,
+     "llmsTxt": 13,
+     "llmsGenerated": 0,
+     "sitemap": 75
+    },
+    "agencies-and-consultants": {
+     "reachable": 122,
+     "businessRecord": 83,
+     "declaredAction": 0,
+     "bookingProvider": 15,
+     "blocksAi": 16,
+     "blockedByRobots": 6,
+     "blockedByServer": 14,
+     "llmsTxt": 46,
+     "llmsGenerated": 48,
+     "sitemap": 98
+    },
+    "saas-and-dev-tools": {
+     "reachable": 508,
+     "businessRecord": 56,
+     "declaredAction": 2,
+     "bookingProvider": 8,
+     "blocksAi": 6,
+     "blockedByRobots": 3,
+     "blockedByServer": 4,
+     "llmsTxt": 71,
+     "llmsGenerated": 19,
+     "sitemap": 90
+    }
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "industries": {
+    "dental": {
+     "reachable": 114,
+     "businessRecord": 80,
+     "declaredAction": 4,
+     "bookingProvider": 14,
+     "blocksAi": 17,
+     "blockedByRobots": 6,
+     "blockedByServer": 17,
+     "llmsTxt": 33,
+     "llmsGenerated": 47,
      "sitemap": 96
     },
     "legal": {

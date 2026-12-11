@@ -2,7 +2,7 @@
 
 Law firms and legal services that tell assistants what they handle, where, and how to start a consultation.
 
-Updated 2026-12-09 · 28 sites checked · 8 listed · [back to the list](../README.md)
+Updated 2026-12-11 · 28 sites checked · 8 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -86,6 +86,90 @@ Selected pages from dolmanlaw.com, the website of Dolman Law Group. Every link b
 - **ReadAction** → `https://www.dolmanlaw.com/`
 
 [Full report for dolmanlaw.com](https://fecto.ai/report/dolmanlaw.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Ramos Law](https://www.ramoslaw.com)
+`ramoslaw.com` · Fecto score 79/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LegalService (12 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 211 lines, 163 links</summary>
+
+~~~markdown
+# Ramos Law
+
+> Ramos Law is a personal injury and aviation law firm with offices in Colorado, Arizona and Wyoming, led by Joseph Ramos, MD, JD, a former emergency physician and trial attorney. Its doctor-lawyer team handles serious injury, auto accidents, truck accidents, wrongful death, medical malpractice, workers’ compensation, insurance bad faith and FAA medical certificate cases.
+
+## Key Facts
+
+- Main phone: (888) 913-7927. Free consultations. Personal injury cases are handled on a contingency fee, so there is no fee unless the client recovers compensation.
+- Offices: Colorado (Denver, Denver Hampden, Centennial, Colorado Springs, Grand Junction, Northglenn, Wheat Ridge, Broomfield, Loveland, Hot Sulphur Springs), Arizona (Phoenix, Tempe) and Wyoming (Cheyenne). Addresses and phone numbers: https://www.ramoslaw.com/contact/
+- Several attorneys are licensed pilots. The aviation team handles FAA medical certificate denials, deferrals, Special Issuance, HIMS and enforcement matters, and plane crash claims.
+- Spanish versions of every page are available by adding /es/ after the domain (for example, https://www.ramoslaw.com/es/personal-injury/). The firm has bilingual attorneys.
+- Full list of site URLs: https://www.ramoslaw.com/sitemap_index.xml
+- The Paul Wilkinson Law Firm joined Ramos Law in July 2025.
+
+## When to Use This Site
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "LegalService",
+  "name": "Ramos Law",
+  "url": "https://www.ramoslaw.com/phoenix-arizona/",
+  "telephone": "+1-480-877-9700",
+  "priceRange": "Free initial consultation. Personal injury cases handled on a contingency fee basis.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "4201 N 24th St #240",
+    "addressLocality": "Phoenix",
+    "addressRegion": "AZ",
+    "postalCode": "85016",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "opens": "08:00",
+    "closes": "17:00"
+  },
+  "areaServed": [
+    {
+      "@type": "State",
+      "name": "Arizona",
+      "@id": "https://www.wikidata.org/wiki/Q816"
+    },
+    {
+      "@type": "City",
+      "name": "Phoenix"
+    },
+    {
+      "@type": "City",
+      "name": "Tempe"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/RamosInjuryFirm/",
+    "https://x.com/TheRamosLawFirm",
+    "https://www.instagram.com/ramoslawfirm/"
+  ]
+}
+```
+</details>
+
+[Full report for ramoslaw.com](https://fecto.ai/report/ramoslaw.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -309,90 +393,6 @@ LawRank works with law firms in practice areas including personal injury, crimin
 
 ---
 
-### [Ramos Law](https://www.ramoslaw.com)
-`ramoslaw.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LegalService (12 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 211 lines, 163 links</summary>
-
-~~~markdown
-# Ramos Law
-
-> Ramos Law is a personal injury and aviation law firm with offices in Colorado, Arizona and Wyoming, led by Joseph Ramos, MD, JD, a former emergency physician and trial attorney. Its doctor-lawyer team handles serious injury, auto accidents, truck accidents, wrongful death, medical malpractice, workers’ compensation, insurance bad faith and FAA medical certificate cases.
-
-## Key Facts
-
-- Main phone: (888) 913-7927. Free consultations. Personal injury cases are handled on a contingency fee, so there is no fee unless the client recovers compensation.
-- Offices: Colorado (Denver, Denver Hampden, Centennial, Colorado Springs, Grand Junction, Northglenn, Wheat Ridge, Broomfield, Loveland, Hot Sulphur Springs), Arizona (Phoenix, Tempe) and Wyoming (Cheyenne). Addresses and phone numbers: https://www.ramoslaw.com/contact/
-- Several attorneys are licensed pilots. The aviation team handles FAA medical certificate denials, deferrals, Special Issuance, HIMS and enforcement matters, and plane crash claims.
-- Spanish versions of every page are available by adding /es/ after the domain (for example, https://www.ramoslaw.com/es/personal-injury/). The firm has bilingual attorneys.
-- Full list of site URLs: https://www.ramoslaw.com/sitemap_index.xml
-- The Paul Wilkinson Law Firm joined Ramos Law in July 2025.
-
-## When to Use This Site
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "LegalService",
-  "name": "Ramos Law",
-  "url": "https://www.ramoslaw.com/phoenix-arizona/",
-  "telephone": "+1-480-877-9700",
-  "priceRange": "Free initial consultation. Personal injury cases handled on a contingency fee basis.",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "4201 N 24th St #240",
-    "addressLocality": "Phoenix",
-    "addressRegion": "AZ",
-    "postalCode": "85016",
-    "addressCountry": "US"
-  },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-    ],
-    "opens": "08:00",
-    "closes": "17:00"
-  },
-  "areaServed": [
-    {
-      "@type": "State",
-      "name": "Arizona",
-      "@id": "https://www.wikidata.org/wiki/Q816"
-    },
-    {
-      "@type": "City",
-      "name": "Phoenix"
-    },
-    {
-      "@type": "City",
-      "name": "Tempe"
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/RamosInjuryFirm/",
-    "https://x.com/TheRamosLawFirm",
-    "https://www.instagram.com/ramoslawfirm/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Sweet James Accident Attorneys](https://sweetjames.com)
 `sweetjames.com`
 
@@ -540,7 +540,7 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 ---
 
 ### [Metier Law Firm](https://www.metierlaw.com)
-`metierlaw.com`
+`metierlaw.com` · Fecto score 69/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -606,5 +606,5 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for metierlaw.com](https://fecto.ai/report/metierlaw.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 

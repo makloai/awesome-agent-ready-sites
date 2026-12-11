@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "total": {
     "checked": 1041,
     "reachable": 928,
-    "listed": 366,
-    "llmsTxt": 517,
-    "llmsGenerated": 133,
+    "listed": 367,
+    "llmsTxt": 518,
+    "llmsGenerated": 134,
     "businessRecord": 597,
     "declaredAction": 18,
     "bookingProvider": 95,
@@ -18,9 +18,9 @@
     "dental": {
       "checked": 137,
       "reachable": 114,
-      "listed": 36,
-      "llmsTxt": 37,
-      "llmsGenerated": 17,
+      "listed": 37,
+      "llmsTxt": 38,
+      "llmsGenerated": 18,
       "businessRecord": 91,
       "declaredAction": 4,
       "bookingProvider": 16,
