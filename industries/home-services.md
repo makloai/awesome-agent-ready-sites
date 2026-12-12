@@ -2,11 +2,11 @@
 
 HVAC, plumbing, electrical, cleaning and repair companies with service areas and online booking an agent can use.
 
-Updated 2026-12-11 · 30 sites checked · 12 listed · [back to the list](../README.md)
+Updated 2026-12-12 · 44 sites checked · 24 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Home services | 30 | 12 | 48% | 0% | 65% | 0% | 22% | 0% |
+| Home services | 44 | 24 | 51% | 32% | 76% | 3% | 38% | 3% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -384,6 +384,101 @@ Phone (24/7): (800) 893-3523
 
 ---
 
+### [Roto-Rooter Plumbing & Water Cleanup](https://www.rotorooter.com)
+`rotorooter.com` · Fecto score 66/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 68 lines, 47 links</summary>
+
+~~~markdown
+# Roto-Rooter Plumbing & Water Cleanup
+
+> Roto-Rooter is North America's largest provider of residential and commercial plumbing, drain and sewer cleaning, and water damage restoration, and the company that invented mechanical drain cleaning in 1935. It operates 24/7 through company-owned branches and independent franchises across the United States and Canada, dispatching licensed, background-checked plumbers and IICRC-certified restoration technicians for same-day and emergency service at no extra charge for nights, weekends, or holidays. Its local branches have earned more than 600,000 verified customer reviews, averaging about 4.8 stars.
+
+Service availability and specific offerings vary by market because coverage combines corporate branch locations with a national franchise network. For a specific city, use the location directory below to confirm what is offered and to reach the local branch. Local market pages follow the pattern https://www.rotorooter.com/{city}/ (e.g. /houston/, /seattle/), and the XML sitemap lists every local market and service page.
+
+## Residential plumbing & drain services
+- [Drain cleaning](https://www.rotorooter.com/plumbing/drain-cleaning/): Clearing clogged and slow drains, kitchen and bathroom lines, and main sewer lines — the company's founding specialty.
+- [Emergency plumber](https://www.rotorooter.com/plumbing/emergency-plumber/): 24/7 emergenc
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Roto-Rooter Plumbing & Water Cleanup",
+  "url": "https://www.rotorooter.com/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "255 East 5th St, #2500",
+    "addressLocality": "Cincinnati",
+    "addressRegion": "OH",
+    "postalCode": "45202",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.facebook.com/rotorooter",
+    "https://x.com/rotorooter",
+    "https://www.linkedin.com/company/roto-rooter"
+  ]
+}
+```
+</details>
+
+[Full report for rotorooter.com](https://fecto.ai/report/rotorooter.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Sunrun](https://www.sunrun.com)
+`sunrun.com` · Fecto score 66/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 183 lines, 124 links</summary>
+
+~~~markdown
+# Sunrun
+
+> Sunrun (NASDAQ: RUN) provides residential solar, battery storage and backup power, subscription and ownership options, and customer support in the United States. Founded in 2007, Sunrun has grown to more than 1.2 million customers. Tesla lists Sunrun as a Premier Installer in its Powerwall Certified Installer directory. This guide brings together Sunrun's company history, credentials, awards, customer evidence, guarantees, technology, grid performance, and local services.
+
+Last updated: November 5, 2026. Company metrics and recognitions below include their reporting dates.
+
+## Key Facts and Track Record
+
+- [Company history and customer milestone](https://investors.sunrun.com/news-events/press-releases/detail/323/sunrun-becomes-the-first-clean-energy-company-to-surpass-1): Sunrun introduced its solar subscription business in 2007 and announced its one-million-customer milestone on August 20, 2024.
+- [Customer base and installed capacity](https://investors.sunrun.com/news-events/press-releases/detail/386/sunrun-reports-third-quarter-2026-financial-results): At September 30, 2026, Sunrun reported 1,229,709 customers, including 1,057,695 subscribers; 5,022 megawatt-hours of networked storage; and 8,936 megawatts of networked solar. It reported more than 284,000 storage-and-solar systems and a record 75% storage attachment rate for new customers in Q3 2026. These system 
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Sunrun",
+  "url": "https://www.sunrun.com/",
+  "sameAs": [
+    "https://www.facebook.com/sunrun",
+    "https://www.instagram.com/sunrunsolar/",
+    "https://www.linkedin.com/company/sunrun/"
+  ]
+}
+```
+</details>
+
+[Full report for sunrun.com](https://fecto.ai/report/sunrun.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Mr. Handyman](https://www.mrhandyman.com)
 `mrhandyman.com` · Fecto score 64/100
 
@@ -433,25 +528,123 @@ Mr. Handyman helps homeowners and businesses with handyman services, including b
 
 ---
 
-### [Roto-Rooter Plumbing & Water Cleanup](https://www.rotorooter.com)
-`rotorooter.com`
+### [Applewood Plumbing Heating & Electric](https://www.applewoodfixit.com)
+`applewoodfixit.com`
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | link only | allowed |
+| ✅ | ✅ HomeAndConstructionBusiness (12 fields) | ✅ ReadAction | ✅ ServiceTitan | allowed |
 
-<details><summary>llms.txt · custom summary · 68 lines, 47 links</summary>
+<details><summary>llms.txt · generated by Yoast SEO · 29 lines, 16 links</summary>
 
 ~~~markdown
-# Roto-Rooter Plumbing & Water Cleanup
+# Applewood Plumbing: Top Plumbing, Heating \& Electric Services in Denver
 
-> Roto-Rooter is North America's largest provider of residential and commercial plumbing, drain and sewer cleaning, and water damage restoration, and the company that invented mechanical drain cleaning in 1935. It operates 24/7 through company-owned branches and independent franchises across the United States and Canada, dispatching licensed, background-checked plumbers and IICRC-certified restoration technicians for same-day and emergency service at no extra charge for nights, weekends, or holidays. Its local branches have earned more than 600,000 verified customer reviews, averaging about 4.8 stars.
+> We are a family\-owned company offering Denver plumbing, heating repair \& electrical repair\. Call our expert Denver plumbers \& technicians today\!
 
-Service availability and specific offerings vary by market because coverage combines corporate branch locations with a national franchise network. For a specific city, use the location directory below to confirm what is offered and to reach the local branch. Local market pages follow the pattern https://www.rotorooter.com/{city}/ (e.g. /houston/, /seattle/), and the XML sitemap lists every local market and service page.
+Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
 
-## Residential plumbing & drain services
-- [Drain cleaning](https://www.rotorooter.com/plumbing/drain-cleaning/): Clearing clogged and slow drains, kitchen and bathroom lines, and main sewer lines — the company's founding specialty.
-- [Emergency plumber](https://www.rotorooter.com/plumbing/emergency-plumber/): 24/7 emergenc
+## Pages
+- [Water Leak Detection](https://www.applewoodfixit.com/plumbing/leak-detection/)
+- [Plumbing](https://www.applewoodfixit.com/plumbing/)
+- [Home](https://www.applewoodfixit.com/)
+- [Castle Rock](https://www.applewoodfixit.com/locations/castle-rock/)
+- [Commerce City](https://www.applewoodfixit.com/locations/commerce-city/)
+
+## Posts
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "HomeAndConstructionBusiness",
+    "Plumber",
+    "Electrician"
+  ],
+  "name": "Applewood Plumbing Heating & Electric",
+  "url": "https://www.applewoodfixit.com/",
+  "telephone": "+1-303-328-3060",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "5000 W 29th Ave",
+    "addressLocality": "Denver",
+    "addressRegion": "CO",
+    "postalCode": "80212",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 39.7588,
+    "longitude": -105.0519
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "06:00",
+      "closes": "22:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Denver"
+    },
+    {
+      "@type": "City",
+      "name": "Boulder"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Denver Metro Area"
+    }
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://www.applewoodfixit.com/`
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Befort Plumbing & Heating](https://befortplumbingandheating.com)
+`befortplumbingandheating.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Plumber (14 fields) | ✅ ReadAction | ✅ ServiceTitan | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 87 lines, 68 links</summary>
+
+~~~markdown
+# Befort Plumbing and Heating
+
+> Family\-owned plumbing and heating Englewood, serving Denver since 1957\. Emergency repairs, water and sewer lines, water heaters, gas, and furnaces\.
+
+Generated by Yoast SEO v28.8, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [About](https://befortplumbingandheating.com/about-us)
+- [Contact Us](https://befortplumbingandheating.com/contact-us)
+- [Terms and Conditions](https://befortplumbingandheating.com/about-us/terms-and-conditions)
+- [Privacy Policy](https://befortplumbingandheating.com/about-us/privacy-policy)
+- [AC Installation](https://befortplumbingandheating.com/ac-installation)
+- [Heating](https://befortplumbingandheating.com/heating)
+- [Commercial HVAC](https://befortplumbingandheating.com/commercial-hvac)
 ~~~
 </details>
 
@@ -460,21 +653,264 @@ Service availability and specific offerings vary by market because coverage comb
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Roto-Rooter Plumbing & Water Cleanup",
-  "url": "https://www.rotorooter.com/",
+  "@type": [
+    "Plumber",
+    "HVACBusiness"
+  ],
+  "name": "Befort Plumbing & Heating",
+  "url": "https://befortplumbingandheating.com/",
+  "telephone": "+1-303-366-2433",
+  "priceRange": "$$",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "255 East 5th St, #2500",
-    "addressLocality": "Cincinnati",
-    "addressRegion": "OH",
-    "postalCode": "45202",
+    "streetAddress": "3980 S Kalamath St",
+    "addressLocality": "Englewood",
+    "addressRegion": "CO",
+    "postalCode": "80110",
     "addressCountry": "US"
   },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 39.644294,
+    "longitude": -105.000292
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "07:30",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Englewood, CO"
+    },
+    {
+      "@type": "City",
+      "name": "Denver, CO"
+    },
+    {
+      "@type": "City",
+      "name": "Littleton, CO"
+    }
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://befortplumbingandheating.com/`
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Brothers Plumbing, Heating, &amp; Electric](https://www.brothersplumbing.com)
+`brothersplumbing.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (10 fields) | ✅ ReadAction | ✅ ServiceTitan | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 32 lines, 21 links</summary>
+
+~~~markdown
+# Brothers Plumbing, Heating, \& Electric: Denver Plumbing, Heating, Electric
+
+> Denver plumbers at Brothers Plumbing \& Heating offer fast plumbing repair in Denver\. Call \(303\) 451\-5057 today for fast Denver plumbing service and repair
+
+Generated by Yoast SEO v28.2, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [About](https://brothersplustg.wpenginepowered.com/about/)
+- [Contact Us](https://brothersplustg.wpenginepowered.com/contact-us/)
+- [Privacy Policy](https://brothersplustg.wpenginepowered.com/privacy-policy/)
+- [Plumbing](https://brothersplustg.wpenginepowered.com/plumbing/)
+- [Electrical](https://brothersplustg.wpenginepowered.com/electrical/)
+- [Drain Cleaning](https://brothersplustg.wpenginepowered.com/drain-cleaning/)
+- [Denver Sewer Repair](https://brothersplustg.wpenginepowered.com/denver-sewer-repair/)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Brothers Plumbing, Heating, &amp; Electric",
+  "url": "https://www.brothersplumbing.com/",
+  "telephone": "(303) 451-5057",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "6201 Broadway",
+    "addressLocality": "Denver",
+    "addressRegion": "CO",
+    "postalCode": "80216",
+    "addressCountry": "United States of America"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 39.8096461,
+    "longitude": -104.9881312
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "opens": "00:00",
+    "closes": "23:59"
+  },
   "sameAs": [
-    "https://www.facebook.com/rotorooter",
-    "https://x.com/rotorooter",
-    "https://www.linkedin.com/company/roto-rooter"
+    "https://www.facebook.com/BrothersPlumbingHeatingElectric",
+    "https://x.com/brotherplumbing",
+    "https://www.instagram.com/brothers_plumbing"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://www.brothersplumbing.com/`
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Day &amp; Nite Heating and Plumbing](https://dayandnite.net)
+`dayandnite.net`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · custom summary · 174 lines, 122 links</summary>
+
+~~~markdown
+# Plumbing & HVAC Contractors in Seattle, WA | Day & Nite
+
+> Day & Nite Plumbing & Heating, Inc., is one of the leading HVAC contractors in Seattle, WA. Click here to learn more about us and what we can do for you.
+
+
+## Areas-served
+
+- [HVAC & Plumbing Services in Mercer Island, WA | Day & Nite](https://dayandnite.net/areas-served/mercer-island/): HVAC Mercer Island experts at Day & Nite offer 24/7 heating and cooling repair, maintenance and installation. Serving Mercer Island homeowners with trusted service since 1954.
+- [Plumbing, HVAC & Electrical Services in Seattle, WA | Day & Nite](https://dayandnite.net/areas-served/seattle-wa/): Day & Nite has served Seattle homeowners and businesses since 1954 with plumbing, heating, cooling, and electrical services. 24/7 emergency service available. Call (425) 775-6464.
+- [HVAC & Plumbing Services in Woodinville, WA | Day & Nite](https://dayandnite.net/areas-served/woodinville/): Looking for reliable HVAC or plumbing services in Woodinville, WA? Call Day & Nite Plumbing & Heating today to schedule a service!
+- [HVAC & Plumbing Services in Stanwood, WA | Day & Nite](https://dayandnite.net/areas-served/stanwood/): Day & Nite Plumbing & Heating offers expert HVAC and plumbing services in Stanwood, WA.
+- [HVAC & Plumbing Services in Cathcart, WA | Day & Nite](https://dayandnite.net/areas-served/cathcart/): Day & Nite offers top-notch HVAC
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org/",
+  "@type": "Organization",
+  "name": "Day &amp; Nite Heating and Plumbing",
+  "url": "/",
+  "sameAs": []
+}
+```
+</details>
+
+- **ReadAction** → `https://dayandnite.net/`
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Easy Heating & Plumbing](https://www.easyheatandair.com)
+`easyheatandair.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (9 fields) | — | ✅ ServiceTitan | allowed |
+
+<details><summary>llms.txt · default summary · 60 lines, 27 links</summary>
+
+~~~markdown
+# Easy Heating &amp; Plumbing
+
+Easy Heating &amp; Plumbing offers trusted HVAC &amp; plumbing solutions. Contact us for heating, cooling, and water heater services today!
+
+## Pages
+
+
+- [ac-installation](https://www.easyheatandair.com/cooling/ac-installation)
+
+- [ductless-ac](https://www.easyheatandair.com/cooling/ductless-ac)
+
+- [furnace-repair](https://www.easyheatandair.com/heating/furnace-repair)
+
+- [furnace-installation](https://www.easyheatandair.com/heating/furnace-installation)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": {
+    "@vocab": "http://schema.org/"
+  },
+  "@type": "LocalBusiness",
+  "name": "Easy Heating & Plumbing",
+  "url": "https://www.easyheatandair.com",
+  "telephone": "208-813-6334",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2269 East Commercial Street, STE 115",
+    "addressLocality": "Meridian",
+    "addressRegion": "Idaho",
+    "postalCode": "83642",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "43.60914",
+    "longitude": "-116.36653"
+  },
+  "areaServed": [
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Meridian, Idaho, United States"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Boise, Idaho, United States"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nampa, Idaho, United States"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://facebook.com/easyheatingandair/",
+    "https://instagram.com/easyheatingandair/"
   ]
 }
 ```
@@ -484,26 +920,30 @@ Service availability and specific offerings vary by market because coverage comb
 
 ---
 
-### [Sunrun](https://www.sunrun.com)
-`sunrun.com`
+### [Fischer Plumbing &amp; Drain Cleaning](https://fischerplumbing.com)
+`fischerplumbing.com`
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | link only | allowed |
+| ✅ | ✅ Organization (4 fields) | — | — | allowed |
 
-<details><summary>llms.txt · custom summary · 183 lines, 124 links</summary>
+<details><summary>llms.txt · custom summary · 1339 lines, 134 links</summary>
 
 ~~~markdown
-# Sunrun
+# Tank vs. Tankless vs. Heat Pumps: A Water Heater Comparison Guide
+> Tank vs. Tankless vs. Heat Pumps: A Water Heater Comparison Guide Choosing the right water heater is an essential decision for your home’s comfort, efficiency, and long-term costs. Whether you are replacing an aging unit or planning an upgrade, understanding&hellip;
 
-> Sunrun (NASDAQ: RUN) provides residential solar, battery storage and backup power, subscription and ownership options, and customer support in the United States. Founded in 2007, Sunrun has grown to more than 1.2 million customers. Tesla lists Sunrun as a Premier Installer in its Powerwall Certified Installer directory. This guide brings together Sunrun's company history, credentials, awards, customer evidence, guarantees, technology, grid performance, and local services.
+Important notes:
+- Published on: 2026-04-14 10:00:40
+- Category: Posts
+- [Tank vs. Tankless vs. Heat Pumps: A Water Heater Comparison Guide](https://fischerplumbing.com/2026/04/14/tanks-vs-tankless-vs-heat-pumps-a-water-heater-comparison-guide/): Tank vs. Tankless vs. Heat Pumps: A Water Heater Comparison Guide Choosing the right water heater is an essential decision for your home’s comfort, efficiency, and long-term costs. Whether you are replacing an aging unit or planning an upgrade, understanding&hellip;
 
-Last updated: November 5, 2026. Company metrics and recognitions below include their reporting dates.
+-------------------------
 
-## Key Facts and Track Record
+# Water-Efficient Fixtures Seattle Homeowners Are Using to Cut Utility Bills
+> Water-Efficient Fixtures Seattle Homeowners Use to Cut Utility Bills If your water bill in Seattle feels higher than it should, your fixtures might be the reason. The good news is you do not need a full remodel to make a&hellip;
 
-- [Company history and customer milestone](https://investors.sunrun.com/news-events/press-releases/detail/323/sunrun-becomes-the-first-clean-energy-company-to-surpass-1): Sunrun introduced its solar subscription business in 2007 and announced its one-million-customer milestone on August 20, 2024.
-- [Customer base and installed capacity](https://investors.sunrun.com/news-events/press-releases/detail/386/sunrun-reports-third-quarter-2026-financial-results): At September 30, 2026, Sunrun reported 1,229,709 customers, including 1,057,695 subscribers; 5,022 megawatt-hours of networked storage; and 8,936 megawatts of networked solar. It reported more than 284,000 storage-and-solar systems and a record 75% storage attachment rate for new customers in Q3 2026. These system 
+Important notes:
 ~~~
 </details>
 
@@ -511,15 +951,11 @@ Last updated: November 5, 2026. Company metrics and recognitions below include t
 
 ```json
 {
-  "@context": "https://schema.org",
+  "@context": "https://schema.org/",
   "@type": "Organization",
-  "name": "Sunrun",
-  "url": "https://www.sunrun.com/",
-  "sameAs": [
-    "https://www.facebook.com/sunrun",
-    "https://www.instagram.com/sunrunsolar/",
-    "https://www.linkedin.com/company/sunrun/"
-  ]
+  "name": "Fischer Plumbing &amp; Drain Cleaning",
+  "url": "https://fischerplumbing.com",
+  "sameAs": []
 }
 ```
 </details>
@@ -625,4 +1061,1057 @@ Last updated: November 5, 2026. Company metrics and recognitions below include t
 </details>
 
 [Full report for bluefrogplumbing.com](https://fecto.ai/report/bluefrogplumbing.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Abacus Plumbing, Air Conditioning, & Electrical](https://www.abacusplumbing.net)
+`abacusplumbing.net`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Plumber (14 fields) | — | ✅ Cal.com, ServiceTitan | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org/",
+  "@type": "Plumber",
+  "name": "Abacus Plumbing, Air Conditioning, & Electrical",
+  "url": "https://www.abacusplumbing.net",
+  "telephone": "+17138127070",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "4001 Kendrick Plaza Dr",
+    "addressLocality": "Houston",
+    "addressRegion": "Texas",
+    "postalCode": "77032",
+    "addressCountry": "United States"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "29.94223564842373",
+    "longitude": "-95.32931967294256"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "closes": "23:59:59",
+      "dayOfWeek": "https://schema.org/Saturday",
+      "opens": "00:00:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "closes": "23:59:59",
+      "dayOfWeek": "https://schema.org/Sunday",
+      "opens": "00:00:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "AdministrativeArea",
+      "geo": {
+        "@type": "geoshape",
+        "postalCode": [
+          "77373",
+          "77410",
+          "77375",
+          "77338",
+          "77536",
+          "77571",
+          "77401",
+          "77530",
+          "77058",
+          "77044",
+          "77005",
+          "77502",
+          "77040",
+          "77037",
+          "77562",
+          "77029",
+          "77024",
+          "77063",
+          "77025",
+          "77055",
+          "77015",
+          "77586",
+          "77049",
+          "77532"
+        ]
+      },
+      "containsPlace": [
+        {
+          "@type": "City",
+          "name": "Pasadena",
+          "url": [
+            "https://www.google.com/maps/place/Pasadena,+TX,+USA/@29.6488814,-95.1086124,12z/data=!3m1!4b1!4m5!3m4!1s0x864098c8c9343d19:0xaa6a1203b27f5e7c!8m2!3d29.6910625!4d-95.2091006",
+            "https://en.wikipedia.org/wiki/Pasadena,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Spring",
+          "url": [
+            "https://www.google.com/maps/place/Spring,+TX+77373,+USA/@30.0709479,-95.373129,13z/data=!3m1!4b1!4m5!3m4!1s0x8640ccc646dfdb4b:0x496129fbe4b11b29!8m2!3d30.0799405!4d-95.4171601",
+            "https://en.wikipedia.org/wiki/Spring,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Cypress",
+          "url": [
+            "https://www.google.com/maps/place/Cypress,+TX,+USA/@29.9629075,-95.6972863,12z/data=!3m1!4b1!4m5!3m4!1s0x8640d5b99bebb619:0xe28b28c8077c64c7!8m2!3d29.9716905!4d-95.6937856",
+            "https://en.wikipedia.org/wiki/Cypress,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Tomball",
+          "url": [
+            "https://www.google.com/maps/place/Tomball,+TX,+USA/@30.0986406,-95.6266175,13z/data=!3m1!4b1!4m5!3m4!1s0x8640cd9b23065c93:0xef63d4775526b925!8m2!3d30.0971621!4d-95.6160549",
+            "https://en.wikipedia.org/wiki/Tomball,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Humble",
+          "url": [
+            "https://www.google.com/maps/place/Humble,+TX,+USA/@29.9931745,-95.2656929,13z/data=!3m1!4b1!4m5!3m4!1s0x8640b24daba0de31:0xe342931c7dee5da!8m2!3d29.9988312!4d-95.2621553",
+            "https://en.wikipedia.org/wiki/Humble,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Deer Park",
+          "url": [
+            "https://www.google.com/maps/place/Deer+Park,+TX,+USA/@29.704698,-95.1158934,13z/data=!3m1!4b1!4m5!3m4!1s0x86409f6277c515b3:0x41c8f053d3c3fc4c!8m2!3d29.7052284!4d-95.1238204",
+            "https://en.wikipedia.org/wiki/Deer_Park,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "La Porte",
+          "url": [
+            "https://www.google.com/maps/place/La+Porte,+TX+77571,+USA/@29.6637344,-95.0523469,13z/data=!3m1!4b1!4m5!3m4!1s0x863f60247885c1d9:0x7284494c3d831b0!8m2!3d29.6657838!4d-95.0193728",
+            "https://en.wikipedia.org/wiki/La_Porte,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Bellaire",
+          "url": [
+            "https://www.google.com/maps/place/Bellaire,+TX+77401,+USA/@29.7076216,-95.465976,14z/data=!3m1!4b1!4m5!3m4!1s0x8640c191b6af63e5:0x8697ad801d2d66e6!8m2!3d29.7057858!4d-95.4588299",
+            "https://en.wikipedia.org/wiki/Bellaire,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Crosby",
+          "url": [
+            "https://www.google.com/maps/place/Crosby,+TX+77532,+USA/@29.9161509,-95.0932827,14z/data=!3m1!4b1!4m5!3m4!1s0x863f57d7ba3e72a3:0x7efd1db79a634224!8m2!3d29.9118885!4d-95.0621512",
+            "https://en.wikipedia.org/wiki/Crosby,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Channelview",
+          "url": [
+            "https://www.google.com/maps/place/Channelview,+TX,+USA/@29.7908054,-95.109954,13z/data=!3m1!4b1!4m5!3m4!1s0x8640a6cc283ad9b9:0x2247acae55fd5e22!8m2!3d29.7760599!4d-95.1146533",
+            "https://en.wikipedia.org/wiki/Channelview,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Webster",
+          "url": [
+            "https://www.google.com/maps/place/Webster,+TX,+USA/@29.531142,-95.1199506,14z/data=!3m1!4b1!4m5!3m4!1s0x86409ce96824a435:0xbb5edb33badfa46!8m2!3d29.5377315!4d-95.1182645",
+            "https://en.wikipedia.org/wiki/Webster,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Atascocita",
+          "url": [
+            "https://www.google.com/maps/place/Atascocita,+TX,+USA/@29.977543,-95.1924949,13z/data=!3m1!4b1!4m5!3m4!1s0x8640ac4fc609e075:0x96834aefd27812e0!8m2!3d29.9988306!4d-95.1765978",
+            "https://en.wikipedia.org/wiki/Atascocita,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "West University Place",
+          "url": [
+            "https://www.google.com/maps/place/West+University+Place,+TX,+USA/@29.7157089,-95.4328335,15z/data=!3m1!4b1!4m5!3m4!1s0x8640c0537be835c5:0xa3c24470dc9e66b!8m2!3d29.7180075!4d-95.4338292",
+            "https://en.wikipedia.org/wiki/West_University_Place,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "South Houston",
+          "url": [
+            "https://www.google.com/maps/place/South+Houston,+TX,+USA/@29.660633,-95.2286764,15z/data=!3m1!4b1!4m5!3m4!1s0x8640978af2a221ff:0x6750ca743a315cb8!8m2!3d29.663008!4d-95.2354902",
+            "https://en.wikipedia.org/wiki/South_Houston,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Jersey Village",
+          "url": [
+            "https://www.google.com/maps/place/Jersey+Village,+TX,+USA/@29.8896525,-95.5769335,14z/data=!3m1!4b1!4m5!3m4!1s0x8640c9aed71d097b:0x594570cb9c76fda1!8m2!3d29.887725!4d-95.5629984",
+            "https://en.wikipedia.org/wiki/Jersey_Village,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Aldine",
+          "url": [
+            "https://www.google.com/maps/place/Aldine,+TX,+USA/@29.9149365,-95.3818263,14z/data=!3m1!4b1!4m5!3m4!1s0x8640b634f94e932b:0x237fbe5f19d50633!8m2!3d29.9014029!4d-95.4001057",
+            "https://en.wikipedia.org/wiki/Aldine,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Galena Park",
+          "url": [
+            "https://www.google.com/maps/place/Galena+Park,+TX,+USA/@29.7427795,-95.232755,14z/data=!3m1!4b1!4m5!3m4!1s0x8640bcda76742361:0x6a4334e175c6de31!8m2!3d29.7335616!4d-95.2302123",
+            "https://en.wikipedia.org/wiki/Galena_Park,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Highlands",
+          "url": [
+            "https://www.google.com/maps/place/Highlands,+TX,+USA/@29.8122795,-95.0588719,14z/data=!3m1!4b1!4m5!3m4!1s0x863f589acbd4828d:0x54174a2d193eb8b1!8m2!3d29.818836!4d-95.0560404",
+            "https://en.wikipedia.org/wiki/Highlands,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Jacinto City",
+          "url": [
+            "https://www.google.com/maps/place/Jacinto+City,+TX,+USA/@29.766314,-95.2399168,15z/data=!3m1!4b1!4m5!3m4!1s0x8640ba2e8efb061b:0xff3e8fbcf14a3310!8m2!3d29.7677258!4d-95.2338319",
+            "https://en.wikipedia.org/wiki/Jacinto_City,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Bunker Hill Village",
+          "url": [
+            "https://www.google.com/maps/place/Bunker+Hill+Village,+TX+77024,+USA/@29.763995,-95.5344289,15z/data=!3m1!4b1!4m5!3m4!1s0x8640c3623eb9319f:0x3945cf481c9fb466!8m2!3d29.7674508!4d-95.5299427",
+            "https://en.wikipedia.org/wiki/Bunker_Hill_Village,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Hunters Creek Village",
+          "url": [
+            "https://www.google.com/maps/place/Hunters+Creek+Village,+TX,+USA/@29.7684135,-95.497952,14z/data=!3m1!4b1!4m5!3m4!1s0x8640c67a172f677d:0x6b3c3aa239002942!8m2!3d29.7655848!4d-95.5011663",
+            "https://en.wikipedia.org/wiki/Hunters_Creek_Village,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Piney Point Village",
+          "url": [
+            "https://www.google.com/maps/place/Piney+Point+Village,+TX,+USA/@29.7598042,-95.5165534,14z/data=!3m1!4b1!4m5!3m4!1s0x8640c6f6cd856f1d:0xf585b8dfd40132ee!8m2!3d29.759951!4d-95.5171646",
+            "https://en.wikipedia.org/wiki/Piney_Point_Village,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Hedwig Village",
+          "url": [
+            "https://www.google.com/maps/place/Hedwig+Village,+TX+77024,+USA/@29.7785961,-95.5168155,15z/data=!3m1!4b1!4m5!3m4!1s0x8640c47d2792584b:0x85d250491bd3fb81!8m2!3d29.7809441!4d-95.5212311",
+            "https://en.wikipedia.org/wiki/Hedwig_Village,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Morgan's Point",
+          "url": [
+            "https://www.google.com/maps/place/Morgan's+Point,+TX+77571,+USA/@29.6755725,-95.0031106,15z/data=!3m1!4b1!4m5!3m4!1s0x863f60939191f58d:0x7204f4f017350c0!8m2!3d29.6793945!4d-94.9899276",
+            "https://en.wikipedia.org/wiki/Morgan%27s_Point,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Southside Place",
+          "url": [
+            "https://www.google.com/maps/place/Southside+Place,+TX,+USA/@29.7096985,-95.4392605,16z/data=!3m1!4b1!4m5!3m4!1s0x8640c04ccf57d697:0x412c3a1cee844698!8m2!3d29.7060634!4d-95.4368849",
+            "https://en.wikipedia.org/wiki/Southside_Place,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Spring Valley Village",
+          "url": [
+            "https://www.google.com/maps/place/Spring+Valley+Village,+TX,+USA/@29.7911139,-95.5033495,15z/data=!3m1!4b1!4m5!3m4!1s0x8640c469e511940b:0x9c66297f7554d948!8m2!3d29.7938357!4d-95.5004012",
+            "https://en.wikipedia.org/wiki/Spring_Valley_Village,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Cloverleaf",
+          "url": [
+            "https://www.google.com/maps/place/Cloverleaf,+TX,+USA/@29.78967,-95.1747243,14z/data=!3m1!4b1!4m5!3m4!1s0x8640a47078561925:0xe1e71aee1f52089e!8m2!3d29.7881836!4d-95.1699058",
+            "https://en.wikipedia.org/wiki/Cloverleaf,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "El Lago",
+          "url": [
+            "https://www.google.com/maps/place/El+Lago,+TX+77586,+USA/@29.5724731,-95.046455,15z/data=!3m1!4b1!4m5!3m4!1s0x863f626c0966090d:0x564056445ec89372!8m2!3d29.5732685!4d-95.0429558",
+            "https://en.wikipedia.org/wiki/El_Lago,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Barrett",
+          "url": [
+            "https://www.google.com/maps/place/Barrett,+TX,+USA/@29.8653246,-95.0610885,14z/data=!3m1!4b1!4m5!3m4!1s0x8640a7ff18672677:0x586e728de3d1417f!8m2!3d29.8799451!4d-95.0629848",
+            "https://en.wikipedia.org/wiki/Barrett,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Sheldon",
+          "url": [
+            "https://www.google.com/maps/place/Sheldon,+TX,+USA/@29.8612995,-95.134865,14z/data=!3m1!4b1!4m5!3m4!1s0x8640a6083d4278c3:0xa570431be019a3b8!8m2!3d29.8680014!4d-95.1282643",
+            "https://en.wikipedia.org/wiki/Sheldon,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Cinco Ranch",
+          "url": [
+            "https://www.google.com/maps/place/Cinco+Ranch,+TX,+USA/@29.7406255,-95.7600219,14z/data=!3m1!4b1!4m5!3m4!1s0x864120c38d068bf9:0x2c6aecb8aad0bc92!8m2!3d29.7388418!4d-95.7580048",
+            "https://en.wikipedia.org/wiki/Cinco_Ranch,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Mission Bend",
+          "url": [
+            "https://www.google.com/maps/place/Mission+Bend,+TX,+USA/@29.694569,-95.6659256,14z/data=!3m1!4b1!4m5!3m4!1s0x8640de6a621d86b7:0x191c8e6c400e8a74!8m2!3d29.6938429!4d-95.6649468",
+            "https://en.wikipedia.org/wiki/Mission_Bend,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "The Woodlands",
+          "url": [
+            "https://www.google.com/maps/place/The+Woodlands,+TX,+USA/@30.1669187,-95.7883303,11z/data=!3m1!4b1!4m5!3m4!1s0x86473147c603385b:0xf1a4808e67c3df5d!8m2!3d30.1657654!4d-95.461132",
+            "https://en.wikipedia.org/wiki/The_Woodlands,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Alief",
+          "url": [
+            "https://www.google.com/maps/place/Alief,+Houston,+TX,+USA/@29.6836669,-95.659032,13z/data=!3m1!4b1!4m5!3m4!1s0x8640dd047bd19953:0x57f91beee10de474!8m2!3d29.6827204!4d-95.593239",
+            "https://en.wikipedia.org/wiki/Alief,_Houston"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Airline",
+          "url": [
+            "https://www.google.com/maps/place/Airline+Dr,+Houston,+TX,+USA/@29.8648965,-95.3869632,17z/data=!3m1!4b1!4m5!3m4!1s0x8640c8007da93661:0x45c54d22ab4088!8m2!3d29.8648919!4d-95.3847745"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Bammel",
+          "url": [
+            "https://www.google.com/maps/place/Bammel,+Houston,+TX+77068,+USA/@30.006887,-95.4635502,15z/data=!3m1!4b1!4m5!3m4!1s0x8640cb71159b5467:0x7c9c1cec8e4995c4!8m2!3d30.0068875!4d-95.4635502",
+            "https://en.wikipedia.org/wiki/Bammel,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Barker",
+          "url": [
+            "https://www.google.com/maps/place/Barker,+Houston,+TX+77094,+USA/@29.7827789,-95.7015123,17z/data=!3m1!4b1!4m5!3m4!1s0x8640d91f0b8fa285:0xc12851dbbd95c840!8m2!3d29.782911!4d-95.7015227",
+            "https://en.wikipedia.org/wiki/Barker,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Beaumont Place",
+          "url": [
+            "https://www.google.com/maps/place/Beaumont+Place,+TX+77049,+USA/@29.8371688,-95.1996551,15z/data=!3m1!4b1!4m5!3m4!1s0x8640a51a09914a7f:0xb16dc366df070d81!8m2!3d29.8371693!4d-95.1996551",
+            "https://en.wikipedia.org/wiki/Beaumont_Place,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Bridgeland",
+          "url": [
+            "https://www.google.com/maps/place/Bridgeland,+Cypress,+TX+77433,+USA/@29.9496537,-95.7352925,15z/data=!3m1!4b1!4m5!3m4!1s0x86412a06400268f9:0x2cdbdea23e7194c!8m2!3d29.9565313!4d-95.7326149",
+            "https://en.wikipedia.org/wiki/Bridgeland_Community,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Cedar Bayou",
+          "url": [
+            "https://www.google.com/maps/place/Cedar+Bayou,+TX+77521,+USA/@29.7755026,-94.9421483,15z/data=!3m1!4b1!4m5!3m4!1s0x863f5c64f0f4a2d1:0xfadfe5745f4cdd31!8m2!3d29.7755031!4d-94.9421483",
+            "https://en.wikipedia.org/wiki/Cedar_Bayou,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Champions Forest",
+          "url": [
+            "https://www.google.com/maps/place/Champion+Forest,+TX,+USA/@30.0022639,-95.5386514,15z/data=!3m1!4b1!4m5!3m4!1s0x8640cd0b72f1af67:0xef00e730950c792c!8m2!3d29.9991905!4d-95.5433542",
+            "https://en.wikipedia.org/wiki/Champion_Forest,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Cimarron",
+          "url": [
+            "https://www.google.com/maps/place/Cimarron,+Houston,+TX+77450,+USA/@29.7688835,-95.7628535,16z/data=!3m1!4b1!4m5!3m4!1s0x86412725421ce815:0x134fb1d4ad545a8e!8m2!3d29.7706417!4d-95.7642172",
+            "https://en.wikipedia.org/wiki/Cimarron,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Coady",
+          "url": [
+            "https://www.google.com/maps/place/Coady,+TX+77521,+USA/@29.7841666,-95.016111,15z/data=!3m1!4b1!4m5!3m4!1s0x863f5ed504318f09:0x9a7c68bb76572d73!8m2!3d29.784167!4d-95.016111",
+            "https://en.wikipedia.org/wiki/Coady,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Dyersdale",
+          "url": [
+            "https://www.google.com/maps/place/Dyersdale,+Houston+Suburban+Heights,+TX+77050,+USA/@29.8916119,-95.2577118,15z/data=!3m1!4b1!4m5!3m4!1s0x8640b06809581f81:0x6886545bee11e98a!8m2!3d29.8916124!4d-95.2577118",
+            "https://en.wikipedia.org/wiki/Dyersdale,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "East Aldine",
+          "url": [
+            "https://www.google.com/maps/place/East+Aldine,+TX+77039,+USA/@29.9112418,-95.3314613,15z/data=!3m1!4b1!4m5!3m4!1s0x8640b71f8b65b2b7:0xfbe92edf2c0167!8m2!3d29.9112423!4d-95.3314613",
+            "https://en.wikipedia.org/wiki/East_Aldine,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Fall Creek",
+          "url": [
+            "https://www.google.com/maps/place/Fall+Creek,+TX+76049,+USA/@32.3979177,-97.6514143,15z/data=!3m1!4b1!4m5!3m4!1s0x864e237e5a07de7f:0x6da464a8aa53365d!8m2!3d32.3979182!4d-97.6514143",
+            "https://en.wikipedia.org/wiki/Fall_Creek,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Hockley",
+          "url": [
+            "https://www.google.com/maps/place/Hockley,+TX+77447,+USA/@30.0292465,-95.8446008,15z/data=!3m1!4b1!4m5!3m4!1s0x86412ccd357ccb47:0xbdaeff2447855f14!8m2!3d30.026861!4d-95.8458562",
+            "https://en.wikipedia.org/wiki/Hockley,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Houmont Park",
+          "url": [
+            "https://www.google.com/maps/place/Houmont+Park,+TX+77044,+USA/@29.8424465,-95.206322,15z/data=!3m1!4b1!4m5!3m4!1s0x8640a53dfc9cd5fb:0x19252a6e4e07656a!8m2!3d29.842447!4d-95.206322",
+            "https://en.wikipedia.org/wiki/Houmont_Park,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Huffman",
+          "url": [
+            "https://www.google.com/maps/place/Huffman,+TX+77336,+USA/@30.024538,-95.0851242,15z/data=!3m1!4b1!4m5!3m4!1s0x8640aaede2f8e683:0x252ffbb31bf8eab0!8m2!3d30.0260425!4d-95.084261",
+            "https://en.wikipedia.org/wiki/Huffman,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Hufsmith",
+          "url": [
+            "https://www.google.com/maps/place/Hufsmith,+TX+77375,+USA/@30.1221607,-95.5966099,15z/data=!3m1!4b1!4m5!3m4!1s0x86472dd0190b05e3:0x276d525206311d42!8m2!3d30.1221612!4d-95.5966099",
+            "https://en.wikipedia.org/wiki/Hufsmith,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Kinwood",
+          "url": [
+            "https://www.google.com/maps/place/Kinwood,+Houston,+TX+77039,+USA/@29.9118126,-95.3031105,15z/data=!3m1!4b1!4m5!3m4!1s0x8640b0d64d49a1c3:0x7d5d414ded08bb3b!8m2!3d29.911813!4d-95.3031105",
+            "https://en.wikipedia.org/wiki/Kinwood,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Klein",
+          "url": [
+            "https://www.google.com/maps/place/Klein,+TX+77379,+USA/@30.0477191,-95.5324411,15z/data=!3m1!4b1!4m5!3m4!1s0x864732cdce5f9167:0x1011c0d233d6f36a!8m2!3d30.0477196!4d-95.5324411",
+            "https://en.wikipedia.org/wiki/Klein,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Kleinbrook",
+          "url": [
+            "https://www.google.com/maps/place/Kleinbrook,+TX+77066,+USA/@29.9551455,-95.4918751,16z/data=!3m1!4b1!4m5!3m4!1s0x8640cc1db49fe5cb:0xa3236fc8d7fa0990!8m2!3d29.9537849!4d-95.4922009",
+            "https://en.wikipedia.org/wiki/Kleinbrook,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Kohrville",
+          "url": [
+            "https://www.google.com/maps/place/Kohrville,+TX+77070,+USA/@30.0121649,-95.5854984,15z/data=!3m1!4b1!4m5!3m4!1s0x8640d2eb7f96205b:0xaedf5a0158c02043!8m2!3d30.0121654!4d-95.5854984",
+            "https://en.wikipedia.org/wiki/Kohrville,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Louetta",
+          "url": [
+            "https://www.google.com/maps/place/Louetta,+TX+77379,+USA/@30.0063895,-95.56083,15z/data=!3m1!4b1!4m5!3m4!1s0x8640cd7d4f608c89:0xb5dec1d17885358a!8m2!3d30.00639!4d-95.56083",
+            "https://en.wikipedia.org/wiki/Louetta,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Lynchburg",
+          "url": [
+            "https://www.google.com/maps/place/Lynchburg,+TX+77520,+USA/@29.7871699,-95.0554851,15z/data=!3m1!4b1!4m5!3m4!1s0x863f58ab66063409:0xc81708288c7273e2!8m2!3d29.7871704!4d-95.0554851",
+            "https://en.wikipedia.org/wiki/Lynchburg,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "McNair",
+          "url": [
+            "https://www.google.com/maps/place/McNair,+TX+77521,+USA/@29.8041137,-95.0215951,15z/data=!3m1!4b1!4m5!3m4!1s0x863f58decddf587d:0x278aa9276c734a15!8m2!3d29.8041142!4d-95.0215951",
+            "https://en.wikipedia.org/wiki/McNair,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "North Houston",
+          "url": [
+            "https://www.google.com/maps/place/Houston,+TX,+USA/@29.817178,-95.4012915,10z/data=!3m1!4b1!4m5!3m4!1s0x8640b8b4488d8501:0xca0d02def365053b!8m2!3d29.7604267!4d-95.3698028",
+            "https://en.wikipedia.org/wiki/Houston"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Northcliffe",
+          "url": [
+            "https://www.google.com/maps/place/Northcliffe,+Schertz,+TX+78108,+USA/@29.6210599,-98.224733,15z/data=!3m1!4b1!4m5!3m4!1s0x865c93fece2943f7:0x46df6727dc6aef41!8m2!3d29.6210604!4d-98.224733",
+            "https://en.wikipedia.org/wiki/Northcliff,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Northcliffe Manor",
+          "url": [
+            "https://www.google.com/maps/place/Northcliffe+Manor,+Houston,+TX+77066,+USA/@29.9558071,-95.4848686,16z/data=!3m1!4b1!4m5!3m4!1s0x8640cc03b23821bd:0x865eb0c07f63dc12!8m2!3d29.9541119!4d-95.4843351",
+            "https://en.wikipedia.org/wiki/Northcliffe_Manor,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Northgate Forest",
+          "url": [
+            "https://www.google.com/maps/place/Northgate+Forest,+TX,+USA/@30.0121747,-95.4809805,15z/data=!3m1!4b1!4m5!3m4!1s0x8640cc9bfeedc171:0x5b87206a06e79b14!8m2!3d30.0175024!4d-95.4843351",
+            "https://en.wikipedia.org/wiki/Northgate_Forest,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Remington Ranch",
+          "url": [
+            "https://www.google.com/maps/place/Remington+Ranch,+TX+77073,+USA/@29.9737005,-95.4142025,17z/data=!3m1!4b1!4m5!3m4!1s0x8640ca15efc4d735:0xe94e662d6ad7ef4!8m2!3d29.9735763!4d-95.4142456",
+            "https://en.wikipedia.org/wiki/Remington_Ranch,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Rose Hill",
+          "url": [
+            "https://www.google.com/maps/place/Rose+Hill,+TX+77377,+USA/@30.0707738,-95.7035576,15z/data=!3m1!4b1!4m5!3m4!1s0x86472a876ec0f7bf:0x9a2e6d5047e313de!8m2!3d30.0707743!4d-95.7035576",
+            "https://en.wikipedia.org/wiki/Rose_Hill,_Harris_County,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Satsuma",
+          "url": [
+            "https://www.google.com/maps/place/Satsuma,+Jersey+Village,+TX+77065,+USA/@29.9037383,-95.6019572,15z/data=!3m1!4b1!4m5!3m4!1s0x8640d1aa99736fe9:0x10de1a5a59675d73!8m2!3d29.9037387!4d-95.6019572",
+            "https://en.wikipedia.org/wiki/Satsuma,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Traces",
+          "url": [
+            "https://www.google.com/maps/place/Traces,+TX+77066,+USA/@29.9617752,-95.4919924,16z/data=!3m1!4b1!4m5!3m4!1s0x8640cc1a462545cd:0xc935f95a3f9eb9ae!8m2!3d29.9628593!4d-95.488317",
+            "https://en.wikipedia.org/wiki/Traces,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Westfield",
+          "url": [
+            "https://www.google.com/maps/place/Westfield,+TX+77073,+USA/@30.019942,-95.4021595,15z/data=!3m1!4b1!4m5!3m4!1s0x8640ca998470c661:0xe1eac06360dbaad0!8m2!3d30.0199424!4d-95.4021595",
+            "https://en.wikipedia.org/wiki/Westfield,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Downtown Houston",
+          "url": [
+            "https://www.google.com/maps/place/Downtown+Houston,+Houston,+TX,+USA/@29.7575275,-95.3580719,15z/data=!3m1!4b1!4m5!3m4!1s0x8640bf246c71b97b:0xdcf0529c0565fc84!8m2!3d29.7559698!4d-95.3573194"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Houston Heights",
+          "url": [
+            "https://www.google.com/maps/place/Houston+Heights,+Houston,+TX+77008,+USA/@29.7980508,-95.3979342,15z/data=!3m1!4b1!4m5!3m4!1s0x8640b89ff43d5ab7:0xbeaa5119beac7cc1!8m2!3d29.7980513!4d-95.3979342"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Greater Fifth Ward",
+          "url": [
+            "https://www.google.com/maps/place/Greater+Fifth+Ward,+Houston,+TX,+USA/@29.7754884,-95.3284902,14z/data=!3m1!4b1!4m5!3m4!1s0x8640b94b443303ab:0xac973539931d76b8!8m2!3d29.7761332!4d-95.32645",
+            "https://en.wikipedia.org/wiki/Fifth_Ward,_Houston"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Houston Skyline District",
+          "url": [
+            "https://www.google.com/maps/place/Houston+Skyline+District,+Houston,+TX+77002,+USA/@29.7598197,-95.3633096,15z/data=!3m1!4b1!4m5!3m4!1s0x8640bf3ac6442cef:0x9aeedb0084d4ddf0!8m2!3d29.7598202!4d-95.3633096",
+            "https://en.wikipedia.org/wiki/Houston_Skyline_District"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Houston Museum District",
+          "url": [
+            "https://www.google.com/maps/place/Houston+Museum+District,+Houston,+TX,+USA/@29.7201786,-95.3839073,14z/data=!3m1!4b1!4m5!3m4!1s0x8640bf84730df00b:0x167bae449500240d!8m2!3d29.7210413!4d-95.3858059"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Montrose",
+          "url": [
+            "https://www.google.com/maps/place/Montrose,+Houston,+TX,+USA/@29.7469677,-95.3961325,14z/data=!3m1!4b1!4m5!3m4!1s0x8640c09c2aea9575:0xc686337fa5301ee7!8m2!3d29.742668!4d-95.3991888"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Chinatown",
+          "url": [
+            "https://www.google.com/maps/place/Chinatown,+Houston,+TX+77036,+USA/@29.7043239,-95.545628,14z/data=!3m1!4b1!4m5!3m4!1s0x8640c2c470020657:0x37d3d17f1606cc15!8m2!3d29.7049788!4d-95.5452963"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Uptown",
+          "url": [
+            "https://www.google.com/maps/place/Uptown,+Dallas,+TX,+USA/@32.8001752,-96.8016609,15z/data=!3m1!4b1!4m5!3m4!1s0x864e992ceb36ca91:0xd6c84e0a5ddf91c6!8m2!3d32.8033727!4d-96.7983774"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "River Oaks",
+          "url": [
+            "https://www.google.com/maps/place/River+Oaks,+TX+76114,+USA/@32.777376,-97.3981035,14z/data=!3m1!4b1!4m5!3m4!1s0x864e74812eae40cd:0xc2cde5ce2e178ec6!8m2!3d32.7770737!4d-97.394463",
+            "https://en.wikipedia.org/wiki/River_Oaks,_Texas"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Memorial City",
+          "url": [
+            "https://www.google.com/maps/place/Memorial+City,+Houston,+TX,+USA/@29.7805063,-95.5469423,15z/data=!3m1!4b1!4m5!3m4!1s0x8640c4bd7077354f:0x2d8ec412062549ec!8m2!3d29.7838192!4d-95.5537787"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Rice Village",
+          "url": [
+            "https://www.google.com/maps/place/Rice+Village,+Houston,+TX+77005,+USA/@29.7174522,-95.4155984,17z/data=!3m1!4b1!4m5!3m4!1s0x8640c05d9190baad:0x48c9c1de6e6567bf!8m2!3d29.7167433!4d-95.4168643"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Acres Homes",
+          "url": [
+            "https://www.google.com/maps/place/Acres+Homes,+Houston,+TX,+USA/@29.8695701,-95.4395415,14z/data=!3m1!4b1!4m5!3m4!1s0x8640c886c1ad7d31:0x20957fccadf65076!8m2!3d29.870719!4d-95.436543",
+            "https://en.wikipedia.org/wiki/Acres_Homes,_Houston"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Greenway Plaza",
+          "url": [
+            "https://www.google.com/maps/place/Greenway+Plaza,+Houston,+TX+77046,+USA/@29.732865,-95.4334319,15z/data=!3m1!4b1!4m5!3m4!1s0x8640c0fd01036925:0x42034aef98652de!8m2!3d29.7328655!4d-95.4334319"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Spring Branch West",
+          "url": [
+            "https://www.google.com/maps/place/Spring+Branch+West,+Houston,+TX,+USA/@29.8077855,-95.5720921,13z/data=!3m1!4b1!4m5!3m4!1s0x8640c4d1e3fe62e7:0x79b1bdebce356dbb!8m2!3d29.7908472!4d-95.5446297",
+            "https://en.wikipedia.org/wiki/Spring_Branch,_Houston"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Sharpstown",
+          "url": [
+            "https://www.google.com/maps/place/Sharpstown,+Houston,+TX,+USA/@29.70198,-95.52447,14z/data=!3m1!4b1!4m5!3m4!1s0x8640c2f152b9dbd9:0x8fe9a532a4abb665!8m2!3d29.7051747!4d-95.5212898"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Theater District",
+          "url": [
+            "https://www.google.com/maps/place/Theater+District,+Houston,+TX,+USA/@29.7626684,-95.3676957,17z/data=!3m1!4b1!4m5!3m4!1s0x8640bf30b62f5423:0x863d8aa868dbd36b!8m2!3d29.7635109!4d-95.3671303"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Meyerland",
+          "url": [
+            "https://www.google.com/maps/place/Meyerland,+Houston,+TX+77096,+USA/@29.6865816,-95.4647224,15z/data=!3m1!4b1!4m5!3m4!1s0x8640c1e50aba9941:0xa1946a0b7e5eed3f!8m2!3d29.686582!4d-95.4647224",
+            "https://en.wikipedia.org/wiki/Meyerland,_Houston"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "East Downtown",
+          "url": [
+            "https://www.google.com/maps/place/East+Downtown,+Houston,+TX,+USA/@29.7444229,-95.3495719,14z/data=!3m1!4b1!4m5!3m4!1s0x8640bee2290343e1:0x3f3e42db1dd90e06!8m2!3d29.7454207!4d-95.3513003"
+          ]
+        },
+        {
+          "@type": "City",
+          "name": "Afton Oaks",
+          "url": [
+            "https://www.google.com/maps/place/Afton+Oaks,+Houston,+TX,+USA/@29.7354918,-95.4540181,16z/data=!3m1!4b1!4m5!3m4!1s0x8640c115a1210111:0x79dc8814e3b871bc!8m2!3d29.7368538!4d-95.4532482",
+            "https://en.wikipedia.org/wiki/Afton_Oaks,_Houston"
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+</details>
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Blue Sky Plumbing, Heating, Cooling & Electric](https://www.blueskyplumbing.com)
+`blueskyplumbing.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (10 fields) | — | ✅ ServiceTitan | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Blue Sky Plumbing, Heating, Cooling & Electric",
+  "url": "https://www.blueskyplumbing.com/",
+  "telephone": "+1-833-800-2812",
+  "areaServed": [
+    {
+      "@id": "https://www.blueskyplumbing.com/#place-denver-metro"
+    },
+    {
+      "@id": "https://www.blueskyplumbing.com/#place-front-range"
+    },
+    {
+      "@id": "https://www.blueskyplumbing.com/#place-arvada"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/profile.php?id=61586562947975",
+    "https://www.instagram.com/blueskyhomeservices/",
+    "https://www.youtube.com/@BlueSkyHomeServices"
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "name": "Free second opinion",
+      "description": "Call us for a free second opinion from one of our experts on any install or large projects if you're not comfortable with a quote you received from another company!",
+      "price": 0,
+      "priceCurrency": "USD",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Second opinion on installation and large projects",
+        "provider": {
+          "@id": "https://www.blueskyplumbing.com/#organization"
+        }
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Free estimate on installation and replacement projects",
+      "price": 0,
+      "priceCurrency": "USD",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Installation and replacement estimate",
+        "provider": {
+          "@id": "https://www.blueskyplumbing.com/#organization"
+        }
+      }
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "@id": "https://www.blueskyplumbing.com/#services",
+    "name": "Home services",
+    "itemListElement": [
+      {
+        "@id": "https://www.blueskyplumbing.com/plumbing/#service"
+      },
+      {
+        "@id": "https://www.blueskyplumbing.com/sewer/#service"
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Brightly Maid](https://www.brightlymaid.com)
+`brightlymaid.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (5 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · default summary · 70 lines, 4 links</summary>
+
+~~~markdown
+# brightlymaid
+
+## Homepage link
+- [home](https://www.brightlymaid.com/)
+
+## Sitemap
+- [Sitemap](https://www.brightlymaid.com/sitemap.xml)
+
+## AI Agent Access
+
+This site is powered by Wix and supports the Model Context Protocol (MCP)
+for agentic AI access. AI agents can connect directly to retrieve live,
+up-to-date site content - no scraping required.
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org/",
+  "@type": "LocalBusiness",
+  "name": "Brightly Maid",
+  "url": "https://www.brightlymaid.com",
+  "telephone": "+512 275-6686",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "US",
+    "addressLocality": "Austin",
+    "addressRegion": "TX",
+    "postalCode": "78704",
+    "streetAddress": "3005 S. Lamar Blvd. Ste. D-109 #250"
+  }
+}
+```
+</details>
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [D&F Plumbing, Heating and Cooling](https://dandfplumbing.com)
+`dandfplumbing.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (6 fields) | — | ✅ ServiceTitan | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "D&F Plumbing, Heating and Cooling",
+  "url": "https://dandfplumbing.com/",
+  "sameAs": [
+    "https://www.facebook.com/DandFPlumbing",
+    "https://twitter.com/D_FPlumbing",
+    "https://www.instagram.com/d_fplumbing/"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Plumbing, Heating & Cooling Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "@id": "https://dandfplumbing.com/residential/#service",
+          "name": "Residential Plumbing Services",
+          "url": "https://dandfplumbing.com/residential/"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "@id": "https://dandfplumbing.com/commercial/plumbing-services/#service",
+          "name": "Commercial Plumbing Services",
+          "url": "https://dandfplumbing.com/commercial/plumbing-services/"
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Getzschman Heating](https://getzschman.com)
+`getzschman.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ LocalBusiness (9 fields) | — | ✅ ServiceTitan Scheduler | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "LocalBusiness",
+    "Organization"
+  ],
+  "name": "Getzschman Heating",
+  "url": "https://getzschman.com",
+  "telephone": "+1-402-242-3105",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2528 S 156th Cir",
+    "addressLocality": "Omaha",
+    "addressRegion": "Nebraska",
+    "postalCode": "68130",
+    "addressCountry": "US"
+  },
+  "openingHours": [
+    "Mo,Tu,We,Th,Fr,Sa,Su 0:00-24:00"
+  ]
+}
+```
+</details>
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Maids and Moore Cleaning Austin](https://maidsandmoore.com)
+`maidsandmoore.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ LocalBusiness (15 fields) | ✅ ReadAction, QuoteAction | link only | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://www.schema.org",
+  "@type": "LocalBusiness",
+  "name": "Maids and Moore Cleaning Austin - Main Office",
+  "url": "https://maidsandmoore.com/",
+  "telephone": "512-686-5034",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "8906 Wall St Ste 505",
+    "addressLocality": "Austin",
+    "addressRegion": "Texas",
+    "postalCode": " 78754",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "30.34234",
+    "longitude": "-97.67109"
+  },
+  "openingHours": "Mo 08:00-16:00 Tu 08:00-16:00 We 08:00-16:00 Th 08:00-16:00 Fr 08:00-16:00 Sa 08:00-16:00",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Austin, TX",
+      "sameAs": "https://en.wikipedia.org/wiki/Austin"
+    },
+    {
+      "@type": "City",
+      "name": "Cedar Park, TX",
+      "sameAs": "https://en.wikipedia.org/wiki/Cedar_Park,_Texas"
+    },
+    {
+      "@type": "City",
+      "name": "Georgetown, TX",
+      "sameAs": "https://en.wikipedia.org/wiki/Georgetown,_Texas"
+    }
+  ],
+  "potentialAction": {
+    "@type": "QuoteAction",
+    "target": {
+      "@type": "EntryPoint",
+      "name": "Learn More",
+      "url": "https://maidsandmoore.com/contact/",
+      "inLanguage": "en-US",
+      "actionPlatform": [
+        "http://schema.org/DesktopWebPlatform",
+        "http://schema.org/IOSPlatform",
+        "http://schema.org/AndroidPlatform"
+      ]
+    },
+    "result": {
+      "@type": "Schedule",
+      "name": "Get an Instant Quote"
+    }
+  }
+}
+```
+</details>
+
+- **ReadAction** → `https://maidsandmoore.com/`
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 

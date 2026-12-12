@@ -2,13 +2,63 @@
 
 Law firms and legal services that tell assistants what they handle, where, and how to start a consultation.
 
-Updated 2026-12-11 · 28 sites checked · 8 listed · [back to the list](../README.md)
+Updated 2026-12-12 · 41 sites checked · 14 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Legal | 28 | 8 | 48% | 30% | 81% | 0% | 5% | 5% |
+| Legal | 41 | 14 | 44% | 47% | 82% | 0% | 6% | 9% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
+
+### [Sweet James Accident Attorneys](https://sweetjames.com)
+`sweetjames.com` · Fecto score 80/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | ✅ ReadAction, CommunicateAction | — | allowed |
+
+<details><summary>llms.txt · custom summary · 647 lines, 73 links</summary>
+
+~~~markdown
+# Sweet James Accident Attorneys
+
+> Maximize your recovery after accidents with 24/7 personal injury attorneys offering free consultations and proven results.
+> Sitemap: https://sweetjames.com/sitemap_index.xml
+
+## Pages
+- [Home](https://sweetjames.com/): Maximize your recovery after accidents with 24/7 personal injury attorneys offering free consultations and proven results.
+
+- [Legal Team](https://sweetjames.com/our-legal-team/): Meet the experienced attorneys at Sweet James Accident Attorneys.
+
+- [Locations](https://sweetjames.com/locations/): Overview of service locations where legal support is available.
+
+- [Newport Beach](https://sweetjames.com/newport-beach-ca/personal-injury-lawyer/): Personal injury legal services available in Newport Beach, California.
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Sweet James Accident Attorneys",
+  "url": "https://sweetjames.com/",
+  "sameAs": [
+    "https://www.facebook.com/SweetJamesAccidentAttorneys/",
+    "https://x.com/sweetjames",
+    "https://www.instagram.com/sweetjameslaw/"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://sweetjames.com/`
+- **CommunicateAction** → `tel:+18009000000`
+
+[Full report for sweetjames.com](https://fecto.ai/report/sweetjames.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
 
 ### [Dolman Law Group](https://www.dolmanlaw.com)
 `dolmanlaw.com` · Fecto score 79/100
@@ -17,7 +67,7 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ LegalService (13 fields) | ✅ ReadAction | — | allowed |
 
-<details><summary>llms.txt · custom summary · 58 lines, 45 links</summary>
+<details><summary>llms.txt · custom summary · 60 lines, 47 links</summary>
 
 ~~~markdown
 # Dolman Law Group
@@ -393,30 +443,30 @@ LawRank works with law firms in practice areas including personal injury, crimin
 
 ---
 
-### [Sweet James Accident Attorneys](https://sweetjames.com)
-`sweetjames.com`
+### [Hepworth Legal](https://www.hepworthlegal.com)
+`hepworthlegal.com`
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | ✅ ReadAction, CommunicateAction | — | allowed |
+| ✅ | ✅ LegalService (15 fields) | — | link only | allowed |
 
-<details><summary>llms.txt · custom summary · 647 lines, 73 links</summary>
+<details><summary>llms.txt · custom summary · 39 lines, 15 links</summary>
 
 ~~~markdown
-# Sweet James Accident Attorneys
+# Hepworth Legal
 
-> Maximize your recovery after accidents with 24/7 personal injury attorneys offering free consultations and proven results.
-> Sitemap: https://sweetjames.com/sitemap_index.xml
+> Hepworth Legal is a Utah law firm focused on business law, estate planning, and real estate. Based in Bountiful, Utah (Davis County), serving clients statewide. Consultations start at $250 and can be booked online. Rated 4.6/5 from 415+ Google reviews.
 
-## Pages
-- [Home](https://sweetjames.com/): Maximize your recovery after accidents with 24/7 personal injury attorneys offering free consultations and proven results.
+- Phone: (801) 872-2222 (call or text)
+- Email: info@hepworthlegal.com
+- Office: 320 W 500 S Ste. 200, Bountiful, UT 84010
+- Hours: Monday-Friday, 8:00 AM - 9:00 PM (Mountain Time)
+- Book a consultation: https://www.hepworthlegal.com/schedule/
+- Contact: https://www.hepworthlegal.com/contact-us/
 
-- [Legal Team](https://sweetjames.com/our-legal-team/): Meet the experienced attorneys at Sweet James Accident Attorneys.
+## Practice Areas
 
-- [Locations](https://sweetjames.com/locations/): Overview of service locations where legal support is available.
-
-- [Newport Beach](https://sweetjames.com/newport-beach-ca/personal-injury-lawyer/): Personal injury legal services available in Newport Beach, California.
-
+- [Business Law](https://www.hepworthlegal.com/practice-areas/business-law/): Contracts, entity formation, and non-compete/NDA review for Utah businesses. Covers: Contracts, LLCs & Corporations, Non-Compete & NDAs, Partnerships.
 ~~~
 </details>
 
@@ -424,20 +474,103 @@ LawRank works with law firms in practice areas including personal injury, crimin
 
 ```json
 {
-  "@type": "Organization",
-  "name": "Sweet James Accident Attorneys",
-  "url": "https://sweetjames.com/",
+  "@type": "LegalService",
+  "name": "Hepworth Legal",
+  "url": "https://www.hepworthlegal.com/",
+  "telephone": "(801) 872-2222",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "320 W 500 S Ste. 200",
+    "addressLocality": "Bountiful",
+    "addressRegion": "UT",
+    "postalCode": "84010",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 40.8893,
+    "longitude": -111.8808
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "opens": "08:00",
+    "closes": "21:00"
+  },
+  "areaServed": {
+    "@type": "State",
+    "name": "Utah"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.6",
+    "reviewCount": "415"
+  },
   "sameAs": [
-    "https://www.facebook.com/SweetJamesAccidentAttorneys/",
-    "https://x.com/sweetjames",
-    "https://www.instagram.com/sweetjameslaw/"
+    "https://g.page/hepworthlegal",
+    "https://www.facebook.com/hepworthlegal"
   ]
 }
 ```
 </details>
 
-- **ReadAction** → `https://sweetjames.com/`
-- **CommunicateAction** → `tel:+18009000000`
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Lobo Law](https://www.lvcriminallawfirm.com)
+`lvcriminallawfirm.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ LegalService (8 fields) | — | ✅ Clio | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "LegalService",
+  "name": "Lobo Law",
+  "url": "https://www.lvcriminallawfirm.com/",
+  "telephone": "+1-702-290-8998",
+  "priceRange": "Consultation",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "8872 S Eastern Ave, Suite 250",
+    "addressLocality": "Las Vegas",
+    "addressRegion": "NV",
+    "postalCode": "89123",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Las Vegas"
+    },
+    {
+      "@type": "City",
+      "name": "Ely"
+    },
+    {
+      "@type": "City",
+      "name": "Paradise"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "reviewCount": "158"
+  }
+}
+```
+</details>
 
 [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
@@ -607,4 +740,243 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 </details>
 
 [Full report for metierlaw.com](https://fecto.ai/report/metierlaw.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Bachus & Schanker, Personal Injury Lawyers](https://www.coloradolaw.net)
+`coloradolaw.net`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LegalService (10 fields) | — | — | allowed |
+
+<details><summary>llms.txt · generated by Rank Math · 89 lines, 54 links</summary>
+
+~~~markdown
+# Bachus & Schanker
+
+## Sitemaps
+- [XML Sitemap](https://www.coloradolaw.net/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Key facts
+
+- Firm name: Bachus & Schanker (personal injury law firm)
+- Founded: 1996, by Kyle Bachus and Darin Schanker
+- Practice: personal injury law only, representing injured people and families of wrongful death victims
+- Team: 32 attorneys and more than 100 legal professionals, including Victim Advocates
+- Service area: all of Colorado, with offices in Denver, Aurora, Englewood, Fort Collins and Colorado Springs; also handles cases nationwide
+- Fees: free consultation; contingency fee, so clients pay nothing unless the firm wins their case
+- Languages: English and Spanish, with Spanish-speaking attorneys (Spanish site: https://www.coloradolaw.net/es/)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "Bachus & Schanker, Personal Injury Lawyers | Denver Office",
+  "url": "https://www.coloradolaw.net/denver/",
+  "telephone": "(303)222-2222",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1801 California St Suite 4800",
+    "addressLocality": "Denver",
+    "addressRegion": "CO",
+    "postalCode": "80202",
+    "addressCountry": "US"
+  },
+  "openingHours": "Mo-Su 00:00-23:59",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "ratingCount": "1947",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "sameAs": [
+    "https://www.facebook.com/bachusschanker/",
+    "https://www.instagram.com/bachusschanker/",
+    "https://x.com/BachusSchanker"
+  ]
+}
+```
+</details>
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Emery Reddy, PC](https://www.emeryreddy.com)
+`emeryreddy.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (9 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 58 lines, 33 links</summary>
+
+~~~markdown
+# Emery Reddy: Washington L\&I, Employment \& Injury Lawyers
+
+> Emery \| Reddy represents Washington workers in L\&I claims, employment disputes, and personal injury cases\. Free case review\. No fee unless we recover for you\.
+
+Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [Paul Cipriani Jr\.](https://www.emeryreddy.com/attorneys/paul-cipriani-jr)
+- [Employment Law](https://www.emeryreddy.com/employment-law)
+- [Home](https://www.emeryreddy.com/)
+- [Attorneys](https://www.emeryreddy.com/attorneys)
+- [Personal Injury](https://www.emeryreddy.com/injury-law)
+
+## Posts
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Emery Reddy, PC",
+  "url": "https://www.emeryreddy.com/",
+  "telephone": [
+    "206-442-9106"
+  ],
+  "priceRange": "$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "600 Stewart Street, Suite 1100",
+    "addressLocality": "Seattle",
+    "addressRegion": "WA",
+    "postalCode": "98101",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "47.614002",
+    "longitude": "-122.337148"
+  },
+  "sameAs": [
+    "https://www.facebook.com/Emery-Reddy-173202662728473/",
+    "https://twitter.com/emeryreddy"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://www.emeryreddy.com/`
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [The Traub Law Office](https://austinaccidentlawyer.com)
+`austinaccidentlawyer.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LegalService (10 fields) | — | — | allowed |
+
+<details><summary>llms.txt · generated by Rank Math · 179 lines, 166 links</summary>
+
+~~~markdown
+# The Traub Law Office
+
+## Sitemaps
+- [XML Sitemap](https://austinaccidentlawyer.com/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Posts
+- [What to do After a Car Accident](https://austinaccidentlawyer.com/injury-tips/what-to-do-after-a-car-accident/): Auto Accidents are unexpected and stressful. Even the most careful drivers may be involved.  Hopefully, these tips will give you guidance on what to do after a car accident.
+- [Dog Attacks in the Austin Area: Local Incidents and What Victims Should Know](https://austinaccidentlawyer.com/dog-bites/dog-attacks-in-the-austin-area-local-incidents-and-what-victims-should-know/): Dog attacks happen more often in the Austin area than most residents realize, and the aftermath is rarely limited to the physical bite wound. Below are three local incidents from recent years — each one illustrates a different legal issue that comes up again and again in dog bite claims we handle for Austin-area families.
+- [The Hidden Insurance Danger of Riding in an Uber or Waymo on Texas](https://austinaccidentlawyer.com/accidents-lawyer/the-hidden-insurance-danger-of-riding-in-an-uber-or-waymo-on-texas/): Imagine that you decide to take an Uber home one evening. As you are being driven to your destination, the Uber is suddenly struck from behind by a drunk driver who failed to brake.
+- [Are Insurance Companies Overcharging You? New St
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "LegalService",
+    "Organization"
+  ],
+  "name": "The Traub Law Office",
+  "url": "https://austinaccidentlawyer.com",
+  "telephone": "+1-512-246-9191",
+  "priceRange": "$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "8701 Shoal Creek Boulevard, Suite 401",
+    "addressLocality": "Austin",
+    "addressRegion": "Texas",
+    "postalCode": "78757",
+    "addressCountry": "US"
+  },
+  "openingHours": [
+    "Mo,Tu,We,Th,Fr 09:00-17:00"
+  ],
+  "sameAs": [
+    "https://www.facebook.com/AustinAccidentLawyer/",
+    "https://twitter.com/AustinAttorney",
+    "https://www.youtube.com/channel/UC4o5hiFbXaly7bYBgTSe-tw"
+  ]
+}
+```
+</details>
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Top-Rated Personal Injury Attorneys in Largo and Sebring &#8211; Car A](https://cloudlawfirm.com)
+`cloudlawfirm.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Product (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · generated by All in One SEO · 126 lines, 109 links</summary>
+
+~~~markdown
+# Cloud Law Firm
+
+> Top-Rated Personal Injury Attorneys in Largo - Auto Accident, Personal Injury, & Social Security Disability Lawyers - Clearwater Car Accident Lawyer
+
+> Generated by All in One SEO v5.0.5, this is an llms.txt file, used by LLMs to index the site.
+
+## Sitemaps
+
+- [XML Sitemap](https://cloudlawfirm.com/sitemap.xml): Contains all public & indexable URLs for this website.
+
+## Posts
+
+- [What's the Car Accident Claims Process in Florida?](https://cloudlawfirm.com/car-accident-insurance-claim-process-florida-car-wreck-injury-claims-steps/): Navigate the car accident claims process in Florida with confidence. Get expert guidance on car accident insurance claims, car wreck claims, and the complete car accident injury claims process to maximize your settlement.
+- [Car Accident Without Insurance in Florida: What Happens if You Have No Insurance but the Other Driver Was at Fault?](https://cloudlawfirm.com/car-accident-without-insurance-florida-what-happens-if-you-have-no-insurance-but-the-other-driver-was-at-fault/): If you were in an accident in Florida but don't have auto insurance, you may still be eligible to collect money (depending on the situation).
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  "name": "Top-Rated Personal Injury Attorneys in Largo and Sebring &#8211; Car Accident Lawyer Near You &#8211; Auto Accident, Personal Injury, &amp; Social Security Disability Lawyers &#8211; Clearwater Car Accident Lawyer",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "ratingCount": "390",
+    "reviewCount": "390"
+  }
+}
+```
+</details>
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 

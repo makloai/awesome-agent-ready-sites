@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "total": {
-    "checked": 1041,
-    "reachable": 928,
-    "listed": 367,
-    "llmsTxt": 518,
-    "llmsGenerated": 134,
-    "businessRecord": 597,
-    "declaredAction": 18,
-    "bookingProvider": 95,
-    "blocksAi": 83,
+    "checked": 1081,
+    "reachable": 967,
+    "listed": 394,
+    "llmsTxt": 532,
+    "llmsGenerated": 144,
+    "businessRecord": 632,
+    "declaredAction": 23,
+    "bookingProvider": 112,
+    "blocksAi": 86,
     "blockedByRobots": 32,
-    "blockedByServer": 71,
-    "sitemap": 863
+    "blockedByServer": 74,
+    "sitemap": 902
   },
   "industries": {
     "dental": {
@@ -30,32 +30,32 @@
       "sitemap": 109
     },
     "legal": {
-      "checked": 28,
-      "reachable": 21,
-      "listed": 8,
-      "llmsTxt": 10,
-      "llmsGenerated": 3,
-      "businessRecord": 17,
+      "checked": 41,
+      "reachable": 34,
+      "listed": 14,
+      "llmsTxt": 15,
+      "llmsGenerated": 7,
+      "businessRecord": 28,
       "declaredAction": 0,
-      "bookingProvider": 1,
+      "bookingProvider": 2,
+      "blocksAi": 3,
+      "blockedByRobots": 0,
+      "blockedByServer": 3,
+      "sitemap": 34
+    },
+    "home-services": {
+      "checked": 44,
+      "reachable": 37,
+      "listed": 24,
+      "llmsTxt": 19,
+      "llmsGenerated": 6,
+      "businessRecord": 28,
+      "declaredAction": 1,
+      "bookingProvider": 14,
       "blocksAi": 1,
       "blockedByRobots": 0,
       "blockedByServer": 1,
-      "sitemap": 21
-    },
-    "home-services": {
-      "checked": 30,
-      "reachable": 23,
-      "listed": 12,
-      "llmsTxt": 11,
-      "llmsGenerated": 0,
-      "businessRecord": 15,
-      "declaredAction": 0,
-      "bookingProvider": 5,
-      "blocksAi": 0,
-      "blockedByRobots": 0,
-      "blockedByServer": 0,
-      "sitemap": 23
+      "sitemap": 37
     },
     "health-and-wellness": {
       "checked": 139,
@@ -72,18 +72,18 @@
       "sitemap": 122
     },
     "restaurants-and-hospitality": {
-      "checked": 28,
-      "reachable": 16,
-      "listed": 2,
-      "llmsTxt": 2,
+      "checked": 41,
+      "reachable": 28,
+      "listed": 11,
+      "llmsTxt": 3,
       "llmsGenerated": 0,
-      "businessRecord": 3,
-      "declaredAction": 0,
-      "bookingProvider": 5,
+      "businessRecord": 14,
+      "declaredAction": 4,
+      "bookingProvider": 12,
       "blocksAi": 2,
       "blockedByRobots": 0,
       "blockedByServer": 2,
-      "sitemap": 12
+      "sitemap": 24
     },
     "agencies-and-consultants": {
       "checked": 127,

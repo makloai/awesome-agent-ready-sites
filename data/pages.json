@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "repo": "https://github.com/makloai/awesome-agent-ready-sites",
  "total": {
-  "checked": 1041,
-  "reachable": 928,
-  "listed": 367,
+  "checked": 1081,
+  "reachable": 967,
+  "listed": 394,
   "pct": {
-   "businessRecord": 64,
+   "businessRecord": 65,
    "declaredAction": 2,
-   "bookingProvider": 10,
+   "bookingProvider": 12,
    "blocksAi": 9,
    "blockedByRobots": 3,
    "blockedByServer": 8,
-   "llmsTxt": 56,
-   "llmsGenerated": 26,
+   "llmsTxt": 55,
+   "llmsGenerated": 27,
    "sitemap": 93
   },
   "counts": {
-   "checked": 1041,
-   "reachable": 928,
-   "listed": 367,
-   "llmsTxt": 518,
-   "llmsGenerated": 134,
-   "businessRecord": 597,
-   "declaredAction": 18,
-   "bookingProvider": 95,
-   "blocksAi": 83,
+   "checked": 1081,
+   "reachable": 967,
+   "listed": 394,
+   "llmsTxt": 532,
+   "llmsGenerated": 144,
+   "businessRecord": 632,
+   "declaredAction": 23,
+   "bookingProvider": 112,
+   "blocksAi": 86,
    "blockedByRobots": 32,
-   "blockedByServer": 71,
-   "sitemap": 863
+   "blockedByServer": 74,
+   "sitemap": 902
   }
  },
  "industries": {
@@ -179,6 +179,21 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#capital-dental"
     },
     {
+     "name": "Sheyenne Dental",
+     "domain": "sheyennedental.com",
+     "url": "https://sheyennedental.com",
+     "industry": "dental",
+     "businessType": "Organization",
+     "fields": 6,
+     "actions": [
+      "ScheduleAction"
+     ],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 76,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#sheyenne-dental"
+    },
+    {
      "name": "Parkway Dental",
      "domain": "parkwaydentalnm.com",
      "url": "https://www.parkwaydentalnm.com",
@@ -237,21 +252,6 @@
      "llmsTxt": true,
      "fectoScore": 65,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#james-dental"
-    },
-    {
-     "name": "Sheyenne Dental",
-     "domain": "sheyennedental.com",
-     "url": "https://sheyennedental.com",
-     "industry": "dental",
-     "businessType": "Organization",
-     "fields": 6,
-     "actions": [
-      "ScheduleAction"
-     ],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#sheyenne-dental"
     }
    ],
    "sampleJsonLd": {
@@ -262,97 +262,122 @@
   },
   "legal": {
    "name": "Legal",
-   "checked": 28,
-   "reachable": 21,
-   "listed": 8,
+   "checked": 41,
+   "reachable": 34,
+   "listed": 14,
    "pct": {
-    "businessRecord": 81,
+    "businessRecord": 82,
     "declaredAction": 0,
-    "bookingProvider": 5,
-    "blocksAi": 5,
+    "bookingProvider": 6,
+    "blocksAi": 9,
     "blockedByRobots": 0,
-    "blockedByServer": 5,
-    "llmsTxt": 48,
-    "llmsGenerated": 30,
+    "blockedByServer": 9,
+    "llmsTxt": 44,
+    "llmsGenerated": 47,
     "sitemap": 100
    },
    "counts": {
-    "checked": 28,
-    "reachable": 21,
-    "listed": 8,
-    "llmsTxt": 10,
-    "llmsGenerated": 3,
-    "businessRecord": 17,
+    "checked": 41,
+    "reachable": 34,
+    "listed": 14,
+    "llmsTxt": 15,
+    "llmsGenerated": 7,
+    "businessRecord": 28,
     "declaredAction": 0,
-    "bookingProvider": 1,
-    "blocksAi": 1,
+    "bookingProvider": 2,
+    "blocksAi": 3,
     "blockedByRobots": 0,
-    "blockedByServer": 1,
-    "sitemap": 21
+    "blockedByServer": 3,
+    "sitemap": 34
    },
    "businessTypes": [
     [
-     "Organization",
-     9
+     "LegalService",
+     15
     ],
     [
-     "LegalService",
-     8
+     "Organization",
+     11
     ],
     [
      "Corporation",
+     1
+    ],
+    [
+     "Product",
+     1
+    ],
+    [
+     "LocalBusiness",
      1
     ]
    ],
    "fieldCoverage": [
     [
      "address",
-     67
+     69
     ],
     [
      "telephone",
-     44
+     52
     ],
     [
      "openingHours",
-     17
+     31
     ],
     [
      "geo",
-     11
+     17
     ],
     [
      "priceRange",
-     22
+     34
     ],
     [
      "areaServed",
-     50
+     48
     ],
     [
      "aggregateRating",
-     22
+     34
     ],
     [
      "sameAs",
-     94
+     83
     ],
     [
      "description",
-     56
+     59
     ],
     [
      "image",
-     39
+     55
     ]
    ],
    "providers": [
     [
      "Calendly",
      1
+    ],
+    [
+     "Clio",
+     1
     ]
    ],
    "examples": [
+    {
+     "name": "Sweet James Accident Attorneys",
+     "domain": "sweetjames.com",
+     "url": "https://sweetjames.com",
+     "industry": "legal",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 80,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#sweet-james-accident-attorneys"
+    },
     {
      "name": "Dolman Law Group",
      "domain": "dolmanlaw.com",
@@ -419,19 +444,6 @@
      "llmsTxt": true,
      "fectoScore": 71,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#lawrank"
-    },
-    {
-     "name": "Sweet James Accident Attorneys",
-     "domain": "sweetjames.com",
-     "url": "https://sweetjames.com",
-     "industry": "legal",
-     "businessType": "Organization",
-     "fields": 5,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#sweet-james-accident-attorneys"
     }
    ],
    "sampleJsonLd": {
@@ -442,102 +454,114 @@
   },
   "home-services": {
    "name": "Home services",
-   "checked": 30,
-   "reachable": 23,
-   "listed": 12,
+   "checked": 44,
+   "reachable": 37,
+   "listed": 24,
    "pct": {
-    "businessRecord": 65,
-    "declaredAction": 0,
-    "bookingProvider": 22,
-    "blocksAi": 0,
+    "businessRecord": 76,
+    "declaredAction": 3,
+    "bookingProvider": 38,
+    "blocksAi": 3,
     "blockedByRobots": 0,
-    "blockedByServer": 0,
-    "llmsTxt": 48,
-    "llmsGenerated": 0,
+    "blockedByServer": 3,
+    "llmsTxt": 51,
+    "llmsGenerated": 32,
     "sitemap": 100
    },
    "counts": {
-    "checked": 30,
-    "reachable": 23,
-    "listed": 12,
-    "llmsTxt": 11,
-    "llmsGenerated": 0,
-    "businessRecord": 15,
-    "declaredAction": 0,
-    "bookingProvider": 5,
-    "blocksAi": 0,
+    "checked": 44,
+    "reachable": 37,
+    "listed": 24,
+    "llmsTxt": 19,
+    "llmsGenerated": 6,
+    "businessRecord": 28,
+    "declaredAction": 1,
+    "bookingProvider": 14,
+    "blocksAi": 1,
     "blockedByRobots": 0,
-    "blockedByServer": 0,
-    "sitemap": 23
+    "blockedByServer": 1,
+    "sitemap": 37
    },
    "businessTypes": [
     [
      "Organization",
-     17
+     22
+    ],
+    [
+     "LocalBusiness",
+     6
+    ],
+    [
+     "Plumber",
+     3
     ],
     [
      "Corporation",
      1
     ],
     [
-     "LocalBusiness",
+     "HVACBusiness",
      1
     ],
     [
-     "HVACBusiness",
+     "HomeAndConstructionBusiness",
      1
     ]
    ],
    "fieldCoverage": [
     [
      "address",
-     40
+     50
     ],
     [
      "telephone",
-     45
+     56
     ],
     [
      "openingHours",
-     10
+     26
     ],
     [
      "geo",
-     5
+     24
     ],
     [
      "priceRange",
-     5
+     21
     ],
     [
      "areaServed",
-     10
+     26
     ],
     [
      "aggregateRating",
-     5
+     6
     ],
     [
      "sameAs",
-     70
+     74
     ],
     [
      "description",
-     45
+     50
     ],
     [
      "image",
-     20
+     38
     ]
    ],
    "providers": [
     [
      "ServiceTitan",
-     4
+     11
     ],
     [
      "Cal.com",
-     1
+     2
+    ],
+    [
+     "ServiceTitan Scheduler",
+     2
     ]
    ],
    "examples": [
@@ -777,6 +801,32 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#puget-sound-psychotherapy-and-psychiatry"
     },
     {
+     "name": "Therapy Center of New York",
+     "domain": "therapycenterofny.com",
+     "url": "https://www.therapycenterofny.com",
+     "industry": "health-and-wellness",
+     "businessType": "LocalBusiness",
+     "fields": 9,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 73,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#therapy-center-of-new-york"
+    },
+    {
+     "name": "The Joint Chiropractic",
+     "domain": "thejoint.com",
+     "url": "https://www.thejoint.com",
+     "industry": "health-and-wellness",
+     "businessType": "Organization",
+     "fields": 8,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 72,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#the-joint-chiropractic"
+    },
+    {
      "name": "Beyond Your Valley",
      "domain": "beyondyourvalley.com",
      "url": "https://www.beyondyourvalley.com",
@@ -801,32 +851,6 @@
      "llmsTxt": true,
      "fectoScore": 71,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#orangetheory-fitness"
-    },
-    {
-     "name": "BetterHelp",
-     "domain": "betterhelp.com",
-     "url": "https://www.betterhelp.com",
-     "industry": "health-and-wellness",
-     "businessType": "MedicalOrganization",
-     "fields": 5,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": 67,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#betterhelp"
-    },
-    {
-     "name": "Nourish",
-     "domain": "nourish.com",
-     "url": "https://www.nourish.com",
-     "industry": "health-and-wellness",
-     "businessType": "MedicalOrganization",
-     "fields": 7,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": 67,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#nourish"
     }
    ],
    "sampleJsonLd": {
@@ -837,68 +861,76 @@
   },
   "restaurants-and-hospitality": {
    "name": "Restaurants and hospitality",
-   "checked": 28,
-   "reachable": 16,
-   "listed": 2,
+   "checked": 41,
+   "reachable": 28,
+   "listed": 11,
    "pct": {
-    "businessRecord": 19,
-    "declaredAction": 0,
-    "bookingProvider": 31,
-    "blocksAi": 13,
+    "businessRecord": 50,
+    "declaredAction": 14,
+    "bookingProvider": 43,
+    "blocksAi": 7,
     "blockedByRobots": 0,
-    "blockedByServer": 13,
-    "llmsTxt": 13,
+    "blockedByServer": 7,
+    "llmsTxt": 11,
     "llmsGenerated": 0,
-    "sitemap": 75
+    "sitemap": 86
    },
    "counts": {
-    "checked": 28,
-    "reachable": 16,
-    "listed": 2,
-    "llmsTxt": 2,
+    "checked": 41,
+    "reachable": 28,
+    "listed": 11,
+    "llmsTxt": 3,
     "llmsGenerated": 0,
-    "businessRecord": 3,
-    "declaredAction": 0,
-    "bookingProvider": 5,
+    "businessRecord": 14,
+    "declaredAction": 4,
+    "bookingProvider": 12,
     "blocksAi": 2,
     "blockedByRobots": 0,
     "blockedByServer": 2,
-    "sitemap": 12
+    "sitemap": 24
    },
    "businessTypes": [
     [
      "Organization",
-     4
+     9
+    ],
+    [
+     "Restaurant",
+     3
     ],
     [
      "LocalBusiness",
-     1
+     2
     ],
     [
-     "OnlineStore",
+     "FoodEstablishment",
+     2
+    ],
+    [
+     "Hotel",
      1
     ]
    ],
    "fieldCoverage": [
     [
      "address",
-     0
+     47
     ],
     [
      "telephone",
-     0
+     47
     ],
     [
      "openingHours",
-     0
+     24
     ],
     [
      "geo",
-     0
+     12
     ],
     [
      "priceRange",
-     0
+     24
     ],
     [
      "areaServed",
@@ -906,33 +938,37 @@
     ],
     [
      "aggregateRating",
-     0
+     6
     ],
     [
      "sameAs",
-     50
+     65
     ],
     [
      "description",
-     17
+     41
     ],
     [
      "image",
-     50
+     41
     ]
    ],
    "providers": [
     [
      "OpenTable",
-     3
+     6
     ],
     [
      "Resy",
-     3
+     5
     ],
     [
      "SevenRooms",
-     1
+     2
+    ],
+    [
+     "Tock",
+     2
     ]
    ],
    "examples": [
@@ -946,8 +982,55 @@
      "actions": [],
      "providers": [],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 66,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#sweetgreen"
+    },
+    {
+     "name": "Claud",
+     "domain": "claudnyc.com",
+     "url": "https://www.claudnyc.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "Restaurant",
+     "fields": 8,
+     "actions": [
+      "ReserveAction"
+     ],
+     "providers": [
+      "Resy"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#claud"
+    },
+    {
+     "name": "Cúrate Bar de Tapas",
+     "domain": "curatetapasbar.com",
+     "url": "https://www.curatetapasbar.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "FoodEstablishment",
+     "fields": 7,
+     "actions": [
+      "ReserveAction"
+     ],
+     "providers": [
+      "OpenTable"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#cúrate-bar-de-tapas"
+    },
+    {
+     "name": "Hotel Max",
+     "domain": "hotelmaxseattle.com",
+     "url": "https://www.hotelmaxseattle.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "Hotel",
+     "fields": 8,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#hotel-max"
     },
     {
      "name": "The Hoxton",
@@ -963,11 +1046,30 @@
       "SevenRooms"
      ],
      "llmsTxt": false,
-     "fectoScore": null,
+     "fectoScore": 71,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#the-hoxton"
+    },
+    {
+     "name": "Beckon",
+     "domain": "beckon-denver.com",
+     "url": "https://www.beckon-denver.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "Restaurant",
+     "fields": 6,
+     "actions": [],
+     "providers": [
+      "OpenTable"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#beckon"
     }
    ],
-   "sampleJsonLd": null
+   "sampleJsonLd": {
+    "from": "Claud",
+    "domain": "claudnyc.com",
+    "json": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Restaurant\",\n  \"name\": \"Claud\",\n  \"url\": \"https://www.claudnyc.com/\",\n  \"telephone\": \"(917) 261-6791\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"90 E 10th St\",\n    \"addressLocality\": \"New York\",\n    \"addressRegion\": \"NY\",\n    \"postalCode\": \"10003\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 40.730833,\n    \"longitude\": -73.989707\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Monday\",\n      \"opens\": \"17:00\",\n      \"closes\": \"22:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Tuesday\",\n      \"opens\": \"17:00\",\n      \"closes\": \"22:00\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://resy.com/cities/ny/claud\",\n    \"https://www.google.com/maps/place/?q=place_id:ChIJZ7oU5ZtZwokR5FmHWuZXbus\"\n  ],\n  \"potentialAction\": {\n    \"@type\": \"ReserveAction\",\n    \"name\": \"Reserve a table at Claud via the Loyalist agent booking network\",\n    \"target\": {\n      \"@type\": \"EntryPoint\",\n      \"urlTemplate\": \"https://agent.eatloyalist.com/mcp\",\n      \"contentType\": \"application/json\",\n      \"actionPlatform\": [\n        \"https://schema.org/DesktopWebPlatform\",\n        \"https://schema.org/MobileWebPlatform\"\n      ]\n    },\n    \"result\": {\n      \"@type\": \"FoodEstablishmentReservation\",\n      \"name\": \"Reserve a table at Claud\"\n    }\n  }\n}"
+   }
   },
   "agencies-and-consultants": {
    "name": "Agencies and consultants",
@@ -1094,7 +1196,7 @@
       "Calendly"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 66,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#7-gold-agency"
     },
     {
@@ -1124,6 +1226,19 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#next-wave-services"
     },
     {
+     "name": "Shaun Wilson Designs",
+     "domain": "shaunwilsondesigns.com",
+     "url": "https://shaunwilsondesigns.com",
+     "industry": "agencies-and-consultants",
+     "businessType": "Organization",
+     "fields": 14,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 77,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#shaun-wilson-designs"
+    },
+    {
      "name": "Prime Web Design",
      "domain": "primewebdesign.com",
      "url": "https://www.primewebdesign.com",
@@ -1150,19 +1265,6 @@
      "llmsTxt": true,
      "fectoScore": 75,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#gravity-dental-marketing"
-    },
-    {
-     "name": "Dentalfone",
-     "domain": "dentalfone.com",
-     "url": "https://www.dentalfone.com",
-     "industry": "agencies-and-consultants",
-     "businessType": "ProfessionalService",
-     "fields": 13,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": 74,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#dentalfone"
     }
    ],
    "sampleJsonLd": {
@@ -1398,11 +1500,11 @@
  "providers": {
   "cal-com": {
    "name": "Cal.com",
-   "sites": 34,
+   "sites": 35,
    "counts": {
-    "businessRecord": 26,
+    "businessRecord": 27,
     "declaredAction": 1,
-    "aiAllowed": 29,
+    "aiAllowed": 30,
     "llmsTxt": 31
    },
    "industries": [
@@ -1415,23 +1517,23 @@
      8
     ],
     [
+     "home-services",
+     2
+    ],
+    [
      "health-and-wellness",
      1
     ],
     [
      "dental",
      1
-    ],
-    [
-     "home-services",
-     1
     ]
    ],
    "pct": {
-    "businessRecord": 76,
+    "businessRecord": 77,
     "declaredAction": 3,
-    "aiAllowed": 85,
-    "llmsTxt": 91
+    "aiAllowed": 86,
+    "llmsTxt": 89
    },
    "examples": [
     {
@@ -1577,7 +1679,7 @@
       "Calendly"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 66,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#7-gold-agency"
     },
     {
@@ -1624,6 +1726,105 @@
      "llmsTxt": true,
      "fectoScore": null,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#cosmic"
+    }
+   ]
+  },
+  "servicetitan": {
+   "name": "ServiceTitan",
+   "sites": 11,
+   "counts": {
+    "businessRecord": 10,
+    "declaredAction": 0,
+    "aiAllowed": 11,
+    "llmsTxt": 5
+   },
+   "industries": [
+    [
+     "home-services",
+     11
+    ]
+   ],
+   "pct": {
+    "businessRecord": 91,
+    "declaredAction": 0,
+    "aiAllowed": 100,
+    "llmsTxt": 45
+   },
+   "examples": [
+    {
+     "name": "Horizon",
+     "domain": "horizonservices.com",
+     "url": "https://www.horizonservices.com",
+     "industry": "home-services",
+     "businessType": "Organization",
+     "fields": 6,
+     "actions": [],
+     "providers": [
+      "ServiceTitan"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 76,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#horizon"
+    },
+    {
+     "name": "Applewood Plumbing Heating & Electric",
+     "domain": "applewoodfixit.com",
+     "url": "https://www.applewoodfixit.com",
+     "industry": "home-services",
+     "businessType": "HomeAndConstructionBusiness",
+     "fields": 12,
+     "actions": [],
+     "providers": [
+      "ServiceTitan"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#applewood-plumbing-heating--electric"
+    },
+    {
+     "name": "Befort Plumbing & Heating",
+     "domain": "befortplumbingandheating.com",
+     "url": "https://befortplumbingandheating.com",
+     "industry": "home-services",
+     "businessType": "Plumber",
+     "fields": 14,
+     "actions": [],
+     "providers": [
+      "ServiceTitan"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#befort-plumbing--heating"
+    },
+    {
+     "name": "Brothers Plumbing, Heating, &amp; Electric",
+     "domain": "brothersplumbing.com",
+     "url": "https://www.brothersplumbing.com",
+     "industry": "home-services",
+     "businessType": "LocalBusiness",
+     "fields": 10,
+     "actions": [],
+     "providers": [
+      "ServiceTitan"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#brothers-plumbing-heating-amp-electric"
+    },
+    {
+     "name": "Easy Heating & Plumbing",
+     "domain": "easyheatandair.com",
+     "url": "https://www.easyheatandair.com",
+     "industry": "home-services",
+     "businessType": "LocalBusiness",
+     "fields": 9,
+     "actions": [],
+     "providers": [
+      "ServiceTitan"
+     ],
+     "llmsTxt": true,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#easy-heating--plumbing"
     }
    ]
   },
@@ -1728,72 +1929,180 @@
     }
    ]
   },
-  "servicetitan": {
-   "name": "ServiceTitan",
-   "sites": 4,
+  "opentable": {
+   "name": "OpenTable",
+   "sites": 6,
    "counts": {
-    "businessRecord": 3,
-    "declaredAction": 0,
-    "aiAllowed": 4,
-    "llmsTxt": 1
+    "businessRecord": 5,
+    "declaredAction": 1,
+    "aiAllowed": 6,
+    "llmsTxt": 0
    },
    "industries": [
     [
-     "home-services",
-     4
+     "restaurants-and-hospitality",
+     6
     ]
    ],
    "pct": {
-    "businessRecord": 75,
-    "declaredAction": 0,
+    "businessRecord": 83,
+    "declaredAction": 17,
     "aiAllowed": 100,
-    "llmsTxt": 25
+    "llmsTxt": 0
    },
    "examples": [
     {
-     "name": "Horizon",
-     "domain": "horizonservices.com",
-     "url": "https://www.horizonservices.com",
-     "industry": "home-services",
+     "name": "Cúrate Bar de Tapas",
+     "domain": "curatetapasbar.com",
+     "url": "https://www.curatetapasbar.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "FoodEstablishment",
+     "fields": 7,
+     "actions": [
+      "ReserveAction"
+     ],
+     "providers": [
+      "OpenTable"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#cúrate-bar-de-tapas"
+    },
+    {
+     "name": "The Hoxton",
+     "domain": "thehoxton.com",
+     "url": "https://thehoxton.com",
+     "industry": "restaurants-and-hospitality",
      "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [
+      "OpenTable",
+      "Resy",
+      "SevenRooms"
+     ],
+     "llmsTxt": false,
+     "fectoScore": 71,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#the-hoxton"
+    },
+    {
+     "name": "Beckon",
+     "domain": "beckon-denver.com",
+     "url": "https://www.beckon-denver.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "Restaurant",
      "fields": 6,
      "actions": [],
      "providers": [
-      "ServiceTitan"
-     ],
-     "llmsTxt": true,
-     "fectoScore": 76,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#horizon"
-    },
-    {
-     "name": "George Brazil Air Conditioning & Heating",
-     "domain": "georgebrazilhvac.com",
-     "url": "https://georgebrazilhvac.com",
-     "industry": "home-services",
-     "businessType": "HVACBusiness",
-     "fields": 14,
-     "actions": [],
-     "providers": [
-      "ServiceTitan"
+      "OpenTable"
      ],
      "llmsTxt": false,
-     "fectoScore": 77,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#george-brazil-air-conditioning--heating"
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#beckon"
     },
     {
-     "name": "bluefrog Plumbing + Drain",
-     "domain": "bluefrogplumbing.com",
-     "url": "https://bluefrogplumbing.com",
-     "industry": "home-services",
+     "name": "COMMUNION Restaurant & Bar",
+     "domain": "communionseattle.com",
+     "url": "https://www.communionseattle.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "Restaurant",
+     "fields": 12,
+     "actions": [],
+     "providers": [
+      "OpenTable"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#communion-restaurant--bar"
+    },
+    {
+     "name": "Daisies",
+     "domain": "daisieschicago.com",
+     "url": "https://www.daisieschicago.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "FoodEstablishment",
+     "fields": 7,
+     "actions": [],
+     "providers": [
+      "OpenTable",
+      "Tock"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#daisies"
+    }
+   ]
+  },
+  "resy": {
+   "name": "Resy",
+   "sites": 5,
+   "counts": {
+    "businessRecord": 3,
+    "declaredAction": 1,
+    "aiAllowed": 5,
+    "llmsTxt": 0
+   },
+   "industries": [
+    [
+     "restaurants-and-hospitality",
+     5
+    ]
+   ],
+   "pct": {
+    "businessRecord": 60,
+    "declaredAction": 20,
+    "aiAllowed": 100,
+    "llmsTxt": 0
+   },
+   "examples": [
+    {
+     "name": "Claud",
+     "domain": "claudnyc.com",
+     "url": "https://www.claudnyc.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "Restaurant",
+     "fields": 8,
+     "actions": [
+      "ReserveAction"
+     ],
+     "providers": [
+      "Resy"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#claud"
+    },
+    {
+     "name": "The Hoxton",
+     "domain": "thehoxton.com",
+     "url": "https://thehoxton.com",
+     "industry": "restaurants-and-hospitality",
      "businessType": "Organization",
-     "fields": 6,
+     "fields": 5,
      "actions": [],
      "providers": [
-      "ServiceTitan"
+      "OpenTable",
+      "Resy",
+      "SevenRooms"
      ],
      "llmsTxt": false,
-     "fectoScore": 64,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#bluefrog-plumbing--drain"
+     "fectoScore": 71,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#the-hoxton"
+    },
+    {
+     "name": "Jacqueline",
+     "domain": "jacquelinepdx.com",
+     "url": "https://jacquelinepdx.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "Organization",
+     "fields": 4,
+     "actions": [],
+     "providers": [
+      "Resy"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#jacqueline"
     }
    ]
   },
@@ -1839,7 +2148,7 @@
       "Acuity"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 58,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#self-love-therapy"
     },
     {
@@ -1856,88 +2165,6 @@
      "llmsTxt": false,
      "fectoScore": null,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#career-coaching-in-nashville-tn"
-    }
-   ]
-  },
-  "opentable": {
-   "name": "OpenTable",
-   "sites": 3,
-   "counts": {
-    "businessRecord": 1,
-    "declaredAction": 0,
-    "aiAllowed": 3,
-    "llmsTxt": 0
-   },
-   "industries": [
-    [
-     "restaurants-and-hospitality",
-     3
-    ]
-   ],
-   "pct": {
-    "businessRecord": 33,
-    "declaredAction": 0,
-    "aiAllowed": 100,
-    "llmsTxt": 0
-   },
-   "examples": [
-    {
-     "name": "The Hoxton",
-     "domain": "thehoxton.com",
-     "url": "https://thehoxton.com",
-     "industry": "restaurants-and-hospitality",
-     "businessType": "Organization",
-     "fields": 5,
-     "actions": [],
-     "providers": [
-      "OpenTable",
-      "Resy",
-      "SevenRooms"
-     ],
-     "llmsTxt": false,
-     "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#the-hoxton"
-    }
-   ]
-  },
-  "resy": {
-   "name": "Resy",
-   "sites": 3,
-   "counts": {
-    "businessRecord": 1,
-    "declaredAction": 0,
-    "aiAllowed": 3,
-    "llmsTxt": 0
-   },
-   "industries": [
-    [
-     "restaurants-and-hospitality",
-     3
-    ]
-   ],
-   "pct": {
-    "businessRecord": 33,
-    "declaredAction": 0,
-    "aiAllowed": 100,
-    "llmsTxt": 0
-   },
-   "examples": [
-    {
-     "name": "The Hoxton",
-     "domain": "thehoxton.com",
-     "url": "https://thehoxton.com",
-     "industry": "restaurants-and-hospitality",
-     "businessType": "Organization",
-     "fields": 5,
-     "actions": [],
-     "providers": [
-      "OpenTable",
-      "Resy",
-      "SevenRooms"
-     ],
-     "llmsTxt": false,
-     "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#the-hoxton"
     }
    ]
   },
@@ -2200,8 +2427,128 @@
       "TidyCal"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 65,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#the-lyon-brand"
+    }
+   ]
+  },
+  "sevenrooms": {
+   "name": "SevenRooms",
+   "sites": 2,
+   "counts": {
+    "businessRecord": 1,
+    "declaredAction": 0,
+    "aiAllowed": 2,
+    "llmsTxt": 0
+   },
+   "industries": [
+    [
+     "restaurants-and-hospitality",
+     2
+    ]
+   ],
+   "pct": {
+    "businessRecord": 50,
+    "declaredAction": 0,
+    "aiAllowed": 100,
+    "llmsTxt": 0
+   },
+   "examples": [
+    {
+     "name": "The Hoxton",
+     "domain": "thehoxton.com",
+     "url": "https://thehoxton.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [
+      "OpenTable",
+      "Resy",
+      "SevenRooms"
+     ],
+     "llmsTxt": false,
+     "fectoScore": 71,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#the-hoxton"
+    }
+   ]
+  },
+  "tock": {
+   "name": "Tock",
+   "sites": 2,
+   "counts": {
+    "businessRecord": 1,
+    "declaredAction": 0,
+    "aiAllowed": 2,
+    "llmsTxt": 0
+   },
+   "industries": [
+    [
+     "restaurants-and-hospitality",
+     2
+    ]
+   ],
+   "pct": {
+    "businessRecord": 50,
+    "declaredAction": 0,
+    "aiAllowed": 100,
+    "llmsTxt": 0
+   },
+   "examples": [
+    {
+     "name": "Daisies",
+     "domain": "daisieschicago.com",
+     "url": "https://www.daisieschicago.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "FoodEstablishment",
+     "fields": 7,
+     "actions": [],
+     "providers": [
+      "OpenTable",
+      "Tock"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#daisies"
+    }
+   ]
+  },
+  "servicetitan-scheduler": {
+   "name": "ServiceTitan Scheduler",
+   "sites": 2,
+   "counts": {
+    "businessRecord": 2,
+    "declaredAction": 0,
+    "aiAllowed": 1,
+    "llmsTxt": 0
+   },
+   "industries": [
+    [
+     "home-services",
+     2
+    ]
+   ],
+   "pct": {
+    "businessRecord": 100,
+    "declaredAction": 0,
+    "aiAllowed": 50,
+    "llmsTxt": 0
+   },
+   "examples": [
+    {
+     "name": "Getzschman Heating",
+     "domain": "getzschman.com",
+     "url": "https://getzschman.com",
+     "industry": "home-services",
+     "businessType": "LocalBusiness",
+     "fields": 9,
+     "actions": [],
+     "providers": [
+      "ServiceTitan Scheduler"
+     ],
+     "llmsTxt": false,
+     "fectoScore": null,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#getzschman-heating"
     }
    ]
   },
@@ -2346,8 +2693,8 @@
     }
    ]
   },
-  "sevenrooms": {
-   "name": "SevenRooms",
+  "clio": {
+   "name": "Clio",
    "sites": 1,
    "counts": {
     "businessRecord": 1,
@@ -2357,7 +2704,7 @@
    },
    "industries": [
     [
-     "restaurants-and-hospitality",
+     "legal",
      1
     ]
    ],
@@ -2369,21 +2716,19 @@
    },
    "examples": [
     {
-     "name": "The Hoxton",
-     "domain": "thehoxton.com",
-     "url": "https://thehoxton.com",
-     "industry": "restaurants-and-hospitality",
-     "businessType": "Organization",
-     "fields": 5,
+     "name": "Lobo Law",
+     "domain": "lvcriminallawfirm.com",
+     "url": "https://www.lvcriminallawfirm.com",
+     "industry": "legal",
+     "businessType": "LegalService",
+     "fields": 8,
      "actions": [],
      "providers": [
-      "OpenTable",
-      "Resy",
-      "SevenRooms"
+      "Clio"
      ],
      "llmsTxt": false,
      "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#the-hoxton"
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#lobo-law"
     }
    ]
   }
@@ -2540,6 +2885,95 @@
      "llmsTxt": 13,
      "llmsGenerated": 0,
      "sitemap": 75
+    },
+    "agencies-and-consultants": {
+     "reachable": 122,
+     "businessRecord": 83,
+     "declaredAction": 0,
+     "bookingProvider": 15,
+     "blocksAi": 16,
+     "blockedByRobots": 6,
+     "blockedByServer": 14,
+     "llmsTxt": 46,
+     "llmsGenerated": 48,
+     "sitemap": 98
+    },
+    "saas-and-dev-tools": {
+     "reachable": 508,
+     "businessRecord": 56,
+     "declaredAction": 2,
+     "bookingProvider": 8,
+     "blocksAi": 6,
+     "blockedByRobots": 3,
+     "blockedByServer": 4,
+     "llmsTxt": 71,
+     "llmsGenerated": 19,
+     "sitemap": 90
+    }
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "industries": {
+    "dental": {
+     "reachable": 114,
+     "businessRecord": 80,
+     "declaredAction": 4,
+     "bookingProvider": 14,
+     "blocksAi": 17,
+     "blockedByRobots": 6,
+     "blockedByServer": 17,
+     "llmsTxt": 33,
+     "llmsGenerated": 47,
+     "sitemap": 96
+    },
+    "legal": {
+     "reachable": 34,
+     "businessRecord": 82,
+     "declaredAction": 0,
+     "bookingProvider": 6,
+     "blocksAi": 9,
+     "blockedByRobots": 0,
+     "blockedByServer": 9,
+     "llmsTxt": 44,
+     "llmsGenerated": 47,
+     "sitemap": 100
+    },
+    "home-services": {
+     "reachable": 37,
+     "businessRecord": 76,
+     "declaredAction": 3,
+     "bookingProvider": 38,
+     "blocksAi": 3,
+     "blockedByRobots": 0,
+     "blockedByServer": 3,
+     "llmsTxt": 51,
+     "llmsGenerated": 32,
+     "sitemap": 100
+    },
+    "health-and-wellness": {
+     "reachable": 124,
+     "businessRecord": 70,
+     "declaredAction": 2,
+     "bookingProvider": 6,
+     "blocksAi": 10,
+     "blockedByRobots": 2,
+     "blockedByServer": 10,
+     "llmsTxt": 33,
+     "llmsGenerated": 39,
+     "sitemap": 98
+    },
+    "restaurants-and-hospitality": {
+     "reachable": 28,
+     "businessRecord": 50,
+     "declaredAction": 14,
+     "bookingProvider": 43,
+     "blocksAi": 7,
+     "blockedByRobots": 0,
+     "blockedByServer": 7,
+     "llmsTxt": 11,
+     "llmsGenerated": 0,
+     "sitemap": 86
     },
     "agencies-and-consultants": {
      "reachable": 122,

@@ -2,7 +2,7 @@
 
 Practices where a patient's assistant can find hours, insurance, services and a way to book.
 
-Updated 2026-12-11 · 137 sites checked · 37 listed · [back to the list](../README.md)
+Updated 2026-12-12 · 137 sites checked · 37 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -118,6 +118,54 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
 - **ReserveAction** → `https://www.flexbook.me/mycapital/dentalwebsite/1`
 
 [Full report for mycapitaldental.com](https://fecto.ai/report/mycapitaldental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Sheyenne Dental](https://sheyennedental.com)
+`sheyennedental.com` · Fecto score 76/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | ✅ ReadAction, ScheduleAction | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 60 lines, 49 links</summary>
+
+~~~markdown
+# Sheyenne Dental
+
+> [et_pb_section fb_built=”1″ custom_padding_last_edited=”on|phone” disabled_on=”off|off|off” admin_label=”About Me” _builder_version=”4.27.0″ _module_preset=”default” background_color=”gcid-f79c55ad-d21f-4d59-92fa-3e34063c3a85″ background_image=”https://sheyennedental.com/wp-content/uploads/2023/05/Sheyenne-Graphic.png” background_size=”custom” background_image_width=”52%” background_position=”bottom_right” background_horizontal_offset=”10%” z_index=”10″ custom_margin=”||||false|false” custom_padding=”2em|0|4rem|0|false|false” custom_padding_tablet=”2em|0|4rem|0|false|false” custom_padding_phone=”2em|0|0px|0|false|false” top_divider_color=”rgba(182,160,159,0.07)” top_divider_height=”2vw” top_divider_flip=”horizontal” background_last_edited=”on|phone” background_enable_image_phone=”off” global_colors_info=”{%22gcid-f79c55ad-d21f-4d59-92fa-3e34063c3a85%22:%91%22background_color%22%93}”][et_pb_row column_structure=”1_2,1_2″ use_custom_gutter=”on” custom_padding_last_edited=”on|tablet” _builder_version=”4.27.0″ _module_preset=”default”
+
+
+## Pages
+
+- [Insurance & Financing](https://sheyennedental.com/insurance-and-financing/)
+- [Dental Blogs](https://sheyennedental.com/dental-blogs/)
+- [Cerec Same Day Crowns](https://sheyennedental.com/cerec-same-day-crowns/)
+- [Smile Makeover](https://sheyennedental.com/smile-makeover/)
+- [Composite Bonding](https://sheyennedent
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Sheyenne Dental",
+  "url": "https://sheyennedental.com",
+  "telephone": "701-850-8712",
+  "sameAs": [
+    "https://www.instagram.com/sheyenne_dental/",
+    "https://www.facebook.com/people/Sheyenne-Dental/100089477250706/?mibextid=LQQJ4d"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://sheyennedental.com/`
+- **ScheduleAction** → `https://patient.portal.archy.com/p/472f18b9-8ff8-476b-88f1-c3b34e330196/self-booking`
+
+[Full report for sheyennedental.com](https://fecto.ai/report/sheyennedental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -416,54 +464,6 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
 
 ---
 
-### [Sheyenne Dental](https://sheyennedental.com)
-`sheyennedental.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | ✅ ReadAction, ScheduleAction | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 60 lines, 49 links</summary>
-
-~~~markdown
-# Sheyenne Dental
-
-> [et_pb_section fb_built=”1″ custom_padding_last_edited=”on|phone” disabled_on=”off|off|off” admin_label=”About Me” _builder_version=”4.27.0″ _module_preset=”default” background_color=”gcid-f79c55ad-d21f-4d59-92fa-3e34063c3a85″ background_image=”https://sheyennedental.com/wp-content/uploads/2023/05/Sheyenne-Graphic.png” background_size=”custom” background_image_width=”52%” background_position=”bottom_right” background_horizontal_offset=”10%” z_index=”10″ custom_margin=”||||false|false” custom_padding=”2em|0|4rem|0|false|false” custom_padding_tablet=”2em|0|4rem|0|false|false” custom_padding_phone=”2em|0|0px|0|false|false” top_divider_color=”rgba(182,160,159,0.07)” top_divider_height=”2vw” top_divider_flip=”horizontal” background_last_edited=”on|phone” background_enable_image_phone=”off” global_colors_info=”{%22gcid-f79c55ad-d21f-4d59-92fa-3e34063c3a85%22:%91%22background_color%22%93}”][et_pb_row column_structure=”1_2,1_2″ use_custom_gutter=”on” custom_padding_last_edited=”on|tablet” _builder_version=”4.27.0″ _module_preset=”default”
-
-
-## Pages
-
-- [Insurance & Financing](https://sheyennedental.com/insurance-and-financing/)
-- [Dental Blogs](https://sheyennedental.com/dental-blogs/)
-- [Cerec Same Day Crowns](https://sheyennedental.com/cerec-same-day-crowns/)
-- [Smile Makeover](https://sheyennedental.com/smile-makeover/)
-- [Composite Bonding](https://sheyennedent
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Sheyenne Dental",
-  "url": "https://sheyennedental.com",
-  "telephone": "701-850-8712",
-  "sameAs": [
-    "https://www.instagram.com/sheyenne_dental/",
-    "https://www.facebook.com/people/Sheyenne-Dental/100089477250706/?mibextid=LQQJ4d"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://sheyennedental.com/`
-- **ScheduleAction** → `https://patient.portal.archy.com/p/472f18b9-8ff8-476b-88f1-c3b34e330196/self-booking`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Dentist in Reno NV](https://dentistinrenonv.com)
 `dentistinrenonv.com` · Fecto score 79/100
 
@@ -643,6 +643,88 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
 </details>
 
 [Full report for renodentalcareandorthodontics.com](https://fecto.ai/report/renodentalcareandorthodontics.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Springs Family Dental](https://www.springsfamilydental.com)
+`springsfamilydental.com` · Fecto score 74/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Dentist (12 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 533 lines, 39 links</summary>
+
+~~~markdown
+# Springs Family Dental
+> Dental practice in Colorado Springs, CO, US
+## Sitemaps
+- [XML Sitemap](https://www.springsfamilydental.com/sitemap.xml): Contains all public & indexable URLs for this website.
+## About
+At Springs Family Dental, our team is made up of dedicated professions who are proud to offer great dental care to families in Colorado Springs and the surrounding communities. We have only the highest quality technologies and offer up-to-date procedures in a family-friendly environment. Our mission is to provide top-notch, customized care to patients of all ages.
+We provide amazing dental care for every member of your family through both education and treatment. We look forward to meeting you and your family in person, but until we have that opportunity, please take a look at our staff bios below &ndash;&nbsp;we hope they give you an idea of who we are and what we&rsquo;re about! Call us today on&nbsp;(719) 284-2653 or schedule an appointment with our caring dental team!
+&nbsp;
+&nbsp;
+Starla S.
+Jul 20, 2026
+Great dentist. They are really good with the kids and always super friendly. My daughter never complains about going to the dentist since we started going here a few years ago
+Adam Young
+Jul 14, 2026
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Dentist",
+  "name": "Springs Family Dental",
+  "url": "https://www.springsfamilydental.com/",
+  "telephone": "(719) 634-4805",
+  "priceRange": "$-$$$$",
+  "address": {
+    "postalCode": "80909",
+    "addressLocality": "Colorado Springs",
+    "@type": "PostalAddress",
+    "addressRegion": "CO",
+    "streetAddress": "1935 N Union Blvd",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "longitude": -104.793724060059,
+    "@type": "GeoCoordinates",
+    "latitude": 38.860443115234
+  },
+  "openingHoursSpecification": [
+    {
+      "opens": "08:00",
+      "closes": "17:00",
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "https://schema.org/Monday"
+    },
+    {
+      "opens": "08:00",
+      "closes": "17:00",
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "https://schema.org/Tuesday"
+    }
+  ],
+  "areaServed": [
+    "Colorado Springs",
+    "Fountain",
+    "Falcon"
+  ],
+  "medicalSpecialty": "Dentistry",
+  "sameAs": [
+    "https://www.facebook.com/SpringsFamilyDental",
+    "https://www.yelp.com/biz/springs-family-dental-colorado-springs",
+    "https://www.youtube.com/channel/UCqPfShrvG7Qie6YrrMJt3fQ"
+  ]
+}
+```
+</details>
+
+[Full report for springsfamilydental.com](https://fecto.ai/report/springsfamilydental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1032,61 +1114,8 @@ We invite you to read our team&rsquo;s bios to learn more about us. We look forw
 
 ---
 
-### [Coast Dental](https://www.coastdental.com)
-`coastdental.com` · Fecto score 28/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Dentist (11 fields) | — | ✅ NexHealth | allowed |
-
-<details><summary>llms.txt · generated by Rank Math · 95 lines, 84 links</summary>
-
-~~~markdown
-# Coast Dental
-
-## Sitemaps
-- [XML Sitemap](https://www.coastdental.com/sitemap_index.xml): Includes all crawlable and indexable pages.
-
-## Posts
-- [So You Avulsed (Knocked-Out) a Tooth: Here’s How to Save It](https://www.coastdental.com/blog/so-you-avulsed-knocked-out-a-tooth-heres-how-to-save-it/): Accidents happen; and one that results in the loss of a tooth can be especially upsetting. You may think that the tooth is gone forever. The good news is if you act fast, handle the tooth correctly, and it is healthy enough, a dentist may be able to reattach it with minimal long-term consequences. Here’s what (and what not) to do in the event of an avulsed tooth.
-- [Can Dentists Rebuild Bone? What to Know About Dental Bone Grafting](https://www.coastdental.com/blog/can-dentists-rebuild-bone-what-to-know-about-dental-bone-grafting/): If you’ve ever been told you “don’t have enough bone” for a dental implant, it can sound like a dead end. The good news: modern dentistry has made bone regeneration a common, predictable part of implant planning. Dental bone grafting is a routine procedure performed by general dentists and specialists like periodontists and oral & maxillofacial surgeons to help rebuild jawbone so implants can be placed in the healthiest, most natural position possible.
-- [Is Your Mouth Ready for Hurricane Season?](https://www.coastdental.com/is-your-mouth-ready-for-hurr
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "Dentist",
-    "Organization"
-  ],
-  "name": "Coast Dental",
-  "url": "https://www.coastdental.com",
-  "telephone": "+1-877-880-1212",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "addressRegion": "FL"
-  },
-  "openingHours": [
-    "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00"
-  ],
-  "sameAs": [
-    "https://www.facebook.com/coastdental",
-    "https://twitter.com/coastdental"
-  ]
-}
-```
-</details>
-
-[Full report for coastdental.com](https://fecto.ai/report/coastdental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Skyview Family Dental](https://skyviewfamilydental.com)
-`skyviewfamilydental.com`
+`skyviewfamilydental.com` · Fecto score 68/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1153,12 +1182,12 @@ We invite you to read our team&rsquo;s bios to learn more about us. We look forw
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for skyviewfamilydental.com](https://fecto.ai/report/skyviewfamilydental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [Southern Pointe Dental and Implants](https://southernpointedental.com)
-`southernpointedental.com`
+`southernpointedental.com` · Fecto score 68/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1236,34 +1265,29 @@ We invite you to read our team&rsquo;s bios to learn more about us. We look forw
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for southernpointedental.com](https://fecto.ai/report/southernpointedental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
-### [Springs Family Dental](https://www.springsfamilydental.com)
-`springsfamilydental.com`
+### [Coast Dental](https://www.coastdental.com)
+`coastdental.com` · Fecto score 28/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Dentist (12 fields) | — | link only | allowed |
+| ✅ | ✅ Dentist (11 fields) | — | ✅ NexHealth | allowed |
 
-<details><summary>llms.txt · custom summary · 533 lines, 39 links</summary>
+<details><summary>llms.txt · generated by Rank Math · 95 lines, 84 links</summary>
 
 ~~~markdown
-# Springs Family Dental
-> Dental practice in Colorado Springs, CO, US
+# Coast Dental
+
 ## Sitemaps
-- [XML Sitemap](https://www.springsfamilydental.com/sitemap.xml): Contains all public & indexable URLs for this website.
-## About
-At Springs Family Dental, our team is made up of dedicated professions who are proud to offer great dental care to families in Colorado Springs and the surrounding communities. We have only the highest quality technologies and offer up-to-date procedures in a family-friendly environment. Our mission is to provide top-notch, customized care to patients of all ages.
-We provide amazing dental care for every member of your family through both education and treatment. We look forward to meeting you and your family in person, but until we have that opportunity, please take a look at our staff bios below &ndash;&nbsp;we hope they give you an idea of who we are and what we&rsquo;re about! Call us today on&nbsp;(719) 284-2653 or schedule an appointment with our caring dental team!
-&nbsp;
-&nbsp;
-Starla S.
-Jul 20, 2026
-Great dentist. They are really good with the kids and always super friendly. My daughter never complains about going to the dentist since we started going here a few years ago
-Adam Young
-Jul 14, 2026
+- [XML Sitemap](https://www.coastdental.com/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Posts
+- [So You Avulsed (Knocked-Out) a Tooth: Here’s How to Save It](https://www.coastdental.com/blog/so-you-avulsed-knocked-out-a-tooth-heres-how-to-save-it/): Accidents happen; and one that results in the loss of a tooth can be especially upsetting. You may think that the tooth is gone forever. The good news is if you act fast, handle the tooth correctly, and it is healthy enough, a dentist may be able to reattach it with minimal long-term consequences. Here’s what (and what not) to do in the event of an avulsed tooth.
+- [Can Dentists Rebuild Bone? What to Know About Dental Bone Grafting](https://www.coastdental.com/blog/can-dentists-rebuild-bone-what-to-know-about-dental-bone-grafting/): If you’ve ever been told you “don’t have enough bone” for a dental implant, it can sound like a dead end. The good news: modern dentistry has made bone regeneration a common, predictable part of implant planning. Dental bone grafting is a routine procedure performed by general dentists and specialists like periodontists and oral & maxillofacial surgeons to help rebuild jawbone so implants can be placed in the healthiest, most natural position possible.
+- [Is Your Mouth Ready for Hurricane Season?](https://www.coastdental.com/is-your-mouth-ready-for-hurr
 ~~~
 </details>
 
@@ -1271,54 +1295,30 @@ Jul 14, 2026
 
 ```json
 {
-  "@type": "Dentist",
-  "name": "Springs Family Dental",
-  "url": "https://www.springsfamilydental.com/",
-  "telephone": "(719) 634-4805",
-  "priceRange": "$-$$$$",
+  "@type": [
+    "Dentist",
+    "Organization"
+  ],
+  "name": "Coast Dental",
+  "url": "https://www.coastdental.com",
+  "telephone": "+1-877-880-1212",
+  "priceRange": "$$",
   "address": {
-    "postalCode": "80909",
-    "addressLocality": "Colorado Springs",
     "@type": "PostalAddress",
-    "addressRegion": "CO",
-    "streetAddress": "1935 N Union Blvd",
-    "addressCountry": "US"
+    "addressRegion": "FL"
   },
-  "geo": {
-    "longitude": -104.793724060059,
-    "@type": "GeoCoordinates",
-    "latitude": 38.860443115234
-  },
-  "openingHoursSpecification": [
-    {
-      "opens": "08:00",
-      "closes": "17:00",
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "https://schema.org/Monday"
-    },
-    {
-      "opens": "08:00",
-      "closes": "17:00",
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "https://schema.org/Tuesday"
-    }
+  "openingHours": [
+    "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00"
   ],
-  "areaServed": [
-    "Colorado Springs",
-    "Fountain",
-    "Falcon"
-  ],
-  "medicalSpecialty": "Dentistry",
   "sameAs": [
-    "https://www.facebook.com/SpringsFamilyDental",
-    "https://www.yelp.com/biz/springs-family-dental-colorado-springs",
-    "https://www.youtube.com/channel/UCqPfShrvG7Qie6YrrMJt3fQ"
+    "https://www.facebook.com/coastdental",
+    "https://twitter.com/coastdental"
   ]
 }
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for coastdental.com](https://fecto.ai/report/coastdental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1706,6 +1706,84 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 </details>
 
 [Full report for nicklesdental.com](https://fecto.ai/report/nicklesdental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Sage Dental Implant & Smile Centre](https://sagedental.com)
+`sagedental.com` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Dentist (9 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · generated by All in One SEO · 153 lines, 129 links</summary>
+
+~~~markdown
+# Sage Dental Implant and Smile Centre
+
+## Posts
+
+- [Emergency Dentistry and Same-Day Treatment Options](https://sagedental.com/blog/emergency-dentistry-and-same-day-treatment-options/) - Learn when to seek emergency dental care in Langley, BC, how same-day treatment works, and what to do about tooth pain, injuries, or infections.
+- [How Often Can You Safely Whiten Your Teeth?](https://sagedental.com/blog/how-often-can-you-safely-whiten-your-teeth/) - Learn how often you can safely whiten your teeth, what affects touch-up timing, and how to reduce sensitivity while protecting your smile.
+- [Can an Emergency Dentist Save a Knocked-Out Tooth?](https://sagedental.com/blog/can-an-emergency-dentist-save-a-knocked-out-tooth/) - Learn the steps to take after a knocked-out tooth, why acting quickly is important, and when an emergency dentist can save your natural tooth.
+- [How Dental Implants Restore Confidence and Quality of Life](https://sagedental.com/blog/how-dental-implants-restore-confidence-and-quality-of-life/) - Learn how dental implants support confidence, chewing, speech, and long-term oral health while restoring a natural-looking smile.
+- [What Happens If Missing Teeth Are Left Untreated?](https://sagedental.com/blog/what-happens-if-missing-teeth-are-left-untreated/) - Learn how untreated missing teeth can affect your oral health, jawbone, and bite. Explore tooth replacemen
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Sage Dental Implant & Smile Centre",
+  "url": "https://sagedental.com/",
+  "telephone": "+1 604-706-8233",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "9292 200 St #104",
+    "addressLocality": "Langley Twp",
+    "addressRegion": "BC",
+    "postalCode": "BC V1M 3A6",
+    "addressCountry": "CA"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 49.172192,
+    "longitude": -122.6674599
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "16:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Tuesday",
+        "Wednesday"
+      ],
+      "opens": "07:00",
+      "closes": "18:00"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/dentistlangley/",
+    "https://twitter.com/mysagedental",
+    "https://www.instagram.com/sage.dental/"
+  ]
+}
+```
+</details>
+
+[Full report for sagedental.com](https://fecto.ai/report/sagedental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2428,84 +2506,6 @@ Find a local dentist near you at one of our 40+ MA & NH locations. Gentle Dental
 </details>
 
 [Full report for harrisondentalboise.com](https://fecto.ai/report/harrisondentalboise.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Sage Dental Implant & Smile Centre](https://sagedental.com)
-`sagedental.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Dentist (9 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · generated by All in One SEO · 153 lines, 129 links</summary>
-
-~~~markdown
-# Sage Dental Implant and Smile Centre
-
-## Posts
-
-- [Emergency Dentistry and Same-Day Treatment Options](https://sagedental.com/blog/emergency-dentistry-and-same-day-treatment-options/) - Learn when to seek emergency dental care in Langley, BC, how same-day treatment works, and what to do about tooth pain, injuries, or infections.
-- [How Often Can You Safely Whiten Your Teeth?](https://sagedental.com/blog/how-often-can-you-safely-whiten-your-teeth/) - Learn how often you can safely whiten your teeth, what affects touch-up timing, and how to reduce sensitivity while protecting your smile.
-- [Can an Emergency Dentist Save a Knocked-Out Tooth?](https://sagedental.com/blog/can-an-emergency-dentist-save-a-knocked-out-tooth/) - Learn the steps to take after a knocked-out tooth, why acting quickly is important, and when an emergency dentist can save your natural tooth.
-- [How Dental Implants Restore Confidence and Quality of Life](https://sagedental.com/blog/how-dental-implants-restore-confidence-and-quality-of-life/) - Learn how dental implants support confidence, chewing, speech, and long-term oral health while restoring a natural-looking smile.
-- [What Happens If Missing Teeth Are Left Untreated?](https://sagedental.com/blog/what-happens-if-missing-teeth-are-left-untreated/) - Learn how untreated missing teeth can affect your oral health, jawbone, and bite. Explore tooth replacemen
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Dentist",
-  "name": "Sage Dental Implant & Smile Centre",
-  "url": "https://sagedental.com/",
-  "telephone": "+1 604-706-8233",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "9292 200 St #104",
-    "addressLocality": "Langley Twp",
-    "addressRegion": "BC",
-    "postalCode": "BC V1M 3A6",
-    "addressCountry": "CA"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 49.172192,
-    "longitude": -122.6674599
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Friday"
-      ],
-      "opens": "08:00",
-      "closes": "16:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Tuesday",
-        "Wednesday"
-      ],
-      "opens": "07:00",
-      "closes": "18:00"
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/dentistlangley/",
-    "https://twitter.com/mysagedental",
-    "https://www.instagram.com/sage.dental/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

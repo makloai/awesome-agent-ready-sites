@@ -2,7 +2,7 @@
 
 Marketing agencies, coaches and consultants that make their offer and their intro call readable to assistants.
 
-Updated 2026-12-11 · 127 sites checked · 45 listed · [back to the list](../README.md)
+Updated 2026-12-12 · 127 sites checked · 45 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -11,7 +11,7 @@ Updated 2026-12-11 · 127 sites checked · 45 listed · [back to the list](../RE
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
 ### [7 Gold Agency](https://www.sevengoldagency.com)
-`sevengoldagency.com`
+`sevengoldagency.com` · Fecto score 66/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -57,7 +57,7 @@ Informations d'interprétation :
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for sevengoldagency.com](https://fecto.ai/report/sevengoldagency.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -262,6 +262,126 @@ Informations d'interprétation :
 </details>
 
 [Full report for nextwaveservices.com](https://fecto.ai/report/nextwaveservices.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Shaun Wilson Designs](https://shaunwilsondesigns.com)
+`shaunwilsondesigns.com` · Fecto score 77/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (14 fields) | ✅ ReadAction | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 216 lines, 182 links</summary>
+
+~~~markdown
+# Shaun Wilson Designs
+
+> Louisville, Kentucky web design and WordPress development studio run by one builder, Shaun Wilson, since 2000. Custom WordPress websites, WooCommerce stores, custom plugins and business systems, AI consulting (AI search optimization so businesses are found in ChatGPT and Google AI answers, and AI automation for small businesses), website redesigns that keep rankings, WordPress recovery, plus photography, video and aerial work. Serves Louisville, Kentucky and Southern Indiana (Jeffersonville, New Albany, Clarksville, Sellersburg).
+
+Phone +1 502-387-1142. Email shaun@shaunwilsondesigns.com. Hours Monday to Friday, 8am to 6pm Eastern. Every site in the portfolio was designed and built by Shaun Wilson Designs; most are hosted on infrastructure the studio runs.
+
+## Start here
+- [Shaun Wilson Designs home](https://shaunwilsondesigns.com/): Louisville web designer since 2000, rated 5.0 on Google. Custom WordPress sites, online stores, plugins and rescues, built start to finish by one person.
+- [Website design examples](https://shaunwilsondesigns.com/web-design-examples/): Live websites built in Louisville for bourbon, law, manufacturing and hospitality brands. See the work, then see how each site was put together.
+
+## Services
+- [Custom WordPress Website Design](https://shaunwilsondesigns.com/web-design/): Custom WordPress websites designed and built by one p
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "Organization",
+    "ProfessionalService"
+  ],
+  "name": "Shaun Wilson Designs",
+  "url": "https://shaunwilsondesigns.com/",
+  "telephone": "+1-502-387-1142",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Louisville",
+    "addressRegion": "KY",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "18:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Louisville",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Kentucky"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Lexington",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Kentucky"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Bardstown",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Kentucky"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/shaunwilsondesigns",
+    "https://x.com/SWilsonDesigns",
+    "https://www.instagram.com/shaunwilsondesigns/"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Web design",
+          "url": "https://shaunwilsondesigns.com/web-design/"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Louisville web design",
+          "url": "https://shaunwilsondesigns.com/"
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+- **ReadAction** → `https://shaunwilsondesigns.com/`
+
+[Full report for shaunwilsondesigns.com](https://fecto.ai/report/shaunwilsondesigns.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1420,6 +1540,56 @@ Digital Rabbit KC provides custom website design, search engine optimization (SE
 
 ---
 
+### [Simple Design Websites](https://www.simpledesignwebsites.com)
+`simpledesignwebsites.com` · Fecto score 63/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
+
+~~~markdown
+# simpledesign2024
+> Simple Design Websites is a veteran-owned web design company founded by Steve, a former healthcare executive, serving small businesses in Nashville, Middle and East Tennessee, and selected areas of Alabama and Florida. It builds and maintains Wix-based websites using customized templates, emphasizing affordability, mobile optimization, security, SEO and AI-search readiness, hosting, and ongoing human support. Packages include a reviewable development site, SEO and analytics setup, maintenance and updates, with payment plans and no upfront costs; the company says it supports more than 45 client websites. The site also showcases client work, explains its design process and SEO approach, provides guidance for choosing a web designer, and describes donations and services provided to animal and wildlife charities.
+
+## Homepage link
+- [home](https://www.simpledesignwebsites.com/)
+
+## Sitemap
+- [Sitemap](https://www.simpledesignwebsites.com/sitemap.xml)
+
+## AI Agent Access
+
+This site is powered by Wix and supports the Model Context Protocol (MCP)
+for agentic AI access. AI agents can connect directly to retrieve live,
+up-to-date site content - no scraping required.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org/",
+  "@type": "LocalBusiness",
+  "name": "Simple Design Websites",
+  "url": "https://www.simpledesignwebsites.com",
+  "telephone": "+USA 615.330.6289",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "US",
+    "addressLocality": "Nashville",
+    "addressRegion": "TN"
+  }
+}
+```
+</details>
+
+[Full report for simpledesignwebsites.com](https://fecto.ai/report/simpledesignwebsites.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Fixmywebs](https://fixmywebs.com)
 `fixmywebs.com` · Fecto score 59/100
 
@@ -1570,176 +1740,6 @@ Sitemap: https://michellejonescreative.com/sitemaps.xml
 </details>
 
 [Full report for michellejonescreative.com](https://fecto.ai/report/michellejonescreative.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Shaun Wilson Designs](https://shaunwilsondesigns.com)
-`shaunwilsondesigns.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (14 fields) | ✅ ReadAction | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 216 lines, 182 links</summary>
-
-~~~markdown
-# Shaun Wilson Designs
-
-> Louisville, Kentucky web design and WordPress development studio run by one builder, Shaun Wilson, since 2000. Custom WordPress websites, WooCommerce stores, custom plugins and business systems, AI consulting (AI search optimization so businesses are found in ChatGPT and Google AI answers, and AI automation for small businesses), website redesigns that keep rankings, WordPress recovery, plus photography, video and aerial work. Serves Louisville, Kentucky and Southern Indiana (Jeffersonville, New Albany, Clarksville, Sellersburg).
-
-Phone +1 502-387-1142. Email shaun@shaunwilsondesigns.com. Hours Monday to Friday, 8am to 6pm Eastern. Every site in the portfolio was designed and built by Shaun Wilson Designs; most are hosted on infrastructure the studio runs.
-
-## Start here
-- [Shaun Wilson Designs home](https://shaunwilsondesigns.com/): Louisville web designer since 2000, rated 5.0 on Google. Custom WordPress sites, online stores, plugins and rescues, built start to finish by one person.
-- [Website design examples](https://shaunwilsondesigns.com/web-design-examples/): Live websites built in Louisville for bourbon, law, manufacturing and hospitality brands. See the work, then see how each site was put together.
-
-## Services
-- [Custom WordPress Website Design](https://shaunwilsondesigns.com/web-design/): Custom WordPress websites designed and built by one p
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "Organization",
-    "ProfessionalService"
-  ],
-  "name": "Shaun Wilson Designs",
-  "url": "https://shaunwilsondesigns.com/",
-  "telephone": "+1-502-387-1142",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Louisville",
-    "addressRegion": "KY",
-    "addressCountry": "US"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "08:00",
-      "closes": "18:00"
-    }
-  ],
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Louisville",
-      "containedInPlace": {
-        "@type": "State",
-        "name": "Kentucky"
-      }
-    },
-    {
-      "@type": "City",
-      "name": "Lexington",
-      "containedInPlace": {
-        "@type": "State",
-        "name": "Kentucky"
-      }
-    },
-    {
-      "@type": "City",
-      "name": "Bardstown",
-      "containedInPlace": {
-        "@type": "State",
-        "name": "Kentucky"
-      }
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/shaunwilsondesigns",
-    "https://x.com/SWilsonDesigns",
-    "https://www.instagram.com/shaunwilsondesigns/"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Services",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Web design",
-          "url": "https://shaunwilsondesigns.com/web-design/"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Louisville web design",
-          "url": "https://shaunwilsondesigns.com/"
-        }
-      }
-    ]
-  }
-}
-```
-</details>
-
-- **ReadAction** → `https://shaunwilsondesigns.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Simple Design Websites](https://www.simpledesignwebsites.com)
-`simpledesignwebsites.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
-
-~~~markdown
-# simpledesign2024
-> Simple Design Websites is a veteran-owned web design company founded by Steve, a former healthcare executive, serving small businesses in Nashville, Middle and East Tennessee, and selected areas of Alabama and Florida. It builds and maintains Wix-based websites using customized templates, emphasizing affordability, mobile optimization, security, SEO and AI-search readiness, hosting, and ongoing human support. Packages include a reviewable development site, SEO and analytics setup, maintenance and updates, with payment plans and no upfront costs; the company says it supports more than 45 client websites. The site also showcases client work, explains its design process and SEO approach, provides guidance for choosing a web designer, and describes donations and services provided to animal and wildlife charities.
-
-## Homepage link
-- [home](https://www.simpledesignwebsites.com/)
-
-## Sitemap
-- [Sitemap](https://www.simpledesignwebsites.com/sitemap.xml)
-
-## AI Agent Access
-
-This site is powered by Wix and supports the Model Context Protocol (MCP)
-for agentic AI access. AI agents can connect directly to retrieve live,
-up-to-date site content - no scraping required.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org/",
-  "@type": "LocalBusiness",
-  "name": "Simple Design Websites",
-  "url": "https://www.simpledesignwebsites.com",
-  "telephone": "+USA 615.330.6289",
-  "address": {
-    "@type": "PostalAddress",
-    "addressCountry": "US",
-    "addressLocality": "Nashville",
-    "addressRegion": "TN"
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2476,6 +2476,112 @@ Breakthrough Local is an SEO Agency helping businesses in Portland, OR with Loca
 
 ---
 
+### [Robintek: Columbus Website Design](https://www.robintek.com)
+`robintek.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 60 lines, 37 links</summary>
+
+~~~markdown
+# Robintek: Columbus Website Design, Graphic Design \& SEO Company: Akron \& Columbus Web Development, Graphic Design \& SEO
+
+> Columbus Ohio web design, development, and digital marketing agency\. We specialize in SEO, custom websites, graphic design, and branding\.
+
+Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [Who We Serve](https://www.robintek.com/who-we-serve/)
+- [Services](https://www.robintek.com/services/)
+- [Our Work](https://www.robintek.com/our-work/)
+- [Merry Christmas From The Robintek Team](https://www.robintek.com/christmas/)
+- [FAQs](https://www.robintek.com/about-us/faqs/)
+
+## Posts
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Robintek: Columbus Website Design",
+  "url": "https://www.robintek.com/",
+  "sameAs": [
+    "https://www.facebook.com/robintekweb",
+    "https://x.com/robintek",
+    "http://www.instagram.com/robintekdesign"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://www.robintek.com/`
+
+[Full report for robintek.com](https://fecto.ai/report/robintek.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [TheeDigital](https://www.theedigital.com)
+`theedigital.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (9 fields) | ✅ ReadAction | link only | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 60 lines, 39 links</summary>
+
+~~~markdown
+# TheeDigital: Web Design and Digital Marketing Agency
+
+> TheeDigital is a Raleigh, NC web design and digital marketing agency that builds high\-performing websites for businesses ready to grow\. Custom WordPress development, SEO, PPC, AI Search and more\.
+
+Generated by Yoast SEO v28.9, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [WordPress Development](https://www.theedigital.com/web-design/wordpress)
+- [Custom Web Design](https://www.theedigital.com/web-design/custom)
+- [AI Search](https://www.theedigital.com/internet-marketing/ai-search-optimization)
+- [Digital Marketing](https://www.theedigital.com/internet-marketing)
+- [SEO](https://www.theedigital.com/internet-marketing/seo)
+- [Web Design](https://www.theedigital.com/web-design)
+- [Shopify Development](https://www.theedigital.com/web-design/shopify)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "TheeDigital",
+  "url": "https://www.theedigital.com/",
+  "telephone": "919-341-8901",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "bestRating": "5",
+    "worstRating": "1",
+    "reviewCount": "121"
+  },
+  "sameAs": [
+    "https://www.facebook.com/TheeDigital",
+    "https://x.com/TheeDigital",
+    "https://instagram.com/TheeDigital"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://www.theedigital.com/`
+
+[Full report for theedigital.com](https://fecto.ai/report/theedigital.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Generate Design](https://generatedesign.com)
 `generatedesign.com` · Fecto score 71/100
 
@@ -2565,6 +2671,70 @@ Generate Design was founded by Tiffany and Paul Barth in 1998. The agency specia
 
 ---
 
+### [Salt Creative](https://www.sltcreative.com)
+`sltcreative.com` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · default summary · 529 lines, 258 links</summary>
+
+~~~markdown
+# Salt Creative
+
+
+
+## Pages
+
+
+- [Idaho&#x27;s Dairy Dynasty: Major Players Keep State at Industry Forefront](https://www.sltcreative.com/web-design-boise-idaho/idaho-dairy-dynasty): While famous for potatoes, Idaho stands tall as the nations third largest dairy state, a powerhouse fueled by vast milk production and sophisticated processing capabilities.
+
+- [Functional Medicine Web Design](https://www.sltcreative.com/functional-medicine-web-design): Functional Medicine web design agency Salt Creative offers web design, and exclusive SEO consulting to grow your clinic or practice.
+
+- [The SALT Creative Master Level Certification](https://www.sltcreative.com/the-salt-creative-master-level-certification)
+
+- [Home](https://www.sltcreative.com/): Salt Creative builds custom websites for small businesses — mobile-optimized, SEO-ready, and designed to generate leads from day one.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": {
+    "@vocab": "http://schema.org/"
+  },
+  "@type": "LocalBusiness",
+  "name": "Salt Creative",
+  "url": "https://www.sltcreative.com",
+  "telephone": "(208) 991-2059",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "500 S 8th St",
+    "addressLocality": "Boise",
+    "addressRegion": "ID",
+    "postalCode": "83702",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "43.61224",
+    "longitude": "-116.20623"
+  },
+  "sameAs": [
+    "https://instagram.com/salt.creative/",
+    "https://linkedin.com/35675638",
+    "https://facebook.com/salt.creative.agency/"
+  ]
+}
+```
+</details>
+
+[Full report for sltcreative.com](https://fecto.ai/report/sltcreative.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Online Therapy for Women](https://www.jacquelinerosewellness.com)
 `jacquelinerosewellness.com` · Fecto score 70/100
 
@@ -2586,6 +2756,87 @@ Generate Design was founded by Tiffany and Paul Barth in 1998. The agency specia
 </details>
 
 [Full report for jacquelinerosewellness.com](https://fecto.ai/report/jacquelinerosewellness.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Sacramento Web Design Group LLC](https://sacramentowebdesigngroup.com)
+`sacramentowebdesigngroup.com` · Fecto score 69/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · generated by Rank Math · 119 lines, 106 links</summary>
+
+~~~markdown
+# Sacramento Web Design Group LLC
+
+> Sacramento Web Design Group LLC is a Sacramento, California web design and digital marketing agency led by TJ Bernardo. We build WordPress websites, web applications, WooCommerce stores, and digital marketing programs. Our services include SEO, answer engine optimization (AEO), content strategy, branding, and ongoing website support. Explore the service and industry pages for details about our work and approach.
+
+## Sitemaps
+- [XML Sitemap](https://sacramentowebdesigngroup.com/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Posts
+- [Local Business Schema: A Practical JSON-LD Example](https://sacramentowebdesigngroup.com/local-business-schema/): Local business schema is structured data that identifies your business and, when you have a public storefront, its location for search engines. JSON-LD is one common format for expressing it. A clean implementation gives your business details a consistent, machine-readable form and supports your local SEO foundation without promising a particular ranking or search feature.
+- [Google Business Profile Optimization Checklist for 2026](https://sacramentowebdesigngroup.com/google-business-profile-optimization-checklist/): A monthly Google Business Profile optimization checklist helps you catch inaccurate details, unfinished edits, and customer questions before they undermine local visib
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Sacramento Web Design Group LLC",
+  "url": "https://sacramentowebdesigngroup.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "180 Promenade Circle, Suite 300",
+    "addressLocality": "Sacramento",
+    "addressRegion": "CA",
+    "postalCode": "95834",
+    "addressCountry": "United States"
+  },
+  "sameAs": [
+    "https://www.facebook.com/sacramentowebdesigngroup",
+    "https://twitter.com/sacwebdesign"
+  ]
+}
+```
+</details>
+
+[Full report for sacramentowebdesigngroup.com](https://fecto.ai/report/sacramentowebdesigngroup.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [The Lyon Brand](https://www.thelyonbrand.com)
+`thelyonbrand.com` · Fecto score 65/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | — | — | ✅ Cal.com, TidyCal | allowed |
+
+<details><summary>llms.txt · default summary · 34 lines, 14 links</summary>
+
+~~~markdown
+# The Lyon Brand
+
+
+
+## Pages
+
+
+- [About](https://www.thelyonbrand.com/about): The Lyon Brand is a boutique local SEO agency helping landscapers and service businesses grow with search-first marketing strategies.
+
+- [Website (One-Time Build)](https://www.thelyonbrand.com/website--one-time-build)
+
+- [SEO Ready Start](https://www.thelyonbrand.com/services/seo-ready-start): Launch with a strong SEO foundation. Website build, Google Business Profile setup, and local SEO prep before scaling with The Lyon Brand.
+
+- [Website Portfolio](https://www.thelyonbrand.com/case-studies/website-portfolio): View SEO-optimized websites built by The Lyon Brand for landscaping, home service, and professional service businesses.
+~~~
+</details>
+
+[Full report for thelyonbrand.com](https://fecto.ai/report/thelyonbrand.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2694,257 +2945,6 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 }
 ```
 </details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Robintek: Columbus Website Design](https://www.robintek.com)
-`robintek.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
-
-<details><summary>llms.txt · generated by Yoast SEO · 60 lines, 37 links</summary>
-
-~~~markdown
-# Robintek: Columbus Website Design, Graphic Design \& SEO Company: Akron \& Columbus Web Development, Graphic Design \& SEO
-
-> Columbus Ohio web design, development, and digital marketing agency\. We specialize in SEO, custom websites, graphic design, and branding\.
-
-Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
-
-## Pages
-- [Who We Serve](https://www.robintek.com/who-we-serve/)
-- [Services](https://www.robintek.com/services/)
-- [Our Work](https://www.robintek.com/our-work/)
-- [Merry Christmas From The Robintek Team](https://www.robintek.com/christmas/)
-- [FAQs](https://www.robintek.com/about-us/faqs/)
-
-## Posts
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Robintek: Columbus Website Design",
-  "url": "https://www.robintek.com/",
-  "sameAs": [
-    "https://www.facebook.com/robintekweb",
-    "https://x.com/robintek",
-    "http://www.instagram.com/robintekdesign"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://www.robintek.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Sacramento Web Design Group LLC](https://sacramentowebdesigngroup.com)
-`sacramentowebdesigngroup.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | — | — | allowed |
-
-<details><summary>llms.txt · generated by Rank Math · 119 lines, 106 links</summary>
-
-~~~markdown
-# Sacramento Web Design Group LLC
-
-> Sacramento Web Design Group LLC is a Sacramento, California web design and digital marketing agency led by TJ Bernardo. We build WordPress websites, web applications, WooCommerce stores, and digital marketing programs. Our services include SEO, answer engine optimization (AEO), content strategy, branding, and ongoing website support. Explore the service and industry pages for details about our work and approach.
-
-## Sitemaps
-- [XML Sitemap](https://sacramentowebdesigngroup.com/sitemap_index.xml): Includes all crawlable and indexable pages.
-
-## Posts
-- [Local Business Schema: A Practical JSON-LD Example](https://sacramentowebdesigngroup.com/local-business-schema/): Local business schema is structured data that identifies your business and, when you have a public storefront, its location for search engines. JSON-LD is one common format for expressing it. A clean implementation gives your business details a consistent, machine-readable form and supports your local SEO foundation without promising a particular ranking or search feature.
-- [Google Business Profile Optimization Checklist for 2026](https://sacramentowebdesigngroup.com/google-business-profile-optimization-checklist/): A monthly Google Business Profile optimization checklist helps you catch inaccurate details, unfinished edits, and customer questions before they undermine local visib
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Sacramento Web Design Group LLC",
-  "url": "https://sacramentowebdesigngroup.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "180 Promenade Circle, Suite 300",
-    "addressLocality": "Sacramento",
-    "addressRegion": "CA",
-    "postalCode": "95834",
-    "addressCountry": "United States"
-  },
-  "sameAs": [
-    "https://www.facebook.com/sacramentowebdesigngroup",
-    "https://twitter.com/sacwebdesign"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Salt Creative](https://www.sltcreative.com)
-`sltcreative.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (7 fields) | — | — | allowed |
-
-<details><summary>llms.txt · default summary · 529 lines, 258 links</summary>
-
-~~~markdown
-# Salt Creative
-
-
-
-## Pages
-
-
-- [Idaho&#x27;s Dairy Dynasty: Major Players Keep State at Industry Forefront](https://www.sltcreative.com/web-design-boise-idaho/idaho-dairy-dynasty): While famous for potatoes, Idaho stands tall as the nations third largest dairy state, a powerhouse fueled by vast milk production and sophisticated processing capabilities.
-
-- [Functional Medicine Web Design](https://www.sltcreative.com/functional-medicine-web-design): Functional Medicine web design agency Salt Creative offers web design, and exclusive SEO consulting to grow your clinic or practice.
-
-- [The SALT Creative Master Level Certification](https://www.sltcreative.com/the-salt-creative-master-level-certification)
-
-- [Home](https://www.sltcreative.com/): Salt Creative builds custom websites for small businesses — mobile-optimized, SEO-ready, and designed to generate leads from day one.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": {
-    "@vocab": "http://schema.org/"
-  },
-  "@type": "LocalBusiness",
-  "name": "Salt Creative",
-  "url": "https://www.sltcreative.com",
-  "telephone": "(208) 991-2059",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "500 S 8th St",
-    "addressLocality": "Boise",
-    "addressRegion": "ID",
-    "postalCode": "83702",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "43.61224",
-    "longitude": "-116.20623"
-  },
-  "sameAs": [
-    "https://instagram.com/salt.creative/",
-    "https://linkedin.com/35675638",
-    "https://facebook.com/salt.creative.agency/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [The Lyon Brand](https://www.thelyonbrand.com)
-`thelyonbrand.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | — | — | ✅ Cal.com, TidyCal | allowed |
-
-<details><summary>llms.txt · default summary · 34 lines, 14 links</summary>
-
-~~~markdown
-# The Lyon Brand
-
-
-
-## Pages
-
-
-- [About](https://www.thelyonbrand.com/about): The Lyon Brand is a boutique local SEO agency helping landscapers and service businesses grow with search-first marketing strategies.
-
-- [Website (One-Time Build)](https://www.thelyonbrand.com/website--one-time-build)
-
-- [SEO Ready Start](https://www.thelyonbrand.com/services/seo-ready-start): Launch with a strong SEO foundation. Website build, Google Business Profile setup, and local SEO prep before scaling with The Lyon Brand.
-
-- [Website Portfolio](https://www.thelyonbrand.com/case-studies/website-portfolio): View SEO-optimized websites built by The Lyon Brand for landscaping, home service, and professional service businesses.
-~~~
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [TheeDigital](https://www.theedigital.com)
-`theedigital.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (9 fields) | ✅ ReadAction | link only | allowed |
-
-<details><summary>llms.txt · generated by Yoast SEO · 60 lines, 39 links</summary>
-
-~~~markdown
-# TheeDigital: Web Design and Digital Marketing Agency
-
-> TheeDigital is a Raleigh, NC web design and digital marketing agency that builds high\-performing websites for businesses ready to grow\. Custom WordPress development, SEO, PPC, AI Search and more\.
-
-Generated by Yoast SEO v28.9, this is an llms.txt file, meant for consumption by LLMs.
-
-## Pages
-- [WordPress Development](https://www.theedigital.com/web-design/wordpress)
-- [Custom Web Design](https://www.theedigital.com/web-design/custom)
-- [AI Search](https://www.theedigital.com/internet-marketing/ai-search-optimization)
-- [Digital Marketing](https://www.theedigital.com/internet-marketing)
-- [SEO](https://www.theedigital.com/internet-marketing/seo)
-- [Web Design](https://www.theedigital.com/web-design)
-- [Shopify Development](https://www.theedigital.com/web-design/shopify)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "TheeDigital",
-  "url": "https://www.theedigital.com/",
-  "telephone": "919-341-8901",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "bestRating": "5",
-    "worstRating": "1",
-    "reviewCount": "121"
-  },
-  "sameAs": [
-    "https://www.facebook.com/TheeDigital",
-    "https://x.com/TheeDigital",
-    "https://instagram.com/TheeDigital"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://www.theedigital.com/`
 
 [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 

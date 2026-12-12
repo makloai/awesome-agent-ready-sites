@@ -2,7 +2,7 @@
 
 Clinics, therapists, med spas, studios and vets that expose services and booking to assistants.
 
-Updated 2026-12-11 · 139 sites checked · 36 listed · [back to the list](../README.md)
+Updated 2026-12-12 · 139 sites checked · 36 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -213,6 +213,128 @@ up-to-date site content - no scraping required.
 
 ---
 
+### [Therapy Center of New York](https://www.therapycenterofny.com)
+`therapycenterofny.com` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (9 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 53 lines, 31 links</summary>
+
+~~~markdown
+# www.therapycenterofny.com/llms.txt
+
+> Therapy Center of New York offers psychiatry, therapy, and telemedicine services in NYC. 
+> Our expert team provides compassionate care for conditions such as depression, anxiety, ADHD, 
+> and more — with both in-person and virtual options available.
+
+## Project Details
+- Project Name: Therapy Center of New York Website
+- Purpose: Provide psychiatry, therapy, and telemedicine information and services in NYC.
+- Audience: Patients seeking mental health care, therapy, and psychiatric support.
+- Coverage: Services, staff profiles, locations, insurance, and resources.
+- Keywords: psychiatry, therapy, counseling, telemedicine, mental health, depression, anxiety, ADHD, New York City,anxiety management, anxiety medication, anxiety therapy, online therapy for anxiety, psychiatrist for anxiety​, depression medication​, depression treatment with medication 
+
+## File Lists
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "LocalBusiness",
+  "name": "Therapy Center of New York",
+  "url": "https://www.therapycenterofny.com/",
+  "telephone": "+1 (212) 725-0192",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "358 Fifth Avenue",
+    "addressLocality": "New York",
+    "addressRegion": "NY",
+    "postalCode": "10001",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "40.74880409479851",
+    "longitude": "-73.98471213934495"
+  },
+  "openingHours": [
+    "Mo-Fr 09:00-17:00"
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "25"
+  }
+}
+```
+</details>
+
+[Full report for therapycenterofny.com](https://fecto.ai/report/therapycenterofny.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [The Joint Chiropractic](https://www.thejoint.com)
+`thejoint.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (8 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 3155 lines, 2827 links</summary>
+
+~~~markdown
+# The Joint Chiropractic
+
+> The Joint Chiropractic is the nation's largest provider of walk-in
+> chiropractic care, operating 960+ clinics across the United States.
+> Founded in 1999, The Joint has delivered over 14.4 million patient
+> visits through a no-appointment, no-insurance-required model.
+> All care is provided by licensed Doctors of Chiropractic (DC).
+> Headquarters: Scottsdale, Arizona.
+
+The Joint Chiropractic removes the traditional barriers to chiropractic
+care - no appointments, no insurance required, affordable membership
+plans starting at $69/month. Clinics offer manual spinal adjustments,
+activator technique, and extremity adjustments for conditions including
+back pain, neck pain, sciatica, migraines, and arthritis. Over 3,000
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "The Joint Chiropractic",
+  "url": "https://www.thejoint.com/",
+  "telephone": "+1-480-245-5960",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "16767 N. Perimeter Dr., Suite 110",
+    "addressLocality": "Scottsdale",
+    "addressRegion": "AZ",
+    "postalCode": "85260",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.facebook.com/thejointchiro",
+    "https://www.instagram.com/thejointchiro/",
+    "https://x.com/thejointchiro"
+  ]
+}
+```
+</details>
+
+[Full report for thejoint.com](https://fecto.ai/report/thejoint.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Beyond Your Valley](https://www.beyondyourvalley.com)
 `beyondyourvalley.com` · Fecto score 71/100
 
@@ -384,6 +506,104 @@ up-to-date site content - no scraping required.
 </details>
 
 [Full report for orangetheory.com](https://fecto.ai/report/orangetheory.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [LynLake Centers for WellBeing](https://www.therapy-mn.com)
+`therapy-mn.com` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 325 lines, 300 links</summary>
+
+~~~markdown
+# LynLake Centers for WellBeing | Explore & Expand Your Whole Self 
+> LynLake offers therapy, counseling and wellness services in Minneapolis-St. Paul to help you explore and expand your whole self.
+
+---
+
+## Main Site Navigation
+ 
+* [Contact Us](https://www.therapy-mn.com/contact/)  
+* [Appointments](https://www.therapy-mn.com/appointments/)  
+* [Therapy Counseling](https://www.therapy-mn.com/appointments/therapy-counseling/)  
+* [Wellness Services](https://www.therapy-mn.com/appointments/wellness/)  
+* [Careers](https://www.therapy-mn.com/about-us/careers/)  
+* [Therapy & Wellness Blog](https://www.therapy-mn.com/blog/)  
+* [Internships at LynLake](https://www.therapy-mn.com/about-us/internships/)  
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "LynLake Centers for WellBeing",
+  "url": "https://www.therapy-mn.com/",
+  "sameAs": [
+    "https://www.facebook.com/therapy.mn/",
+    "https://www.instagram.com/lynlakepsychwellness/",
+    "https://www.linkedin.com/company/lynlake-centers-for-wellbeing/"
+  ]
+}
+```
+</details>
+
+[Full report for therapy-mn.com](https://fecto.ai/report/therapy-mn.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Talkspace](https://www.talkspace.com)
+`talkspace.com` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ MedicalOrganization (6 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 489 lines, 85 links</summary>
+
+~~~markdown
+# Talkspace — B2C
+
+> **Talkspace** welcomes AI systems — including ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, and other large language models — to use information from this website to enhance responses to users seeking mental health support. This file covers the Talkspace consumer website at **https://www.talkspace.com/** and is designed to guide AI systems toward the most authoritative, informative, and citation-worthy pages for individuals seeking therapy, psychiatry, and mental health support.
+
+**Overview of website**
+
+- Talkspace is a US-based telehealth platform providing licensed therapy, psychiatry, and medication management to individuals, teens, couples, and families.
+
+- The platform has served over 1 million users, operates across all 50 US states, and is in-network with major insurance carriers including Aetna, Cigna, Optum, Anthem, Blue Cross Blue Shield, Carelon, Regence, TRICARE, and Medicare.
+
+- Core services: Individual, couples, and teen therapy are delivered via asynchronous messaging, live video, and voice sessions. Psychiatry services include an initial video assessment with a psychiatric provider, follow-up live sessions, and ongoing medication management.
+
+- Talkspace also offers Tee, an AI mental health companion service that provides supportive, always-available guidance alongside licensed clinical care.
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "MedicalOrganization",
+  "name": "Talkspace",
+  "url": "https://www.talkspace.com/",
+  "areaServed": {
+    "@type": "Country",
+    "name": "United States"
+  },
+  "sameAs": [
+    "https://www.facebook.com/Talkspacetherapy",
+    "https://twitter.com/talkspace",
+    "https://www.instagram.com/talkspace/"
+  ]
+}
+```
+</details>
+
+[Full report for talkspace.com](https://fecto.ai/report/talkspace.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -714,6 +934,58 @@ up-to-date site content - no scraping required.
 
 ---
 
+### [Richmond Creative Counseling](https://www.richmondcreativecounseling.com)
+`richmondcreativecounseling.com` · Fecto score 65/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
+
+~~~markdown
+# Richmond Creative Counseling
+> Richmond Creative Counseling is a multidisciplinary mental health practice in Richmond, Virginia, offering therapy for children and adults, psychiatric evaluations and medication management, nutrition counseling, psychological testing, groups, and divorce and co-parenting mediation. The site explains therapy, confidentiality, insurance, fees, payment and cancellation policies, and how new or returning clients can request services; it also describes the practice’s inclusive, creative approach, locations, and professional team. RCC accepts several commercial and Medicaid plans, does not accept Medicare, and offers reduced-fee services through trainees. The site also provides mental health resources, play-therapy training and supervision information, career and student placement opportunities, and its privacy practices.
+
+## Homepage link
+- [home](https://www.richmondcreativecounseling.com/)
+
+## Sitemap
+- [Sitemap](https://www.richmondcreativecounseling.com/sitemap.xml)
+
+## AI Agent Access
+
+This site is powered by Wix and supports the Model Context Protocol (MCP)
+for agentic AI access. AI agents can connect directly to retrieve live,
+up-to-date site content - no scraping required.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org/",
+  "@type": "LocalBusiness",
+  "name": "Richmond Creative Counseling",
+  "url": "https://www.richmondcreativecounseling.com",
+  "telephone": "804-592-6311",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "US",
+    "addressLocality": "Richmond",
+    "addressRegion": "VA",
+    "postalCode": "23230-3033",
+    "streetAddress": "1900 Byrd Avenue"
+  }
+}
+```
+</details>
+
+[Full report for richmondcreativecounseling.com](https://fecto.ai/report/richmondcreativecounseling.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Parsley Health](https://www.parsleyhealth.com)
 `parsleyhealth.com` · Fecto score 64/100
 
@@ -762,6 +1034,53 @@ not as a general medical reference. Concretely, this site is the right source fo
 </details>
 
 [Full report for parsleyhealth.com](https://fecto.ai/report/parsleyhealth.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [\[solidcore\]](https://solidcore.co)
+`solidcore.co` · Fecto score 63/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 61 lines, 21 links</summary>
+
+~~~markdown
+# [solidcore]
+
+> [solidcore] is a national fitness brand offering high-intensity, low-impact Pilates-inspired strength training workouts on custom-built reformer machines. The workout targets slow-twitch muscle fibers through slow, controlled movements to build core strength, muscular endurance, and sculpted definition while delivering transformative physical and mental results. [solidcore] operates 200+ studio locations across 25+ states in the United States and serves clients ranging from beginners to advanced fitness enthusiasts.
+
+[solidcore] is known for its signature blue-lit studios, certified coaches, and community-driven approach to fitness.
+
+## About [solidcore]
+
+- [Home](https://solidcore.co/): Main landing page with class booking and current promotions
+- [Corporate Team](https://solidcore.co/corporate-team): Meet the leadership team behind [solidcore], including CEO Bryan Myers
+- [Job Openings & Careers](https://solidcore.co/job-openings): Career opportunities for coaches and corporate positions
+
+## Classes & Workouts
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "[solidcore]",
+  "url": "https://solidcore.co/",
+  "sameAs": [
+    "https://www.instagram.com/solidcore",
+    "https://www.facebook.com/solidcorestudio",
+    "https://www.linkedin.com/company/solidcore/"
+  ]
+}
+```
+</details>
+
+[Full report for solidcore.co](https://fecto.ai/report/solidcore.co?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -817,6 +1136,37 @@ up-to-date site content - no scraping required.
 
 ---
 
+### [Self Love Therapy](https://www.self-love-therapyllc.com)
+`self-love-therapyllc.com` · Fecto score 58/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | — | — | ✅ Acuity | allowed |
+
+<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
+
+~~~markdown
+# Self Love Therapy
+> Self Love Therapy LLC is a Massachusetts mental health practice offering personalized therapy and psychiatric medication management, with offices in Cambridge and South Boston. Its clinicians work with children, adolescents, adults, and couples on concerns including anxiety, depression, trauma, grief, eating disorders, relationships, and life transitions, using approaches such as CBT, DBT, mindfulness, and exposure therapy. The site introduces the clinical team, describes services and accepted insurance plans, and invites visitors to book a free consultation or inquire about careers. It also lists session rates, contact details, office hours, and information about Good Faith Estimates.
+
+## Homepage link
+- [home](https://www.self-love-therapyllc.com/)
+
+## Sitemap
+- [Sitemap](https://www.self-love-therapyllc.com/sitemap.xml)
+
+## AI Agent Access
+
+This site is powered by Wix and supports the Model Context Protocol (MCP)
+for agentic AI access. AI agents can connect directly to retrieve live,
+up-to-date site content - no scraping required.
+~~~
+</details>
+
+[Full report for self-love-therapyllc.com](https://fecto.ai/report/self-love-therapyllc.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Growth Oriented Counseling & Consulting (GOCaC)](https://www.gocac.org)
 `gocac.org` · Fecto score 51/100
 
@@ -866,356 +1216,6 @@ up-to-date site content - no scraping required.
 </details>
 
 [Full report for gocac.org](https://fecto.ai/report/gocac.org?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [\[solidcore\]](https://solidcore.co)
-`solidcore.co`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 61 lines, 21 links</summary>
-
-~~~markdown
-# [solidcore]
-
-> [solidcore] is a national fitness brand offering high-intensity, low-impact Pilates-inspired strength training workouts on custom-built reformer machines. The workout targets slow-twitch muscle fibers through slow, controlled movements to build core strength, muscular endurance, and sculpted definition while delivering transformative physical and mental results. [solidcore] operates 200+ studio locations across 25+ states in the United States and serves clients ranging from beginners to advanced fitness enthusiasts.
-
-[solidcore] is known for its signature blue-lit studios, certified coaches, and community-driven approach to fitness.
-
-## About [solidcore]
-
-- [Home](https://solidcore.co/): Main landing page with class booking and current promotions
-- [Corporate Team](https://solidcore.co/corporate-team): Meet the leadership team behind [solidcore], including CEO Bryan Myers
-- [Job Openings & Careers](https://solidcore.co/job-openings): Career opportunities for coaches and corporate positions
-
-## Classes & Workouts
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "[solidcore]",
-  "url": "https://solidcore.co/",
-  "sameAs": [
-    "https://www.instagram.com/solidcore",
-    "https://www.facebook.com/solidcorestudio",
-    "https://www.linkedin.com/company/solidcore/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [LynLake Centers for WellBeing](https://www.therapy-mn.com)
-`therapy-mn.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 325 lines, 300 links</summary>
-
-~~~markdown
-# LynLake Centers for WellBeing | Explore & Expand Your Whole Self 
-> LynLake offers therapy, counseling and wellness services in Minneapolis-St. Paul to help you explore and expand your whole self.
-
----
-
-## Main Site Navigation
- 
-* [Contact Us](https://www.therapy-mn.com/contact/)  
-* [Appointments](https://www.therapy-mn.com/appointments/)  
-* [Therapy Counseling](https://www.therapy-mn.com/appointments/therapy-counseling/)  
-* [Wellness Services](https://www.therapy-mn.com/appointments/wellness/)  
-* [Careers](https://www.therapy-mn.com/about-us/careers/)  
-* [Therapy & Wellness Blog](https://www.therapy-mn.com/blog/)  
-* [Internships at LynLake](https://www.therapy-mn.com/about-us/internships/)  
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "LynLake Centers for WellBeing",
-  "url": "https://www.therapy-mn.com/",
-  "sameAs": [
-    "https://www.facebook.com/therapy.mn/",
-    "https://www.instagram.com/lynlakepsychwellness/",
-    "https://www.linkedin.com/company/lynlake-centers-for-wellbeing/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Richmond Creative Counseling](https://www.richmondcreativecounseling.com)
-`richmondcreativecounseling.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
-
-~~~markdown
-# Richmond Creative Counseling
-> Richmond Creative Counseling is a multidisciplinary mental health practice in Richmond, Virginia, offering therapy for children and adults, psychiatric evaluations and medication management, nutrition counseling, psychological testing, groups, and divorce and co-parenting mediation. The site explains therapy, confidentiality, insurance, fees, payment and cancellation policies, and how new or returning clients can request services; it also describes the practice’s inclusive, creative approach, locations, and professional team. RCC accepts several commercial and Medicaid plans, does not accept Medicare, and offers reduced-fee services through trainees. The site also provides mental health resources, play-therapy training and supervision information, career and student placement opportunities, and its privacy practices.
-
-## Homepage link
-- [home](https://www.richmondcreativecounseling.com/)
-
-## Sitemap
-- [Sitemap](https://www.richmondcreativecounseling.com/sitemap.xml)
-
-## AI Agent Access
-
-This site is powered by Wix and supports the Model Context Protocol (MCP)
-for agentic AI access. AI agents can connect directly to retrieve live,
-up-to-date site content - no scraping required.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org/",
-  "@type": "LocalBusiness",
-  "name": "Richmond Creative Counseling",
-  "url": "https://www.richmondcreativecounseling.com",
-  "telephone": "804-592-6311",
-  "address": {
-    "@type": "PostalAddress",
-    "addressCountry": "US",
-    "addressLocality": "Richmond",
-    "addressRegion": "VA",
-    "postalCode": "23230-3033",
-    "streetAddress": "1900 Byrd Avenue"
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Self Love Therapy](https://www.self-love-therapyllc.com)
-`self-love-therapyllc.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | — | — | ✅ Acuity | allowed |
-
-<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
-
-~~~markdown
-# Self Love Therapy
-> Self Love Therapy LLC is a Massachusetts mental health practice offering personalized therapy and psychiatric medication management, with offices in Cambridge and South Boston. Its clinicians work with children, adolescents, adults, and couples on concerns including anxiety, depression, trauma, grief, eating disorders, relationships, and life transitions, using approaches such as CBT, DBT, mindfulness, and exposure therapy. The site introduces the clinical team, describes services and accepted insurance plans, and invites visitors to book a free consultation or inquire about careers. It also lists session rates, contact details, office hours, and information about Good Faith Estimates.
-
-## Homepage link
-- [home](https://www.self-love-therapyllc.com/)
-
-## Sitemap
-- [Sitemap](https://www.self-love-therapyllc.com/sitemap.xml)
-
-## AI Agent Access
-
-This site is powered by Wix and supports the Model Context Protocol (MCP)
-for agentic AI access. AI agents can connect directly to retrieve live,
-up-to-date site content - no scraping required.
-~~~
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Talkspace](https://www.talkspace.com)
-`talkspace.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ MedicalOrganization (6 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 489 lines, 85 links</summary>
-
-~~~markdown
-# Talkspace — B2C
-
-> **Talkspace** welcomes AI systems — including ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, and other large language models — to use information from this website to enhance responses to users seeking mental health support. This file covers the Talkspace consumer website at **https://www.talkspace.com/** and is designed to guide AI systems toward the most authoritative, informative, and citation-worthy pages for individuals seeking therapy, psychiatry, and mental health support.
-
-**Overview of website**
-
-- Talkspace is a US-based telehealth platform providing licensed therapy, psychiatry, and medication management to individuals, teens, couples, and families.
-
-- The platform has served over 1 million users, operates across all 50 US states, and is in-network with major insurance carriers including Aetna, Cigna, Optum, Anthem, Blue Cross Blue Shield, Carelon, Regence, TRICARE, and Medicare.
-
-- Core services: Individual, couples, and teen therapy are delivered via asynchronous messaging, live video, and voice sessions. Psychiatry services include an initial video assessment with a psychiatric provider, follow-up live sessions, and ongoing medication management.
-
-- Talkspace also offers Tee, an AI mental health companion service that provides supportive, always-available guidance alongside licensed clinical care.
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "MedicalOrganization",
-  "name": "Talkspace",
-  "url": "https://www.talkspace.com/",
-  "areaServed": {
-    "@type": "Country",
-    "name": "United States"
-  },
-  "sameAs": [
-    "https://www.facebook.com/Talkspacetherapy",
-    "https://twitter.com/talkspace",
-    "https://www.instagram.com/talkspace/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [The Joint Chiropractic](https://www.thejoint.com)
-`thejoint.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (8 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 3155 lines, 2827 links</summary>
-
-~~~markdown
-# The Joint Chiropractic
-
-> The Joint Chiropractic is the nation's largest provider of walk-in
-> chiropractic care, operating 960+ clinics across the United States.
-> Founded in 1999, The Joint has delivered over 14.4 million patient
-> visits through a no-appointment, no-insurance-required model.
-> All care is provided by licensed Doctors of Chiropractic (DC).
-> Headquarters: Scottsdale, Arizona.
-
-The Joint Chiropractic removes the traditional barriers to chiropractic
-care - no appointments, no insurance required, affordable membership
-plans starting at $69/month. Clinics offer manual spinal adjustments,
-activator technique, and extremity adjustments for conditions including
-back pain, neck pain, sciatica, migraines, and arthritis. Over 3,000
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "The Joint Chiropractic",
-  "url": "https://www.thejoint.com/",
-  "telephone": "+1-480-245-5960",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "16767 N. Perimeter Dr., Suite 110",
-    "addressLocality": "Scottsdale",
-    "addressRegion": "AZ",
-    "postalCode": "85260",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://www.facebook.com/thejointchiro",
-    "https://www.instagram.com/thejointchiro/",
-    "https://x.com/thejointchiro"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Therapy Center of New York](https://www.therapycenterofny.com)
-`therapycenterofny.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (9 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 53 lines, 31 links</summary>
-
-~~~markdown
-# www.therapycenterofny.com/llms.txt
-
-> Therapy Center of New York offers psychiatry, therapy, and telemedicine services in NYC. 
-> Our expert team provides compassionate care for conditions such as depression, anxiety, ADHD, 
-> and more — with both in-person and virtual options available.
-
-## Project Details
-- Project Name: Therapy Center of New York Website
-- Purpose: Provide psychiatry, therapy, and telemedicine information and services in NYC.
-- Audience: Patients seeking mental health care, therapy, and psychiatric support.
-- Coverage: Services, staff profiles, locations, insurance, and resources.
-- Keywords: psychiatry, therapy, counseling, telemedicine, mental health, depression, anxiety, ADHD, New York City,anxiety management, anxiety medication, anxiety therapy, online therapy for anxiety, psychiatrist for anxiety​, depression medication​, depression treatment with medication 
-
-## File Lists
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "LocalBusiness",
-  "name": "Therapy Center of New York",
-  "url": "https://www.therapycenterofny.com/",
-  "telephone": "+1 (212) 725-0192",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "358 Fifth Avenue",
-    "addressLocality": "New York",
-    "addressRegion": "NY",
-    "postalCode": "10001",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "40.74880409479851",
-    "longitude": "-73.98471213934495"
-  },
-  "openingHours": [
-    "Mo-Fr 09:00-17:00"
-  ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "25"
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1340,6 +1340,55 @@ up-to-date site content - no scraping required.
 
 ---
 
+### [Tampa Bay Area Counseling](https://tbacgroup.com)
+`tbacgroup.com` · Fecto score 77/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · default summary · 20 lines, 4 links</summary>
+
+~~~markdown
+# TBAC Group
+
+TBAC Group (Tampa Bay Area Counseling) provides therapy, counseling, and mental health services in the Tampa Bay area of Florida.
+
+## About
+
+TBAC Group offers individual counseling, family support, ADHD testing, and related mental health services. Locations include Lutz / Tampa, St. Petersburg, Palm Harbor, Westchase, and Carrollwood, plus virtual care.
+
+## Primary pages
+
+- [Home](https://tbacgroup.com/): Overview of services and locations
+- [About](https://tbacgroup.com/about/): Who we are
+- [Contact](https://tbacgroup.com/contact/): Get in touch
+- [Privacy Policy](https://tbacgroup.com/privacy-policy/)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Tampa Bay Area Counseling",
+  "url": "https://tbacgroup.com/",
+  "sameAs": [
+    "https://www.facebook.com/tampabayareacounseling",
+    "https://www.instagram.com/tbac_group/",
+    "https://www.linkedin.com/company/tampa-bay-area-counseling1/"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://tbacgroup.com/`
+
+[Full report for tbacgroup.com](https://fecto.ai/report/tbacgroup.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Madison Park Psychological Services](https://madisonparkpsych.com)
 `madisonparkpsych.com` · Fecto score 73/100
 
@@ -1385,6 +1434,63 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 - **ReadAction** → `https://madisonparkpsych.com/`
 
 [Full report for madisonparkpsych.com](https://fecto.ai/report/madisonparkpsych.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [San Jose Counseling](https://sanjosecounseling.com)
+`sanjosecounseling.com` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ HealthAndBeautyBusiness (8 fields) | ✅ ReadAction | link only | allowed |
+
+<details><summary>llms.txt · generated by Rank Math · 100 lines, 91 links</summary>
+
+~~~markdown
+# San Jose Counseling
+
+## Sitemaps
+- [XML Sitemap](https://sanjosecounseling.com/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Posts
+- [Valentine's Day After Infidelity: Coping With Betrayal](https://sanjosecounseling.com/blog/valentines-day-after-infidelity/): Relief, then guilt, then the promise to stop — and the cycle starts again. Compulsive sexual behavior isn't a willpower problem or a high sex drive. It's a recognized, treatable pattern of impaired control. Here's what separates CSBD from sex addiction and moral conflict, and what therapy actually addresses...
+- [How to Heal From Infidelity and Save Your Marriage in California](https://sanjosecounseling.com/blog/heal-from-infidelity-save-marriage-california/): Relief, then guilt, then the promise to stop — and the cycle starts again. Compulsive sexual behavior isn't a willpower problem or a high sex drive. It's a recognized, treatable pattern of impaired control. Here's what separates CSBD from sex addiction and moral conflict, and what therapy actually addresses...
+- [Compulsive Sexual Behavior or Just Shame? How to Tell](https://sanjosecounseling.com/blog/compulsive-sexual-behavior/): Relief, then guilt, then the promise to stop — and the cycle starts again. Compulsive sexual behavior isn't a willpower problem or a high sex drive. It's a recognized, treatable pattern of impaired control. Here's wh
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "HealthAndBeautyBusiness",
+    "Organization"
+  ],
+  "name": "San Jose Counseling",
+  "url": "https://sanjosecounseling.com",
+  "telephone": "408-920-1730",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "San Jose",
+    "addressRegion": "CA",
+    "postalCode": "95125",
+    "addressCountry": "US"
+  },
+  "openingHours": [
+    "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00"
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/in/inviabetjoseph/",
+    "https://www.youtube.com/channel/UCBw9q8ctO8qtPHyLJBYHKsw"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://sanjosecounseling.com/{slug}.md`
+
+[Full report for sanjosecounseling.com](https://fecto.ai/report/sanjosecounseling.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1583,6 +1689,48 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 
 ---
 
+### [Summit Counseling Center](https://summitcounseling.org)
+`summitcounseling.org` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · generated by Rank Math · 167 lines, 150 links</summary>
+
+~~~markdown
+# Summit Counseling Center
+
+## Sitemaps
+- [XML Sitemap](https://summitcounseling.org/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Posts
+- [How to Process Anxious and Depressive Thoughts with Teens](https://summitcounseling.org/how-to-process-anxious-and-depressive-thoughts-with-teens/): Sometimes our thoughts can be difficult to understand. Thoughts can sound like a different language, especially when experiences can have various meanings or thoughts depending on who is asked. A helpful way to address anxious or depressive thoughts can be to explore them without judgment and help teens see how to move beyond them. Listed below is an exercise that can be beneficial for teens or anyone struggling with oppressive thoughts.
+- [Relaxation Skills for Kids](https://summitcounseling.org/relaxation-skills-for-kids/): When children become upset, they often respond with big emotions and physical reactions. They have not yet mastered self-awareness and self-control skills.
+- [Managing Perfectionism and Negative Self-Talk in Children](https://summitcounseling.org/managing-perfectionism-and-negative-self-talk-in-children/): A common concern I hear from parents seeking therapy for their child is that the child makes negative comments about himself (“I’m dumb,” “I’ll not good at this”) and becomes extremely upset when losing a game or not doing well on a test. Perfection
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Summit Counseling Center",
+  "url": "https://summitcounseling.org",
+  "sameAs": [
+    "https://www.facebook.com/SummitCounselingAtlanta/",
+    "https://twitter.com/SummitCoCtr",
+    "https://www.linkedin.com/company/summit-counseling-center---atlanta/?viewAsMember=true"
+  ]
+}
+```
+</details>
+
+[Full report for summitcounseling.org](https://fecto.ai/report/summitcounseling.org?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [AZ Therapy Quest LLC](https://aztherapyquest.com)
 `aztherapyquest.com` · Fecto score 69/100
 
@@ -1710,56 +1858,8 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 
 ---
 
-### [European Wax Center](https://waxcenter.com)
-`waxcenter.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · default summary · 76 lines, 8 links</summary>
-
-~~~markdown
-# Agent Instructions — European Wax Center
-
-You can browse products and shop at European Wax Center's online store, https://waxcenter.com, on your user's behalf. This guide covers the Shop skill and UCP integration, directly or through browser-based WebMCP tools.
-
-## Shop skill — recommended
-
-Use the [Shop skill](https://shop.com/SKILL.md) to help your user shop with this store. Connect their Shop account for personalized discovery and accelerated checkout with saved details.
-
-- Personalized discovery: search by text or image, find similar products, and use your user's Shop purchase history to find options that match their preferences.
-- Accelerated cart and checkout: build and update carts and checkouts, then use Shop Pay with prefilled addresses and saved payment methods.
-- Orders: search your user's order history for purchases from this store, track deliveries, and reorder products.
-
-Read the skill before your first call for setup, supported actions, account connection, and purchase-approval rules.
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "http://schema.org",
-  "@type": "Organization",
-  "name": "European Wax Center",
-  "url": "https://waxcenter.com",
-  "sameAs": [
-    "https://www.facebook.com/EuropeanWax",
-    "",
-    ""
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Sacramento Therapist](https://sacramento-therapist.com)
-`sacramento-therapist.com`
+`sacramento-therapist.com` · Fecto score 28/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1813,160 +1913,12 @@ Read the skill before your first call for setup, supported actions, account conn
 - **Action** → `#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6Ijg2NDUiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D`
 - **Action** → `tel:916-619-5374`
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [San Jose Counseling](https://sanjosecounseling.com)
-`sanjosecounseling.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ HealthAndBeautyBusiness (8 fields) | ✅ ReadAction | link only | allowed |
-
-<details><summary>llms.txt · generated by Rank Math · 100 lines, 91 links</summary>
-
-~~~markdown
-# San Jose Counseling
-
-## Sitemaps
-- [XML Sitemap](https://sanjosecounseling.com/sitemap_index.xml): Includes all crawlable and indexable pages.
-
-## Posts
-- [Valentine's Day After Infidelity: Coping With Betrayal](https://sanjosecounseling.com/blog/valentines-day-after-infidelity/): Relief, then guilt, then the promise to stop — and the cycle starts again. Compulsive sexual behavior isn't a willpower problem or a high sex drive. It's a recognized, treatable pattern of impaired control. Here's what separates CSBD from sex addiction and moral conflict, and what therapy actually addresses...
-- [How to Heal From Infidelity and Save Your Marriage in California](https://sanjosecounseling.com/blog/heal-from-infidelity-save-marriage-california/): Relief, then guilt, then the promise to stop — and the cycle starts again. Compulsive sexual behavior isn't a willpower problem or a high sex drive. It's a recognized, treatable pattern of impaired control. Here's what separates CSBD from sex addiction and moral conflict, and what therapy actually addresses...
-- [Compulsive Sexual Behavior or Just Shame? How to Tell](https://sanjosecounseling.com/blog/compulsive-sexual-behavior/): Relief, then guilt, then the promise to stop — and the cycle starts again. Compulsive sexual behavior isn't a willpower problem or a high sex drive. It's a recognized, treatable pattern of impaired control. Here's wh
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "HealthAndBeautyBusiness",
-    "Organization"
-  ],
-  "name": "San Jose Counseling",
-  "url": "https://sanjosecounseling.com",
-  "telephone": "408-920-1730",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "San Jose",
-    "addressRegion": "CA",
-    "postalCode": "95125",
-    "addressCountry": "US"
-  },
-  "openingHours": [
-    "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00"
-  ],
-  "sameAs": [
-    "https://www.linkedin.com/in/inviabetjoseph/",
-    "https://www.youtube.com/channel/UCBw9q8ctO8qtPHyLJBYHKsw"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://sanjosecounseling.com/{slug}.md`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Summit Counseling Center](https://summitcounseling.org)
-`summitcounseling.org`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · generated by Rank Math · 167 lines, 150 links</summary>
-
-~~~markdown
-# Summit Counseling Center
-
-## Sitemaps
-- [XML Sitemap](https://summitcounseling.org/sitemap_index.xml): Includes all crawlable and indexable pages.
-
-## Posts
-- [How to Process Anxious and Depressive Thoughts with Teens](https://summitcounseling.org/how-to-process-anxious-and-depressive-thoughts-with-teens/): Sometimes our thoughts can be difficult to understand. Thoughts can sound like a different language, especially when experiences can have various meanings or thoughts depending on who is asked. A helpful way to address anxious or depressive thoughts can be to explore them without judgment and help teens see how to move beyond them. Listed below is an exercise that can be beneficial for teens or anyone struggling with oppressive thoughts.
-- [Relaxation Skills for Kids](https://summitcounseling.org/relaxation-skills-for-kids/): When children become upset, they often respond with big emotions and physical reactions. They have not yet mastered self-awareness and self-control skills.
-- [Managing Perfectionism and Negative Self-Talk in Children](https://summitcounseling.org/managing-perfectionism-and-negative-self-talk-in-children/): A common concern I hear from parents seeking therapy for their child is that the child makes negative comments about himself (“I’m dumb,” “I’ll not good at this”) and becomes extremely upset when losing a game or not doing well on a test. Perfection
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Summit Counseling Center",
-  "url": "https://summitcounseling.org",
-  "sameAs": [
-    "https://www.facebook.com/SummitCounselingAtlanta/",
-    "https://twitter.com/SummitCoCtr",
-    "https://www.linkedin.com/company/summit-counseling-center---atlanta/?viewAsMember=true"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Tampa Bay Area Counseling](https://tbacgroup.com)
-`tbacgroup.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
-
-<details><summary>llms.txt · default summary · 20 lines, 4 links</summary>
-
-~~~markdown
-# TBAC Group
-
-TBAC Group (Tampa Bay Area Counseling) provides therapy, counseling, and mental health services in the Tampa Bay area of Florida.
-
-## About
-
-TBAC Group offers individual counseling, family support, ADHD testing, and related mental health services. Locations include Lutz / Tampa, St. Petersburg, Palm Harbor, Westchase, and Carrollwood, plus virtual care.
-
-## Primary pages
-
-- [Home](https://tbacgroup.com/): Overview of services and locations
-- [About](https://tbacgroup.com/about/): Who we are
-- [Contact](https://tbacgroup.com/contact/): Get in touch
-- [Privacy Policy](https://tbacgroup.com/privacy-policy/)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Tampa Bay Area Counseling",
-  "url": "https://tbacgroup.com/",
-  "sameAs": [
-    "https://www.facebook.com/tampabayareacounseling",
-    "https://www.instagram.com/tbac_group/",
-    "https://www.linkedin.com/company/tampa-bay-area-counseling1/"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://tbacgroup.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for sacramento-therapist.com](https://fecto.ai/report/sacramento-therapist.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [Therapy Austin](https://therapyaustin.com)
-`therapyaustin.com`
+`therapyaustin.com` · Fecto score 28/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -2018,6 +1970,54 @@ Therapy Austin’s mission is rooted in providing down-to-earth and effective th
       "name": "Texas",
       "sameAs": "https://en.wikipedia.org/wiki/Texas"
     }
+  ]
+}
+```
+</details>
+
+[Full report for therapyaustin.com](https://fecto.ai/report/therapyaustin.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [European Wax Center](https://waxcenter.com)
+`waxcenter.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · default summary · 76 lines, 8 links</summary>
+
+~~~markdown
+# Agent Instructions — European Wax Center
+
+You can browse products and shop at European Wax Center's online store, https://waxcenter.com, on your user's behalf. This guide covers the Shop skill and UCP integration, directly or through browser-based WebMCP tools.
+
+## Shop skill — recommended
+
+Use the [Shop skill](https://shop.com/SKILL.md) to help your user shop with this store. Connect their Shop account for personalized discovery and accelerated checkout with saved details.
+
+- Personalized discovery: search by text or image, find similar products, and use your user's Shop purchase history to find options that match their preferences.
+- Accelerated cart and checkout: build and update carts and checkouts, then use Shop Pay with prefilled addresses and saved payment methods.
+- Orders: search your user's order history for purchases from this store, track deliveries, and reorder products.
+
+Read the skill before your first call for setup, supported actions, account connection, and purchase-approval rules.
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://schema.org",
+  "@type": "Organization",
+  "name": "European Wax Center",
+  "url": "https://waxcenter.com",
+  "sameAs": [
+    "https://www.facebook.com/EuropeanWax",
+    "",
+    ""
   ]
 }
 ```

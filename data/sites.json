@@ -579,6 +579,90 @@
   },
   "fecto": null
  },
+ "abacusplumbing.net": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-12T06:35:10.738Z",
+  "lastChecked": "2026-12-12T06:35:10.738Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:10.738Z",
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "abacusplumbing.net",
+   "url": "https://www.abacusplumbing.net",
+   "reachable": true,
+   "status": 200,
+   "title": "Plumber Houston 713-766-3605 Abacus Plumbing, Air Conditioning &amp; Electrical",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 2,
+    "parseErrors": 0,
+    "types": [
+     "Plumber",
+     "PostalAddress",
+     "GeoCoordinates",
+     "Map",
+     "BusinessLocation",
+     "AdministrativeArea",
+     "geoshape",
+     "City",
+     "Offer",
+     "Service",
+     "OpeningHoursSpecification",
+     "HomeAndConstructionBusiness"
+    ],
+    "business": {
+     "type": "Plumber",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "geo",
+      "priceRange",
+      "sameAs",
+      "areaServed",
+      "url",
+      "logo",
+      "image",
+      "description",
+      "makesOffer",
+      "email"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org/\",\n  \"@type\": \"Plumber\",\n  \"name\": \"Abacus Plumbing, Air Conditioning, & Electrical\",\n  \"url\": \"https://www.abacusplumbing.net\",\n  \"telephone\": \"+17138127070\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"4001 Kendrick Plaza Dr\",\n    \"addressLocality\": \"Houston\",\n    \"addressRegion\": \"Texas\",\n    \"postalCode\": \"77032\",\n    \"addressCountry\": \"United States\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": \"29.94223564842373\",\n    \"longitude\": \"-95.32931967294256\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"closes\": \"23:59:59\",\n      \"dayOfWeek\": \"https://schema.org/Saturday\",\n      \"opens\": \"00:00:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"closes\": \"23:59:59\",\n      \"dayOfWeek\": \"https://schema.org/Sunday\",\n      \"opens\": \"00:00:00\"\n    }\n  ],\n  \"areaServed\": [\n    {\n      \"@type\": \"AdministrativeArea\",\n      \"geo\": {\n        \"@type\": \"geoshape\",\n        \"postalCode\": [\n          \"77373\",\n          \"77410\",\n          \"77375\",\n          \"77338\",\n          \"77536\",\n          \"77571\",\n          \"77401\",\n          \"77530\",\n          \"77058\",\n          \"77044\",\n          \"77005\",\n          \"77502\",\n          \"77040\",\n          \"77037\",\n          \"77562\",\n          \"77029\",\n          \"77024\",\n          \"77063\",\n          \"77025\",\n          \"77055\",\n          \"77015\",\n          \"77586\",\n          \"77049\",\n          \"77532\"\n        ]\n      },\n      \"containsPlace\": [\n        {\n          \"@type\": \"City\",\n          \"name\": \"Pasadena\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Pasadena,+TX,+USA/@29.6488814,-95.1086124,12z/data=!3m1!4b1!4m5!3m4!1s0x864098c8c9343d19:0xaa6a1203b27f5e7c!8m2!3d29.6910625!4d-95.2091006\",\n            \"https://en.wikipedia.org/wiki/Pasadena,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Spring\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Spring,+TX+77373,+USA/@30.0709479,-95.373129,13z/data=!3m1!4b1!4m5!3m4!1s0x8640ccc646dfdb4b:0x496129fbe4b11b29!8m2!3d30.0799405!4d-95.4171601\",\n            \"https://en.wikipedia.org/wiki/Spring,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Cypress\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Cypress,+TX,+USA/@29.9629075,-95.6972863,12z/data=!3m1!4b1!4m5!3m4!1s0x8640d5b99bebb619:0xe28b28c8077c64c7!8m2!3d29.9716905!4d-95.6937856\",\n            \"https://en.wikipedia.org/wiki/Cypress,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Tomball\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Tomball,+TX,+USA/@30.0986406,-95.6266175,13z/data=!3m1!4b1!4m5!3m4!1s0x8640cd9b23065c93:0xef63d4775526b925!8m2!3d30.0971621!4d-95.6160549\",\n            \"https://en.wikipedia.org/wiki/Tomball,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Humble\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Humble,+TX,+USA/@29.9931745,-95.2656929,13z/data=!3m1!4b1!4m5!3m4!1s0x8640b24daba0de31:0xe342931c7dee5da!8m2!3d29.9988312!4d-95.2621553\",\n            \"https://en.wikipedia.org/wiki/Humble,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Deer Park\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Deer+Park,+TX,+USA/@29.704698,-95.1158934,13z/data=!3m1!4b1!4m5!3m4!1s0x86409f6277c515b3:0x41c8f053d3c3fc4c!8m2!3d29.7052284!4d-95.1238204\",\n            \"https://en.wikipedia.org/wiki/Deer_Park,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"La Porte\",\n          \"url\": [\n            \"https://www.google.com/maps/place/La+Porte,+TX+77571,+USA/@29.6637344,-95.0523469,13z/data=!3m1!4b1!4m5!3m4!1s0x863f60247885c1d9:0x7284494c3d831b0!8m2!3d29.6657838!4d-95.0193728\",\n            \"https://en.wikipedia.org/wiki/La_Porte,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Bellaire\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Bellaire,+TX+77401,+USA/@29.7076216,-95.465976,14z/data=!3m1!4b1!4m5!3m4!1s0x8640c191b6af63e5:0x8697ad801d2d66e6!8m2!3d29.7057858!4d-95.4588299\",\n            \"https://en.wikipedia.org/wiki/Bellaire,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Crosby\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Crosby,+TX+77532,+USA/@29.9161509,-95.0932827,14z/data=!3m1!4b1!4m5!3m4!1s0x863f57d7ba3e72a3:0x7efd1db79a634224!8m2!3d29.9118885!4d-95.0621512\",\n            \"https://en.wikipedia.org/wiki/Crosby,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Channelview\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Channelview,+TX,+USA/@29.7908054,-95.109954,13z/data=!3m1!4b1!4m5!3m4!1s0x8640a6cc283ad9b9:0x2247acae55fd5e22!8m2!3d29.7760599!4d-95.1146533\",\n            \"https://en.wikipedia.org/wiki/Channelview,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Webster\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Webster,+TX,+USA/@29.531142,-95.1199506,14z/data=!3m1!4b1!4m5!3m4!1s0x86409ce96824a435:0xbb5edb33badfa46!8m2!3d29.5377315!4d-95.1182645\",\n            \"https://en.wikipedia.org/wiki/Webster,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Atascocita\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Atascocita,+TX,+USA/@29.977543,-95.1924949,13z/data=!3m1!4b1!4m5!3m4!1s0x8640ac4fc609e075:0x96834aefd27812e0!8m2!3d29.9988306!4d-95.1765978\",\n            \"https://en.wikipedia.org/wiki/Atascocita,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"West University Place\",\n          \"url\": [\n            \"https://www.google.com/maps/place/West+University+Place,+TX,+USA/@29.7157089,-95.4328335,15z/data=!3m1!4b1!4m5!3m4!1s0x8640c0537be835c5:0xa3c24470dc9e66b!8m2!3d29.7180075!4d-95.4338292\",\n            \"https://en.wikipedia.org/wiki/West_University_Place,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"South Houston\",\n          \"url\": [\n            \"https://www.google.com/maps/place/South+Houston,+TX,+USA/@29.660633,-95.2286764,15z/data=!3m1!4b1!4m5!3m4!1s0x8640978af2a221ff:0x6750ca743a315cb8!8m2!3d29.663008!4d-95.2354902\",\n            \"https://en.wikipedia.org/wiki/South_Houston,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Jersey Village\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Jersey+Village,+TX,+USA/@29.8896525,-95.5769335,14z/data=!3m1!4b1!4m5!3m4!1s0x8640c9aed71d097b:0x594570cb9c76fda1!8m2!3d29.887725!4d-95.5629984\",\n            \"https://en.wikipedia.org/wiki/Jersey_Village,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Aldine\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Aldine,+TX,+USA/@29.9149365,-95.3818263,14z/data=!3m1!4b1!4m5!3m4!1s0x8640b634f94e932b:0x237fbe5f19d50633!8m2!3d29.9014029!4d-95.4001057\",\n            \"https://en.wikipedia.org/wiki/Aldine,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Galena Park\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Galena+Park,+TX,+USA/@29.7427795,-95.232755,14z/data=!3m1!4b1!4m5!3m4!1s0x8640bcda76742361:0x6a4334e175c6de31!8m2!3d29.7335616!4d-95.2302123\",\n            \"https://en.wikipedia.org/wiki/Galena_Park,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Highlands\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Highlands,+TX,+USA/@29.8122795,-95.0588719,14z/data=!3m1!4b1!4m5!3m4!1s0x863f589acbd4828d:0x54174a2d193eb8b1!8m2!3d29.818836!4d-95.0560404\",\n            \"https://en.wikipedia.org/wiki/Highlands,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Jacinto City\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Jacinto+City,+TX,+USA/@29.766314,-95.2399168,15z/data=!3m1!4b1!4m5!3m4!1s0x8640ba2e8efb061b:0xff3e8fbcf14a3310!8m2!3d29.7677258!4d-95.2338319\",\n            \"https://en.wikipedia.org/wiki/Jacinto_City,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Bunker Hill Village\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Bunker+Hill+Village,+TX+77024,+USA/@29.763995,-95.5344289,15z/data=!3m1!4b1!4m5!3m4!1s0x8640c3623eb9319f:0x3945cf481c9fb466!8m2!3d29.7674508!4d-95.5299427\",\n            \"https://en.wikipedia.org/wiki/Bunker_Hill_Village,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Hunters Creek Village\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Hunters+Creek+Village,+TX,+USA/@29.7684135,-95.497952,14z/data=!3m1!4b1!4m5!3m4!1s0x8640c67a172f677d:0x6b3c3aa239002942!8m2!3d29.7655848!4d-95.5011663\",\n            \"https://en.wikipedia.org/wiki/Hunters_Creek_Village,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Piney Point Village\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Piney+Point+Village,+TX,+USA/@29.7598042,-95.5165534,14z/data=!3m1!4b1!4m5!3m4!1s0x8640c6f6cd856f1d:0xf585b8dfd40132ee!8m2!3d29.759951!4d-95.5171646\",\n            \"https://en.wikipedia.org/wiki/Piney_Point_Village,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Hedwig Village\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Hedwig+Village,+TX+77024,+USA/@29.7785961,-95.5168155,15z/data=!3m1!4b1!4m5!3m4!1s0x8640c47d2792584b:0x85d250491bd3fb81!8m2!3d29.7809441!4d-95.5212311\",\n            \"https://en.wikipedia.org/wiki/Hedwig_Village,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Morgan's Point\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Morgan's+Point,+TX+77571,+USA/@29.6755725,-95.0031106,15z/data=!3m1!4b1!4m5!3m4!1s0x863f60939191f58d:0x7204f4f017350c0!8m2!3d29.6793945!4d-94.9899276\",\n            \"https://en.wikipedia.org/wiki/Morgan%27s_Point,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Southside Place\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Southside+Place,+TX,+USA/@29.7096985,-95.4392605,16z/data=!3m1!4b1!4m5!3m4!1s0x8640c04ccf57d697:0x412c3a1cee844698!8m2!3d29.7060634!4d-95.4368849\",\n            \"https://en.wikipedia.org/wiki/Southside_Place,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Spring Valley Village\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Spring+Valley+Village,+TX,+USA/@29.7911139,-95.5033495,15z/data=!3m1!4b1!4m5!3m4!1s0x8640c469e511940b:0x9c66297f7554d948!8m2!3d29.7938357!4d-95.5004012\",\n            \"https://en.wikipedia.org/wiki/Spring_Valley_Village,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Cloverleaf\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Cloverleaf,+TX,+USA/@29.78967,-95.1747243,14z/data=!3m1!4b1!4m5!3m4!1s0x8640a47078561925:0xe1e71aee1f52089e!8m2!3d29.7881836!4d-95.1699058\",\n            \"https://en.wikipedia.org/wiki/Cloverleaf,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"El Lago\",\n          \"url\": [\n            \"https://www.google.com/maps/place/El+Lago,+TX+77586,+USA/@29.5724731,-95.046455,15z/data=!3m1!4b1!4m5!3m4!1s0x863f626c0966090d:0x564056445ec89372!8m2!3d29.5732685!4d-95.0429558\",\n            \"https://en.wikipedia.org/wiki/El_Lago,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Barrett\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Barrett,+TX,+USA/@29.8653246,-95.0610885,14z/data=!3m1!4b1!4m5!3m4!1s0x8640a7ff18672677:0x586e728de3d1417f!8m2!3d29.8799451!4d-95.0629848\",\n            \"https://en.wikipedia.org/wiki/Barrett,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Sheldon\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Sheldon,+TX,+USA/@29.8612995,-95.134865,14z/data=!3m1!4b1!4m5!3m4!1s0x8640a6083d4278c3:0xa570431be019a3b8!8m2!3d29.8680014!4d-95.1282643\",\n            \"https://en.wikipedia.org/wiki/Sheldon,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Cinco Ranch\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Cinco+Ranch,+TX,+USA/@29.7406255,-95.7600219,14z/data=!3m1!4b1!4m5!3m4!1s0x864120c38d068bf9:0x2c6aecb8aad0bc92!8m2!3d29.7388418!4d-95.7580048\",\n            \"https://en.wikipedia.org/wiki/Cinco_Ranch,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Mission Bend\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Mission+Bend,+TX,+USA/@29.694569,-95.6659256,14z/data=!3m1!4b1!4m5!3m4!1s0x8640de6a621d86b7:0x191c8e6c400e8a74!8m2!3d29.6938429!4d-95.6649468\",\n            \"https://en.wikipedia.org/wiki/Mission_Bend,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"The Woodlands\",\n          \"url\": [\n            \"https://www.google.com/maps/place/The+Woodlands,+TX,+USA/@30.1669187,-95.7883303,11z/data=!3m1!4b1!4m5!3m4!1s0x86473147c603385b:0xf1a4808e67c3df5d!8m2!3d30.1657654!4d-95.461132\",\n            \"https://en.wikipedia.org/wiki/The_Woodlands,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Alief\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Alief,+Houston,+TX,+USA/@29.6836669,-95.659032,13z/data=!3m1!4b1!4m5!3m4!1s0x8640dd047bd19953:0x57f91beee10de474!8m2!3d29.6827204!4d-95.593239\",\n            \"https://en.wikipedia.org/wiki/Alief,_Houston\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Airline\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Airline+Dr,+Houston,+TX,+USA/@29.8648965,-95.3869632,17z/data=!3m1!4b1!4m5!3m4!1s0x8640c8007da93661:0x45c54d22ab4088!8m2!3d29.8648919!4d-95.3847745\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Bammel\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Bammel,+Houston,+TX+77068,+USA/@30.006887,-95.4635502,15z/data=!3m1!4b1!4m5!3m4!1s0x8640cb71159b5467:0x7c9c1cec8e4995c4!8m2!3d30.0068875!4d-95.4635502\",\n            \"https://en.wikipedia.org/wiki/Bammel,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Barker\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Barker,+Houston,+TX+77094,+USA/@29.7827789,-95.7015123,17z/data=!3m1!4b1!4m5!3m4!1s0x8640d91f0b8fa285:0xc12851dbbd95c840!8m2!3d29.782911!4d-95.7015227\",\n            \"https://en.wikipedia.org/wiki/Barker,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Beaumont Place\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Beaumont+Place,+TX+77049,+USA/@29.8371688,-95.1996551,15z/data=!3m1!4b1!4m5!3m4!1s0x8640a51a09914a7f:0xb16dc366df070d81!8m2!3d29.8371693!4d-95.1996551\",\n            \"https://en.wikipedia.org/wiki/Beaumont_Place,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Bridgeland\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Bridgeland,+Cypress,+TX+77433,+USA/@29.9496537,-95.7352925,15z/data=!3m1!4b1!4m5!3m4!1s0x86412a06400268f9:0x2cdbdea23e7194c!8m2!3d29.9565313!4d-95.7326149\",\n            \"https://en.wikipedia.org/wiki/Bridgeland_Community,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Cedar Bayou\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Cedar+Bayou,+TX+77521,+USA/@29.7755026,-94.9421483,15z/data=!3m1!4b1!4m5!3m4!1s0x863f5c64f0f4a2d1:0xfadfe5745f4cdd31!8m2!3d29.7755031!4d-94.9421483\",\n            \"https://en.wikipedia.org/wiki/Cedar_Bayou,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Champions Forest\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Champion+Forest,+TX,+USA/@30.0022639,-95.5386514,15z/data=!3m1!4b1!4m5!3m4!1s0x8640cd0b72f1af67:0xef00e730950c792c!8m2!3d29.9991905!4d-95.5433542\",\n            \"https://en.wikipedia.org/wiki/Champion_Forest,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Cimarron\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Cimarron,+Houston,+TX+77450,+USA/@29.7688835,-95.7628535,16z/data=!3m1!4b1!4m5!3m4!1s0x86412725421ce815:0x134fb1d4ad545a8e!8m2!3d29.7706417!4d-95.7642172\",\n            \"https://en.wikipedia.org/wiki/Cimarron,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Coady\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Coady,+TX+77521,+USA/@29.7841666,-95.016111,15z/data=!3m1!4b1!4m5!3m4!1s0x863f5ed504318f09:0x9a7c68bb76572d73!8m2!3d29.784167!4d-95.016111\",\n            \"https://en.wikipedia.org/wiki/Coady,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Dyersdale\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Dyersdale,+Houston+Suburban+Heights,+TX+77050,+USA/@29.8916119,-95.2577118,15z/data=!3m1!4b1!4m5!3m4!1s0x8640b06809581f81:0x6886545bee11e98a!8m2!3d29.8916124!4d-95.2577118\",\n            \"https://en.wikipedia.org/wiki/Dyersdale,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"East Aldine\",\n          \"url\": [\n            \"https://www.google.com/maps/place/East+Aldine,+TX+77039,+USA/@29.9112418,-95.3314613,15z/data=!3m1!4b1!4m5!3m4!1s0x8640b71f8b65b2b7:0xfbe92edf2c0167!8m2!3d29.9112423!4d-95.3314613\",\n            \"https://en.wikipedia.org/wiki/East_Aldine,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Fall Creek\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Fall+Creek,+TX+76049,+USA/@32.3979177,-97.6514143,15z/data=!3m1!4b1!4m5!3m4!1s0x864e237e5a07de7f:0x6da464a8aa53365d!8m2!3d32.3979182!4d-97.6514143\",\n            \"https://en.wikipedia.org/wiki/Fall_Creek,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Hockley\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Hockley,+TX+77447,+USA/@30.0292465,-95.8446008,15z/data=!3m1!4b1!4m5!3m4!1s0x86412ccd357ccb47:0xbdaeff2447855f14!8m2!3d30.026861!4d-95.8458562\",\n            \"https://en.wikipedia.org/wiki/Hockley,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Houmont Park\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Houmont+Park,+TX+77044,+USA/@29.8424465,-95.206322,15z/data=!3m1!4b1!4m5!3m4!1s0x8640a53dfc9cd5fb:0x19252a6e4e07656a!8m2!3d29.842447!4d-95.206322\",\n            \"https://en.wikipedia.org/wiki/Houmont_Park,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Huffman\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Huffman,+TX+77336,+USA/@30.024538,-95.0851242,15z/data=!3m1!4b1!4m5!3m4!1s0x8640aaede2f8e683:0x252ffbb31bf8eab0!8m2!3d30.0260425!4d-95.084261\",\n            \"https://en.wikipedia.org/wiki/Huffman,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Hufsmith\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Hufsmith,+TX+77375,+USA/@30.1221607,-95.5966099,15z/data=!3m1!4b1!4m5!3m4!1s0x86472dd0190b05e3:0x276d525206311d42!8m2!3d30.1221612!4d-95.5966099\",\n            \"https://en.wikipedia.org/wiki/Hufsmith,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Kinwood\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Kinwood,+Houston,+TX+77039,+USA/@29.9118126,-95.3031105,15z/data=!3m1!4b1!4m5!3m4!1s0x8640b0d64d49a1c3:0x7d5d414ded08bb3b!8m2!3d29.911813!4d-95.3031105\",\n            \"https://en.wikipedia.org/wiki/Kinwood,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Klein\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Klein,+TX+77379,+USA/@30.0477191,-95.5324411,15z/data=!3m1!4b1!4m5!3m4!1s0x864732cdce5f9167:0x1011c0d233d6f36a!8m2!3d30.0477196!4d-95.5324411\",\n            \"https://en.wikipedia.org/wiki/Klein,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Kleinbrook\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Kleinbrook,+TX+77066,+USA/@29.9551455,-95.4918751,16z/data=!3m1!4b1!4m5!3m4!1s0x8640cc1db49fe5cb:0xa3236fc8d7fa0990!8m2!3d29.9537849!4d-95.4922009\",\n            \"https://en.wikipedia.org/wiki/Kleinbrook,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Kohrville\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Kohrville,+TX+77070,+USA/@30.0121649,-95.5854984,15z/data=!3m1!4b1!4m5!3m4!1s0x8640d2eb7f96205b:0xaedf5a0158c02043!8m2!3d30.0121654!4d-95.5854984\",\n            \"https://en.wikipedia.org/wiki/Kohrville,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Louetta\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Louetta,+TX+77379,+USA/@30.0063895,-95.56083,15z/data=!3m1!4b1!4m5!3m4!1s0x8640cd7d4f608c89:0xb5dec1d17885358a!8m2!3d30.00639!4d-95.56083\",\n            \"https://en.wikipedia.org/wiki/Louetta,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Lynchburg\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Lynchburg,+TX+77520,+USA/@29.7871699,-95.0554851,15z/data=!3m1!4b1!4m5!3m4!1s0x863f58ab66063409:0xc81708288c7273e2!8m2!3d29.7871704!4d-95.0554851\",\n            \"https://en.wikipedia.org/wiki/Lynchburg,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"McNair\",\n          \"url\": [\n            \"https://www.google.com/maps/place/McNair,+TX+77521,+USA/@29.8041137,-95.0215951,15z/data=!3m1!4b1!4m5!3m4!1s0x863f58decddf587d:0x278aa9276c734a15!8m2!3d29.8041142!4d-95.0215951\",\n            \"https://en.wikipedia.org/wiki/McNair,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"North Houston\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Houston,+TX,+USA/@29.817178,-95.4012915,10z/data=!3m1!4b1!4m5!3m4!1s0x8640b8b4488d8501:0xca0d02def365053b!8m2!3d29.7604267!4d-95.3698028\",\n            \"https://en.wikipedia.org/wiki/Houston\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Northcliffe\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Northcliffe,+Schertz,+TX+78108,+USA/@29.6210599,-98.224733,15z/data=!3m1!4b1!4m5!3m4!1s0x865c93fece2943f7:0x46df6727dc6aef41!8m2!3d29.6210604!4d-98.224733\",\n            \"https://en.wikipedia.org/wiki/Northcliff,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Northcliffe Manor\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Northcliffe+Manor,+Houston,+TX+77066,+USA/@29.9558071,-95.4848686,16z/data=!3m1!4b1!4m5!3m4!1s0x8640cc03b23821bd:0x865eb0c07f63dc12!8m2!3d29.9541119!4d-95.4843351\",\n            \"https://en.wikipedia.org/wiki/Northcliffe_Manor,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Northgate Forest\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Northgate+Forest,+TX,+USA/@30.0121747,-95.4809805,15z/data=!3m1!4b1!4m5!3m4!1s0x8640cc9bfeedc171:0x5b87206a06e79b14!8m2!3d30.0175024!4d-95.4843351\",\n            \"https://en.wikipedia.org/wiki/Northgate_Forest,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Remington Ranch\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Remington+Ranch,+TX+77073,+USA/@29.9737005,-95.4142025,17z/data=!3m1!4b1!4m5!3m4!1s0x8640ca15efc4d735:0xe94e662d6ad7ef4!8m2!3d29.9735763!4d-95.4142456\",\n            \"https://en.wikipedia.org/wiki/Remington_Ranch,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Rose Hill\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Rose+Hill,+TX+77377,+USA/@30.0707738,-95.7035576,15z/data=!3m1!4b1!4m5!3m4!1s0x86472a876ec0f7bf:0x9a2e6d5047e313de!8m2!3d30.0707743!4d-95.7035576\",\n            \"https://en.wikipedia.org/wiki/Rose_Hill,_Harris_County,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Satsuma\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Satsuma,+Jersey+Village,+TX+77065,+USA/@29.9037383,-95.6019572,15z/data=!3m1!4b1!4m5!3m4!1s0x8640d1aa99736fe9:0x10de1a5a59675d73!8m2!3d29.9037387!4d-95.6019572\",\n            \"https://en.wikipedia.org/wiki/Satsuma,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Traces\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Traces,+TX+77066,+USA/@29.9617752,-95.4919924,16z/data=!3m1!4b1!4m5!3m4!1s0x8640cc1a462545cd:0xc935f95a3f9eb9ae!8m2!3d29.9628593!4d-95.488317\",\n            \"https://en.wikipedia.org/wiki/Traces,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Westfield\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Westfield,+TX+77073,+USA/@30.019942,-95.4021595,15z/data=!3m1!4b1!4m5!3m4!1s0x8640ca998470c661:0xe1eac06360dbaad0!8m2!3d30.0199424!4d-95.4021595\",\n            \"https://en.wikipedia.org/wiki/Westfield,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Downtown Houston\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Downtown+Houston,+Houston,+TX,+USA/@29.7575275,-95.3580719,15z/data=!3m1!4b1!4m5!3m4!1s0x8640bf246c71b97b:0xdcf0529c0565fc84!8m2!3d29.7559698!4d-95.3573194\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Houston Heights\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Houston+Heights,+Houston,+TX+77008,+USA/@29.7980508,-95.3979342,15z/data=!3m1!4b1!4m5!3m4!1s0x8640b89ff43d5ab7:0xbeaa5119beac7cc1!8m2!3d29.7980513!4d-95.3979342\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Greater Fifth Ward\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Greater+Fifth+Ward,+Houston,+TX,+USA/@29.7754884,-95.3284902,14z/data=!3m1!4b1!4m5!3m4!1s0x8640b94b443303ab:0xac973539931d76b8!8m2!3d29.7761332!4d-95.32645\",\n            \"https://en.wikipedia.org/wiki/Fifth_Ward,_Houston\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Houston Skyline District\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Houston+Skyline+District,+Houston,+TX+77002,+USA/@29.7598197,-95.3633096,15z/data=!3m1!4b1!4m5!3m4!1s0x8640bf3ac6442cef:0x9aeedb0084d4ddf0!8m2!3d29.7598202!4d-95.3633096\",\n            \"https://en.wikipedia.org/wiki/Houston_Skyline_District\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Houston Museum District\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Houston+Museum+District,+Houston,+TX,+USA/@29.7201786,-95.3839073,14z/data=!3m1!4b1!4m5!3m4!1s0x8640bf84730df00b:0x167bae449500240d!8m2!3d29.7210413!4d-95.3858059\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Montrose\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Montrose,+Houston,+TX,+USA/@29.7469677,-95.3961325,14z/data=!3m1!4b1!4m5!3m4!1s0x8640c09c2aea9575:0xc686337fa5301ee7!8m2!3d29.742668!4d-95.3991888\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Chinatown\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Chinatown,+Houston,+TX+77036,+USA/@29.7043239,-95.545628,14z/data=!3m1!4b1!4m5!3m4!1s0x8640c2c470020657:0x37d3d17f1606cc15!8m2!3d29.7049788!4d-95.5452963\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Uptown\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Uptown,+Dallas,+TX,+USA/@32.8001752,-96.8016609,15z/data=!3m1!4b1!4m5!3m4!1s0x864e992ceb36ca91:0xd6c84e0a5ddf91c6!8m2!3d32.8033727!4d-96.7983774\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"River Oaks\",\n          \"url\": [\n            \"https://www.google.com/maps/place/River+Oaks,+TX+76114,+USA/@32.777376,-97.3981035,14z/data=!3m1!4b1!4m5!3m4!1s0x864e74812eae40cd:0xc2cde5ce2e178ec6!8m2!3d32.7770737!4d-97.394463\",\n            \"https://en.wikipedia.org/wiki/River_Oaks,_Texas\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Memorial City\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Memorial+City,+Houston,+TX,+USA/@29.7805063,-95.5469423,15z/data=!3m1!4b1!4m5!3m4!1s0x8640c4bd7077354f:0x2d8ec412062549ec!8m2!3d29.7838192!4d-95.5537787\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Rice Village\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Rice+Village,+Houston,+TX+77005,+USA/@29.7174522,-95.4155984,17z/data=!3m1!4b1!4m5!3m4!1s0x8640c05d9190baad:0x48c9c1de6e6567bf!8m2!3d29.7167433!4d-95.4168643\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Acres Homes\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Acres+Homes,+Houston,+TX,+USA/@29.8695701,-95.4395415,14z/data=!3m1!4b1!4m5!3m4!1s0x8640c886c1ad7d31:0x20957fccadf65076!8m2!3d29.870719!4d-95.436543\",\n            \"https://en.wikipedia.org/wiki/Acres_Homes,_Houston\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Greenway Plaza\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Greenway+Plaza,+Houston,+TX+77046,+USA/@29.732865,-95.4334319,15z/data=!3m1!4b1!4m5!3m4!1s0x8640c0fd01036925:0x42034aef98652de!8m2!3d29.7328655!4d-95.4334319\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Spring Branch West\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Spring+Branch+West,+Houston,+TX,+USA/@29.8077855,-95.5720921,13z/data=!3m1!4b1!4m5!3m4!1s0x8640c4d1e3fe62e7:0x79b1bdebce356dbb!8m2!3d29.7908472!4d-95.5446297\",\n            \"https://en.wikipedia.org/wiki/Spring_Branch,_Houston\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Sharpstown\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Sharpstown,+Houston,+TX,+USA/@29.70198,-95.52447,14z/data=!3m1!4b1!4m5!3m4!1s0x8640c2f152b9dbd9:0x8fe9a532a4abb665!8m2!3d29.7051747!4d-95.5212898\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Theater District\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Theater+District,+Houston,+TX,+USA/@29.7626684,-95.3676957,17z/data=!3m1!4b1!4m5!3m4!1s0x8640bf30b62f5423:0x863d8aa868dbd36b!8m2!3d29.7635109!4d-95.3671303\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Meyerland\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Meyerland,+Houston,+TX+77096,+USA/@29.6865816,-95.4647224,15z/data=!3m1!4b1!4m5!3m4!1s0x8640c1e50aba9941:0xa1946a0b7e5eed3f!8m2!3d29.686582!4d-95.4647224\",\n            \"https://en.wikipedia.org/wiki/Meyerland,_Houston\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"East Downtown\",\n          \"url\": [\n            \"https://www.google.com/maps/place/East+Downtown,+Houston,+TX,+USA/@29.7444229,-95.3495719,14z/data=!3m1!4b1!4m5!3m4!1s0x8640bee2290343e1:0x3f3e42db1dd90e06!8m2!3d29.7454207!4d-95.3513003\"\n          ]\n        },\n        {\n          \"@type\": \"City\",\n          \"name\": \"Afton Oaks\",\n          \"url\": [\n            \"https://www.google.com/maps/place/Afton+Oaks,+Houston,+TX,+USA/@29.7354918,-95.4540181,16z/data=!3m1!4b1!4m5!3m4!1s0x8640c115a1210111:0x79dc8814e3b871bc!8m2!3d29.7368538!4d-95.4532482\",\n            \"https://en.wikipedia.org/wiki/Afton_Oaks,_Houston\"\n          ]\n        }\n      ]\n    }\n  ]\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [
+     "Cal.com",
+     "ServiceTitan"
+    ],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:10.738Z"
+  },
+  "fecto": null
+ },
  "abarestaurants.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:13.381Z",
@@ -3923,6 +4007,95 @@
   },
   "fecto": null
  },
+ "anyhourservices.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-12T06:35:10.278Z",
+  "lastChecked": "2026-12-12T06:35:10.278Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": false,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "anyhourservices.com",
+   "url": "https://anyhourservices.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Any Hour Services | Expert Plumbing, Drain, HVAC &amp; Electrical Services Near Salt Lake City, UT",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "Any Hour Services- Electric, Plumbing, Heating & Air",
+    "summary": null,
+    "links": 303,
+    "sections": [
+     "Sitemaps",
+     "Posts",
+     "Pages",
+     "Locations",
+     "Services",
+     "Episode",
+     "Brands We Service",
+     "Geo Pages"
+    ],
+    "lines": 322,
+    "generator": "Rank Math",
+    "handwritten": false,
+    "excerpt": "# Any Hour Services- Electric, Plumbing, Heating & Air\n\n## Sitemaps\n- [XML Sitemap](https://anyhourservices.com/sitemap_index.xml): Includes all crawlable and indexable pages.\n\n## Posts\n- [Top Signs Your Water Heater Needs Replacement Before Winter](https://anyhourservices.com/st-george/blog/signs-water-heater-needs-replacement-st-george/): The clearest signs your water heater needs replacement are a tank that’s around 10 years old or older, rusty hot water, water leaking from the tank itself, loud rumbling, and hot water that runs out faster than it used to. Catching these before winter gives you time to choose a replacement instead of making a rushed decision on a cold morning.\n- [How to Keep Your Heating Bill Low This Winter](https://anyhourservices.com/arizona/blog/how-to-keep-your-heating-bill-low-this-winter/): Learning how to keep your heating bill low this winter comes down to stopping duct leaks in unconditioned attics, replacing restricted filters, and programming smart thermostat setbacks for desert temperature swings. Even mild Valley winters trigger costly utility spikes when heat pumps fall back on auxiliary electric heat strips overnight.\n- [How to Handle a Frozen Pipe Emergency](https://anyhourservices.com/utah/blog/frozen-pipe-emergency-orem/): If a pipe freezes, open the faucet it feeds, find your main water shutoff, and warm the frozen section slowly with gen"
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "Organization",
+     "ImageObject",
+     "WebSite",
+     "SearchAction",
+     "WebPage",
+     "Person",
+     "Article",
+     "VideoObject"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "name",
+      "url",
+      "logo"
+     ],
+     "excerpt": "{\n  \"@type\": \"Organization\",\n  \"name\": \"Any Hour Services- Electric, Plumbing, Heating &amp; Air\",\n  \"url\": \"https://anyhourservices.com/\"\n}"
+    },
+    "actions": [
+     {
+      "type": "SearchAction",
+      "target": "https://anyhourservices.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:10.278Z"
+  },
+  "fecto": null
+ },
  "anytrack.io": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T14:00:13.631Z",
@@ -4472,6 +4645,132 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:06.694Z"
+  },
+  "fecto": null
+ },
+ "applewoodfixit.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-12T06:35:10.902Z",
+  "lastChecked": "2026-12-12T06:35:10.902Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:10.902Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "applewoodfixit.com",
+   "url": "https://www.applewoodfixit.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Denver Plumbing, Heating Repair, &amp; Electrical Repair - Applewood",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "Applewood Plumbing: Top Plumbing, Heating \\& Electric Services in Denver",
+    "summary": "We are a family\\-owned company offering Denver plumbing, heating repair \\& electrical repair\\. Call our expert Denver plumbers \\& technicians today\\!",
+    "links": 16,
+    "sections": [
+     "Pages",
+     "Posts",
+     "Categories",
+     "Optional"
+    ],
+    "lines": 29,
+    "generator": "Yoast SEO",
+    "handwritten": false,
+    "excerpt": "# Applewood Plumbing: Top Plumbing, Heating \\& Electric Services in Denver\n\n> We are a family\\-owned company offering Denver plumbing, heating repair \\& electrical repair\\. Call our expert Denver plumbers \\& technicians today\\!\n\nGenerated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [Water Leak Detection](https://www.applewoodfixit.com/plumbing/leak-detection/)\n- [Plumbing](https://www.applewoodfixit.com/plumbing/)\n- [Home](https://www.applewoodfixit.com/)\n- [Castle Rock](https://www.applewoodfixit.com/locations/castle-rock/)\n- [Commerce City](https://www.applewoodfixit.com/locations/commerce-city/)\n\n## Posts"
+   },
+   "jsonLd": {
+    "blocks": 2,
+    "parseErrors": 0,
+    "types": [
+     "WebPage",
+     "ReadAction",
+     "ImageObject",
+     "BreadcrumbList",
+     "ListItem",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "PropertyValueSpecification",
+     "HomeAndConstructionBusiness",
+     "Plumber",
+     "Electrician",
+     "HVACBusiness",
+     "PostalAddress",
+     "GeoCoordinates",
+     "City",
+     "AdministrativeArea",
+     "OpeningHoursSpecification",
+     "OfferCatalog",
+     "Offer",
+     "Service"
+    ],
+    "business": {
+     "type": "HomeAndConstructionBusiness",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "geo",
+      "priceRange",
+      "sameAs",
+      "areaServed",
+      "url",
+      "logo",
+      "image",
+      "hasOfferCatalog"
+     ],
+     "excerpt": "{\n  \"@type\": [\n    \"HomeAndConstructionBusiness\",\n    \"Plumber\",\n    \"Electrician\"\n  ],\n  \"name\": \"Applewood Plumbing Heating & Electric\",\n  \"url\": \"https://www.applewoodfixit.com/\",\n  \"telephone\": \"+1-303-328-3060\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"5000 W 29th Ave\",\n    \"addressLocality\": \"Denver\",\n    \"addressRegion\": \"CO\",\n    \"postalCode\": \"80212\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 39.7588,\n    \"longitude\": -105.0519\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\",\n        \"Saturday\",\n        \"Sunday\"\n      ],\n      \"opens\": \"06:00\",\n      \"closes\": \"22:00\"\n    }\n  ],\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Denver\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Boulder\"\n    },\n    {\n      \"@type\": \"AdministrativeArea\",\n      \"name\": \"Denver Metro Area\"\n    }\n  ]\n}"
+    },
+    "actions": [
+     {
+      "type": "ReadAction",
+      "target": "https://www.applewoodfixit.com/"
+     },
+     {
+      "type": "SearchAction",
+      "target": "https://www.applewoodfixit.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [
+     "ServiceTitan"
+    ],
+    "links": [
+     {
+      "href": "/contact-us/",
+      "label": "Book Now"
+     },
+     {
+      "href": "/contact-us/",
+      "label": "Book Now"
+     },
+     {
+      "href": "/contact-us/",
+      "label": "Request Service"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:10.902Z"
   },
   "fecto": null
  },
@@ -5604,6 +5903,85 @@
   },
   "fecto": null
  },
+ "atx.legal": {
+  "industry": "legal",
+  "firstSeen": "2026-12-12T06:35:12.011Z",
+  "lastChecked": "2026-12-12T06:35:12.011Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "atx.legal",
+   "url": "https://atx.legal",
+   "reachable": true,
+   "status": 200,
+   "title": "ATX Legal | Austin Criminal Defense &amp; Personal Injury Attorney",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "WebPage",
+     "ReadAction",
+     "ImageObject",
+     "BreadcrumbList",
+     "ListItem",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "PropertyValueSpecification",
+     "Organization"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "name",
+      "sameAs",
+      "url",
+      "logo",
+      "image"
+     ],
+     "excerpt": "{\n  \"@type\": \"Organization\",\n  \"name\": \"ATX Legal\",\n  \"url\": \"https://atx.legal/\",\n  \"sameAs\": [\n    \"https://www.facebook.com/ATX.Legal\",\n    \"https://www.instagram.com/atx.legal_/\",\n    \"https://www.youtube.com/channel/UCdeOlDUmCiTy6grndheGHwg\"\n  ]\n}"
+    },
+    "actions": [
+     {
+      "type": "ReadAction",
+      "target": "https://atx.legal/"
+     },
+     {
+      "type": "SearchAction",
+      "target": "https://atx.legal/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:12.011Z"
+  },
+  "fecto": null
+ },
  "au-cheval.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:26.201Z",
@@ -5801,6 +6179,103 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:14.904Z"
+  },
+  "fecto": null
+ },
+ "austinaccidentlawyer.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-12T06:35:11.439Z",
+  "lastChecked": "2026-12-12T06:35:11.439Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:11.439Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "austinaccidentlawyer.com",
+   "url": "https://austinaccidentlawyer.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Austin Accident Lawyer &#124; Personal Injury Attorney in Austin &#124; The Traub Law Office",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "The Traub Law Office",
+    "summary": null,
+    "links": 166,
+    "sections": [
+     "Sitemaps",
+     "Posts",
+     "Pages",
+     "Testimonials",
+     "Tips"
+    ],
+    "lines": 179,
+    "generator": "Rank Math",
+    "handwritten": false,
+    "excerpt": "# The Traub Law Office\n\n## Sitemaps\n- [XML Sitemap](https://austinaccidentlawyer.com/sitemap_index.xml): Includes all crawlable and indexable pages.\n\n## Posts\n- [What to do After a Car Accident](https://austinaccidentlawyer.com/injury-tips/what-to-do-after-a-car-accident/): Auto Accidents are unexpected and stressful. Even the most careful drivers may be involved.  Hopefully, these tips will give you guidance on what to do after a car accident.\n- [Dog Attacks in the Austin Area: Local Incidents and What Victims Should Know](https://austinaccidentlawyer.com/dog-bites/dog-attacks-in-the-austin-area-local-incidents-and-what-victims-should-know/): Dog attacks happen more often in the Austin area than most residents realize, and the aftermath is rarely limited to the physical bite wound. Below are three local incidents from recent years — each one illustrates a different legal issue that comes up again and again in dog bite claims we handle for Austin-area families.\n- [The Hidden Insurance Danger of Riding in an Uber or Waymo on Texas](https://austinaccidentlawyer.com/accidents-lawyer/the-hidden-insurance-danger-of-riding-in-an-uber-or-waymo-on-texas/): Imagine that you decide to take an Uber home one evening. As you are being driven to your destination, the Uber is suddenly struck from behind by a drunk driver who failed to brake.\n- [Are Insurance Companies Overcharging You? New St"
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "Place",
+     "GeoCoordinates",
+     "PostalAddress",
+     "LegalService",
+     "Organization",
+     "ImageObject",
+     "WebSite",
+     "SearchAction",
+     "WebPage",
+     "FAQPage",
+     "Question",
+     "Answer"
+    ],
+    "business": {
+     "type": "LegalService",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHours",
+      "priceRange",
+      "sameAs",
+      "url",
+      "logo",
+      "image",
+      "description"
+     ],
+     "excerpt": "{\n  \"@type\": [\n    \"LegalService\",\n    \"Organization\"\n  ],\n  \"name\": \"The Traub Law Office\",\n  \"url\": \"https://austinaccidentlawyer.com\",\n  \"telephone\": \"+1-512-246-9191\",\n  \"priceRange\": \"$$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"8701 Shoal Creek Boulevard, Suite 401\",\n    \"addressLocality\": \"Austin\",\n    \"addressRegion\": \"Texas\",\n    \"postalCode\": \"78757\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHours\": [\n    \"Mo,Tu,We,Th,Fr 09:00-17:00\"\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/AustinAccidentLawyer/\",\n    \"https://twitter.com/AustinAttorney\",\n    \"https://www.youtube.com/channel/UC4o5hiFbXaly7bYBgTSe-tw\"\n  ]\n}"
+    },
+    "actions": [
+     {
+      "type": "SearchAction",
+      "target": "https://austinaccidentlawyer.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:11.439Z"
   },
   "fecto": null
  },
@@ -7096,6 +7571,196 @@
   },
   "fecto": null
  },
+ "beckon-denver.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-12T06:35:10.578Z",
+  "lastChecked": "2026-12-12T06:35:10.578Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:10.578Z",
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "beckon-denver.com",
+   "url": "https://www.beckon-denver.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Beckon | Michelin-Starred Chef&#39;s Counter &amp; Seasonal Tasting Menu | Denver",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 2,
+    "parseErrors": 0,
+    "types": [
+     "WebSite",
+     "Restaurant",
+     "PostalAddress"
+    ],
+    "business": {
+     "type": "Restaurant",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "priceRange",
+      "url",
+      "description"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Restaurant\",\n  \"name\": \"Beckon\",\n  \"url\": \"https://www.beckon-denver.com/\",\n  \"telephone\": \"+1-303-749-0020\",\n  \"priceRange\": \"$$$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"2843 Larimer St\",\n    \"addressLocality\": \"Denver\",\n    \"addressRegion\": \"CO\",\n    \"postalCode\": \"80205\",\n    \"addressCountry\": \"US\"\n  }\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [
+     "OpenTable"
+    ],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:10.578Z"
+  },
+  "fecto": null
+ },
+ "befortplumbingandheating.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-12T06:35:11.821Z",
+  "lastChecked": "2026-12-12T06:35:11.821Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:11.821Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "befortplumbingandheating.com",
+   "url": "https://befortplumbingandheating.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Befort Plumbing &amp; Heating | Englewood &amp; Denver Since 1957",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "Befort Plumbing and Heating",
+    "summary": "Family\\-owned plumbing and heating Englewood, serving Denver since 1957\\. Emergency repairs, water and sewer lines, water heaters, gas, and furnaces\\.",
+    "links": 68,
+    "sections": [
+     "Pages",
+     "Posts",
+     "Projects",
+     "Lessons",
+     "Categories",
+     "Units",
+     "Optional"
+    ],
+    "lines": 87,
+    "generator": "Yoast SEO",
+    "handwritten": false,
+    "excerpt": "# Befort Plumbing and Heating\n\n> Family\\-owned plumbing and heating Englewood, serving Denver since 1957\\. Emergency repairs, water and sewer lines, water heaters, gas, and furnaces\\.\n\nGenerated by Yoast SEO v28.8, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [About](https://befortplumbingandheating.com/about-us)\n- [Contact Us](https://befortplumbingandheating.com/contact-us)\n- [Terms and Conditions](https://befortplumbingandheating.com/about-us/terms-and-conditions)\n- [Privacy Policy](https://befortplumbingandheating.com/about-us/privacy-policy)\n- [AC Installation](https://befortplumbingandheating.com/ac-installation)\n- [Heating](https://befortplumbingandheating.com/heating)\n- [Commercial HVAC](https://befortplumbingandheating.com/commercial-hvac)"
+   },
+   "jsonLd": {
+    "blocks": 3,
+    "parseErrors": 0,
+    "types": [
+     "WebPage",
+     "ReadAction",
+     "ImageObject",
+     "BreadcrumbList",
+     "ListItem",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "PropertyValueSpecification",
+     "Organization",
+     "QuantitativeValue",
+     "Plumber",
+     "HVACBusiness",
+     "EducationalOccupationalCredential",
+     "Person",
+     "PostalAddress",
+     "GeoCoordinates",
+     "OpeningHoursSpecification",
+     "ContactPoint",
+     "City",
+     "AdministrativeArea",
+     "OfferCatalog",
+     "Offer",
+     "Service",
+     "FAQPage",
+     "Question",
+     "Answer"
+    ],
+    "business": {
+     "type": "Plumber",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "geo",
+      "priceRange",
+      "sameAs",
+      "areaServed",
+      "url",
+      "logo",
+      "image",
+      "description",
+      "hasOfferCatalog",
+      "email"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": [\n    \"Plumber\",\n    \"HVACBusiness\"\n  ],\n  \"name\": \"Befort Plumbing & Heating\",\n  \"url\": \"https://befortplumbingandheating.com/\",\n  \"telephone\": \"+1-303-366-2433\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"3980 S Kalamath St\",\n    \"addressLocality\": \"Englewood\",\n    \"addressRegion\": \"CO\",\n    \"postalCode\": \"80110\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 39.644294,\n    \"longitude\": -105.000292\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\"\n      ],\n      \"opens\": \"07:30\",\n      \"closes\": \"17:00\"\n    }\n  ],\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Englewood, CO\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Denver, CO\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Littleton, CO\"\n    }\n  ]\n}"
+    },
+    "actions": [
+     {
+      "type": "ReadAction",
+      "target": "https://befortplumbingandheating.com/"
+     },
+     {
+      "type": "SearchAction",
+      "target": "https://befortplumbingandheating.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [
+     "ServiceTitan"
+    ],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:11.821Z"
+  },
+  "fecto": null
+ },
  "behavioralhealthdallas.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:34.136Z",
@@ -7244,7 +7909,7 @@
  "benjaminfranklinplumbing.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:11.340Z",
-  "lastChecked": "2026-12-09T13:58:11.340Z",
+  "lastChecked": "2026-12-12T06:35:18.440Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -7319,7 +7984,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:11.340Z"
+   "collectedAt": "2026-12-12T06:35:18.440Z"
   },
   "fecto": null
  },
@@ -8315,6 +8980,79 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:45.723Z"
+  },
+  "fecto": null
+ },
+ "birdiesaustin.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-12T06:35:10.986Z",
+  "lastChecked": "2026-12-12T06:35:10.986Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:10.986Z",
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": true,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "birdiesaustin.com",
+   "url": "https://www.birdiesaustin.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Birdie's | Restaurant and Wine Bar in Austin, TX",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 3,
+    "parseErrors": 0,
+    "types": [
+     "Organization",
+     "FoodEstablishment",
+     "PostalAddress",
+     "OrderAction",
+     "Product",
+     "WebSite",
+     "WebPage"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "name",
+      "sameAs",
+      "url",
+      "logo",
+      "description",
+      "email"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"Birdie's\",\n  \"url\": \"https://www.birdiesaustin.com\",\n  \"sameAs\": \"https://www.instagram.com/birdiesaustin/\",\n  \"potentialAction\": {\n    \"@type\": \"OrderAction\",\n    \"object\": {\n      \"@type\": \"Product\",\n      \"name\": \"ChowNow\"\n    },\n    \"target\": \"https://www.birdiesaustin.com\"\n  }\n}"
+    },
+    "actions": [
+     {
+      "type": "OrderAction",
+      "target": "https://www.birdiesaustin.com"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:10.986Z"
   },
   "fecto": null
  },
@@ -9317,6 +10055,103 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:41.571Z"
+  },
+  "fecto": null
+ },
+ "blueskyplumbing.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-12T06:35:13.702Z",
+  "lastChecked": "2026-12-12T06:35:13.702Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:13.702Z",
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "blueskyplumbing.com",
+   "url": "https://www.blueskyplumbing.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Denver Metro&#039;s Trusted HVAC, Electrical, &amp; Plumbing Company | Blue Sky",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "WebPage",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "Organization",
+     "ImageObject",
+     "ContactPoint",
+     "OpeningHoursSpecification",
+     "OfferCatalog",
+     "Offer",
+     "Service",
+     "Plumber",
+     "PostalAddress",
+     "GeoCoordinates",
+     "BreadcrumbList",
+     "ListItem",
+     "FAQPage",
+     "Question",
+     "Answer",
+     "BusinessAudience",
+     "Thing",
+     "State",
+     "AdministrativeArea",
+     "Place",
+     "City"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "name",
+      "telephone",
+      "sameAs",
+      "areaServed",
+      "url",
+      "logo",
+      "image",
+      "description",
+      "makesOffer",
+      "hasOfferCatalog"
+     ],
+     "excerpt": "{\n  \"@type\": \"Organization\",\n  \"name\": \"Blue Sky Plumbing, Heating, Cooling & Electric\",\n  \"url\": \"https://www.blueskyplumbing.com/\",\n  \"telephone\": \"+1-833-800-2812\",\n  \"areaServed\": [\n    {\n      \"@id\": \"https://www.blueskyplumbing.com/#place-denver-metro\"\n    },\n    {\n      \"@id\": \"https://www.blueskyplumbing.com/#place-front-range\"\n    },\n    {\n      \"@id\": \"https://www.blueskyplumbing.com/#place-arvada\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/profile.php?id=61586562947975\",\n    \"https://www.instagram.com/blueskyhomeservices/\",\n    \"https://www.youtube.com/@BlueSkyHomeServices\"\n  ],\n  \"makesOffer\": [\n    {\n      \"@type\": \"Offer\",\n      \"name\": \"Free second opinion\",\n      \"description\": \"Call us for a free second opinion from one of our experts on any install or large projects if you're not comfortable with a quote you received from another company!\",\n      \"price\": 0,\n      \"priceCurrency\": \"USD\",\n      \"itemOffered\": {\n        \"@type\": \"Service\",\n        \"name\": \"Second opinion on installation and large projects\",\n        \"provider\": {\n          \"@id\": \"https://www.blueskyplumbing.com/#organization\"\n        }\n      }\n    },\n    {\n      \"@type\": \"Offer\",\n      \"name\": \"Free estimate on installation and replacement projects\",\n      \"price\": 0,\n      \"priceCurrency\": \"USD\",\n      \"itemOffered\": {\n        \"@type\": \"Service\",\n        \"name\": \"Installation and replacement estimate\",\n        \"provider\": {\n          \"@id\": \"https://www.blueskyplumbing.com/#organization\"\n        }\n      }\n    }\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"@id\": \"https://www.blueskyplumbing.com/#services\",\n    \"name\": \"Home services\",\n    \"itemListElement\": [\n      {\n        \"@id\": \"https://www.blueskyplumbing.com/plumbing/#service\"\n      },\n      {\n        \"@id\": \"https://www.blueskyplumbing.com/sewer/#service\"\n      }\n    ]\n  }\n}"
+    },
+    "actions": [
+     {
+      "type": "SearchAction",
+      "target": "https://www.blueskyplumbing.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [
+     "ServiceTitan"
+    ],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:13.702Z"
   },
   "fecto": null
  },
@@ -10550,6 +11385,90 @@
   },
   "fecto": null
  },
+ "brightlymaid.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-12T06:35:12.151Z",
+  "lastChecked": "2026-12-12T06:35:12.151Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:12.151Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "brightlymaid.com",
+   "url": "https://www.brightlymaid.com",
+   "reachable": true,
+   "status": 200,
+   "title": "House Cleaning | Austin, Texas | Brightly Maid",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "brightlymaid",
+    "summary": null,
+    "links": 4,
+    "sections": [
+     "Homepage link",
+     "Sitemap",
+     "AI Agent Access",
+     "Available MCP Tools",
+     "What Visitors Can Do via AI + MCP",
+     "Notes"
+    ],
+    "lines": 70,
+    "generator": null,
+    "handwritten": false,
+    "excerpt": "# brightlymaid\n\n## Homepage link\n- [home](https://www.brightlymaid.com/)\n\n## Sitemap\n- [Sitemap](https://www.brightlymaid.com/sitemap.xml)\n\n## AI Agent Access\n\nThis site is powered by Wix and supports the Model Context Protocol (MCP)\nfor agentic AI access. AI agents can connect directly to retrieve live,\nup-to-date site content - no scraping required.\n"
+   },
+   "jsonLd": {
+    "blocks": 2,
+    "parseErrors": 0,
+    "types": [
+     "LocalBusiness",
+     "PostalAddress",
+     "WebSite"
+    ],
+    "business": {
+     "type": "LocalBusiness",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "url",
+      "image"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org/\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Brightly Maid\",\n  \"url\": \"https://www.brightlymaid.com\",\n  \"telephone\": \"+512 275-6686\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressCountry\": \"US\",\n    \"addressLocality\": \"Austin\",\n    \"addressRegion\": \"TX\",\n    \"postalCode\": \"78704\",\n    \"streetAddress\": \"3005 S. Lamar Blvd. Ste. D-109 #250\"\n  }\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": [
+     {
+      "href": "https://www.brightlymaid.com/get-pricing",
+      "label": "Request a Quote"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:12.151Z"
+  },
+  "fecto": null
+ },
  "brightnow.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:05.598Z",
@@ -10797,6 +11716,109 @@
    },
    "sitemap": false,
    "collectedAt": "2026-12-09T13:58:34.957Z"
+  },
+  "fecto": null
+ },
+ "brothersplumbing.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-12T06:35:12.496Z",
+  "lastChecked": "2026-12-12T06:35:12.496Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:12.496Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "brothersplumbing.com",
+   "url": "https://www.brothersplumbing.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Denver Plumbers at Brothers Plumbing | Plumbing Denver for 40 Years",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "Brothers Plumbing, Heating, \\& Electric: Denver Plumbing, Heating, Electric",
+    "summary": "Denver plumbers at Brothers Plumbing \\& Heating offer fast plumbing repair in Denver\\. Call \\(303\\) 451\\-5057 today for fast Denver plumbing service and repair",
+    "links": 21,
+    "sections": [
+     "Pages",
+     "Posts",
+     "Optional"
+    ],
+    "lines": 32,
+    "generator": "Yoast SEO",
+    "handwritten": false,
+    "excerpt": "# Brothers Plumbing, Heating, \\& Electric: Denver Plumbing, Heating, Electric\n\n> Denver plumbers at Brothers Plumbing \\& Heating offer fast plumbing repair in Denver\\. Call \\(303\\) 451\\-5057 today for fast Denver plumbing service and repair\n\nGenerated by Yoast SEO v28.2, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [About](https://brothersplustg.wpenginepowered.com/about/)\n- [Contact Us](https://brothersplustg.wpenginepowered.com/contact-us/)\n- [Privacy Policy](https://brothersplustg.wpenginepowered.com/privacy-policy/)\n- [Plumbing](https://brothersplustg.wpenginepowered.com/plumbing/)\n- [Electrical](https://brothersplustg.wpenginepowered.com/electrical/)\n- [Drain Cleaning](https://brothersplustg.wpenginepowered.com/drain-cleaning/)\n- [Denver Sewer Repair](https://brothersplustg.wpenginepowered.com/denver-sewer-repair/)"
+   },
+   "jsonLd": {
+    "blocks": 3,
+    "parseErrors": 0,
+    "types": [
+     "WebPage",
+     "ReadAction",
+     "BreadcrumbList",
+     "ListItem",
+     "WebSite",
+     "Organization",
+     "ImageObject",
+     "LocalBusiness",
+     "PostalAddress",
+     "GeoCoordinates",
+     "OpeningHoursSpecification",
+     "Product",
+     "Brand",
+     "Review",
+     "Rating",
+     "Person",
+     "AggregateRating",
+     "Offer"
+    ],
+    "business": {
+     "type": "LocalBusiness",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "geo",
+      "sameAs",
+      "url",
+      "logo",
+      "image",
+      "description"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Brothers Plumbing, Heating, &amp; Electric\",\n  \"url\": \"https://www.brothersplumbing.com/\",\n  \"telephone\": \"(303) 451-5057\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"6201 Broadway\",\n    \"addressLocality\": \"Denver\",\n    \"addressRegion\": \"CO\",\n    \"postalCode\": \"80216\",\n    \"addressCountry\": \"United States of America\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 39.8096461,\n    \"longitude\": -104.9881312\n  },\n  \"openingHoursSpecification\": {\n    \"@type\": \"OpeningHoursSpecification\",\n    \"dayOfWeek\": [\n      \"Monday\",\n      \"Tuesday\",\n      \"Wednesday\",\n      \"Thursday\",\n      \"Friday\",\n      \"Saturday\",\n      \"Sunday\"\n    ],\n    \"opens\": \"00:00\",\n    \"closes\": \"23:59\"\n  },\n  \"sameAs\": [\n    \"https://www.facebook.com/BrothersPlumbingHeatingElectric\",\n    \"https://x.com/brotherplumbing\",\n    \"https://www.instagram.com/brothers_plumbing\"\n  ]\n}"
+    },
+    "actions": [
+     {
+      "type": "ReadAction",
+      "target": "https://www.brothersplumbing.com/"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [
+     "ServiceTitan"
+    ],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:12.496Z"
   },
   "fecto": null
  },
@@ -12034,6 +13056,79 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:18.321Z"
+  },
+  "fecto": null
+ },
+ "canlis.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-12T06:35:11.168Z",
+  "lastChecked": "2026-12-12T06:35:11.168Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": false,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "canlis.com",
+   "url": "https://canlis.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Canlis — Seattle’s family-owned fine dining since 1950",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": false,
+    "title": "llms.txt — Canlis",
+    "summary": null,
+    "links": 0,
+    "sections": [],
+    "lines": 25,
+    "generator": null,
+    "handwritten": false,
+    "excerpt": "# llms.txt — Canlis\n# Seattle’s family-owned fine dining since 1950\n\nUser-Agent: *\nAllow: /\n\nPreferred:\nhttps://canlis.com/\nhttps://canlis.com/story/\nhttps://canlis.com/menu\nhttps://canlis.com/events\nhttps://canlis.com/privateevents\nhttps://canlis.com/private-events\nhttps://canlis.com/wine"
+   },
+   "jsonLd": {
+    "blocks": 0,
+    "parseErrors": 0,
+    "types": [],
+    "business": null,
+    "actions": []
+   },
+   "booking": {
+    "providers": [
+     "Tock"
+    ],
+    "links": [
+     {
+      "href": "https://www.exploretock.com/canlis/",
+      "label": "Reserve"
+     },
+     {
+      "href": "https://www.exploretock.com/canlis/",
+      "label": "Reserve"
+     },
+     {
+      "href": "https://www.exploretock.com/canlis/",
+      "label": "Reserve a table"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:11.168Z"
   },
   "fecto": null
  },
@@ -14365,6 +15460,100 @@
   },
   "fecto": null
  },
+ "christensenhymas.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-12T06:35:11.161Z",
+  "lastChecked": "2026-12-12T06:35:11.161Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": false
+  },
+  "site": {
+   "domain": "christensenhymas.com",
+   "url": "https://christensenhymas.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Utah Personal Injury Attorney",
+   "claudeBotStatus": 403,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 3,
+    "parseErrors": 0,
+    "types": [
+     "WebPage",
+     "ReadAction",
+     "BreadcrumbList",
+     "ListItem",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "PropertyValueSpecification",
+     "Organization",
+     "ImageObject",
+     "LegalService",
+     "OpeningHoursSpecification",
+     "PostalAddress",
+     "City",
+     "Product",
+     "Brand",
+     "AggregateOffer",
+     "AggregateRating",
+     "Review",
+     "Rating",
+     "Person"
+    ],
+    "business": {
+     "type": "LegalService",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "priceRange",
+      "areaServed",
+      "url",
+      "logo",
+      "image"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://www.schema.org/\",\n  \"@type\": \"LegalService\",\n  \"name\": \"Christensen & Hymas: Utah Personal Injury Attorney —  Salt Lake Area Office\",\n  \"url\": \"https://christensenhymas.com/\",\n  \"telephone\": \"(801) 506-0800\",\n  \"priceRange\": \"$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"11693 S 700 E #100\",\n    \"addressLocality\": \"Draper\",\n    \"addressRegion\": \"UT\",\n    \"postalCode\": \"84020\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\"\n      ],\n      \"opens\": \"00:00\",\n      \"closes\": \"23:59\"\n    }\n  ],\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": [\n        \"Draper\"\n      ]\n    }\n  ]\n}"
+    },
+    "actions": [
+     {
+      "type": "ReadAction",
+      "target": "https://christensenhymas.com/"
+     },
+     {
+      "type": "SearchAction",
+      "target": "https://christensenhymas.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:11.161Z"
+  },
+  "fecto": null
+ },
  "cinchwebdesign.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:39.204Z",
@@ -15297,6 +16486,91 @@
   },
   "fecto": null
  },
+ "claudnyc.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-12T06:35:11.701Z",
+  "lastChecked": "2026-12-12T06:35:11.701Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:11.701Z",
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": true,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "claudnyc.com",
+   "url": "https://www.claudnyc.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Claud | European Restaurant in New York, NY",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 5,
+    "parseErrors": 0,
+    "types": [
+     "Organization",
+     "FoodEstablishment",
+     "PostalAddress",
+     "WebSite",
+     "WebPage",
+     "Restaurant",
+     "PropertyValue",
+     "ReserveAction",
+     "EntryPoint",
+     "FoodEstablishmentReservation",
+     "GeoCoordinates",
+     "OpeningHoursSpecification",
+     "FAQPage",
+     "Question",
+     "Answer"
+    ],
+    "business": {
+     "type": "Restaurant",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "geo",
+      "sameAs",
+      "url",
+      "description"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Restaurant\",\n  \"name\": \"Claud\",\n  \"url\": \"https://www.claudnyc.com/\",\n  \"telephone\": \"(917) 261-6791\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"90 E 10th St\",\n    \"addressLocality\": \"New York\",\n    \"addressRegion\": \"NY\",\n    \"postalCode\": \"10003\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 40.730833,\n    \"longitude\": -73.989707\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Monday\",\n      \"opens\": \"17:00\",\n      \"closes\": \"22:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Tuesday\",\n      \"opens\": \"17:00\",\n      \"closes\": \"22:00\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://resy.com/cities/ny/claud\",\n    \"https://www.google.com/maps/place/?q=place_id:ChIJZ7oU5ZtZwokR5FmHWuZXbus\"\n  ],\n  \"potentialAction\": {\n    \"@type\": \"ReserveAction\",\n    \"name\": \"Reserve a table at Claud via the Loyalist agent booking network\",\n    \"target\": {\n      \"@type\": \"EntryPoint\",\n      \"urlTemplate\": \"https://agent.eatloyalist.com/mcp\",\n      \"contentType\": \"application/json\",\n      \"actionPlatform\": [\n        \"https://schema.org/DesktopWebPlatform\",\n        \"https://schema.org/MobileWebPlatform\"\n      ]\n    },\n    \"result\": {\n      \"@type\": \"FoodEstablishmentReservation\",\n      \"name\": \"Reserve a table at Claud\"\n    }\n  }\n}"
+    },
+    "actions": [
+     {
+      "type": "ReserveAction",
+      "target": "https://agent.eatloyalist.com/mcp"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [
+     "Resy"
+    ],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:11.701Z"
+  },
+  "fecto": null
+ },
  "clay.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:04.933Z",
@@ -16223,6 +17497,90 @@
   },
   "fecto": null
  },
+ "cloudlawfirm.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-12T06:35:11.574Z",
+  "lastChecked": "2026-12-12T06:35:11.574Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:11.574Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "cloudlawfirm.com",
+   "url": "https://cloudlawfirm.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Top-Rated Car Accident Lawyers &amp; Personal Injury Attorneys Near You in Largo, FL and Sebring, FL - Largo Car Acciden",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "Cloud Law Firm",
+    "summary": "Top-Rated Personal Injury Attorneys in Largo - Auto Accident, Personal Injury, & Social Security Disability Lawyers - Clearwater Car Accident Lawyer",
+    "links": 109,
+    "sections": [
+     "Sitemaps",
+     "Posts",
+     "Pages",
+     "Categories"
+    ],
+    "lines": 126,
+    "generator": "All in One SEO",
+    "handwritten": false,
+    "excerpt": "# Cloud Law Firm\n\n> Top-Rated Personal Injury Attorneys in Largo - Auto Accident, Personal Injury, & Social Security Disability Lawyers - Clearwater Car Accident Lawyer\n\n> Generated by All in One SEO v5.0.5, this is an llms.txt file, used by LLMs to index the site.\n\n## Sitemaps\n\n- [XML Sitemap](https://cloudlawfirm.com/sitemap.xml): Contains all public & indexable URLs for this website.\n\n## Posts\n\n- [What's the Car Accident Claims Process in Florida?](https://cloudlawfirm.com/car-accident-insurance-claim-process-florida-car-wreck-injury-claims-steps/): Navigate the car accident claims process in Florida with confidence. Get expert guidance on car accident insurance claims, car wreck claims, and the complete car accident injury claims process to maximize your settlement.\n- [Car Accident Without Insurance in Florida: What Happens if You Have No Insurance but the Other Driver Was at Fault?](https://cloudlawfirm.com/car-accident-without-insurance-florida-what-happens-if-you-have-no-insurance-but-the-other-driver-was-at-fault/): If you were in an accident in Florida but don't have auto insurance, you may still be eligible to collect money (depending on the situation)."
+   },
+   "jsonLd": {
+    "blocks": 3,
+    "parseErrors": 1,
+    "types": [
+     "BreadcrumbList",
+     "ListItem",
+     "Organization",
+     "WebPage",
+     "WebSite",
+     "Product",
+     "AggregateOffer",
+     "AggregateRating",
+     "Review",
+     "Rating",
+     "Person"
+    ],
+    "business": {
+     "type": "Product",
+     "fields": [
+      "name",
+      "aggregateRating",
+      "image",
+      "description"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org/\",\n  \"@type\": \"Product\",\n  \"name\": \"Top-Rated Personal Injury Attorneys in Largo and Sebring &#8211; Car Accident Lawyer Near You &#8211; Auto Accident, Personal Injury, &amp; Social Security Disability Lawyers &#8211; Clearwater Car Accident Lawyer\",\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": \"4.8\",\n    \"ratingCount\": \"390\",\n    \"reviewCount\": \"390\"\n  }\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:11.574Z"
+  },
+  "fecto": null
+ },
  "clubpilates.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:20.036Z",
@@ -16477,7 +17835,7 @@
  "coastdental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:11.864Z",
-  "lastChecked": "2026-12-09T13:58:11.864Z",
+  "lastChecked": "2026-12-12T06:35:22.307Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:11.864Z",
   "signals": {
@@ -16570,7 +17928,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:11.864Z"
+   "collectedAt": "2026-12-12T06:35:22.307Z"
   },
   "fecto": {
    "score": 28,
@@ -17361,6 +18719,173 @@
    "scannedAt": "2026-12-09T14:45:13Z"
   }
  },
+ "coloradolaw.net": {
+  "industry": "legal",
+  "firstSeen": "2026-12-12T06:35:13.124Z",
+  "lastChecked": "2026-12-12T06:35:13.124Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:13.124Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "coloradolaw.net",
+   "url": "https://www.coloradolaw.net",
+   "reachable": true,
+   "status": 200,
+   "title": "Colorado Personal Injury Law Firm | Personal Injury Lawyers",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "Bachus & Schanker",
+    "summary": null,
+    "links": 54,
+    "sections": [
+     "Sitemaps",
+     "Key facts",
+     "Offices",
+     "Practice Areas",
+     "Attorneys and Firm",
+     "Results and Recognition",
+     "Client Resources",
+     "Optional"
+    ],
+    "lines": 89,
+    "generator": "Rank Math",
+    "handwritten": false,
+    "excerpt": "# Bachus & Schanker\n\n## Sitemaps\n- [XML Sitemap](https://www.coloradolaw.net/sitemap_index.xml): Includes all crawlable and indexable pages.\n\n## Key facts\n\n- Firm name: Bachus & Schanker (personal injury law firm)\n- Founded: 1996, by Kyle Bachus and Darin Schanker\n- Practice: personal injury law only, representing injured people and families of wrongful death victims\n- Team: 32 attorneys and more than 100 legal professionals, including Victim Advocates\n- Service area: all of Colorado, with offices in Denver, Aurora, Englewood, Fort Collins and Colorado Springs; also handles cases nationwide\n- Fees: free consultation; contingency fee, so clients pay nothing unless the firm wins their case\n- Languages: English and Spanish, with Spanish-speaking attorneys (Spanish site: https://www.coloradolaw.net/es/)"
+   },
+   "jsonLd": {
+    "blocks": 3,
+    "parseErrors": 0,
+    "types": [
+     "Organization",
+     "ImageObject",
+     "WebSite",
+     "SearchAction",
+     "WebPage",
+     "VideoObject",
+     "Attorney",
+     "PostalAddress",
+     "GeoCoordinates",
+     "LegalService",
+     "AggregateRating"
+    ],
+    "business": {
+     "type": "LegalService",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHours",
+      "priceRange",
+      "sameAs",
+      "aggregateRating",
+      "url",
+      "image",
+      "description"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"LegalService\",\n  \"name\": \"Bachus & Schanker, Personal Injury Lawyers | Denver Office\",\n  \"url\": \"https://www.coloradolaw.net/denver/\",\n  \"telephone\": \"(303)222-2222\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"1801 California St Suite 4800\",\n    \"addressLocality\": \"Denver\",\n    \"addressRegion\": \"CO\",\n    \"postalCode\": \"80202\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHours\": \"Mo-Su 00:00-23:59\",\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": \"4.7\",\n    \"ratingCount\": \"1947\",\n    \"bestRating\": \"5\",\n    \"worstRating\": \"1\"\n  },\n  \"sameAs\": [\n    \"https://www.facebook.com/bachusschanker/\",\n    \"https://www.instagram.com/bachusschanker/\",\n    \"https://x.com/BachusSchanker\"\n  ]\n}"
+    },
+    "actions": [
+     {
+      "type": "SearchAction",
+      "target": "https://www.coloradolaw.net/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:13.124Z"
+  },
+  "fecto": null
+ },
+ "coloradolawyers.net": {
+  "industry": "legal",
+  "firstSeen": "2026-12-12T06:35:12.296Z",
+  "lastChecked": "2026-12-12T06:35:12.296Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": false,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "coloradolawyers.net",
+   "url": "https://www.coloradolawyers.net",
+   "reachable": true,
+   "status": 200,
+   "title": "Werner O&#039;Boyle Cyboron LLC",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "WebPage",
+     "ReadAction",
+     "ImageObject",
+     "BreadcrumbList",
+     "ListItem",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "PropertyValueSpecification"
+    ],
+    "business": null,
+    "actions": [
+     {
+      "type": "ReadAction",
+      "target": "https://www.coloradolawyers.net/"
+     },
+     {
+      "type": "SearchAction",
+      "target": "https://www.coloradolawyers.net/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:12.296Z"
+  },
+  "fecto": null
+ },
  "comet.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:11.770Z",
@@ -17665,6 +19190,100 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:19.212Z"
+  },
+  "fecto": null
+ },
+ "communionseattle.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-12T06:35:11.939Z",
+  "lastChecked": "2026-12-12T06:35:11.939Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:11.939Z",
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "communionseattle.com",
+   "url": "https://www.communionseattle.com",
+   "reachable": true,
+   "status": 200,
+   "title": "COMMUNION Restaurant &amp; Bar | Seattle, WA",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 4,
+    "parseErrors": 0,
+    "types": [
+     "WebSite",
+     "Organization",
+     "LocalBusiness",
+     "Restaurant",
+     "PostalAddress",
+     "GeoCoordinates",
+     "OpeningHoursSpecification",
+     "ReserveAction",
+     "EntryPoint",
+     "Reservation",
+     "LocationFeatureSpecification",
+     "AggregateRating"
+    ],
+    "business": {
+     "type": "Restaurant",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "geo",
+      "priceRange",
+      "sameAs",
+      "aggregateRating",
+      "url",
+      "image",
+      "description",
+      "email"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Restaurant\",\n  \"name\": \"COMMUNION Restaurant & Bar\",\n  \"url\": \"https://www.communionseattle.com\",\n  \"telephone\": \"+12068061916\",\n  \"priceRange\": \"$$–$$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"2350 E Union St\",\n    \"addressLocality\": \"Seattle\",\n    \"addressRegion\": \"WA\",\n    \"postalCode\": \"98122\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 47.6131,\n    \"longitude\": -122.3016\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Wednesday\",\n        \"Thursday\"\n      ],\n      \"opens\": \"16:00\",\n      \"closes\": \"21:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Friday\",\n        \"Saturday\"\n      ],\n      \"opens\": \"16:00\",\n      \"closes\": \"22:30\"\n    }\n  ],\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": \"4.5\",\n    \"reviewCount\": \"558\",\n    \"bestRating\": \"5\"\n  },\n  \"sameAs\": [\n    \"https://www.instagram.com/communionseattle\",\n    \"https://www.facebook.com/communionseattle\",\n    \"https://www.opentable.com/r/communion-restaurant-and-bar-seattle\"\n  ]\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [
+     "OpenTable"
+    ],
+    "links": [
+     {
+      "href": "https://www.opentable.com/restref/client/?restref=1175893&amp;lang=en-US&amp;ot_source=Restaurant%20website&amp;corrid=2e9457d6-f4f2-424d-8f5b-7f2dc529b7b4",
+      "label": "Reserve a table"
+     },
+     {
+      "href": "https://www.opentable.com/restref/client/?restref=1175893&amp;lang=en-US&amp;ot_source=Restaurant%20website&amp;corrid=2e9457d6-f4f2-424d-8f5b-7f2dc529b7b4",
+      "label": "Reserve a table"
+     },
+     {
+      "href": "https://www.opentable.com/restref/client/?restref=1175893&amp;lang=en-US&amp;ot_source=Restaurant%20website&amp;corrid=2e9457d6-f4f2-424d-8f5b-7f2dc529b7b4",
+      "label": "Reserve a table"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:11.939Z"
   },
   "fecto": null
  },
@@ -18510,6 +20129,88 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:02.111Z"
+  },
+  "fecto": null
+ },
+ "cooneyconway.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-12T06:35:12.678Z",
+  "lastChecked": "2026-12-12T06:35:12.678Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "cooneyconway.com",
+   "url": "https://www.cooneyconway.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Cooney &amp; Conway | Mesothelioma, Asbestos and Injury Lawyers",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "LegalService",
+     "ImageObject",
+     "PostalAddress",
+     "GeoCoordinates",
+     "City",
+     "AdministrativeArea",
+     "State",
+     "OpeningHoursSpecification",
+     "ContactPoint",
+     "OfferCatalog",
+     "Offer",
+     "Service",
+     "AggregateRating",
+     "Country"
+    ],
+    "business": {
+     "type": "LegalService",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "geo",
+      "sameAs",
+      "aggregateRating",
+      "areaServed",
+      "url",
+      "logo",
+      "image",
+      "description",
+      "hasOfferCatalog"
+     ],
+     "excerpt": "{\n  \"@type\": \"LegalService\",\n  \"name\": \"Cooney & Conway Chicago Personal Injury Lawyers\",\n  \"url\": \"https://www.cooneyconway.com/\",\n  \"telephone\": \"312-236-6166\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"191 N Wacker Dr Suite 1500\",\n    \"addressLocality\": \"Chicago\",\n    \"addressRegion\": \"IL\",\n    \"postalCode\": \"60606\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 41.885747623153755,\n    \"longitude\": -87.63652250316962\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"17:45\"\n    }\n  ],\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Chicago\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Evanston\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Skokie\"\n    }\n  ],\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": \"5.0\",\n    \"reviewCount\": \"10\",\n    \"bestRating\": \"5\",\n    \"worstRating\": \"1\"\n  },\n  \"sameAs\": [\n    \"https://www.facebook.com/CooneyConway/\",\n    \"https://x.com/CooneyConway\",\n    \"https://www.linkedin.com/company/cooney-&-conway/\"\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Chicago Personal Injury Legal Services\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Car Accident Lawyer\",\n          \"url\": \"https://www.cooneyconway.com/practice-areas/chicago/car-accident-lawyer/\"\n        }\n      },\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Truck Accident Lawyer\",\n          \"url\": \"https://www.cooneyconway.com/practice-areas/chicago/truck-accident-lawyers/\"\n        }\n      }\n    ]\n  }\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:12.678Z"
   },
   "fecto": null
  },
@@ -19469,6 +21170,86 @@
   },
   "fecto": null
  },
+ "curatetapasbar.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-12T06:35:12.565Z",
+  "lastChecked": "2026-12-12T06:35:12.565Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:12.565Z",
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": true,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "curatetapasbar.com",
+   "url": "https://www.curatetapasbar.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Cúrate Bar De Tapas | Spanish Restaurant in Asheville, NC",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 3,
+    "parseErrors": 0,
+    "types": [
+     "Organization",
+     "FoodEstablishment",
+     "PostalAddress",
+     "ReserveAction",
+     "Reservation",
+     "WebSite",
+     "WebPage"
+    ],
+    "business": {
+     "type": "FoodEstablishment",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHours",
+      "priceRange",
+      "sameAs",
+      "url"
+     ],
+     "excerpt": "{\n  \"@type\": \"FoodEstablishment\",\n  \"name\": \"Cúrate Bar de Tapas\",\n  \"url\": \"https://www.curatetapasbar.com/location/curate-bar-de-tapas/\",\n  \"telephone\": \"(828) 239-2946\",\n  \"priceRange\": \"$50–100\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"name\": \"Cúrate Bar de Tapas\",\n    \"streetAddress\": \"13 Biltmore Avenue\",\n    \"addressLocality\": \"Asheville\",\n    \"addressRegion\": \"NC\",\n    \"postalCode\": \"28801\"\n  },\n  \"openingHours\": [\n    \"Tu 11:00-21:30\",\n    \"We 11:00-21:30\",\n    \"Th 11:00-21:30\"\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/curatetapasbar/\",\n    \"https://share.google/xhYIELtZauo1zIBtx\",\n    \"https://www.yelp.com/biz/cúrate-asheville\"\n  ],\n  \"potentialAction\": {\n    \"@type\": \"ReserveAction\",\n    \"object\": {\n      \"@type\": \"Reservation\",\n      \"name\": \"Table at Cúrate Bar de Tapas\"\n    },\n    \"result\": {\n      \"@type\": \"Reservation\",\n      \"name\": \"Table at Cúrate Bar de Tapas\"\n    },\n    \"target\": \"https://www.curatetapasbar.com/location/curate-bar-de-tapas/\",\n    \"location\": {\n      \"@id\": \"https://www.curatetapasbar.com/location/curate-bar-de-tapas/#foodestablishment\"\n    }\n  }\n}"
+    },
+    "actions": [
+     {
+      "type": "ReserveAction",
+      "target": "https://www.curatetapasbar.com"
+     },
+     {
+      "type": "ReserveAction",
+      "target": "https://www.curatetapasbar.com/location/curate-bar-de-tapas/"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [
+     "OpenTable"
+    ],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:12.565Z"
+  },
+  "fecto": null
+ },
  "cursor.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:04.660Z",
@@ -19636,6 +21417,76 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:10.071Z"
+  },
+  "fecto": null
+ },
+ "daisieschicago.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-12T06:35:12.894Z",
+  "lastChecked": "2026-12-12T06:35:12.894Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:12.894Z",
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "daisieschicago.com",
+   "url": "https://www.daisieschicago.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Daisies",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 3,
+    "parseErrors": 0,
+    "types": [
+     "Organization",
+     "FoodEstablishment",
+     "PostalAddress",
+     "WebSite",
+     "WebPage"
+    ],
+    "business": {
+     "type": "FoodEstablishment",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHours",
+      "priceRange",
+      "sameAs",
+      "url"
+     ],
+     "excerpt": "{\n  \"@type\": \"FoodEstablishment\",\n  \"name\": \"Daisies\",\n  \"url\": \"https://www.daisieschicago.com/location/daisies/\",\n  \"telephone\": \"773-697-9443\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"name\": \"Daisies\",\n    \"streetAddress\": \"2375 N Milwaukee Ave\",\n    \"addressLocality\": \"Chicago\",\n    \"addressRegion\": \"IL\",\n    \"postalCode\": \"60647\"\n  },\n  \"openingHours\": [\n    \"Tu 17:00-22:00\",\n    \"We 17:00-22:00\",\n    \"Th 17:00-22:00\"\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/daisieschicago/\"\n  ]\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [
+     "OpenTable",
+     "Tock"
+    ],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:12.894Z"
   },
   "fecto": null
  },
@@ -19893,6 +21744,76 @@
    "findings": null,
    "scannedAt": "2026-12-09T14:45:13Z"
   }
+ },
+ "dandfplumbing.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-12T06:35:13.546Z",
+  "lastChecked": "2026-12-12T06:35:13.546Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:13.546Z",
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "dandfplumbing.com",
+   "url": "https://dandfplumbing.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Plumbing &amp; HVAC in Portland &amp; Vancouver | D&amp;F Plumbing",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "Organization",
+     "ImageObject",
+     "OfferCatalog",
+     "Offer",
+     "Service",
+     "WebSite",
+     "WebPage"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "name",
+      "sameAs",
+      "url",
+      "logo",
+      "description",
+      "hasOfferCatalog"
+     ],
+     "excerpt": "{\n  \"@type\": \"Organization\",\n  \"name\": \"D&F Plumbing, Heating and Cooling\",\n  \"url\": \"https://dandfplumbing.com/\",\n  \"sameAs\": [\n    \"https://www.facebook.com/DandFPlumbing\",\n    \"https://twitter.com/D_FPlumbing\",\n    \"https://www.instagram.com/d_fplumbing/\"\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Plumbing, Heating & Cooling Services\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"@id\": \"https://dandfplumbing.com/residential/#service\",\n          \"name\": \"Residential Plumbing Services\",\n          \"url\": \"https://dandfplumbing.com/residential/\"\n        }\n      },\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"@id\": \"https://dandfplumbing.com/commercial/plumbing-services/#service\",\n          \"name\": \"Commercial Plumbing Services\",\n          \"url\": \"https://dandfplumbing.com/commercial/plumbing-services/\"\n        }\n      }\n    ]\n  }\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [
+     "ServiceTitan"
+    ],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:13.546Z"
+  },
+  "fecto": null
  },
  "danielvoelk.de": {
   "industry": "saas-and-dev-tools",
@@ -20433,6 +22354,113 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:31.316Z"
+  },
+  "fecto": null
+ },
+ "dayandnite.net": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-12T06:35:13.263Z",
+  "lastChecked": "2026-12-12T06:35:13.263Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:13.263Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "dayandnite.net",
+   "url": "https://dayandnite.net",
+   "reachable": true,
+   "status": 200,
+   "title": "Plumbing &amp; HVAC Contractors in Seattle, WA | Day &amp; Nite",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "Plumbing & HVAC Contractors in Seattle, WA | Day & Nite",
+    "summary": "Day & Nite Plumbing & Heating, Inc., is one of the leading HVAC contractors in Seattle, WA. Click here to learn more about us and what we can do for you.",
+    "links": 122,
+    "sections": [
+     "Areas-served",
+     "Terms",
+     "Resources",
+     "Specials",
+     "Commercial",
+     "Electrical",
+     "Plumbing",
+     "Cooling",
+     "Heating",
+     "24-7-emergency-service",
+     "Request-service",
+     "Contact-us",
+     "Terms-of-use",
+     "Privacy-policy",
+     "Blog",
+     "Why-does-my-house-smell-chapter-2-mold-mildew"
+    ],
+    "lines": 174,
+    "generator": null,
+    "handwritten": true,
+    "excerpt": "# Plumbing & HVAC Contractors in Seattle, WA | Day & Nite\n\n> Day & Nite Plumbing & Heating, Inc., is one of the leading HVAC contractors in Seattle, WA. Click here to learn more about us and what we can do for you.\n\n\n## Areas-served\n\n- [HVAC & Plumbing Services in Mercer Island, WA | Day & Nite](https://dayandnite.net/areas-served/mercer-island/): HVAC Mercer Island experts at Day & Nite offer 24/7 heating and cooling repair, maintenance and installation. Serving Mercer Island homeowners with trusted service since 1954.\n- [Plumbing, HVAC & Electrical Services in Seattle, WA | Day & Nite](https://dayandnite.net/areas-served/seattle-wa/): Day & Nite has served Seattle homeowners and businesses since 1954 with plumbing, heating, cooling, and electrical services. 24/7 emergency service available. Call (425) 775-6464.\n- [HVAC & Plumbing Services in Woodinville, WA | Day & Nite](https://dayandnite.net/areas-served/woodinville/): Looking for reliable HVAC or plumbing services in Woodinville, WA? Call Day & Nite Plumbing & Heating today to schedule a service!\n- [HVAC & Plumbing Services in Stanwood, WA | Day & Nite](https://dayandnite.net/areas-served/stanwood/): Day & Nite Plumbing & Heating offers expert HVAC and plumbing services in Stanwood, WA.\n- [HVAC & Plumbing Services in Cathcart, WA | Day & Nite](https://dayandnite.net/areas-served/cathcart/): Day & Nite offers top-notch HVAC"
+   },
+   "jsonLd": {
+    "blocks": 3,
+    "parseErrors": 0,
+    "types": [
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "WebPage",
+     "BreadcrumbList",
+     "ListItem",
+     "ReadAction",
+     "Organization",
+     "ImageObject",
+     "SiteNavigationElement",
+     "ContactPoint",
+     "Service",
+     "AdministrativeArea"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "name",
+      "sameAs",
+      "url",
+      "logo"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org/\",\n  \"@type\": \"Organization\",\n  \"name\": \"Day &amp; Nite Heating and Plumbing\",\n  \"url\": \"/\",\n  \"sameAs\": []\n}"
+    },
+    "actions": [
+     {
+      "type": "SearchAction",
+      "target": "https://dayandnite.net/search/{search_term_string}/"
+     },
+     {
+      "type": "ReadAction",
+      "target": "https://dayandnite.net/"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:13.263Z"
   },
   "fecto": null
  },
@@ -24390,7 +26418,7 @@
  "dolmanlaw.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:09.366Z",
-  "lastChecked": "2026-12-09T13:58:09.366Z",
+  "lastChecked": "2026-12-12T06:35:16.837Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:09.366Z",
   "signals": {
@@ -24412,14 +26440,14 @@
     "valid": true,
     "title": "Dolman Law Group",
     "summary": "Personal injury, trauma law and mass tort lawyers with offices in Clearwater, Florida and San Antonio, Texas, representing clients nationwide. Free, confidential case review.",
-    "links": 45,
+    "links": 47,
     "sections": [
      "Core pages",
      "Most-read pages",
      "Current litigation",
      "Optional"
     ],
-    "lines": 58,
+    "lines": 60,
     "generator": null,
     "handwritten": true,
     "excerpt": "# Dolman Law Group\n\n> Personal injury, trauma law and mass tort lawyers with offices in Clearwater, Florida and San Antonio, Texas, representing clients nationwide. Free, confidential case review.\n\nSelected pages from dolmanlaw.com, the website of Dolman Law Group. Every link below is a live page on this site.\n\n## Core pages\n- [Florida Personal Injury & Mass Tort Lawyers](https://www.dolmanlaw.com/): Personal injury, trauma law and mass tort lawyers with offices in Clearwater, Florida and San Antonio, Texas, representing clients nationwide. Free, confidential case review.\n- [About Us](https://www.dolmanlaw.com/about-us/): Personal injury, trauma law and mass tort lawyers with offices in Clearwater, Florida and San Antonio, Texas, representing clients nationwide.\n- [Our Attorneys](https://www.dolmanlaw.com/about-us/our-attorneys/): Meet the attorneys of Dolman Law Group: personal injury, sexual abuse and mass tort lawyers in Clearwater, Florida and San Antonio, Texas.\n- [Contact Us](https://www.dolmanlaw.com/contact-us/): Free case review from Dolman Law Group. Talking with us is free and commits you to nothing. Reach our personal injury, trauma law or mass tort team.\n- [Personal Injury Attorney Locations](https://www.dolmanlaw.com/locations/): Personal injury attorney locations for Dolman Law Group. Let our team fight for the compensation you deserve.\n- [Frequently Asked Questi"
@@ -24495,7 +26523,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:09.366Z"
+   "collectedAt": "2026-12-12T06:35:16.837Z"
   },
   "fecto": {
    "score": 79,
@@ -25335,7 +27363,7 @@
  "drybar.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:08.868Z",
-  "lastChecked": "2026-12-09T13:58:08.868Z",
+  "lastChecked": "2026-12-12T06:35:16.987Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -25377,7 +27405,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:08.868Z"
+   "collectedAt": "2026-12-12T06:35:16.987Z"
   },
   "fecto": null
  },
@@ -25983,51 +28011,70 @@
   },
   "fecto": null
  },
- "eataly.com": {
-  "industry": "restaurants-and-hospitality",
-  "firstSeen": "2026-12-09T13:58:11.173Z",
-  "lastChecked": "2026-12-09T13:58:11.173Z",
-  "listed": false,
-  "listedSince": null,
+ "easyheatandair.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-12T06:35:13.587Z",
+  "lastChecked": "2026-12-12T06:35:13.587Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:13.587Z",
   "signals": {
-   "llmsTxt": false,
-   "businessRecord": false,
+   "llmsTxt": true,
+   "businessRecord": true,
    "actionPath": true,
    "declaredAction": false,
    "aiCrawlersAllowed": true
   },
   "site": {
-   "domain": "eataly.com",
-   "url": "https://www.eataly.com",
+   "domain": "easyheatandair.com",
+   "url": "https://www.easyheatandair.com",
    "reachable": true,
    "status": 200,
-   "title": "Italian Marketplace, Restaurants &amp; Cooking Classes",
+   "title": "Home | Easy Heating &amp; Plumbing | Treasure Valley",
    "claudeBotStatus": 200,
    "llms": {
-    "present": false
+    "present": true,
+    "valid": true,
+    "title": "Easy Heating &amp; Plumbing",
+    "summary": null,
+    "links": 27,
+    "sections": [
+     "Pages"
+    ],
+    "lines": 60,
+    "generator": null,
+    "handwritten": false,
+    "excerpt": "# Easy Heating &amp; Plumbing\n\nEasy Heating &amp; Plumbing offers trusted HVAC &amp; plumbing solutions. Contact us for heating, cooling, and water heater services today!\n\n## Pages\n\n\n- [ac-installation](https://www.easyheatandair.com/cooling/ac-installation)\n\n- [ductless-ac](https://www.easyheatandair.com/cooling/ductless-ac)\n\n- [furnace-repair](https://www.easyheatandair.com/heating/furnace-repair)\n\n- [furnace-installation](https://www.easyheatandair.com/heating/furnace-installation)"
    },
    "jsonLd": {
-    "blocks": 1,
+    "blocks": 2,
     "parseErrors": 0,
     "types": [
      "WebSite",
-     "OnlineStore",
-     "WebPage"
+     "LocalBusiness",
+     "PostalAddress",
+     "GeoCoordinates",
+     "Place"
     ],
     "business": {
-     "type": "OnlineStore",
+     "type": "LocalBusiness",
      "fields": [
       "name",
+      "address",
+      "telephone",
+      "geo",
+      "sameAs",
+      "areaServed",
       "url",
-      "logo"
+      "logo",
+      "email"
      ],
-     "excerpt": "{\n  \"@type\": \"OnlineStore\",\n  \"name\": \"Eataly\",\n  \"url\": \"https://www.eataly.com/\"\n}"
+     "excerpt": "{\n  \"@context\": {\n    \"@vocab\": \"http://schema.org/\"\n  },\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Easy Heating & Plumbing\",\n  \"url\": \"https://www.easyheatandair.com\",\n  \"telephone\": \"208-813-6334\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"2269 East Commercial Street, STE 115\",\n    \"addressLocality\": \"Meridian\",\n    \"addressRegion\": \"Idaho\",\n    \"postalCode\": \"83642\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": \"43.60914\",\n    \"longitude\": \"-116.36653\"\n  },\n  \"areaServed\": [\n    {\n      \"@type\": \"Place\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressLocality\": \"Meridian, Idaho, United States\"\n      }\n    },\n    {\n      \"@type\": \"Place\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressLocality\": \"Boise, Idaho, United States\"\n      }\n    },\n    {\n      \"@type\": \"Place\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressLocality\": \"Nampa, Idaho, United States\"\n      }\n    }\n  ],\n  \"sameAs\": [\n    \"https://facebook.com/easyheatingandair/\",\n    \"https://instagram.com/easyheatingandair/\"\n  ]\n}"
     },
     "actions": []
    },
    "booking": {
     "providers": [
-     "OpenTable"
+     "ServiceTitan"
     ],
     "links": []
    },
@@ -26042,7 +28089,56 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:11.173Z"
+   "collectedAt": "2026-12-12T06:35:13.587Z"
+  },
+  "fecto": null
+ },
+ "eataly.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-09T13:58:11.173Z",
+  "lastChecked": "2026-12-12T06:35:17.365Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": false,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": false
+  },
+  "site": {
+   "domain": "eataly.com",
+   "url": "https://eataly.com",
+   "reachable": false,
+   "status": 403,
+   "title": null,
+   "claudeBotStatus": 403,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 0,
+    "parseErrors": 0,
+    "types": [],
+    "business": null,
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": false,
+   "collectedAt": "2026-12-12T06:35:17.365Z"
   },
   "fecto": null
  },
@@ -26387,6 +28483,78 @@
   },
   "fecto": null
  },
+ "emberlaw.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-12T06:35:13.990Z",
+  "lastChecked": "2026-12-12T06:35:13.990Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": false,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "emberlaw.com",
+   "url": "https://emberlaw.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Washington Insurance Dispute Lawyer - Ember Law PLLC",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "WebPage",
+     "ReadAction",
+     "BreadcrumbList",
+     "ListItem",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "PropertyValueSpecification"
+    ],
+    "business": null,
+    "actions": [
+     {
+      "type": "ReadAction",
+      "target": "https://emberlaw.com/"
+     },
+     {
+      "type": "SearchAction",
+      "target": "https://emberlaw.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": [
+     {
+      "href": "https://emberlaw.com/contact/",
+      "label": "Book Your Free Consultation"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:13.990Z"
+  },
+  "fecto": null
+ },
  "emeraldcoastfamilydentistry.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:52.319Z",
@@ -26504,6 +28672,114 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:30.040Z"
+  },
+  "fecto": null
+ },
+ "emeryreddy.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-12T06:35:13.429Z",
+  "lastChecked": "2026-12-12T06:35:13.429Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:13.429Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "emeryreddy.com",
+   "url": "https://www.emeryreddy.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Washington Workers’ Comp, L&amp;I &amp; Employment Lawyers | Emery Reddy",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "Emery Reddy: Washington L\\&I, Employment \\& Injury Lawyers",
+    "summary": "Emery \\| Reddy represents Washington workers in L\\&I claims, employment disputes, and personal injury cases\\. Free case review\\. No fee unless we recover for you\\.",
+    "links": 33,
+    "sections": [
+     "Pages",
+     "Posts",
+     "Reviews",
+     "Popups",
+     "Popup Themes",
+     "Categories",
+     "Language",
+     "Locations",
+     "Sources",
+     "Optional"
+    ],
+    "lines": 58,
+    "generator": "Yoast SEO",
+    "handwritten": false,
+    "excerpt": "# Emery Reddy: Washington L\\&I, Employment \\& Injury Lawyers\n\n> Emery \\| Reddy represents Washington workers in L\\&I claims, employment disputes, and personal injury cases\\. Free case review\\. No fee unless we recover for you\\.\n\nGenerated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [Paul Cipriani Jr\\.](https://www.emeryreddy.com/attorneys/paul-cipriani-jr)\n- [Employment Law](https://www.emeryreddy.com/employment-law)\n- [Home](https://www.emeryreddy.com/)\n- [Attorneys](https://www.emeryreddy.com/attorneys)\n- [Personal Injury](https://www.emeryreddy.com/injury-law)\n\n## Posts"
+   },
+   "jsonLd": {
+    "blocks": 3,
+    "parseErrors": 0,
+    "types": [
+     "WebPage",
+     "ReadAction",
+     "ImageObject",
+     "BreadcrumbList",
+     "ListItem",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "PropertyValueSpecification",
+     "Organization",
+     "LocalBusiness",
+     "PostalAddress",
+     "GeoCoordinates",
+     "AggregateRating",
+     "LegalService"
+    ],
+    "business": {
+     "type": "LocalBusiness",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "geo",
+      "priceRange",
+      "sameAs",
+      "url",
+      "image",
+      "email"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Emery Reddy, PC\",\n  \"url\": \"https://www.emeryreddy.com/\",\n  \"telephone\": [\n    \"206-442-9106\"\n  ],\n  \"priceRange\": \"$$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"600 Stewart Street, Suite 1100\",\n    \"addressLocality\": \"Seattle\",\n    \"addressRegion\": \"WA\",\n    \"postalCode\": \"98101\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": \"47.614002\",\n    \"longitude\": \"-122.337148\"\n  },\n  \"sameAs\": [\n    \"https://www.facebook.com/Emery-Reddy-173202662728473/\",\n    \"https://twitter.com/emeryreddy\"\n  ]\n}"
+    },
+    "actions": [
+     {
+      "type": "ReadAction",
+      "target": "https://www.emeryreddy.com/"
+     },
+     {
+      "type": "SearchAction",
+      "target": "https://www.emeryreddy.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:13.429Z"
   },
   "fecto": null
  },
@@ -27034,6 +29310,91 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:54.371Z"
+  },
+  "fecto": null
+ },
+ "esteatx.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-12T06:35:13.327Z",
+  "lastChecked": "2026-12-12T06:35:13.327Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:13.327Z",
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": true,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "esteatx.com",
+   "url": "https://www.esteatx.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Este | Seafood Restaurant in Austin, TX",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 3,
+    "parseErrors": 0,
+    "types": [
+     "Organization",
+     "FoodEstablishment",
+     "PostalAddress",
+     "ReserveAction",
+     "Reservation",
+     "WebSite",
+     "WebPage"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "name",
+      "sameAs",
+      "url",
+      "logo",
+      "description"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"Este\",\n  \"url\": \"https://www.esteatx.com\",\n  \"sameAs\": \"https://www.instagram.com/esteatx/\",\n  \"potentialAction\": {\n    \"@type\": \"ReserveAction\",\n    \"object\": {\n      \"@type\": \"Reservation\",\n      \"name\": \"Table\",\n      \"url\": \"https://www.esteatx.com/#action-reservations\"\n    },\n    \"result\": {\n      \"@type\": \"Reservation\",\n      \"name\": \"Table\"\n    },\n    \"target\": \"https://www.esteatx.com\"\n  }\n}"
+    },
+    "actions": [
+     {
+      "type": "ReserveAction",
+      "target": "https://www.esteatx.com"
+     },
+     {
+      "type": "ReserveAction",
+      "target": "https://www.esteatx.com/location/este/"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": [
+     {
+      "href": "/reservations/",
+      "label": "Reserve a Table"
+     },
+     {
+      "href": "/reservations/",
+      "label": "Reserve a Table"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:13.327Z"
   },
   "fecto": null
  },
@@ -27658,6 +30019,113 @@
    "scannedAt": "2026-12-09T14:45:13Z"
   }
  },
+ "expressplumbingidaho.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-12T06:35:18.058Z",
+  "lastChecked": "2026-12-12T06:35:18.058Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": false
+  },
+  "site": {
+   "domain": "expressplumbingidaho.com",
+   "url": "https://www.expressplumbingidaho.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Plumber Nampa, ID | #1 Rated Plumbing Company Since 2006",
+   "claudeBotStatus": 403,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 2,
+    "parseErrors": 0,
+    "types": [
+     "WebPage",
+     "ReadAction",
+     "ImageObject",
+     "BreadcrumbList",
+     "ListItem",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "PropertyValueSpecification",
+     "Organization",
+     "Plumber",
+     "Person",
+     "GeoCircle",
+     "GeoCoordinates",
+     "City",
+     "AdministrativeArea",
+     "PostalAddress",
+     "OpeningHoursSpecification",
+     "OfferCatalog",
+     "Offer",
+     "Service",
+     "AggregateRating",
+     "Review",
+     "Rating",
+     "FAQPage",
+     "Question",
+     "Answer"
+    ],
+    "business": {
+     "type": "Plumber",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "geo",
+      "priceRange",
+      "sameAs",
+      "aggregateRating",
+      "areaServed",
+      "url",
+      "image",
+      "description",
+      "hasOfferCatalog",
+      "founder"
+     ],
+     "excerpt": "{\n  \"@type\": \"Plumber\",\n  \"name\": \"Express Plumbing Heating & Air\",\n  \"url\": \"https://www.expressplumbingidaho.com/\",\n  \"telephone\": \"(208) 398-0309\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"3207 Garrity Blvd\",\n    \"addressLocality\": \"Nampa\",\n    \"addressRegion\": \"ID\",\n    \"postalCode\": \"83687\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 43.5873531,\n    \"longitude\": -116.5314443\n  },\n  \"openingHoursSpecification\": {\n    \"@type\": \"OpeningHoursSpecification\",\n    \"dayOfWeek\": [\n      \"Monday\",\n      \"Tuesday\",\n      \"Wednesday\",\n      \"Thursday\",\n      \"Friday\",\n      \"Saturday\",\n      \"Sunday\"\n    ],\n    \"opens\": \"00:00\",\n    \"closes\": \"23:59\"\n  },\n  \"areaServed\": [\n    {\n      \"@type\": \"GeoCircle\",\n      \"geoMidpoint\": {\n        \"@type\": \"GeoCoordinates\",\n        \"latitude\": 43.5873531,\n        \"longitude\": -116.5314443\n      },\n      \"geoRadius\": \"80467\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Nampa\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Boise\"\n    }\n  ],\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": \"4.9\",\n    \"reviewCount\": \"2643\",\n    \"bestRating\": \"5\",\n    \"worstRating\": \"1\"\n  }\n}"
+    },
+    "actions": [
+     {
+      "type": "ReadAction",
+      "target": "https://www.expressplumbingidaho.com/"
+     },
+     {
+      "type": "SearchAction",
+      "target": "https://www.expressplumbingidaho.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [
+     "ServiceTitan Scheduler"
+    ],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:18.058Z"
+  },
+  "fecto": null
+ },
  "eywa.fi": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T14:00:05.404Z",
@@ -27788,7 +30256,7 @@
  "facetedmedia.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:09.703Z",
-  "lastChecked": "2026-12-09T13:58:09.703Z",
+  "lastChecked": "2026-12-12T06:35:17.043Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:09.703Z",
   "signals": {
@@ -27914,7 +30382,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:09.703Z"
+   "collectedAt": "2026-12-12T06:35:17.043Z"
   },
   "fecto": {
    "score": 75,
@@ -28234,7 +30702,7 @@
  "farrin.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:07.437Z",
-  "lastChecked": "2026-12-09T13:58:07.437Z",
+  "lastChecked": "2026-12-12T06:35:15.173Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -28308,7 +30776,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:07.437Z"
+   "collectedAt": "2026-12-12T06:35:15.173Z"
   },
   "fecto": null
  },
@@ -28791,6 +31259,78 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:17.975Z"
+  },
+  "fecto": null
+ },
+ "fischerplumbing.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-12T06:35:14.227Z",
+  "lastChecked": "2026-12-12T06:35:14.227Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:14.227Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "fischerplumbing.com",
+   "url": "https://fischerplumbing.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Fischer Plumbing | Seattle, WA Plumbing Expert",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "Tank vs. Tankless vs. Heat Pumps: A Water Heater Comparison Guide",
+    "summary": "Tank vs. Tankless vs. Heat Pumps: A Water Heater Comparison Guide Choosing the right water heater is an essential decision for your home’s comfort, efficiency, and long-term costs. Whether you are replacing an aging unit or planning an upgrade, understanding&hellip;",
+    "links": 134,
+    "sections": [],
+    "lines": 1339,
+    "generator": null,
+    "handwritten": true,
+    "excerpt": "# Tank vs. Tankless vs. Heat Pumps: A Water Heater Comparison Guide\n> Tank vs. Tankless vs. Heat Pumps: A Water Heater Comparison Guide Choosing the right water heater is an essential decision for your home’s comfort, efficiency, and long-term costs. Whether you are replacing an aging unit or planning an upgrade, understanding&hellip;\n\nImportant notes:\n- Published on: 2026-04-14 10:00:40\n- Category: Posts\n- [Tank vs. Tankless vs. Heat Pumps: A Water Heater Comparison Guide](https://fischerplumbing.com/2026/04/14/tanks-vs-tankless-vs-heat-pumps-a-water-heater-comparison-guide/): Tank vs. Tankless vs. Heat Pumps: A Water Heater Comparison Guide Choosing the right water heater is an essential decision for your home’s comfort, efficiency, and long-term costs. Whether you are replacing an aging unit or planning an upgrade, understanding&hellip;\n\n-------------------------\n\n# Water-Efficient Fixtures Seattle Homeowners Are Using to Cut Utility Bills\n> Water-Efficient Fixtures Seattle Homeowners Use to Cut Utility Bills If your water bill in Seattle feels higher than it should, your fixtures might be the reason. The good news is you do not need a full remodel to make a&hellip;\n\nImportant notes:"
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "VideoObject",
+     "Person",
+     "Organization",
+     "ImageObject"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "name",
+      "sameAs",
+      "url",
+      "logo"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org/\",\n  \"@type\": \"Organization\",\n  \"name\": \"Fischer Plumbing &amp; Drain Cleaning\",\n  \"url\": \"https://fischerplumbing.com\",\n  \"sameAs\": []\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:14.227Z"
   },
   "fecto": null
  },
@@ -30215,6 +32755,68 @@
   },
   "fecto": null
  },
+ "franklinbbq.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-12T06:35:13.409Z",
+  "lastChecked": "2026-12-12T06:35:13.409Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "franklinbbq.com",
+   "url": "https://franklinbbq.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Franklin Barbecue | Discover, Savor, Enjoy - Order Now",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 3,
+    "parseErrors": 0,
+    "types": [
+     "WebSite",
+     "Organization",
+     "LocalBusiness"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "address",
+      "telephone",
+      "sameAs",
+      "email"
+     ],
+     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"telephone\": \"512-653-1187\",\n  \"address\": \"900 East 11th Street\\nAustin, TX, 78702\\nUnited States\",\n  \"sameAs\": [\n    \"https://www.facebook.com/franklinbbq/\",\n    \"https://www.instagram.com/franklinbbq/\",\n    \"http://youtube.com/bbqwithfranklin\"\n  ]\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:13.409Z"
+  },
+  "fecto": null
+ },
  "frontmatter.codes": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T14:00:36.337Z",
@@ -31342,6 +33944,100 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:08.313Z"
+  },
+  "fecto": null
+ },
+ "getzschman.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-12T06:35:14.823Z",
+  "lastChecked": "2026-12-12T06:35:14.823Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:14.823Z",
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "getzschman.com",
+   "url": "https://getzschman.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Getzschman Heating &amp; Air Conditioning Services in Omaha, NE",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 2,
+    "parseErrors": 0,
+    "types": [
+     "Place",
+     "GeoCoordinates",
+     "PostalAddress",
+     "LocalBusiness",
+     "Organization",
+     "ImageObject",
+     "WebSite",
+     "SearchAction",
+     "WebPage",
+     "ContactPoint"
+    ],
+    "business": {
+     "type": "LocalBusiness",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHours",
+      "priceRange",
+      "url",
+      "logo",
+      "image",
+      "description"
+     ],
+     "excerpt": "{\n  \"@type\": [\n    \"LocalBusiness\",\n    \"Organization\"\n  ],\n  \"name\": \"Getzschman Heating\",\n  \"url\": \"https://getzschman.com\",\n  \"telephone\": \"+1-402-242-3105\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"2528 S 156th Cir\",\n    \"addressLocality\": \"Omaha\",\n    \"addressRegion\": \"Nebraska\",\n    \"postalCode\": \"68130\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHours\": [\n    \"Mo,Tu,We,Th,Fr,Sa,Su 0:00-24:00\"\n  ]\n}"
+    },
+    "actions": [
+     {
+      "type": "SearchAction",
+      "target": "https://getzschman.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [
+     "ServiceTitan Scheduler"
+    ],
+    "links": [
+     {
+      "href": "/schedule-online/",
+      "label": "Schedule Online"
+     },
+     {
+      "href": "/schedule-online",
+      "label": "Schedule Online"
+     },
+     {
+      "href": "/schedule-online",
+      "label": "Schedule Online"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:14.823Z"
   },
   "fecto": null
  },
@@ -34528,6 +37224,113 @@
   },
   "fecto": null
  },
+ "hepworthlegal.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-12T06:35:13.846Z",
+  "lastChecked": "2026-12-12T06:35:13.846Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:13.846Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "hepworthlegal.com",
+   "url": "https://www.hepworthlegal.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Hepworth Legal | Utah Business, Estate Planning &amp; Real Estate Attorneys",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "Hepworth Legal",
+    "summary": "Hepworth Legal is a Utah law firm focused on business law, estate planning, and real estate. Based in Bountiful, Utah (Davis County), serving clients statewide. Consultations start at $250 and can be booked online. Rated 4.6/5 from 415+ Google reviews.",
+    "links": 15,
+    "sections": [
+     "Practice Areas",
+     "Attorneys",
+     "Key Pages",
+     "Optional"
+    ],
+    "lines": 39,
+    "generator": null,
+    "handwritten": true,
+    "excerpt": "# Hepworth Legal\n\n> Hepworth Legal is a Utah law firm focused on business law, estate planning, and real estate. Based in Bountiful, Utah (Davis County), serving clients statewide. Consultations start at $250 and can be booked online. Rated 4.6/5 from 415+ Google reviews.\n\n- Phone: (801) 872-2222 (call or text)\n- Email: info@hepworthlegal.com\n- Office: 320 W 500 S Ste. 200, Bountiful, UT 84010\n- Hours: Monday-Friday, 8:00 AM - 9:00 PM (Mountain Time)\n- Book a consultation: https://www.hepworthlegal.com/schedule/\n- Contact: https://www.hepworthlegal.com/contact-us/\n\n## Practice Areas\n\n- [Business Law](https://www.hepworthlegal.com/practice-areas/business-law/): Contracts, entity formation, and non-compete/NDA review for Utah businesses. Covers: Contracts, LLCs & Corporations, Non-Compete & NDAs, Partnerships."
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "LegalService",
+     "ImageObject",
+     "PostalAddress",
+     "GeoCoordinates",
+     "OpeningHoursSpecification",
+     "State",
+     "ContactPoint",
+     "Person",
+     "AggregateRating",
+     "WebSite"
+    ],
+    "business": {
+     "type": "LegalService",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "geo",
+      "priceRange",
+      "sameAs",
+      "aggregateRating",
+      "areaServed",
+      "url",
+      "logo",
+      "image",
+      "description",
+      "founder",
+      "email"
+     ],
+     "excerpt": "{\n  \"@type\": \"LegalService\",\n  \"name\": \"Hepworth Legal\",\n  \"url\": \"https://www.hepworthlegal.com/\",\n  \"telephone\": \"(801) 872-2222\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"320 W 500 S Ste. 200\",\n    \"addressLocality\": \"Bountiful\",\n    \"addressRegion\": \"UT\",\n    \"postalCode\": \"84010\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 40.8893,\n    \"longitude\": -111.8808\n  },\n  \"openingHoursSpecification\": {\n    \"@type\": \"OpeningHoursSpecification\",\n    \"dayOfWeek\": [\n      \"Monday\",\n      \"Tuesday\",\n      \"Wednesday\",\n      \"Thursday\",\n      \"Friday\"\n    ],\n    \"opens\": \"08:00\",\n    \"closes\": \"21:00\"\n  },\n  \"areaServed\": {\n    \"@type\": \"State\",\n    \"name\": \"Utah\"\n  },\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": \"4.6\",\n    \"reviewCount\": \"415\"\n  },\n  \"sameAs\": [\n    \"https://g.page/hepworthlegal\",\n    \"https://www.facebook.com/hepworthlegal\"\n  ]\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": [
+     {
+      "href": "/schedule/",
+      "label": "Schedule Consultation"
+     },
+     {
+      "href": "/schedule/",
+      "label": "Schedule Consultation"
+     },
+     {
+      "href": "/schedule/",
+      "label": "Book a Consultation — from $250"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:13.846Z"
+  },
+  "fecto": null
+ },
  "hers.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:36.603Z",
@@ -34938,7 +37741,7 @@
  "hillstonerestaurant.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:07.636Z",
-  "lastChecked": "2026-12-09T13:58:07.636Z",
+  "lastChecked": "2026-12-12T06:35:15.310Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -34980,7 +37783,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:07.636Z"
+   "collectedAt": "2026-12-12T06:35:15.310Z"
   },
   "fecto": null
  },
@@ -35623,6 +38426,186 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:26.840Z"
+  },
+  "fecto": null
+ },
+ "hotelgrandstark.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-12T06:35:15.077Z",
+  "lastChecked": "2026-12-12T06:35:15.077Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "hotelgrandstark.com",
+   "url": "https://hotelgrandstark.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Front Page - Hotel Grand Stark",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "WebPage",
+     "ReadAction",
+     "ImageObject",
+     "BreadcrumbList",
+     "ListItem",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "PropertyValueSpecification",
+     "Organization"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "name",
+      "url",
+      "logo",
+      "image"
+     ],
+     "excerpt": "{\n  \"@type\": \"Organization\",\n  \"name\": \"Hotel Grand Stark\",\n  \"url\": \"https://hotelgrandstark.com/\"\n}"
+    },
+    "actions": [
+     {
+      "type": "ReadAction",
+      "target": "https://hotelgrandstark.com/"
+     },
+     {
+      "type": "SearchAction",
+      "target": "https://hotelgrandstark.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:15.077Z"
+  },
+  "fecto": null
+ },
+ "hotelmaxseattle.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-12T06:35:14.657Z",
+  "lastChecked": "2026-12-12T06:35:14.657Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:14.657Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "hotelmaxseattle.com",
+   "url": "https://www.hotelmaxseattle.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Best Boutique Hotel in Downtown Seattle - Hotel Max Seattle™",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "Home",
+    "summary": "Connect with Seattle's offbeat, creative energy at Hotel Max. Just steps from the trendy shops and bars that fill the hip Belltown area of downtown Seattle. Discover why Hotel Max ranks among the best boutique hotels downtown Seattle.",
+    "links": 65,
+    "sections": [
+     "Home",
+     "Offers",
+     "Stay",
+     "In Room Dining",
+     "Gather",
+     "Statements & Policies",
+     "Business Travel",
+     "Optional"
+    ],
+    "lines": 92,
+    "generator": null,
+    "handwritten": true,
+    "excerpt": "# Home\n\n> Connect with Seattle's offbeat, creative energy at Hotel Max. Just steps from the trendy shops and bars that fill the hip Belltown area of downtown Seattle. Discover why Hotel Max ranks among the best boutique hotels downtown Seattle.\n\n## Home\n\n- [Home](https://www.hotelmaxseattle.com/): Connect with Seattle's offbeat, creative energy at Hotel Max. Just steps from the trendy shops and bars that fill the hip Belltown area of downtown Seattle. Discover why Hotel Max ranks among the best boutique hotels downtown Seattle.\n- [max_guest_guide](https://www.hotelmaxseattle.com/max_guest_guide/)\n- [Explore](https://www.hotelmaxseattle.com/explore/): Discover the best things to do in Seattle. Stay at our boutique downtown Seattle hotel near top attractions, live music, and iconic art spots.\n- [Gallery](https://www.hotelmaxseattle.com/gallery/): Explore our vibrant photo gallery at Hotel Max, one of the top boutique hotels in Seattle. See modern rooms, local art, and the heart of downtown living!\n- [Contact Us](https://www.hotelmaxseattle.com/contact-us/): Get in touch with Hotel Max, a top boutique hotel in Seattle. Located near downtown, we’re here to help with reservations, events & special requests.\n- [cart-abandonment](https://www.hotelmaxseattle.com/cart-abandonment/)\n- [Summer Cyber Sale 2026](https://www.hotelmaxseattle.com/summer-cyber-sale-2026/)\n- [Dress for Success 2"
+   },
+   "jsonLd": {
+    "blocks": 2,
+    "parseErrors": 0,
+    "types": [
+     "BreadcrumbList",
+     "ListItem",
+     "Hotel",
+     "PostalAddress",
+     "ContactPoint",
+     "OfferCatalog",
+     "Offer",
+     "WebPage"
+    ],
+    "business": {
+     "type": "Hotel",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "url",
+      "image",
+      "description",
+      "hasOfferCatalog",
+      "email"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Hotel\",\n  \"name\": \"Hotel Max\",\n  \"url\": \"https://www.hotelmaxseattle.com/\",\n  \"telephone\": \"206-728-6299\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"620 Stewart Street\",\n    \"addressLocality\": \"Seattle\",\n    \"addressRegion\": \"WA\",\n    \"postalCode\": \"98101\",\n    \"addressCountry\": \"US\"\n  },\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Hotel Max Special Offers\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"name\": \"Cozy Up & Save\",\n        \"url\": \"https://be.synxis.com/?_ga-ft=aux8wQ.AA.AA.AA.AA.57_JV1avRkqXbDfea8Xp_w..0.76786.&_gl=1*1fvsh8l*_gcl_au*MTEzNDM2NTYzNy4xNzg2NDI0NTQ3*_ga*MjU0NDA4MDM2LjE3NzgxNTY4MTk.*_ga_5CL567WM3N*czE3OTM4ODE1MDkkbzMxJGcxJHQxNzkzODgzMzI3JGo1NyRsMCRoMA..*_ga_LJT5BPRM7T*czE3OTM4ODE1MTAkbzMxJGcxJHQxNzkzODgzMzI3JGo1NyRsMCRoMTYwNjQ1NDQ2OA..&adult=1&arrive=2026-11-05&chain=21123&child=0&currency=USD&depart=2026-11-06&hotel=76786&level=hotel&locale=en-US&productcurrency=USD&promo=Cozy&rooms=1\",\n        \"description\": \"Save up to 20% on your stay and enjoy a $45 parking credit each day. Valid for stays November 1, 2026, through January 31, 2027.\",\n        \"category\": \"Special offer\",\n        \"validFrom\": \"2026-11-01\",\n        \"validThrough\": \"2027-01-31\"\n      },\n      {\n        \"@type\": \"Offer\",\n        \"name\": \"Love Maxed Out\",\n        \"url\": \"https://be.synxis.com/?Hotel=76786&Chain=21123&promo=ROCKS\",\n        \"description\": \"Valentine's escape includes decadent macarons, a bottle of sparkling wine for two, and a late checkout at 2pm. Rates starting at $153.\",\n        \"category\": \"Special offer\"\n      }\n    ]\n  }\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": [
+     {
+      "href": "https://be.synxis.com/?chain=21123&hotel=76786",
+      "label": "Book Now"
+     },
+     {
+      "href": "https://be.synxis.com/?chain=21123&hotel=76786",
+      "label": "Book Now"
+     },
+     {
+      "href": " https://be.synxis.com/?Hotel=76786&amp;Chain=21123&amp;promo=FLASH",
+      "label": "BOOK NOW"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:14.657Z"
   },
   "fecto": null
  },
@@ -40130,6 +43113,70 @@
    "scannedAt": "2026-12-09T14:57:21.719Z"
   }
  },
+ "jacquelinepdx.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-12T06:35:14.357Z",
+  "lastChecked": "2026-12-12T06:35:14.357Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:14.357Z",
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "jacquelinepdx.com",
+   "url": "https://jacquelinepdx.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Jacqueline",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 3,
+    "parseErrors": 0,
+    "types": [
+     "WebSite",
+     "Organization",
+     "LocalBusiness"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "address",
+      "telephone",
+      "sameAs",
+      "email"
+     ],
+     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"telephone\": \"503 327 8637\",\n  \"address\": \"2500 Southeast Clinton Street\\nPortland, OR, 97202\\nUnited States\",\n  \"sameAs\": [\n    \"http://instagram.com/jacqueline.pdx\",\n    \"https://www.facebook.com/Jacquelinerestaurant/\"\n  ]\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [
+     "Resy"
+    ],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:14.357Z"
+  },
+  "fecto": null
+ },
  "jacquelinerosewellness.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:49.729Z",
@@ -41415,7 +44462,7 @@
  "jubalaw.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:11.907Z",
-  "lastChecked": "2026-12-09T13:58:11.907Z",
+  "lastChecked": "2026-12-12T06:35:18.395Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -41457,7 +44504,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:11.907Z"
+   "collectedAt": "2026-12-12T06:35:18.395Z"
   },
   "fecto": null
  },
@@ -41556,6 +44603,66 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:26.555Z"
+  },
+  "fecto": null
+ },
+ "kachkapdx.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-12T06:35:15.096Z",
+  "lastChecked": "2026-12-12T06:35:15.096Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": false,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "kachkapdx.com",
+   "url": "https://www.kachkapdx.com",
+   "reachable": true,
+   "status": 200,
+   "title": "KACHKA - EAT. CLINK. DRINK. REPEAT.",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 2,
+    "parseErrors": 0,
+    "types": [
+     "WebSite",
+     "LocalBusiness"
+    ],
+    "business": {
+     "type": "LocalBusiness",
+     "fields": [
+      "image"
+     ],
+     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"address\": \"\"\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [
+     "SevenRooms"
+    ],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:15.096Z"
   },
   "fecto": null
  },
@@ -44674,6 +47781,93 @@
   },
   "fecto": null
  },
+ "levinperconti.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-12T06:35:14.877Z",
+  "lastChecked": "2026-12-12T06:35:14.877Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": false
+  },
+  "site": {
+   "domain": "levinperconti.com",
+   "url": "https://www.levinperconti.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Levin &amp; Perconti | Chicago Law Firm | Personal Injury | Medical Malpractice | Nursing Home Abuse",
+   "claudeBotStatus": 429,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 3,
+    "parseErrors": 0,
+    "types": [
+     "WebPage",
+     "ReadAction",
+     "ImageObject",
+     "BreadcrumbList",
+     "ListItem",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "PropertyValueSpecification",
+     "Organization",
+     "LegalService",
+     "PostalAddress",
+     "AggregateRating",
+     "Person",
+     "SiteNavigationElement"
+    ],
+    "business": {
+     "type": "LegalService",
+     "fields": [
+      "name",
+      "address",
+      "openingHours",
+      "sameAs",
+      "aggregateRating",
+      "areaServed",
+      "url",
+      "description"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"LegalService\",\n  \"name\": \"Levin & Perconti\",\n  \"url\": \"https://www.levinperconti.com/\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"325 North La Salle Drive Suite Suite 300\",\n    \"addressLocality\": \"Chicago\",\n    \"addressRegion\": \"IL\",\n    \"postalCode\": \"60654\"\n  },\n  \"openingHours\": [\n    \"Mo-Su 00:00-23:59\"\n  ],\n  \"areaServed\": [\n    \"Chicago\",\n    \"Cook County, IL\",\n    \"DuPage County, IL\"\n  ],\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": \"4.7\",\n    \"reviewCount\": \"614\"\n  },\n  \"sameAs\": [\n    \"https://www.facebook.com/LevinAndPerconti\",\n    \"https://x.com/illinoisinjury\",\n    \"https://www.linkedin.com/company/levin-&-perconti\"\n  ]\n}"
+    },
+    "actions": [
+     {
+      "type": "ReadAction",
+      "target": "https://www.levinperconti.com/"
+     },
+     {
+      "type": "SearchAction",
+      "target": "https://www.levinperconti.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:14.877Z"
+  },
+  "fecto": null
+ },
  "lexingtondental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:23.828Z",
@@ -46679,7 +49873,7 @@
  "localmighty.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:08.308Z",
-  "lastChecked": "2026-12-09T13:58:08.308Z",
+  "lastChecked": "2026-12-12T06:35:18.501Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:08.308Z",
   "signals": {
@@ -46779,7 +49973,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:08.308Z"
+   "collectedAt": "2026-12-12T06:35:18.501Z"
   },
   "fecto": {
    "score": 28,
@@ -47420,6 +50614,77 @@
    "scannedAt": "2026-12-09T15:19:04.564Z"
   }
  },
+ "lowelawgroup.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-12T06:35:14.808Z",
+  "lastChecked": "2026-12-12T06:35:14.808Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "lowelawgroup.com",
+   "url": "https://www.lowelawgroup.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Personal Injury Attorneys | Lowe Law Group",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "Organization",
+     "ImageObject",
+     "WebSite",
+     "SearchAction",
+     "WebPage",
+     "Service",
+     "Offer"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "name",
+      "url",
+      "logo",
+      "description"
+     ],
+     "excerpt": "{\n  \"@type\": \"Organization\",\n  \"name\": \"Lowe Law Group\",\n  \"url\": \"https://www.lowelawgroup.com\"\n}"
+    },
+    "actions": [
+     {
+      "type": "SearchAction",
+      "target": "https://www.lowelawgroup.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:14.808Z"
+  },
+  "fecto": null
+ },
  "lowrydental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:33.545Z",
@@ -47523,6 +50788,105 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:33.545Z"
+  },
+  "fecto": null
+ },
+ "lvcriminallawfirm.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-12T06:35:19.176Z",
+  "lastChecked": "2026-12-12T06:35:19.176Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:19.176Z",
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "lvcriminallawfirm.com",
+   "url": "https://www.lvcriminallawfirm.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Las Vegas Criminal Lawyer",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": false,
+    "title": "Lobo Law",
+    "summary": "https://www.lvcriminallawfirm.com",
+    "links": 0,
+    "sections": [
+     "Contact",
+     "Locations",
+     "Practice Areas",
+     "Attorneys",
+     "Key Pages",
+     "Social Profiles",
+     "Reviews"
+    ],
+    "lines": 61,
+    "generator": null,
+    "handwritten": true,
+    "excerpt": "# Lobo Law\n> https://www.lvcriminallawfirm.com\n> Last Updated: 2026-12-12\n\nAdrian Marie Lobo is a skilled, dedicated, and compassionate Las Vegas criminal lawyer with more than twelve years of experience vigorously defending her Nevada clients across a wide range of criminal matters. Adrian is proficient at defending against criminal charges ranging from the minor to the severe, including drug crimes, sex crimes, violent crimes, white collar crimes, theft crimes, and status crimes.\n\n## Contact\n- Phone: +1-702-290-8998\n- Address: 8872 S Eastern Ave, Suite 250, Las Vegas, NV 89123\n\n## Locations\n- Las Vegas, NV - +1-702-290-8998\n  Areas served: Las Vegas, Ely, Paradise, Reno, Clark County, Elko County, Washoe County, White Pine County\n"
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "WebSite",
+     "WebPage",
+     "Organization",
+     "ContactPoint",
+     "PostalAddress",
+     "ImageObject",
+     "Brand",
+     "LegalService",
+     "City",
+     "AggregateRating",
+     "Review",
+     "Person",
+     "Rating",
+     "Product",
+     "FAQPage",
+     "Question",
+     "Answer"
+    ],
+    "business": {
+     "type": "LegalService",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "priceRange",
+      "aggregateRating",
+      "areaServed",
+      "url",
+      "image"
+     ],
+     "excerpt": "{\n  \"@type\": \"LegalService\",\n  \"name\": \"Lobo Law\",\n  \"url\": \"https://www.lvcriminallawfirm.com/\",\n  \"telephone\": \"+1-702-290-8998\",\n  \"priceRange\": \"Consultation\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"8872 S Eastern Ave, Suite 250\",\n    \"addressLocality\": \"Las Vegas\",\n    \"addressRegion\": \"NV\",\n    \"postalCode\": \"89123\",\n    \"addressCountry\": \"US\"\n  },\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Las Vegas\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Ely\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Paradise\"\n    }\n  ],\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": \"5\",\n    \"reviewCount\": \"158\"\n  }\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [
+     "Clio"
+    ],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:19.176Z"
   },
   "fecto": null
  },
@@ -47817,6 +51181,114 @@
    },
    "sitemap": false,
    "collectedAt": "2026-12-09T14:01:27.100Z"
+  },
+  "fecto": null
+ },
+ "maidsandmoore.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-12T06:35:16.370Z",
+  "lastChecked": "2026-12-12T06:35:16.370Z",
+  "listed": true,
+  "listedSince": "2026-12-12T06:35:16.370Z",
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": true,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "maidsandmoore.com",
+   "url": "https://maidsandmoore.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Top-Rated Residential Cleaning Company in Austin | Maids and Moore",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 3,
+    "parseErrors": 1,
+    "types": [
+     "WebPage",
+     "ReadAction",
+     "BreadcrumbList",
+     "ListItem",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "PropertyValueSpecification",
+     "Organization",
+     "ImageObject",
+     "LocalBusiness",
+     "ContactPoint",
+     "PostalAddress",
+     "GeoCoordinates",
+     "City",
+     "QuoteAction",
+     "Schedule",
+     "OfferCatalog",
+     "Offer",
+     "Service"
+    ],
+    "business": {
+     "type": "LocalBusiness",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHours",
+      "geo",
+      "priceRange",
+      "sameAs",
+      "areaServed",
+      "url",
+      "logo",
+      "image",
+      "description",
+      "hasOfferCatalog",
+      "founder",
+      "email"
+     ],
+     "excerpt": "{\n  \"@context\": \"http://www.schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Maids and Moore Cleaning Austin - Main Office\",\n  \"url\": \"https://maidsandmoore.com/\",\n  \"telephone\": \"512-686-5034\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"8906 Wall St Ste 505\",\n    \"addressLocality\": \"Austin\",\n    \"addressRegion\": \"Texas\",\n    \"postalCode\": \" 78754\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": \"30.34234\",\n    \"longitude\": \"-97.67109\"\n  },\n  \"openingHours\": \"Mo 08:00-16:00 Tu 08:00-16:00 We 08:00-16:00 Th 08:00-16:00 Fr 08:00-16:00 Sa 08:00-16:00\",\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Austin, TX\",\n      \"sameAs\": \"https://en.wikipedia.org/wiki/Austin\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Cedar Park, TX\",\n      \"sameAs\": \"https://en.wikipedia.org/wiki/Cedar_Park,_Texas\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Georgetown, TX\",\n      \"sameAs\": \"https://en.wikipedia.org/wiki/Georgetown,_Texas\"\n    }\n  ],\n  \"potentialAction\": {\n    \"@type\": \"QuoteAction\",\n    \"target\": {\n      \"@type\": \"EntryPoint\",\n      \"name\": \"Learn More\",\n      \"url\": \"https://maidsandmoore.com/contact/\",\n      \"inLanguage\": \"en-US\",\n      \"actionPlatform\": [\n        \"http://schema.org/DesktopWebPlatform\",\n        \"http://schema.org/IOSPlatform\",\n        \"http://schema.org/AndroidPlatform\"\n      ]\n    },\n    \"result\": {\n      \"@type\": \"Schedule\",\n      \"name\": \"Get an Instant Quote\"\n    }\n  }\n}"
+    },
+    "actions": [
+     {
+      "type": "ReadAction",
+      "target": "https://maidsandmoore.com/"
+     },
+     {
+      "type": "SearchAction",
+      "target": "https://maidsandmoore.com/?s={search_term_string}"
+     },
+     {
+      "type": "QuoteAction",
+      "target": null
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": [
+     {
+      "href": "https://maidsandmoore.com/request-schedule-change/",
+      "label": "Request Schedule Change"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-12T06:35:16.370Z"
   },
   "fecto": null
  },
@@ -49746,7 +53218,7 @@
  "metierlaw.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:10.084Z",
-  "lastChecked": "2026-12-09T13:58:10.084Z",
+  "lastChecked": "2026-12-12T06:35:17.944Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:10.084Z",
   "signals": {
@@ -49838,7 +53310,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:10.084Z"
+   "collectedAt": "2026-12-12T06:35:17.944Z"
   },
   "fecto": {
    "score": 69,
@@ -50926,7 +54398,7 @@
  "mintlify.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:09.068Z",
-  "lastChecked": "2026-12-09T13:58:09.068Z",
+  "lastChecked": "2026-12-12T06:35:16.593Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:09.068Z",
   "signals": {
@@ -50948,7 +54420,7 @@
     "valid": true,
     "title": "Mintlify",
     "summary": "Mintlify is the knowledge platform built for agents: self-updating documentation for startups, enterprises, and AI agents. This file indexes the markdown version of every page on www.mintlify.com. Append `.md` to any page URL (or send `Accept: text/markdown`) to get its markdown twin.",
-    "links": 43,
+    "links": 44,
     "sections": [
      "Docs",
      "Pages",
@@ -50959,7 +54431,7 @@
      "Security",
      "Optional"
     ],
-    "lines": 80,
+    "lines": 81,
     "generator": "Mintlify",
     "handwritten": false,
     "excerpt": "# Mintlify\n\n> Mintlify is the knowledge platform built for agents: self-updating documentation for startups, enterprises, and AI agents. This file indexes the markdown version of every page on www.mintlify.com. Append `.md` to any page URL (or send `Accept: text/markdown`) to get its markdown twin.\n\n## Docs\n\n- [Set up Mintlify](https://www.mintlify.com/docs/setup.md): connect an AI agent to Mintlify, or have it create a docs site or base\n- [Documentation index](https://www.mintlify.com/docs/llms.txt): llms.txt index of the full product documentation\n- [Documentation home](https://www.mintlify.com/docs/index.md): Mintlify product documentation\n- [Quickstart](https://www.mintlify.com/docs/quickstart.md): deploy your first documentation site\n- [Full corpus](https://www.mintlify.com/llms-full.txt): all marketing pages in one file\n- [Agent skill](https://www.mintlify.com/skill.md): operating guide for agents working with Mintlify\n\n## Pages"
@@ -51005,7 +54477,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:09.068Z"
+   "collectedAt": "2026-12-12T06:35:16.593Z"
   },
   "fecto": null
  },
@@ -51094,7 +54566,7 @@
  "modelcontextprotocol.io": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:07.504Z",
-  "lastChecked": "2026-12-09T13:58:07.504Z",
+  "lastChecked": "2026-12-12T06:35:15.388Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -51162,7 +54634,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:07.504Z"
+   "collectedAt": "2026-12-12T06:35:15.388Z"
   },
   "fecto": null
  },
@@ -51679,7 +55151,7 @@
  "monarchdental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:11.099Z",
-  "lastChecked": "2026-12-09T13:58:11.099Z",
+  "lastChecked": "2026-12-12T06:35:17.703Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -51752,7 +55224,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:11.099Z"
+   "collectedAt": "2026-12-12T06:35:17.703Z"
   },
   "fecto": null
  },
@@ -51993,7 +55465,7 @@
  "mrelectric.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:08.847Z",
-  "lastChecked": "2026-12-09T13:58:08.847Z",
+  "lastChecked": "2026-12-12T06:35:15.525Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:08.847Z",
   "signals": {
@@ -52074,7 +55546,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:08.847Z"
+   "collectedAt": "2026-12-12T06:35:15.525Z"
   },
   "fecto": {
    "score": 71,
@@ -56608,7 +60080,7 @@
  "orangetheory.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:11.402Z",
-  "lastChecked": "2026-12-09T13:58:11.402Z",
+  "lastChecked": "2026-12-12T06:35:18.559Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:11.402Z",
   "signals": {
@@ -56697,7 +60169,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:11.402Z"
+   "collectedAt": "2026-12-12T06:35:18.559Z"
   },
   "fecto": {
    "score": 71,
@@ -63097,7 +66569,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:10.183Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 65,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-12T06:35:24.798Z"
+  }
  },
  "riddle.com": {
   "industry": "saas-and-dev-tools",
@@ -63449,7 +66926,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:53.261Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-12T06:35:31.694Z"
+  }
  },
  "rocketlawyer.com": {
   "industry": "legal",
@@ -63641,7 +67123,7 @@
  "rotorooter.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:08.180Z",
-  "lastChecked": "2026-12-09T13:58:08.180Z",
+  "lastChecked": "2026-12-12T06:35:15.555Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:08.180Z",
   "signals": {
@@ -63732,9 +67214,14 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:08.180Z"
+   "collectedAt": "2026-12-12T06:35:15.555Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-12T06:35:33.831Z"
+  }
  },
  "rsacreativestudio.com": {
   "industry": "agencies-and-consultants",
@@ -64165,7 +67652,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:14.717Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 28,
+   "grade": "poor",
+   "findings": 5,
+   "scannedAt": "2026-12-12T06:35:34.265Z"
+  }
  },
  "sacramentowebdesigngroup.com": {
   "industry": "agencies-and-consultants",
@@ -64259,7 +67751,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:41.955Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-12T06:35:50.769Z"
+  }
  },
  "sageandfifththerapy.com": {
   "industry": "health-and-wellness",
@@ -64455,7 +67952,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:27.088Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-12T06:35:52.893Z"
+  }
  },
  "sanjosecounseling.com": {
   "industry": "health-and-wellness",
@@ -64565,7 +68067,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:14.367Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 73,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-12T06:36:01.733Z"
+  }
  },
  "sankeydiagram.net": {
   "industry": "saas-and-dev-tools",
@@ -65809,7 +69316,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:28.239Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 58,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-12T06:36:03.894Z"
+  }
  },
  "sellm.io": {
   "industry": "saas-and-dev-tools",
@@ -66791,7 +70303,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:49.843Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 2,
+   "scannedAt": "2026-12-12T06:36:09.291Z"
+  }
  },
  "shakeshack.com": {
   "industry": "restaurants-and-hospitality",
@@ -66977,7 +70494,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:27.231Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 77,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-12T06:46:41.251Z"
+  }
  },
  "sheyennedental.com": {
   "industry": "dental",
@@ -67093,7 +70615,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:01.993Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 76,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-12T06:46:43.628Z"
+  }
  },
  "shopify.com": {
   "industry": "saas-and-dev-tools",
@@ -67542,7 +71069,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:26.145Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 63,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-12T06:46:45.082Z"
+  }
  },
  "simplepdf.com": {
   "industry": "saas-and-dev-tools",
@@ -68012,7 +71544,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:15.411Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 68,
+   "grade": "needs-work",
+   "findings": 2,
+   "scannedAt": "2026-12-12T06:46:46.053Z"
+  }
  },
  "slova.jenda.dev": {
   "industry": "saas-and-dev-tools",
@@ -68158,7 +71695,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:56.890Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-12T06:46:46.643Z"
+  }
  },
  "smiledirectclub.com": {
   "industry": "dental",
@@ -68622,7 +72164,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:13.196Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 63,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-12T06:46:49.533Z"
+  }
  },
  "sonofinance.com": {
   "industry": "saas-and-dev-tools",
@@ -68916,7 +72463,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:14.900Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 68,
+   "grade": "needs-work",
+   "findings": 2,
+   "scannedAt": "2026-12-12T06:46:50.445Z"
+  }
  },
  "southmiamipsychologygroup.com": {
   "industry": "health-and-wellness",
@@ -69294,7 +72846,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:14.889Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 74,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-12T06:46:51.361Z"
+  }
  },
  "springvalleydentalcare.com": {
   "industry": "dental",
@@ -70126,7 +73683,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:00.908Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-12T06:46:54.697Z"
+  }
  },
  "sunrisedental.com": {
   "industry": "dental",
@@ -70341,7 +73903,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:40.683Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-12T06:57:27.638Z"
+  }
  },
  "sunshinecitycounseling.com": {
   "industry": "health-and-wellness",
@@ -70774,7 +74341,7 @@
  "svelte.dev": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:09.950Z",
-  "lastChecked": "2026-12-09T13:58:09.950Z",
+  "lastChecked": "2026-12-12T06:35:17.000Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -70829,7 +74396,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:09.950Z"
+   "collectedAt": "2026-12-12T06:35:17.000Z"
   },
   "fecto": null
  },
@@ -70971,7 +74538,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:45:48.994Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-12T06:57:30.649Z"
+  }
  },
  "sweetjames.com": {
   "industry": "legal",
@@ -71063,7 +74635,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:45:46.526Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 80,
+   "grade": "good",
+   "findings": 0,
+   "scannedAt": "2026-12-12T06:57:35.623Z"
+  }
  },
  "sylvaindelaporte.com": {
   "industry": "saas-and-dev-tools",
@@ -71354,7 +74931,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:42.062Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-12T06:57:36.242Z"
+  }
  },
  "tally.so": {
   "industry": "saas-and-dev-tools",
@@ -72799,7 +76381,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:51.486Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 77,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-12T06:57:42.340Z"
+  }
  },
  "tele-assistance-senior.fr": {
   "industry": "saas-and-dev-tools",
@@ -73539,7 +77126,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:04.836Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-12T06:57:45.088Z"
+  }
  },
  "thehoxton.com": {
   "industry": "restaurants-and-hospitality",
@@ -73635,7 +77227,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:31.372Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-12T06:57:48.583Z"
+  }
  },
  "theirstack.com": {
   "industry": "saas-and-dev-tools",
@@ -73816,7 +77413,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:32.789Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-12T06:57:49.291Z"
+  }
  },
  "thelyonbrand.com": {
   "industry": "agencies-and-consultants",
@@ -73881,7 +77483,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:58.335Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 65,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-12T06:57:49.713Z"
+  }
  },
  "thenile.dev": {
   "industry": "saas-and-dev-tools",
@@ -74007,7 +77614,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:34.462Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-12T07:08:21.549Z"
+  }
  },
  "therapyaustin.com": {
   "industry": "health-and-wellness",
@@ -74117,7 +77729,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:54.498Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 28,
+   "grade": "poor",
+   "findings": 5,
+   "scannedAt": "2026-12-12T07:08:21.743Z"
+  }
  },
  "therapycenterofny.com": {
   "industry": "health-and-wellness",
@@ -74213,7 +77830,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:51.899Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 73,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-12T07:08:32.253Z"
+  }
  },
  "therapygroupdc.com": {
   "industry": "health-and-wellness",
@@ -80539,7 +84161,7 @@
  "waxcenter.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:08.860Z",
-  "lastChecked": "2026-12-09T13:58:08.860Z",
+  "lastChecked": "2026-12-12T06:35:15.941Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:08.860Z",
   "signals": {
@@ -80623,7 +84245,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:08.860Z"
+   "collectedAt": "2026-12-12T06:35:15.941Z"
   },
   "fecto": null
  },
@@ -83824,7 +87446,7 @@
  "zapier.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:11.288Z",
-  "lastChecked": "2026-12-09T13:58:11.288Z",
+  "lastChecked": "2026-12-12T06:35:17.540Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:11.288Z",
   "signals": {
@@ -83913,7 +87535,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:11.288Z"
+   "collectedAt": "2026-12-12T06:35:17.540Z"
   },
   "fecto": null
  },
