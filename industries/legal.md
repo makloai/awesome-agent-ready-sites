@@ -2,7 +2,7 @@
 
 Law firms and legal services that tell assistants what they handle, where, and how to start a consultation.
 
-Updated 2026-12-23 · 76 sites checked · 26 listed · [back to the list](../README.md)
+Updated 2026-12-24 · 76 sites checked · 26 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -1149,7 +1149,7 @@ Last updated: September 2026
 ---
 
 ### [Jacoby & Meyers Injury Lawyers](https://www.jacobyandmeyers.com)
-`jacobyandmeyers.com` · Fecto score 78/100
+`jacobyandmeyers.com` · Fecto score 77/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|

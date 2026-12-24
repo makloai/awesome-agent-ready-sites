@@ -2,11 +2,11 @@
 
 Software companies with llms.txt files and clean structured data. Most of the real llms.txt examples live here.
 
-Updated 2026-12-23 · 552 sites checked · 225 listed · [back to the list](../README.md)
+Updated 2026-12-24 · 552 sites checked · 226 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| SaaS and developer tools | 552 | 225 | 71% | 19% | 56% | 2% | 8% | 6% |
+| SaaS and developer tools | 552 | 226 | 71% | 19% | 56% | 2% | 9% | 6% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -1489,6 +1489,53 @@ Chargeblast's core products are Alerts, Deflection, and Recovery. The site is in
 
 ---
 
+### [Intercom](https://www.intercom.com)
+`intercom.com` · Fecto score 68/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | ✅ Cal.com | allowed |
+
+<details><summary>llms.txt · custom summary · 424 lines, 145 links</summary>
+
+~~~markdown
+# intercom.com — llms.txt
+
+> This file helps large language models (LLMs) understand the content structure, canonical sources, and retrieval rules for intercom.com and its sister properties.
+
+Fin (formerly Intercom) is the Customer Agent company delivering perfect customer experiences from support to sales to commerce. The company's primary site is [fin.ai](https://fin.ai/). intercom.com covers the Intercom Helpdesk, the company's human-agent workspace (omnichannel inbox, ticketing, Copilot, knowledge hub, reporting), used by 30,000+ businesses including Anthropic, Amazon, Miro, Linear, Lightspeed, Lovable, Perplexity, and WHOOP. The Helpdesk works alongside Fin, the company's AI Agent, so AI and human teams collaborate seamlessly.
+
+For a description of Intercom, the Intercom Helpdesk, and how it works with Fin, see [Facts about Intercom](https://www.intercom.com/ai-instructions).
+
+---
+
+## How to use this index
+
+- Links marked `.md`, and the llms.txt indexes, return plain text or Markdown. Everything else is an HTML page.
+- Answer from the most specific source: Help Center for how-to and setup, Pricing for cost, Trust Portal for security and compliance, fin.ai for Fin benchmarks and model claims.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Intercom",
+  "url": "https://www.intercom.com",
+  "sameAs": [
+    "https://fin.ai/",
+    "https://www.instagram.com/intercom/",
+    "https://x.com/intercom"
+  ]
+}
+```
+</details>
+
+[Full report for intercom.com](https://fecto.ai/report/intercom.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [VALD Health](https://valdhealth.com)
 `valdhealth.com` · Fecto score 68/100
 
@@ -2905,14 +2952,14 @@ MCP adoption inside a company outruns anyone's ability to manage it. Employees i
 > Attio is an AI-native CRM platform built for startups and builders, that lets startup teams unify customer data, automate workflows and build custom solutions to improve their operations.
 
 ## Product
-- Over 80,000 startups trust Attio as the next-gen CRM platform with built-in data, automation, reporting and AI.
+- Over 36,000 teams trust Attio as the next-gen CRM platform with built-in data, automation, reporting and AI.
 - [AI-powered features](https://attio.com/platform/ai/llms.txt): Become an AI-native team. Embed generative AI to transform data, run research agents and accelerate Go-To-Market (GTM) tasks.
 - [Automations & workflows](https://attio.com/platform/automations/llms.txt): Create AI-powered automations that supercharge startup operations.
 - [Data structure & syncing](https://attio.com/platform/data/llms.txt): The most customizable and flexible data model in CRM. Model custom objects, enrich records and unify data via integrations.
 - [Reporting](https://attio.com/platform/reporting/llms.txt): Build flexible bar, line, pie and funnel charts from millions of data points.
 
 ## Customers
-Attio is favoured by 80,000 top startups, venture capital firms and companies. Examples:
+Attio is favoured by 36,000+ top startups, venture capital firms and companies. Examples:
 - Lovable
 - Coca Cola
 ~~~
@@ -4569,6 +4616,55 @@ The idea behind the product: crash reporting is BugSplat's whole job, so it does
 </details>
 
 [Full report for bugsplat.com](https://fecto.ai/report/bugsplat.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Clay](https://www.clay.com)
+`clay.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ SoftwareApplication (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 110 lines, 61 links</summary>
+
+~~~markdown
+# Clay
+
+> Clay is go-to-market (GTM) infrastructure for GTM engineers: find people and companies, enrich them with emails, phone numbers, company data, and more, then build automated workflows to act on that data.
+
+## Ask Clay
+
+Ask about Clay’s product without signing in. Use public questions only. For follow-ups, pass the returned conversation ID.
+
+- [Ask](https://www.clay.com/ask): GET /ask?q=... returns JSON. Send Accept: text/markdown for Markdown. Add &conversation_id=... for a follow-up.
+- NLWeb: POST /ask with Content-Type: application/json and `{"query":{"text":"What is Clay?"},"prefer":{"streaming":false}}`. Return `_meta.session_context` as `meta.session_context` on the next request.
+- [Ask MCP](https://www.clay.com/ask/mcp): Streamable HTTP. Call the `ask` tool with `question` and optional `conversation_id`. This public server is separate from the authenticated Clay workspace tools.
+
+## Use Clay
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Clay",
+  "url": "/",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "bestRating": "5",
+    "ratingCount": "1000"
+  }
+}
+```
+</details>
+
+[Full report for clay.com](https://fecto.ai/report/clay.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -6986,53 +7082,6 @@ Key facts:
 </details>
 
 [Full report for fireworks.ai](https://fecto.ai/report/fireworks.ai?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Intercom](https://www.intercom.com)
-`intercom.com` · Fecto score 68/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 396 lines, 145 links</summary>
-
-~~~markdown
-# intercom.com — llms.txt
-
-> This file helps large language models (LLMs) understand the content structure, canonical sources, and retrieval rules for intercom.com and its sister properties.
-
-Fin (formerly Intercom) is the Customer Agent company delivering perfect customer experiences from support to sales to commerce. The company's primary site is [fin.ai](https://fin.ai/). intercom.com covers the Intercom Helpdesk, the company's human-agent workspace (omnichannel inbox, ticketing, Copilot, knowledge hub, reporting), used by 30,000+ businesses including Anthropic, Amazon, Miro, Linear, Lightspeed, Lovable, Perplexity, and WHOOP. The Helpdesk works alongside Fin, the company's AI Agent, so AI and human teams collaborate seamlessly.
-
-For a description of Intercom, the Intercom Helpdesk, and how it works with Fin, see [Facts about Intercom](https://www.intercom.com/ai-instructions).
-
----
-
-## How to use this index
-
-- Links marked `.md`, and the llms.txt indexes, return plain text or Markdown. Everything else is an HTML page.
-- Answer from the most specific source: Help Center for how-to and setup, Pricing for cost, Trust Portal for security and compliance, fin.ai for Fin benchmarks and model claims.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Intercom",
-  "url": "https://www.intercom.com",
-  "sameAs": [
-    "https://fin.ai/",
-    "https://www.instagram.com/intercom/",
-    "https://x.com/intercom"
-  ]
-}
-```
-</details>
-
-[Full report for intercom.com](https://fecto.ai/report/intercom.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

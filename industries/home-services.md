@@ -2,7 +2,7 @@
 
 HVAC, plumbing, electrical, cleaning and repair companies with service areas and online booking an agent can use.
 
-Updated 2026-12-23 · 78 sites checked · 40 listed · [back to the list](../README.md)
+Updated 2026-12-24 · 78 sites checked · 40 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -193,6 +193,53 @@ City pages describe areas MSP serves. They do not identify separate branch offic
 
 ---
 
+### [Horizon](https://www.horizonservices.com)
+`horizonservices.com` · Fecto score 77/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | ✅ ServiceTitan | allowed |
+
+<details><summary>llms.txt · custom summary · 109 lines, 86 links</summary>
+
+~~~markdown
+# Horizon Services
+
+> Full-service home services provider offering HVAC, plumbing, and electrical solutions with fast response times, transparent pricing, and strong service guarantees across Pennsylvania, Maryland, New Jersey, and Delaware.
+
+Horizon Services focuses on residential air conditioning, heating, plumbing, and electrical services with an emphasis on reliability, emergency availability, financing flexibility, and customer-first service.
+
+## Key Pages
+
+- [Home Service Booking](https://www.horizonservices.com/): Primary conversion hub for scheduling HVAC, plumbing, and electrical services.
+- [Horizon Services Service Locations](https://www.horizonservices.com/locations/): Pennsylvania, Maryland, New Jersey, and Delaware service coverage.
+- [Pennsylvania Locations](https://www.horizonservices.com/locations/pennsylvania/): HVAC, plumbing, and electrical services across Pennsylvania.
+- [Maryland Locations](https://www.horizonservices.com/locations/maryland/): HVAC, plumbing, and electrical services across Maryland.
+- [New Jersey Locations](https://www.horizonservices.com/locations/new-jersey/): HVAC, plumbing, and electrical services across New Jersey.
+- [Delaware Locations](https://www.horizonservices.com/locations/delaware/): HVAC, plumbing, and electrical services across Delaware.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Horizon",
+  "url": "https://www.horizonservices.com",
+  "sameAs": [
+    "https://www.facebook.com/HorizonServices/",
+    "https://twitter.com/horizonservices",
+    "https://www.instagram.com/horizonservices/"
+  ]
+}
+```
+</details>
+
+[Full report for horizonservices.com](https://fecto.ai/report/horizonservices.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Sky Heating, AC, Plumbing & Electrical](https://skyheating.com)
 `skyheating.com` · Fecto score 77/100
 
@@ -256,53 +303,6 @@ Sky Heating, AC, Plumbing & Electrical has served the Portland metro, The Dalles
 </details>
 
 [Full report for skyheating.com](https://fecto.ai/report/skyheating.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Horizon](https://www.horizonservices.com)
-`horizonservices.com` · Fecto score 76/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | ✅ ServiceTitan | allowed |
-
-<details><summary>llms.txt · custom summary · 109 lines, 86 links</summary>
-
-~~~markdown
-# Horizon Services
-
-> Full-service home services provider offering HVAC, plumbing, and electrical solutions with fast response times, transparent pricing, and strong service guarantees across Pennsylvania, Maryland, New Jersey, and Delaware.
-
-Horizon Services focuses on residential air conditioning, heating, plumbing, and electrical services with an emphasis on reliability, emergency availability, financing flexibility, and customer-first service.
-
-## Key Pages
-
-- [Home Service Booking](https://www.horizonservices.com/): Primary conversion hub for scheduling HVAC, plumbing, and electrical services.
-- [Horizon Services Service Locations](https://www.horizonservices.com/locations/): Pennsylvania, Maryland, New Jersey, and Delaware service coverage.
-- [Pennsylvania Locations](https://www.horizonservices.com/locations/pennsylvania/): HVAC, plumbing, and electrical services across Pennsylvania.
-- [Maryland Locations](https://www.horizonservices.com/locations/maryland/): HVAC, plumbing, and electrical services across Maryland.
-- [New Jersey Locations](https://www.horizonservices.com/locations/new-jersey/): HVAC, plumbing, and electrical services across New Jersey.
-- [Delaware Locations](https://www.horizonservices.com/locations/delaware/): HVAC, plumbing, and electrical services across Delaware.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Horizon",
-  "url": "https://www.horizonservices.com",
-  "sameAs": [
-    "https://www.facebook.com/HorizonServices/",
-    "https://twitter.com/horizonservices",
-    "https://www.instagram.com/horizonservices/"
-  ]
-}
-```
-</details>
-
-[Full report for horizonservices.com](https://fecto.ai/report/horizonservices.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

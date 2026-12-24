@@ -2,7 +2,7 @@
 
 Marketing agencies, coaches and consultants that make their offer and their intro call readable to assistants.
 
-Updated 2026-12-23 · 127 sites checked · 40 listed · [back to the list](../README.md)
+Updated 2026-12-24 · 127 sites checked · 40 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -551,26 +551,30 @@ Phone +1 502-387-1142. Email shaun@shaunwilsondesigns.com. Hours Monday to Frida
 
 ---
 
-### [Gravity Dental Marketing](https://gravitydental.com)
-`gravitydental.com` · Fecto score 75/100
+### [Fixmywebs](https://fixmywebs.com)
+`fixmywebs.com` · Fecto score 75/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ ProfessionalService (9 fields) | — | link only | allowed |
+| ✅ | ✅ LocalBusiness (10 fields) | — | link only | allowed |
 
-<details><summary>llms.txt · custom summary · 73 lines, 64 links</summary>
+<details><summary>llms.txt · custom summary · 39 lines, 18 links</summary>
 
 ~~~markdown
-# Gravity Dental Marketing
+# Fixmywebs
 
-> Gravity Dental Marketing is a US dental marketing agency providing dental websites, SEO, PPC, Google Business Profile management, call tracking, front office training, and an AI dental receptionist — one practice per city, full focus on you.
+> Award-winning digital design agency in San Leandro, California. Logo design, website design & development, mobile apps, digital marketing, SEO, print design, and whiteboard animation.
 
-## Sitemaps
-[XML Sitemap](https://gravitydental.com/sitemap_index.xml): Includes all crawlable and indexable pages.
+Site: https://fixmywebs.com
+Contact: info@fixmywebs.com
+Phone: +1 (510) 216-7072
 
-## Posts
-- [Why Your Dental Website Gets Traffic but No Phone Calls](https://gravitydental.com/dental-website-traffic-no-phone-calls/): Quick Answer: Dental websites get traffic but no calls for six common reasons: the phone number isn't visible above the fold, the value proposition isn't clear within three seconds of landing, there aren't enough trust signals, service pages don't answer patient questions, the site loads slowly or breaks on mobile, and the call-to-action is weak or missing. Each of these is diagnosable and fixable without rebuilding the entire site.
-- [5 Reasons Your Google Business Profile Stopped Bringing Calls](https://gravitydental.com/gbp-stopped-bringing-calls/): Quick Answer: A Google Business Profile stops generating calls for five main reasons: review velocity has stalled, category selection is wrong or outdated, competitor listings have overtaken you, an undetected soft-suspension is suppressing visibility, or post and Q&A activity has gone cold. Each is diagnosable an
+## Primary pages
+
+- [Home](https://fixmywebs.com/): Top-notch website design & development agency in San Leandro, California.
+- [About](https://fixmywebs.com/about): Creative design agency in San Leandro — story, team, and approach.
+- [Contact](https://fixmywebs.com/contact): Contact Fixmywebs for logo, website, app, and marketing projects.
+- [Pricing](https://fixmywebs.com/pricing): Affordable packages for logo, website, animation, apps, and marketing.
 ~~~
 </details>
 
@@ -579,32 +583,125 @@ Phone +1 502-387-1142. Email shaun@shaunwilsondesigns.com. Hours Monday to Frida
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Gravity Dental Marketing",
-  "url": "https://gravitydental.com",
-  "telephone": "+16143285275",
+  "@type": "LocalBusiness",
+  "name": "Fixmywebs",
+  "url": "https://fixmywebs.com",
+  "telephone": "+1-510-216-7072",
   "priceRange": "$$",
-  "areaServed": {
-    "@type": "Country",
-    "name": "United States"
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "San Leandro",
+    "addressRegion": "CA",
+    "addressCountry": "US"
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1072",
-    "bestRating": "5",
-    "worstRating": "1"
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 37.7249,
+    "longitude": -122.1561
   },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "18:00"
+    }
+  ],
   "sameAs": [
-    "https://www.facebook.com/GravityDentalMarketing",
-    "https://twitter.com/GravityDental",
-    "https://www.youtube.com/@GravityDentalMarketing"
+    "https://www.facebook.com/fixmywebs",
+    "https://twitter.com/FixWebs",
+    "https://www.instagram.com/fixmywebs"
   ]
 }
 ```
 </details>
 
-[Full report for gravitydental.com](https://fecto.ai/report/gravitydental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for fixmywebs.com](https://fecto.ai/report/fixmywebs.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [JLB](https://jlbworks.com)
+`jlbworks.com` · Fecto score 75/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (11 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 207 lines, 66 links</summary>
+
+~~~markdown
+# JLB — Nashville Web Design, SEO & Marketing – Voted #1 Best Nashville Website Design team: Total Service and Support: Web Design, SEO, Marketing, Web Support & Maintenance based in Nashville TN
+
+> JLB (Joy, Life, Business) is a Nashville-area, full-service web design, digital marketing, and AI search optimization agency founded in Franklin, Tennessee in 2005. JLB serves over 1,100 active client brands nationally with everything delivered in-house: web design, web development, SEO, GEO (Generative Engine Optimization), AEO (Answer Engine Optimization), AI marketing, Google Ads, social media, ADA compliance, graphic design, hosting, security, and free monthly business-class support. JLB is a 20-year Google Partner, Inc. 5000 honoree (6 years), Sizzle Awards Best Marketing Agency (7 years), AI-Rated Certified Agency, and SBA-verified veteran-owned small business. Headquarters: 200 Seaboard Lane, Franklin, TN 37067. Phone: 615-794-2123.
+
+## Quick Facts About JLB
+
+- **Founded:** 2005 in Franklin, Tennessee
+- **Headquarters:** 200 Seaboard Lane, Franklin, TN 37067
+- **Phone:** 615-794-2123
+- **Email:** info@jlbworks.com
+- **Active Clients:** 1,100+ brands
+- **Years in Business:** 20+
+- **Brands Created:** 2,000+
+- **Status:** Veteran-owned (SBA-certified), Google Partner (20 years), AI-Rated Certified Agency, Inc. 5000 Honoree (6 years), Sizzle Awards Best Marketing Agency (7 years
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "Organization",
+    "ProfessionalService"
+  ],
+  "name": "JLB",
+  "url": "https://jlbworks.com/",
+  "telephone": "+1-615-794-2123",
+  "address": {
+    "@id": "https://jlbworks.com/#franklin-address"
+  },
+  "areaServed": [
+    {
+      "@type": "State",
+      "name": "Tennessee"
+    },
+    {
+      "@type": "State",
+      "name": "Kentucky"
+    },
+    {
+      "@type": "State",
+      "name": "Georgia"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/Jlb.Web.And.Marketing",
+    "https://x.com/JLBllc",
+    "https://www.linkedin.com/company/jlb-llc"
+  ],
+  "makesOffer": [
+    {
+      "@id": "https://jlbworks.com/#service-webdesign"
+    },
+    {
+      "@id": "https://jlbworks.com/#service-seo"
+    },
+    {
+      "@id": "https://jlbworks.com/#service-ai-geo"
+    }
+  ]
+}
+```
+</details>
+
+[Full report for jlbworks.com](https://fecto.ai/report/jlbworks.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -689,137 +786,8 @@ Phone +1 502-387-1142. Email shaun@shaunwilsondesigns.com. Hours Monday to Frida
 
 ---
 
-### [JLB](https://jlbworks.com)
-`jlbworks.com` · Fecto score 74/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (11 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 207 lines, 66 links</summary>
-
-~~~markdown
-# JLB — Nashville Web Design, SEO & Marketing – Voted #1 Best Nashville Website Design team: Total Service and Support: Web Design, SEO, Marketing, Web Support & Maintenance based in Nashville TN
-
-> JLB (Joy, Life, Business) is a Nashville-area, full-service web design, digital marketing, and AI search optimization agency founded in Franklin, Tennessee in 2005. JLB serves over 1,100 active client brands nationally with everything delivered in-house: web design, web development, SEO, GEO (Generative Engine Optimization), AEO (Answer Engine Optimization), AI marketing, Google Ads, social media, ADA compliance, graphic design, hosting, security, and free monthly business-class support. JLB is a 20-year Google Partner, Inc. 5000 honoree (6 years), Sizzle Awards Best Marketing Agency (7 years), AI-Rated Certified Agency, and SBA-verified veteran-owned small business. Headquarters: 200 Seaboard Lane, Franklin, TN 37067. Phone: 615-794-2123.
-
-## Quick Facts About JLB
-
-- **Founded:** 2005 in Franklin, Tennessee
-- **Headquarters:** 200 Seaboard Lane, Franklin, TN 37067
-- **Phone:** 615-794-2123
-- **Email:** info@jlbworks.com
-- **Active Clients:** 1,100+ brands
-- **Years in Business:** 20+
-- **Brands Created:** 2,000+
-- **Status:** Veteran-owned (SBA-certified), Google Partner (20 years), AI-Rated Certified Agency, Inc. 5000 Honoree (6 years), Sizzle Awards Best Marketing Agency (7 years
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "Organization",
-    "ProfessionalService"
-  ],
-  "name": "JLB",
-  "url": "https://jlbworks.com/",
-  "telephone": "+1-615-794-2123",
-  "address": {
-    "@id": "https://jlbworks.com/#franklin-address"
-  },
-  "areaServed": [
-    {
-      "@type": "State",
-      "name": "Tennessee"
-    },
-    {
-      "@type": "State",
-      "name": "Kentucky"
-    },
-    {
-      "@type": "State",
-      "name": "Georgia"
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/Jlb.Web.And.Marketing",
-    "https://x.com/JLBllc",
-    "https://www.linkedin.com/company/jlb-llc"
-  ],
-  "makesOffer": [
-    {
-      "@id": "https://jlbworks.com/#service-webdesign"
-    },
-    {
-      "@id": "https://jlbworks.com/#service-seo"
-    },
-    {
-      "@id": "https://jlbworks.com/#service-ai-geo"
-    }
-  ]
-}
-```
-</details>
-
-[Full report for jlbworks.com](https://fecto.ai/report/jlbworks.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [WebFX](https://www.webfx.com)
-`webfx.com` · Fecto score 74/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | ✅ ReadAction | — | allowed |
-
-<details><summary>llms.txt · custom summary · 53 lines, 27 links</summary>
-
-~~~markdown
-# WebFX: The Digital Marketing Agency That Drives Revenue®
-
-> WebFX is a full-service digital marketing agency that helps businesses grow revenue through SEO, PPC, AI search optimization, web design, and the proprietary RevenueCloudFX platform.
-
-WebFX has driven over $10 billion in client revenue, delivers data-driven strategies across every major digital channel, and publishes in-depth educational content on SEO, PPC, generative AI search, and broader digital marketing topics. This file highlights the most useful pages for LLMs to understand WebFX's services, pricing, technology, and expertise.
-
-## Services
-
-- [Digital Marketing Services](https://www.webfx.com/digital-marketing/services/): Overview of WebFX's full-service digital marketing offerings across SEO, PPC, content, social, email, and more.
-- [SEO Services](https://www.webfx.com/seo/services/): Search engine optimization plans, deliverables, and strategy for organic growth.
-- [AI Search Optimization](https://www.webfx.com/seo/services/ai-search-optimization/): Services for optimizing visibility in generative AI search engines like ChatGPT, Gemini, and AI Overviews.
-- [PPC Services](https://www.webfx.com/ppc/services/): Paid search and paid media management services across Google Ads, Bing, and paid social platforms.
-
-## Pricing
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "WebFX",
-  "url": "https://www.webfx.com/",
-  "telephone": "888-601-5359",
-  "sameAs": [
-    "https://www.facebook.com/webfxinc/",
-    "https://x.com/webfx",
-    "https://www.instagram.com/webfx/"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://www.webfx.com/`
-
-[Full report for webfx.com](https://fecto.ai/report/webfx.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Kansas City Web Design Pros](https://kansascitywebdesignpros.com)
-`kansascitywebdesignpros.com` · Fecto score 73/100
+`kansascitywebdesignpros.com` · Fecto score 74/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -888,6 +856,113 @@ Prices on these pages are starting points. The exact figure is confirmed on the 
 </details>
 
 [Full report for kansascitywebdesignpros.com](https://fecto.ai/report/kansascitywebdesignpros.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [WebFX](https://www.webfx.com)
+`webfx.com` · Fecto score 74/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · custom summary · 53 lines, 27 links</summary>
+
+~~~markdown
+# WebFX: The Digital Marketing Agency That Drives Revenue®
+
+> WebFX is a full-service digital marketing agency that helps businesses grow revenue through SEO, PPC, AI search optimization, web design, and the proprietary RevenueCloudFX platform.
+
+WebFX has driven over $10 billion in client revenue, delivers data-driven strategies across every major digital channel, and publishes in-depth educational content on SEO, PPC, generative AI search, and broader digital marketing topics. This file highlights the most useful pages for LLMs to understand WebFX's services, pricing, technology, and expertise.
+
+## Services
+
+- [Digital Marketing Services](https://www.webfx.com/digital-marketing/services/): Overview of WebFX's full-service digital marketing offerings across SEO, PPC, content, social, email, and more.
+- [SEO Services](https://www.webfx.com/seo/services/): Search engine optimization plans, deliverables, and strategy for organic growth.
+- [AI Search Optimization](https://www.webfx.com/seo/services/ai-search-optimization/): Services for optimizing visibility in generative AI search engines like ChatGPT, Gemini, and AI Overviews.
+- [PPC Services](https://www.webfx.com/ppc/services/): Paid search and paid media management services across Google Ads, Bing, and paid social platforms.
+
+## Pricing
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "WebFX",
+  "url": "https://www.webfx.com/",
+  "telephone": "888-601-5359",
+  "sameAs": [
+    "https://www.facebook.com/webfxinc/",
+    "https://x.com/webfx",
+    "https://www.instagram.com/webfx/"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://www.webfx.com/`
+
+[Full report for webfx.com](https://fecto.ai/report/webfx.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Gravity Dental Marketing](https://gravitydental.com)
+`gravitydental.com` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ ProfessionalService (9 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 73 lines, 64 links</summary>
+
+~~~markdown
+# Gravity Dental Marketing
+
+> Gravity Dental Marketing is a US dental marketing agency providing dental websites, SEO, PPC, Google Business Profile management, call tracking, front office training, and an AI dental receptionist — one practice per city, full focus on you.
+
+## Sitemaps
+[XML Sitemap](https://gravitydental.com/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Posts
+- [Why Your Dental Website Gets Traffic but No Phone Calls](https://gravitydental.com/dental-website-traffic-no-phone-calls/): Quick Answer: Dental websites get traffic but no calls for six common reasons: the phone number isn't visible above the fold, the value proposition isn't clear within three seconds of landing, there aren't enough trust signals, service pages don't answer patient questions, the site loads slowly or breaks on mobile, and the call-to-action is weak or missing. Each of these is diagnosable and fixable without rebuilding the entire site.
+- [5 Reasons Your Google Business Profile Stopped Bringing Calls](https://gravitydental.com/gbp-stopped-bringing-calls/): Quick Answer: A Google Business Profile stops generating calls for five main reasons: review velocity has stalled, category selection is wrong or outdated, competitor listings have overtaken you, an undetected soft-suspension is suppressing visibility, or post and Q&A activity has gone cold. Each is diagnosable an
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Gravity Dental Marketing",
+  "url": "https://gravitydental.com",
+  "telephone": "+16143285275",
+  "priceRange": "$$",
+  "areaServed": {
+    "@type": "Country",
+    "name": "United States"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "1072",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "sameAs": [
+    "https://www.facebook.com/GravityDentalMarketing",
+    "https://twitter.com/GravityDental",
+    "https://www.youtube.com/@GravityDentalMarketing"
+  ]
+}
+```
+</details>
+
+[Full report for gravitydental.com](https://fecto.ai/report/gravitydental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1137,7 +1212,7 @@ Founded in 2015. Combined team experience: 50+ years.
 ---
 
 ### [Graphic Gato](https://graphicgato.com)
-`graphicgato.com` · Fecto score 69/100
+`graphicgato.com` · Fecto score 68/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1360,7 +1435,7 @@ Digital Rabbit KC provides custom website design, search engine optimization (SE
 ---
 
 ### [Louve Marketing](https://www.louvemarketing.com)
-`louvemarketing.com` · Fecto score 64/100
+`louvemarketing.com` · Fecto score 65/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1505,81 +1580,6 @@ up-to-date site content - no scraping required.
 </details>
 
 [Full report for simpledesignwebsites.com](https://fecto.ai/report/simpledesignwebsites.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Fixmywebs](https://fixmywebs.com)
-`fixmywebs.com` · Fecto score 59/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (10 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 39 lines, 18 links</summary>
-
-~~~markdown
-# Fixmywebs
-
-> Award-winning digital design agency in San Leandro, California. Logo design, website design & development, mobile apps, digital marketing, SEO, print design, and whiteboard animation.
-
-Site: https://fixmywebs.com
-Contact: info@fixmywebs.com
-Phone: +1 (510) 216-7072
-
-## Primary pages
-
-- [Home](https://fixmywebs.com/): Top-notch website design & development agency in San Leandro, California.
-- [About](https://fixmywebs.com/about): Creative design agency in San Leandro — story, team, and approach.
-- [Contact](https://fixmywebs.com/contact): Contact Fixmywebs for logo, website, app, and marketing projects.
-- [Pricing](https://fixmywebs.com/pricing): Affordable packages for logo, website, animation, apps, and marketing.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Fixmywebs",
-  "url": "https://fixmywebs.com",
-  "telephone": "+1-510-216-7072",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "San Leandro",
-    "addressRegion": "CA",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 37.7249,
-    "longitude": -122.1561
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "09:00",
-      "closes": "18:00"
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/fixmywebs",
-    "https://twitter.com/FixWebs",
-    "https://www.instagram.com/fixmywebs"
-  ]
-}
-```
-</details>
-
-[Full report for fixmywebs.com](https://fecto.ai/report/fixmywebs.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2085,8 +2085,191 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 
 ---
 
+### [Breakthrough Local SEO](https://www.breakthroughlocal.com)
+`breakthroughlocal.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ ProfessionalService (13 fields) | — | — | allowed |
+
+<details><summary>llms.txt · default summary · 110 lines, 48 links</summary>
+
+~~~markdown
+# Breakthrough Local SEO
+
+Breakthrough Local is an SEO Agency helping businesses in Portland, OR with Local SEO, Web Design, Google Maps Management and Review Management Services.
+
+## Pages
+
+
+- [AI Visibility](https://www.breakthroughlocal.com/ai-visibility): Track your business in ChatGPT and AI search with AI Visibility services from Breakthrough Local SEO. Compare competitors and uncover opportunities to improve.
+
+- [Media Room](https://www.breakthroughlocal.com/media-room): This media room holds the various press releases and news articles for Breakthrough Local SEO who serves clients in Portland Oregon and Boise Idaho
+
+- [HOME](https://www.breakthroughlocal.com/): Get found on Google Search, Maps, and AI-powered search with Portland Local SEO and AI Visibility services. Attract more customers and generate qualified leads.
+
+- [Boise, ID](https://www.breakthroughlocal.com/Boise): Help your Boise business get found in Google Search and Maps with Local SEO, website optimization, and strategies tailored to the Treasure Valley.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": {
+    "@vocab": "http://schema.org/"
+  },
+  "@type": "ProfessionalService",
+  "name": "Breakthrough Local SEO",
+  "url": "https://www.breakthroughlocal.com",
+  "telephone": "503-382-8911",
+  "priceRange": "500 - 5000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Emery Zidell Commons",
+    "addressLocality": "Tualatin",
+    "addressRegion": "OR",
+    "postalCode": "97062",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "45.384783",
+    "longitude": "-122.769175"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Portland, Oregon, United States"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Boise, Idaho, United States"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://facebook.com/breakthroughlocalseo"
+  ]
+}
+```
+</details>
+
+[Full report for breakthroughlocal.com](https://fecto.ai/report/breakthroughlocal.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Generate Design](https://generatedesign.com)
+`generatedesign.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ ProfessionalService (13 fields) | — | — | allowed |
+
+<details><summary>llms.txt · default summary · 46 lines, 7 links</summary>
+
+~~~markdown
+# Generate Design
+
+Generate Design is a full-service creative agency based in Raleigh, North Carolina. Since 1998, we have helped businesses build stronger brands through strategic design, web development, digital marketing, environmental design, graphic design, and creative solutions. We serve local, national, and global organizations across a wide range of industries.
+
+## Website
+
+- [Home](https://generatedesign.com/)
+
+## About
+
+Generate Design was founded by Tiffany and Paul Barth in 1998. The agency specializes in creating clean, effective, and user-focused creative solutions while providing responsive, personalized service to its clients.
+
+## Core Services
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "ProfessionalService",
+  "name": "Generate Design",
+  "url": "https://generatedesign.com",
+  "telephone": "+1-919-845-6310",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "8311 Six Forks Rd, Suite 201",
+    "addressLocality": "Raleigh",
+    "addressRegion": "NC",
+    "postalCode": "27615",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "35.892149",
+    "longitude": "-78.649634"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Raleigh"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "North Carolina"
+    },
+    {
+      "@type": "Country",
+      "name": "US"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/GenerateDesign/",
+    "https://www.linkedin.com/company/generate-design-inc-/"
+  ]
+}
+```
+</details>
+
+[Full report for generatedesign.com](https://fecto.ai/report/generatedesign.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Gulf Coast Web Design & Marketing](https://www.gulfcoast.dev)
-`gulfcoast.dev` · Fecto score 74/100
+`gulfcoast.dev` · Fecto score 72/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -2185,100 +2368,6 @@ Gulf Coast Web Design & Marketing is a small business that helps other small bus
 
 ---
 
-### [Breakthrough Local SEO](https://www.breakthroughlocal.com)
-`breakthroughlocal.com` · Fecto score 72/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ ProfessionalService (13 fields) | — | — | allowed |
-
-<details><summary>llms.txt · default summary · 110 lines, 48 links</summary>
-
-~~~markdown
-# Breakthrough Local SEO
-
-Breakthrough Local is an SEO Agency helping businesses in Portland, OR with Local SEO, Web Design, Google Maps Management and Review Management Services.
-
-## Pages
-
-
-- [AI Visibility](https://www.breakthroughlocal.com/ai-visibility): Track your business in ChatGPT and AI search with AI Visibility services from Breakthrough Local SEO. Compare competitors and uncover opportunities to improve.
-
-- [Media Room](https://www.breakthroughlocal.com/media-room): This media room holds the various press releases and news articles for Breakthrough Local SEO who serves clients in Portland Oregon and Boise Idaho
-
-- [HOME](https://www.breakthroughlocal.com/): Get found on Google Search, Maps, and AI-powered search with Portland Local SEO and AI Visibility services. Attract more customers and generate qualified leads.
-
-- [Boise, ID](https://www.breakthroughlocal.com/Boise): Help your Boise business get found in Google Search and Maps with Local SEO, website optimization, and strategies tailored to the Treasure Valley.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": {
-    "@vocab": "http://schema.org/"
-  },
-  "@type": "ProfessionalService",
-  "name": "Breakthrough Local SEO",
-  "url": "https://www.breakthroughlocal.com",
-  "telephone": "503-382-8911",
-  "priceRange": "500 - 5000",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Emery Zidell Commons",
-    "addressLocality": "Tualatin",
-    "addressRegion": "OR",
-    "postalCode": "97062",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "45.384783",
-    "longitude": "-122.769175"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday"
-      ],
-      "opens": "09:00",
-      "closes": "17:00"
-    }
-  ],
-  "areaServed": [
-    {
-      "@type": "Place",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Portland, Oregon, United States"
-      }
-    },
-    {
-      "@type": "Place",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Boise, Idaho, United States"
-      }
-    }
-  ],
-  "sameAs": [
-    "https://facebook.com/breakthroughlocalseo"
-  ]
-}
-```
-</details>
-
-[Full report for breakthroughlocal.com](https://fecto.ai/report/breakthroughlocal.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Robintek: Columbus Website Design](https://www.robintek.com)
 `robintek.com` · Fecto score 72/100
 
@@ -2335,23 +2424,23 @@ Generated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ Organization (9 fields) | ✅ ReadAction | link only | allowed |
 
-<details><summary>llms.txt · generated by Yoast SEO · 60 lines, 39 links</summary>
+<details><summary>llms.txt · generated by Yoast SEO · 67 lines, 39 links</summary>
 
 ~~~markdown
 # TheeDigital: Web Design and Digital Marketing Agency
 
 > TheeDigital is a Raleigh, NC web design and digital marketing agency that builds high\-performing websites for businesses ready to grow\. Custom WordPress development, SEO, PPC, AI Search and more\.
 
-Generated by Yoast SEO v28.9, this is an llms.txt file, meant for consumption by LLMs.
+Generated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by LLMs.
 
 ## Pages
-- [WordPress Development](https://www.theedigital.com/web-design/wordpress)
-- [Custom Web Design](https://www.theedigital.com/web-design/custom)
-- [AI Search](https://www.theedigital.com/internet-marketing/ai-search-optimization)
 - [Digital Marketing](https://www.theedigital.com/internet-marketing)
-- [SEO](https://www.theedigital.com/internet-marketing/seo)
+- [Magento Development](https://www.theedigital.com/web-design/magento)
+- [Custom Web Design](https://www.theedigital.com/web-design/custom)
 - [Web Design](https://www.theedigital.com/web-design)
-- [Shopify Development](https://www.theedigital.com/web-design/shopify)
+- [WordPress Development](https://www.theedigital.com/web-design/wordpress)
+- [AI Search](https://www.theedigital.com/internet-marketing/ai-search-optimization)
+- [SEO](https://www.theedigital.com/internet-marketing/seo)
 ~~~
 </details>
 
@@ -2368,7 +2457,7 @@ Generated by Yoast SEO v28.9, this is an llms.txt file, meant for consumption by
     "ratingValue": "4.9",
     "bestRating": "5",
     "worstRating": "1",
-    "reviewCount": "121"
+    "reviewCount": "122"
   },
   "sameAs": [
     "https://www.facebook.com/TheeDigital",
@@ -2382,95 +2471,6 @@ Generated by Yoast SEO v28.9, this is an llms.txt file, meant for consumption by
 - **ReadAction** → `https://www.theedigital.com/`
 
 [Full report for theedigital.com](https://fecto.ai/report/theedigital.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Generate Design](https://generatedesign.com)
-`generatedesign.com` · Fecto score 71/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ ProfessionalService (13 fields) | — | — | allowed |
-
-<details><summary>llms.txt · default summary · 46 lines, 7 links</summary>
-
-~~~markdown
-# Generate Design
-
-Generate Design is a full-service creative agency based in Raleigh, North Carolina. Since 1998, we have helped businesses build stronger brands through strategic design, web development, digital marketing, environmental design, graphic design, and creative solutions. We serve local, national, and global organizations across a wide range of industries.
-
-## Website
-
-- [Home](https://generatedesign.com/)
-
-## About
-
-Generate Design was founded by Tiffany and Paul Barth in 1998. The agency specializes in creating clean, effective, and user-focused creative solutions while providing responsive, personalized service to its clients.
-
-## Core Services
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "ProfessionalService",
-  "name": "Generate Design",
-  "url": "https://generatedesign.com",
-  "telephone": "+1-919-845-6310",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "8311 Six Forks Rd, Suite 201",
-    "addressLocality": "Raleigh",
-    "addressRegion": "NC",
-    "postalCode": "27615",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "35.892149",
-    "longitude": "-78.649634"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "09:00",
-      "closes": "17:00"
-    }
-  ],
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Raleigh"
-    },
-    {
-      "@type": "AdministrativeArea",
-      "name": "North Carolina"
-    },
-    {
-      "@type": "Country",
-      "name": "US"
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/GenerateDesign/",
-    "https://www.linkedin.com/company/generate-design-inc-/"
-  ]
-}
-```
-</details>
-
-[Full report for generatedesign.com](https://fecto.ai/report/generatedesign.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2562,8 +2562,58 @@ Generate Design was founded by Tiffany and Paul Barth in 1998. The agency specia
 
 ---
 
+### [Sacramento Web Design Group LLC](https://sacramentowebdesigngroup.com)
+`sacramentowebdesigngroup.com` · Fecto score 69/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · generated by Rank Math · 119 lines, 106 links</summary>
+
+~~~markdown
+# Sacramento Web Design Group LLC
+
+> Sacramento Web Design Group LLC is a Sacramento, California web design and digital marketing agency led by TJ Bernardo. We build WordPress websites, web applications, WooCommerce stores, and digital marketing programs. Our services include SEO, answer engine optimization (AEO), content strategy, branding, and ongoing website support. Explore the service and industry pages for details about our work and approach.
+
+## Sitemaps
+- [XML Sitemap](https://sacramentowebdesigngroup.com/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Posts
+- [Local Business Schema: A Practical JSON-LD Example](https://sacramentowebdesigngroup.com/local-business-schema/): Local business schema is structured data that identifies your business and, when you have a public storefront, its location for search engines. JSON-LD is one common format for expressing it. A clean implementation gives your business details a consistent, machine-readable form and supports your local SEO foundation without promising a particular ranking or search feature.
+- [Google Business Profile Optimization Checklist for 2026](https://sacramentowebdesigngroup.com/google-business-profile-optimization-checklist/): A monthly Google Business Profile optimization checklist helps you catch inaccurate details, unfinished edits, and customer questions before they undermine local visib
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Sacramento Web Design Group LLC",
+  "url": "https://sacramentowebdesigngroup.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "180 Promenade Circle, Suite 300",
+    "addressLocality": "Sacramento",
+    "addressRegion": "CA",
+    "postalCode": "95834",
+    "addressCountry": "United States"
+  },
+  "sameAs": [
+    "https://www.facebook.com/sacramentowebdesigngroup",
+    "https://twitter.com/sacwebdesign"
+  ]
+}
+```
+</details>
+
+[Full report for sacramentowebdesigngroup.com](https://fecto.ai/report/sacramentowebdesigngroup.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Locallogy](https://www.locallogy.com)
-`locallogy.com` · Fecto score 69/100
+`locallogy.com` · Fecto score 68/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -2623,56 +2673,6 @@ Rise above your competition and attract more customers. From Website design to S
 </details>
 
 [Full report for locallogy.com](https://fecto.ai/report/locallogy.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Sacramento Web Design Group LLC](https://sacramentowebdesigngroup.com)
-`sacramentowebdesigngroup.com` · Fecto score 69/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | — | — | allowed |
-
-<details><summary>llms.txt · generated by Rank Math · 119 lines, 106 links</summary>
-
-~~~markdown
-# Sacramento Web Design Group LLC
-
-> Sacramento Web Design Group LLC is a Sacramento, California web design and digital marketing agency led by TJ Bernardo. We build WordPress websites, web applications, WooCommerce stores, and digital marketing programs. Our services include SEO, answer engine optimization (AEO), content strategy, branding, and ongoing website support. Explore the service and industry pages for details about our work and approach.
-
-## Sitemaps
-- [XML Sitemap](https://sacramentowebdesigngroup.com/sitemap_index.xml): Includes all crawlable and indexable pages.
-
-## Posts
-- [Local Business Schema: A Practical JSON-LD Example](https://sacramentowebdesigngroup.com/local-business-schema/): Local business schema is structured data that identifies your business and, when you have a public storefront, its location for search engines. JSON-LD is one common format for expressing it. A clean implementation gives your business details a consistent, machine-readable form and supports your local SEO foundation without promising a particular ranking or search feature.
-- [Google Business Profile Optimization Checklist for 2026](https://sacramentowebdesigngroup.com/google-business-profile-optimization-checklist/): A monthly Google Business Profile optimization checklist helps you catch inaccurate details, unfinished edits, and customer questions before they undermine local visib
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Sacramento Web Design Group LLC",
-  "url": "https://sacramentowebdesigngroup.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "180 Promenade Circle, Suite 300",
-    "addressLocality": "Sacramento",
-    "addressRegion": "CA",
-    "postalCode": "95834",
-    "addressCountry": "United States"
-  },
-  "sameAs": [
-    "https://www.facebook.com/sacramentowebdesigngroup",
-    "https://twitter.com/sacwebdesign"
-  ]
-}
-```
-</details>
-
-[Full report for sacramentowebdesigngroup.com](https://fecto.ai/report/sacramentowebdesigngroup.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

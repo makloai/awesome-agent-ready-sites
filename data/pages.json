@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "repo": "https://github.com/makloai/awesome-agent-ready-sites",
  "total": {
   "checked": 1185,
   "reachable": 1066,
-  "listed": 425,
+  "listed": 426,
   "pct": {
    "businessRecord": 65,
    "declaredAction": 2,
@@ -19,12 +19,12 @@
   "counts": {
    "checked": 1185,
    "reachable": 1066,
-   "listed": 425,
-   "llmsTxt": 555,
+   "listed": 426,
+   "llmsTxt": 556,
    "llmsGenerated": 155,
    "businessRecord": 691,
    "declaredAction": 26,
-   "bookingProvider": 139,
+   "bookingProvider": 140,
    "blocksAi": 104,
    "blockedByRobots": 33,
    "blockedByServer": 92,
@@ -598,6 +598,21 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#msp-plumbing-heating-air"
     },
     {
+     "name": "Horizon",
+     "domain": "horizonservices.com",
+     "url": "https://www.horizonservices.com",
+     "industry": "home-services",
+     "businessType": "Organization",
+     "fields": 6,
+     "actions": [],
+     "providers": [
+      "ServiceTitan"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 77,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#horizon"
+    },
+    {
      "name": "Sky Heating, AC, Plumbing & Electrical",
      "domain": "skyheating.com",
      "url": "https://skyheating.com",
@@ -611,21 +626,6 @@
      "llmsTxt": true,
      "fectoScore": 77,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#sky-heating-ac-plumbing--electrical"
-    },
-    {
-     "name": "Horizon",
-     "domain": "horizonservices.com",
-     "url": "https://www.horizonservices.com",
-     "industry": "home-services",
-     "businessType": "Organization",
-     "fields": 6,
-     "actions": [],
-     "providers": [
-      "ServiceTitan"
-     ],
-     "llmsTxt": true,
-     "fectoScore": 76,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#horizon"
     },
     {
      "name": "Cundiff Heating and Air Conditioning",
@@ -697,7 +697,7 @@
    "businessTypes": [
     [
      "Organization",
-     49
+     48
     ],
     [
      "LocalBusiness",
@@ -709,7 +709,7 @@
     ],
     [
      "MedicalOrganization",
-     6
+     7
     ],
     [
      "ProfessionalService",
@@ -723,7 +723,7 @@
    "fieldCoverage": [
     [
      "address",
-     65
+     66
     ],
     [
      "telephone",
@@ -755,7 +755,7 @@
     ],
     [
      "description",
-     36
+     37
     ],
     [
      "image",
@@ -1293,11 +1293,11 @@
    "name": "SaaS and developer tools",
    "checked": 552,
    "reachable": 506,
-   "listed": 225,
+   "listed": 226,
    "pct": {
     "businessRecord": 56,
     "declaredAction": 2,
-    "bookingProvider": 8,
+    "bookingProvider": 9,
     "blocksAi": 6,
     "blockedByRobots": 3,
     "blockedByServer": 4,
@@ -1308,12 +1308,12 @@
    "counts": {
     "checked": 552,
     "reachable": 506,
-    "listed": 225,
-    "llmsTxt": 358,
+    "listed": 226,
+    "llmsTxt": 359,
     "llmsGenerated": 69,
     "businessRecord": 281,
     "declaredAction": 11,
-    "bookingProvider": 43,
+    "bookingProvider": 44,
     "blocksAi": 29,
     "blockedByRobots": 16,
     "blockedByServer": 20,
@@ -1390,7 +1390,7 @@
    "providers": [
     [
      "Cal.com",
-     23
+     24
     ],
     [
      "Calendly",
@@ -1516,17 +1516,17 @@
  "providers": {
   "cal-com": {
    "name": "Cal.com",
-   "sites": 32,
+   "sites": 33,
    "counts": {
-    "businessRecord": 25,
+    "businessRecord": 26,
     "declaredAction": 1,
-    "aiAllowed": 27,
-    "llmsTxt": 27
+    "aiAllowed": 28,
+    "llmsTxt": 28
    },
    "industries": [
     [
      "saas-and-dev-tools",
-     23
+     24
     ],
     [
      "agencies-and-consultants",
@@ -1542,10 +1542,10 @@
     ]
    ],
    "pct": {
-    "businessRecord": 78,
+    "businessRecord": 79,
     "declaredAction": 3,
-    "aiAllowed": 84,
-    "llmsTxt": 84
+    "aiAllowed": 85,
+    "llmsTxt": 85
    },
    "examples": [
     {
@@ -1794,6 +1794,21 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#msp-plumbing-heating-air"
     },
     {
+     "name": "Horizon",
+     "domain": "horizonservices.com",
+     "url": "https://www.horizonservices.com",
+     "industry": "home-services",
+     "businessType": "Organization",
+     "fields": 6,
+     "actions": [],
+     "providers": [
+      "ServiceTitan"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 77,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#horizon"
+    },
+    {
      "name": "Sky Heating, AC, Plumbing & Electrical",
      "domain": "skyheating.com",
      "url": "https://skyheating.com",
@@ -1807,21 +1822,6 @@
      "llmsTxt": true,
      "fectoScore": 77,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#sky-heating-ac-plumbing--electrical"
-    },
-    {
-     "name": "Horizon",
-     "domain": "horizonservices.com",
-     "url": "https://www.horizonservices.com",
-     "industry": "home-services",
-     "businessType": "Organization",
-     "fields": 6,
-     "actions": [],
-     "providers": [
-      "ServiceTitan"
-     ],
-     "llmsTxt": true,
-     "fectoScore": 76,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#horizon"
     },
     {
      "name": "Cundiff Heating and Air Conditioning",
@@ -4144,6 +4144,95 @@
      "businessRecord": 56,
      "declaredAction": 2,
      "bookingProvider": 8,
+     "blocksAi": 6,
+     "blockedByRobots": 3,
+     "blockedByServer": 4,
+     "llmsTxt": 71,
+     "llmsGenerated": 19,
+     "sitemap": 90
+    }
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "industries": {
+    "dental": {
+     "reachable": 118,
+     "businessRecord": 78,
+     "declaredAction": 3,
+     "bookingProvider": 13,
+     "blocksAi": 20,
+     "blockedByRobots": 6,
+     "blockedByServer": 20,
+     "llmsTxt": 32,
+     "llmsGenerated": 47,
+     "sitemap": 93
+    },
+    "legal": {
+     "reachable": 68,
+     "businessRecord": 84,
+     "declaredAction": 1,
+     "bookingProvider": 6,
+     "blocksAi": 13,
+     "blockedByRobots": 1,
+     "blockedByServer": 13,
+     "llmsTxt": 43,
+     "llmsGenerated": 52,
+     "sitemap": 99
+    },
+    "home-services": {
+     "reachable": 70,
+     "businessRecord": 69,
+     "declaredAction": 1,
+     "bookingProvider": 40,
+     "blocksAi": 7,
+     "blockedByRobots": 0,
+     "blockedByServer": 7,
+     "llmsTxt": 46,
+     "llmsGenerated": 41,
+     "sitemap": 97
+    },
+    "health-and-wellness": {
+     "reachable": 125,
+     "businessRecord": 70,
+     "declaredAction": 2,
+     "bookingProvider": 6,
+     "blocksAi": 11,
+     "blockedByRobots": 2,
+     "blockedByServer": 10,
+     "llmsTxt": 32,
+     "llmsGenerated": 40,
+     "sitemap": 98
+    },
+    "restaurants-and-hospitality": {
+     "reachable": 60,
+     "businessRecord": 45,
+     "declaredAction": 10,
+     "bookingProvider": 45,
+     "blocksAi": 5,
+     "blockedByRobots": 0,
+     "blockedByServer": 5,
+     "llmsTxt": 12,
+     "llmsGenerated": 0,
+     "sitemap": 88
+    },
+    "agencies-and-consultants": {
+     "reachable": 119,
+     "businessRecord": 82,
+     "declaredAction": 0,
+     "bookingProvider": 13,
+     "blocksAi": 17,
+     "blockedByRobots": 6,
+     "blockedByServer": 15,
+     "llmsTxt": 43,
+     "llmsGenerated": 47,
+     "sitemap": 97
+    },
+    "saas-and-dev-tools": {
+     "reachable": 506,
+     "businessRecord": 56,
+     "declaredAction": 2,
+     "bookingProvider": 9,
      "blocksAi": 6,
      "blockedByRobots": 3,
      "blockedByServer": 4,

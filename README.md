@@ -4,7 +4,7 @@ Real websites that AI assistants can read, understand and act on, sorted by indu
 
 A bot re-checks the list every day, so entries come and go as sites change.
 
-**Updated 2026-12-23 · 1185 sites checked · 425 listed**
+**Updated 2026-12-24 · 1185 sites checked · 426 listed**
 
 People now ask ChatGPT, Claude, Gemini and Perplexity to find a dentist, a lawyer or a plumber, and more and more often to book one. The assistant can only recommend what it can read, and can only book what it can find a way to book. Most advice on this is abstract. This list is the concrete version: what the sites that get it right actually publish.
 
@@ -32,8 +32,8 @@ A site is listed when it lets AI crawlers in and shows at least two of the first
 | [Health and wellness](industries/health-and-wellness.md) | 139 | 36 | 32% | 40% | 70% | 2% | 6% | 11% |
 | [Restaurants and hospitality](industries/restaurants-and-hospitality.md) | 76 | 21 | 12% | 0% | 45% | 10% | 45% | 5% |
 | [Agencies and consultants](industries/agencies-and-consultants.md) | 127 | 40 | 43% | 47% | 82% | 0% | 13% | 17% |
-| [SaaS and developer tools](industries/saas-and-dev-tools.md) | 552 | 225 | 71% | 19% | 56% | 2% | 8% | 6% |
-| **All** | 1185 | 425 | 52% | 28% | 65% | 2% | 13% | 10% |
+| [SaaS and developer tools](industries/saas-and-dev-tools.md) | 552 | 226 | 71% | 19% | 56% | 2% | 9% | 6% |
+| **All** | 1185 | 426 | 52% | 28% | 65% | 2% | 13% | 10% |
 
 These are the sites in [`data/candidates`](data/candidates), not a random sample. Dental and agency sites are mostly independent businesses in mid-size US cities; SaaS sites come largely from an llms.txt directory, so their llms.txt share runs high. *Auto-generated* is the share of llms.txt files signed by an SEO plugin (Rank Math, Yoast, AIOSEO) or still carrying a default summary.
 
@@ -45,8 +45,8 @@ These are the sites in [`data/candidates`](data/candidates), not a random sample
 | [Chaval](industries/restaurants-and-hospitality.md#chaval) | Restaurants and hospitality | ✅ | ✅ | ✅ | Resy |
 | [Automatic Climate](industries/home-services.md#automatic-climate) | Home services | ✅ | ✅ | — | ServiceTitan |
 | [MSP Plumbing Heating Air](industries/home-services.md#msp-plumbing-heating-air) | Home services | ✅ | ✅ | — | ServiceTitan |
-| [Sky Heating, AC, Plumbing & Electrical](industries/home-services.md#sky-heating-ac-plumbing--electrical) | Home services | ✅ | ✅ | — | ServiceTitan |
 | [Horizon](industries/home-services.md#horizon) | Home services | ✅ | ✅ | — | ServiceTitan |
+| [Sky Heating, AC, Plumbing & Electrical](industries/home-services.md#sky-heating-ac-plumbing--electrical) | Home services | ✅ | ✅ | — | ServiceTitan |
 | [Sheyenne Dental](industries/dental.md#sheyenne-dental) | Dental | ✅ | ✅ | ✅ | — |
 | [Parkway Dental](industries/dental.md#parkway-dental) | Dental | ✅ | ✅ | — | NexHealth |
 | [Bowers & Oki Family Dentistry](industries/dental.md#bowers--oki-family-dentistry) | Dental | ✅ | ✅ | — | Flex Dental |
@@ -56,6 +56,7 @@ These are the sites in [`data/candidates`](data/candidates), not a random sample
 
 ## Newly listed
 
+- [Clay](industries/saas-and-dev-tools.md#clay) · SaaS and developer tools · 2026-12-24
 - [Wilson Ratledge, PLLC](industries/legal.md#wilson-ratledge-pllc) · Legal · 2026-12-20
 - [WamsleyLaw](industries/legal.md#wamsleylaw) · Legal · 2026-12-20
 - [Santacafe](industries/restaurants-and-hospitality.md#santacafe) · Restaurants and hospitality · 2026-12-20
@@ -63,7 +64,6 @@ These are the sites in [`data/candidates`](data/candidates), not a random sample
 - [Soderlin Plumbing, Heating & Air Conditioning](industries/home-services.md#soderlin-plumbing-heating--air-conditioning) · Home services · 2026-12-20
 - [Paloma](industries/restaurants-and-hospitality.md#paloma) · Restaurants and hospitality · 2026-12-20
 - [Triangle Divorce Lawyers](industries/legal.md#triangle-divorce-lawyers) · Legal · 2026-12-20
-- [Joseph&#39;s Culinary Pub](industries/restaurants-and-hospitality.md#joseph39s-culinary-pub) · Restaurants and hospitality · 2026-12-20
 
 ## Guides
 

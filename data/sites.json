@@ -3604,7 +3604,7 @@
  "amandadohertypress.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:02.259Z",
-  "lastChecked": "2026-12-09T13:59:02.259Z",
+  "lastChecked": "2026-12-24T19:32:35.047Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -3672,7 +3672,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:02.259Z"
+   "collectedAt": "2026-12-24T19:32:35.047Z"
   },
   "fecto": null
  },
@@ -6017,7 +6017,7 @@
  "attio.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:03.542Z",
-  "lastChecked": "2026-12-09T13:59:03.542Z",
+  "lastChecked": "2026-12-24T19:32:34.895Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:03.542Z",
   "signals": {
@@ -6055,7 +6055,7 @@
     "lines": 108,
     "generator": null,
     "handwritten": true,
-    "excerpt": "# Attio\n> Attio is an AI-native CRM platform built for startups and builders, that lets startup teams unify customer data, automate workflows and build custom solutions to improve their operations.\n\n## Product\n- Over 80,000 startups trust Attio as the next-gen CRM platform with built-in data, automation, reporting and AI.\n- [AI-powered features](https://attio.com/platform/ai/llms.txt): Become an AI-native team. Embed generative AI to transform data, run research agents and accelerate Go-To-Market (GTM) tasks.\n- [Automations & workflows](https://attio.com/platform/automations/llms.txt): Create AI-powered automations that supercharge startup operations.\n- [Data structure & syncing](https://attio.com/platform/data/llms.txt): The most customizable and flexible data model in CRM. Model custom objects, enrich records and unify data via integrations.\n- [Reporting](https://attio.com/platform/reporting/llms.txt): Build flexible bar, line, pie and funnel charts from millions of data points.\n\n## Customers\nAttio is favoured by 80,000 top startups, venture capital firms and companies. Examples:\n- Lovable\n- Coca Cola"
+    "excerpt": "# Attio\n> Attio is an AI-native CRM platform built for startups and builders, that lets startup teams unify customer data, automate workflows and build custom solutions to improve their operations.\n\n## Product\n- Over 36,000 teams trust Attio as the next-gen CRM platform with built-in data, automation, reporting and AI.\n- [AI-powered features](https://attio.com/platform/ai/llms.txt): Become an AI-native team. Embed generative AI to transform data, run research agents and accelerate Go-To-Market (GTM) tasks.\n- [Automations & workflows](https://attio.com/platform/automations/llms.txt): Create AI-powered automations that supercharge startup operations.\n- [Data structure & syncing](https://attio.com/platform/data/llms.txt): The most customizable and flexible data model in CRM. Model custom objects, enrich records and unify data via integrations.\n- [Reporting](https://attio.com/platform/reporting/llms.txt): Build flexible bar, line, pie and funnel charts from millions of data points.\n\n## Customers\nAttio is favoured by 36,000+ top startups, venture capital firms and companies. Examples:\n- Lovable\n- Coca Cola"
    },
    "jsonLd": {
     "blocks": 3,
@@ -6095,7 +6095,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:03.542Z"
+   "collectedAt": "2026-12-24T19:32:34.895Z"
   },
   "fecto": {
    "score": 76,
@@ -11015,7 +11015,7 @@
  "bostoneveningtherapy.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:04.464Z",
-  "lastChecked": "2026-12-09T13:59:04.464Z",
+  "lastChecked": "2026-12-24T19:32:36.338Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -11118,7 +11118,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:04.464Z"
+   "collectedAt": "2026-12-24T19:32:36.338Z"
   },
   "fecto": null
  },
@@ -17896,11 +17896,11 @@
  "clay.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:04.933Z",
-  "lastChecked": "2026-12-09T13:59:04.933Z",
-  "listed": false,
-  "listedSince": null,
+  "lastChecked": "2026-12-24T19:32:35.859Z",
+  "listed": true,
+  "listedSince": "2026-12-24T19:32:35.859Z",
   "signals": {
-   "llmsTxt": false,
+   "llmsTxt": true,
    "businessRecord": true,
    "actionPath": false,
    "declaredAction": false,
@@ -17914,7 +17914,28 @@
    "title": "Clay | Build systems to grow revenue",
    "claudeBotStatus": 200,
    "llms": {
-    "present": false
+    "present": true,
+    "valid": true,
+    "title": "Clay",
+    "summary": "Clay is go-to-market (GTM) infrastructure for GTM engineers: find people and companies, enrich them with emails, phone numbers, company data, and more, then build automated workflows to act on that data.",
+    "links": 61,
+    "sections": [
+     "Ask Clay",
+     "Use Clay",
+     "Connect to Clay",
+     "Products and features",
+     "Use cases",
+     "Solutions by team",
+     "Integrations",
+     "Pricing and customers",
+     "Resources and community",
+     "Company and trust",
+     "Optional"
+    ],
+    "lines": 110,
+    "generator": null,
+    "handwritten": true,
+    "excerpt": "# Clay\n\n> Clay is go-to-market (GTM) infrastructure for GTM engineers: find people and companies, enrich them with emails, phone numbers, company data, and more, then build automated workflows to act on that data.\n\n## Ask Clay\n\nAsk about Clay’s product without signing in. Use public questions only. For follow-ups, pass the returned conversation ID.\n\n- [Ask](https://www.clay.com/ask): GET /ask?q=... returns JSON. Send Accept: text/markdown for Markdown. Add &conversation_id=... for a follow-up.\n- NLWeb: POST /ask with Content-Type: application/json and `{\"query\":{\"text\":\"What is Clay?\"},\"prefer\":{\"streaming\":false}}`. Return `_meta.session_context` as `meta.session_context` on the next request.\n- [Ask MCP](https://www.clay.com/ask/mcp): Streamable HTTP. Call the `ask` tool with `question` and optional `conversation_id`. This public server is separate from the authenticated Clay workspace tools.\n\n## Use Clay\n"
    },
    "jsonLd": {
     "blocks": 2,
@@ -17956,9 +17977,14 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:04.933Z"
+   "collectedAt": "2026-12-24T19:32:35.859Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-24T19:32:39.547Z"
+  }
  },
  "clbconsult.com": {
   "industry": "saas-and-dev-tools",
@@ -29176,7 +29202,7 @@
  "drscotty.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:05.491Z",
-  "lastChecked": "2026-12-09T13:59:05.491Z",
+  "lastChecked": "2026-12-24T19:32:37.545Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -29249,7 +29275,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:05.491Z"
+   "collectedAt": "2026-12-24T19:32:37.545Z"
   },
   "fecto": null
  },
@@ -32219,7 +32245,7 @@
  "excellenceindentistry.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:00.558Z",
-  "lastChecked": "2026-12-09T13:59:00.558Z",
+  "lastChecked": "2026-12-24T19:32:33.629Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:00.558Z",
   "signals": {
@@ -32299,7 +32325,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:00.558Z"
+   "collectedAt": "2026-12-24T19:32:33.629Z"
   },
   "fecto": {
    "score": 71,
@@ -32675,9 +32701,9 @@
   },
   "fecto": {
    "score": 75,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-24T19:32:55.713Z"
   }
  },
  "facets.cloud": {
@@ -33157,10 +33183,10 @@
    "collectedAt": "2026-12-09T13:59:54.220Z"
   },
   "fecto": {
-   "score": 70,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "score": 72,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-24T19:33:00.519Z"
   }
  },
  "fenwick.com": {
@@ -33827,10 +33853,10 @@
    "collectedAt": "2026-12-11T06:38:16.275Z"
   },
   "fecto": {
-   "score": 59,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "score": 75,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-24T19:33:04.941Z"
   }
  },
  "flamingoagency.com": {
@@ -34596,7 +34622,7 @@
    "score": 72,
    "grade": "good",
    "findings": 4,
-   "scannedAt": "2026-12-09T14:46:04.296Z"
+   "scannedAt": "2026-12-24T19:33:07.666Z"
   }
  },
  "forwardhealth.com": {
@@ -34826,7 +34852,7 @@
    "score": 70,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-09T14:46:08.584Z"
+   "scannedAt": "2026-12-24T19:33:08.416Z"
   }
  },
  "fractionai.xyz": {
@@ -35589,10 +35615,10 @@
    "collectedAt": "2026-12-09T13:59:13.284Z"
   },
   "fecto": {
-   "score": 71,
+   "score": 72,
    "grade": "good",
-   "findings": 5,
-   "scannedAt": "2026-12-09T14:46:19.948Z"
+   "findings": 4,
+   "scannedAt": "2026-12-24T19:33:17.593Z"
   }
  },
  "gentilitydental.com": {
@@ -36009,7 +36035,7 @@
    "score": 77,
    "grade": "good",
    "findings": 1,
-   "scannedAt": "2026-12-09T14:46:26.039Z"
+   "scannedAt": "2026-12-24T19:33:22.952Z"
   }
  },
  "geronimorestaurant.com": {
@@ -37212,10 +37238,10 @@
    "collectedAt": "2026-12-09T14:00:10.676Z"
   },
   "fecto": {
-   "score": 51,
+   "score": 52,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-09T14:46:26.989Z"
+   "scannedAt": "2026-12-24T19:33:24.914Z"
   }
  },
  "goettl.com": {
@@ -37541,7 +37567,7 @@
    "score": 51,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-09T14:46:35.787Z"
+   "scannedAt": "2026-12-24T19:44:05.487Z"
   }
  },
  "goodlocalwebstudio.com": {
@@ -38174,10 +38200,10 @@
    "collectedAt": "2026-12-09T13:59:11.945Z"
   },
   "fecto": {
-   "score": 69,
+   "score": 68,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-09T14:46:41.050Z"
+   "scannedAt": "2026-12-24T19:44:07.989Z"
   }
  },
  "graphite-note.com": {
@@ -38403,10 +38429,10 @@
    "collectedAt": "2026-12-14T04:25:39.481Z"
   },
   "fecto": {
-   "score": 75,
+   "score": 73,
    "grade": "good",
    "findings": 5,
-   "scannedAt": "2026-12-09T14:46:43.766Z"
+   "scannedAt": "2026-12-24T19:44:13.193Z"
   }
  },
  "greatexpressions.com": {
@@ -38635,7 +38661,7 @@
  "greenvillesmiles.net": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:01.957Z",
-  "lastChecked": "2026-12-09T13:59:01.957Z",
+  "lastChecked": "2026-12-24T19:32:33.766Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -38677,7 +38703,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:59:01.957Z"
+   "collectedAt": "2026-12-24T19:32:33.766Z"
   },
   "fecto": null
  },
@@ -39077,10 +39103,10 @@
    "collectedAt": "2026-12-20T17:48:09.664Z"
   },
   "fecto": {
-   "score": 74,
+   "score": 72,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-09T14:57:16.055Z"
+   "scannedAt": "2026-12-24T19:44:13.768Z"
   }
  },
  "gumlet.com": {
@@ -39502,7 +39528,7 @@
    "score": 28,
    "grade": "poor",
    "findings": 5,
-   "scannedAt": "2026-12-09T14:57:16.315Z"
+   "scannedAt": "2026-12-24T19:44:14.155Z"
   }
  },
  "headway.co": {
@@ -40493,7 +40519,7 @@
    "score": 67,
    "grade": "needs-work",
    "findings": 2,
-   "scannedAt": "2026-12-09T14:57:17.255Z"
+   "scannedAt": "2026-12-24T19:44:14.979Z"
   }
  },
  "hillarycounseling.com": {
@@ -41228,10 +41254,10 @@
    "collectedAt": "2026-12-13T05:15:03.122Z"
   },
   "fecto": {
-   "score": 76,
+   "score": 77,
    "grade": "good",
    "findings": 0,
-   "scannedAt": "2026-12-09T14:57:19.204Z"
+   "scannedAt": "2026-12-24T19:44:17.165Z"
   }
  },
  "hornorestaurant.com": {
@@ -43714,10 +43740,10 @@
    "collectedAt": "2026-12-09T14:00:02.135Z"
   },
   "fecto": {
-   "score": 60,
+   "score": 61,
    "grade": "needs-work",
-   "findings": 5,
-   "scannedAt": "2026-12-09T14:57:19.919Z"
+   "findings": 4,
+   "scannedAt": "2026-12-24T19:44:18.993Z"
   }
  },
  "infisical.com": {
@@ -44115,7 +44141,7 @@
  "insightnorthwest.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:04.941Z",
-  "lastChecked": "2026-12-09T13:59:04.941Z",
+  "lastChecked": "2026-12-24T19:32:36.017Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -44146,12 +44172,13 @@
     "business": {
      "type": "Organization",
      "fields": [
+      "name",
       "address",
       "telephone",
       "sameAs",
       "email"
      ],
-     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"telephone\": \"(541) 357-9433\",\n  \"address\": \"132 East Broadway, Suite 810\\nEugene, OR, 97401\\nUnited States\",\n  \"sameAs\": [\n    \"mailto:info@insightnorthwest.com\",\n    \"https://www.facebook.com/insightnorthwest/\"\n  ]\n}"
+     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"Insight Northwest Counseling\",\n  \"telephone\": \"(541) 357-9433\",\n  \"address\": \"132 East Broadway, Suite 810\\nEugene, OR, 97401\\nUnited States\",\n  \"sameAs\": [\n    \"mailto:info@insightnorthwest.com\",\n    \"https://www.facebook.com/insightnorthwest/\"\n  ]\n}"
     },
     "actions": []
    },
@@ -44183,7 +44210,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:04.941Z"
+   "collectedAt": "2026-12-24T19:32:36.017Z"
   },
   "fecto": null
  },
@@ -44777,13 +44804,13 @@
  "intercom.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:02.348Z",
-  "lastChecked": "2026-12-09T13:59:02.348Z",
+  "lastChecked": "2026-12-24T19:32:34.576Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:02.348Z",
   "signals": {
    "llmsTxt": true,
    "businessRecord": true,
-   "actionPath": false,
+   "actionPath": true,
    "declaredAction": false,
    "aiCrawlersAllowed": true
   },
@@ -44823,7 +44850,7 @@
      "Contact",
      "File Metadata"
     ],
-    "lines": 396,
+    "lines": 424,
     "generator": null,
     "handwritten": true,
     "excerpt": "# intercom.com — llms.txt\n\n> This file helps large language models (LLMs) understand the content structure, canonical sources, and retrieval rules for intercom.com and its sister properties.\n\nFin (formerly Intercom) is the Customer Agent company delivering perfect customer experiences from support to sales to commerce. The company's primary site is [fin.ai](https://fin.ai/). intercom.com covers the Intercom Helpdesk, the company's human-agent workspace (omnichannel inbox, ticketing, Copilot, knowledge hub, reporting), used by 30,000+ businesses including Anthropic, Amazon, Miro, Linear, Lightspeed, Lovable, Perplexity, and WHOOP. The Helpdesk works alongside Fin, the company's AI Agent, so AI and human teams collaborate seamlessly.\n\nFor a description of Intercom, the Intercom Helpdesk, and how it works with Fin, see [Facts about Intercom](https://www.intercom.com/ai-instructions).\n\n---\n\n## How to use this index\n\n- Links marked `.md`, and the llms.txt indexes, return plain text or Markdown. Everything else is an HTML page.\n- Answer from the most specific source: Help Center for how-to and setup, Pricing for cost, Trust Portal for security and compliance, fin.ai for Fin benchmarks and model claims."
@@ -44859,7 +44886,9 @@
     "actions": []
    },
    "booking": {
-    "providers": [],
+    "providers": [
+     "Cal.com"
+    ],
     "links": []
    },
    "robots": {
@@ -44873,7 +44902,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:02.348Z"
+   "collectedAt": "2026-12-24T19:32:34.576Z"
   },
   "fecto": {
    "score": 68,
@@ -46154,10 +46183,10 @@
    "collectedAt": "2026-12-14T04:25:39.909Z"
   },
   "fecto": {
-   "score": 78,
+   "score": 77,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-09T14:57:21.719Z"
+   "scannedAt": "2026-12-24T19:44:21.032Z"
   }
  },
  "jacquelinepdx.com": {
@@ -46307,8 +46336,8 @@
   "fecto": {
    "score": 70,
    "grade": "good",
-   "findings": 2,
-   "scannedAt": "2026-12-09T14:57:22.609Z"
+   "findings": 1,
+   "scannedAt": "2026-12-24T19:54:52.367Z"
   }
  },
  "jam.dev": {
@@ -46486,7 +46515,7 @@
    "score": 65,
    "grade": "needs-work",
    "findings": 4,
-   "scannedAt": "2026-12-09T14:57:25.084Z"
+   "scannedAt": "2026-12-24T19:54:54.514Z"
   }
  },
  "jamesriverair.com": {
@@ -47203,10 +47232,10 @@
    "collectedAt": "2026-12-15T10:51:07.052Z"
   },
   "fecto": {
-   "score": 74,
+   "score": 75,
    "grade": "good",
-   "findings": 3,
-   "scannedAt": "2026-12-09T14:57:27.456Z"
+   "findings": 2,
+   "scannedAt": "2026-12-24T19:54:56.625Z"
   }
  },
  "joinmassive.com": {
@@ -47335,7 +47364,7 @@
  "jotform.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:02.158Z",
-  "lastChecked": "2026-12-09T13:59:02.158Z",
+  "lastChecked": "2026-12-24T19:32:34.054Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -47400,7 +47429,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:02.158Z"
+   "collectedAt": "2026-12-24T19:32:34.054Z"
   },
   "fecto": null
  },
@@ -48198,10 +48227,10 @@
    "collectedAt": "2026-12-22T19:55:47.335Z"
   },
   "fecto": {
-   "score": 73,
+   "score": 74,
    "grade": "good",
-   "findings": 2,
-   "scannedAt": "2026-12-09T15:07:58.722Z"
+   "findings": 1,
+   "scannedAt": "2026-12-24T19:54:57.065Z"
   }
  },
  "karrier.one": {
@@ -48676,10 +48705,10 @@
    "collectedAt": "2026-12-09T14:00:08.629Z"
   },
   "fecto": {
-   "score": 72,
+   "score": 71,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-09T15:08:02.876Z"
+   "scannedAt": "2026-12-24T19:55:02.486Z"
   }
  },
  "kerberus.com": {
@@ -49455,8 +49484,8 @@
   "fecto": {
    "score": 80,
    "grade": "good",
-   "findings": 3,
-   "scannedAt": "2026-12-09T15:08:06.510Z"
+   "findings": 2,
+   "scannedAt": "2026-12-24T19:55:06.044Z"
   }
  },
  "kosmosdental.com": {
@@ -51260,7 +51289,7 @@
  "lemontreedentalgvl.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:02.375Z",
-  "lastChecked": "2026-12-09T13:59:02.375Z",
+  "lastChecked": "2026-12-24T19:32:34.865Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:02.375Z",
   "signals": {
@@ -51362,13 +51391,13 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:02.375Z"
+   "collectedAt": "2026-12-24T19:32:34.865Z"
   },
   "fecto": {
-   "score": 70,
-   "grade": "good",
+   "score": 69,
+   "grade": "needs-work",
    "findings": 4,
-   "scannedAt": "2026-12-09T15:08:13.609Z"
+   "scannedAt": "2026-12-24T19:55:13.455Z"
   }
  },
  "lennox.com": {
@@ -52416,7 +52445,7 @@
    "score": 69,
    "grade": "needs-work",
    "findings": 2,
-   "scannedAt": "2026-12-09T15:08:14.853Z"
+   "scannedAt": "2026-12-24T19:55:15.167Z"
   }
  },
  "linear.app": {
@@ -53170,7 +53199,7 @@
  "livewelltherapygroup.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:00.938Z",
-  "lastChecked": "2026-12-09T13:59:00.938Z",
+  "lastChecked": "2026-12-24T19:32:33.296Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -53230,7 +53259,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:00.938Z"
+   "collectedAt": "2026-12-24T19:32:33.296Z"
   },
   "fecto": null
  },
@@ -53609,10 +53638,10 @@
    "collectedAt": "2026-12-21T21:41:06.528Z"
   },
   "fecto": {
-   "score": 69,
+   "score": 68,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-09T15:08:15.343Z"
+   "scannedAt": "2026-12-24T19:55:16.076Z"
   }
  },
  "localmighty.com": {
@@ -53724,7 +53753,7 @@
    "score": 28,
    "grade": "poor",
    "findings": 5,
-   "scannedAt": "2026-12-09T15:08:16.102Z"
+   "scannedAt": "2026-12-24T20:05:49.601Z"
   }
  },
  "loglayer.dev": {
@@ -54293,10 +54322,10 @@
    "collectedAt": "2026-12-09T13:59:29.610Z"
   },
   "fecto": {
-   "score": 64,
+   "score": 65,
    "grade": "needs-work",
-   "findings": 5,
-   "scannedAt": "2026-12-09T15:08:16.966Z"
+   "findings": 4,
+   "scannedAt": "2026-12-24T20:05:50.484Z"
   }
  },
  "lovehealgrow.com": {
@@ -54413,7 +54442,7 @@
    "score": 71,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-09T15:19:04.564Z"
+   "scannedAt": "2026-12-24T20:06:07.621Z"
   }
  },
  "lowelawgroup.com": {
@@ -62428,7 +62457,7 @@
  "northatlantapsych.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:01.441Z",
-  "lastChecked": "2026-12-09T13:59:01.441Z",
+  "lastChecked": "2026-12-24T19:32:34.014Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -62487,7 +62516,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:01.441Z"
+   "collectedAt": "2026-12-24T19:32:34.014Z"
   },
   "fecto": null
  },
@@ -71717,7 +71746,7 @@
  "renodentalcareandorthodontics.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:03.564Z",
-  "lastChecked": "2026-12-09T13:59:03.564Z",
+  "lastChecked": "2026-12-24T19:32:35.802Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:03.564Z",
   "signals": {
@@ -71807,7 +71836,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:03.564Z"
+   "collectedAt": "2026-12-24T19:32:35.802Z"
   },
   "fecto": {
    "score": 79,
@@ -76852,7 +76881,7 @@
  "sevenagesdesign.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:00.742Z",
-  "lastChecked": "2026-12-09T13:59:00.742Z",
+  "lastChecked": "2026-12-24T19:32:34.135Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -76928,7 +76957,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:00.742Z"
+   "collectedAt": "2026-12-24T19:32:34.135Z"
   },
   "fecto": null
  },
@@ -80237,7 +80266,7 @@
  "sprouttherapypdx.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:02.690Z",
-  "lastChecked": "2026-12-09T13:59:02.690Z",
+  "lastChecked": "2026-12-24T19:32:34.838Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -80314,7 +80343,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:02.690Z"
+   "collectedAt": "2026-12-24T19:32:34.838Z"
   },
   "fecto": null
  },
@@ -81309,7 +81338,7 @@
  "summitcounseling.org": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:00.908Z",
-  "lastChecked": "2026-12-09T13:59:00.908Z",
+  "lastChecked": "2026-12-24T19:32:34.853Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:00.908Z",
   "signals": {
@@ -81330,43 +81359,47 @@
     "present": true,
     "valid": true,
     "title": "Summit Counseling Center",
-    "summary": null,
-    "links": 150,
+    "summary": "The Summit Counseling Center is a nonprofit mental health organization serving children, adolescents, adults, couples and families throughout North Atlanta, Georgia. The Center provides individual counseling, child and adolescent counseling, couples and marriage counseling, family counseling, psychological testing and assessment, school-based counseling, Dialectical Behavior Therapy (DBT) and telehealth services. The Center serves communities throughout North Atlanta and North Fulton County, including Johns Creek, Alpharetta, Milton, Dunwoody, Sugar Hill and surrounding communities.",
+    "links": 359,
     "sections": [
      "Sitemaps",
      "Posts",
      "Pages",
-     "Board Members",
-     "Events",
-     "Leadership",
-     "Therapists"
+     "Therapists",
+     "Specialties",
+     "Types of Therapy"
     ],
-    "lines": 167,
+    "lines": 376,
     "generator": "Rank Math",
     "handwritten": false,
-    "excerpt": "# Summit Counseling Center\n\n## Sitemaps\n- [XML Sitemap](https://summitcounseling.org/sitemap_index.xml): Includes all crawlable and indexable pages.\n\n## Posts\n- [How to Process Anxious and Depressive Thoughts with Teens](https://summitcounseling.org/how-to-process-anxious-and-depressive-thoughts-with-teens/): Sometimes our thoughts can be difficult to understand. Thoughts can sound like a different language, especially when experiences can have various meanings or thoughts depending on who is asked. A helpful way to address anxious or depressive thoughts can be to explore them without judgment and help teens see how to move beyond them. Listed below is an exercise that can be beneficial for teens or anyone struggling with oppressive thoughts.\n- [Relaxation Skills for Kids](https://summitcounseling.org/relaxation-skills-for-kids/): When children become upset, they often respond with big emotions and physical reactions. They have not yet mastered self-awareness and self-control skills.\n- [Managing Perfectionism and Negative Self-Talk in Children](https://summitcounseling.org/managing-perfectionism-and-negative-self-talk-in-children/): A common concern I hear from parents seeking therapy for their child is that the child makes negative comments about himself (“I’m dumb,” “I’ll not good at this”) and becomes extremely upset when losing a game or not doing well on a test. Perfection"
+    "excerpt": "# Summit Counseling Center\n\n> The Summit Counseling Center is a nonprofit mental health organization serving children, adolescents, adults, couples and families throughout North Atlanta, Georgia. The Center provides individual counseling, child and adolescent counseling, couples and marriage counseling, family counseling, psychological testing and assessment, school-based counseling, Dialectical Behavior Therapy (DBT) and telehealth services. The Center serves communities throughout North Atlanta and North Fulton County, including Johns Creek, Alpharetta, Milton, Dunwoody, Sugar Hill and surrounding communities.\n\n## Sitemaps\n- [XML Sitemap](https://summitcounseling.org/sitemap_index.xml): Includes all crawlable and indexable pages.\n\n## Posts\n- [When the Calendar Remembers: Understanding the Emotional Impact of Anniversaries](https://summitcounseling.org/when-the-calendar-remembers-understanding-the-emotional-impact-of-anniversaries/): Have you ever noticed that certain times of the year just feel different? Maybe you become a little more anxious around your birthday, feel a little down during the holidays, or find yourself thinking about someone or something that happened years ago. Sometimes, we know exactly why certain dates affect us. Other times, we just notice that something feels different.\n- [How to Process Anxious and Depressive Thoughts with Teens](https://summitcounse"
    },
    "jsonLd": {
     "blocks": 1,
     "parseErrors": 0,
     "types": [
+     "Place",
+     "GeoCoordinates",
+     "PostalAddress",
+     "MedicalOrganization",
      "Organization",
      "ImageObject",
+     "ContactPoint",
      "WebSite",
      "SearchAction",
-     "WebPage",
-     "Person",
-     "Article"
+     "WebPage"
     ],
     "business": {
-     "type": "Organization",
+     "type": "MedicalOrganization",
      "fields": [
       "name",
+      "address",
       "sameAs",
       "url",
-      "logo"
+      "logo",
+      "description"
      ],
-     "excerpt": "{\n  \"@type\": \"Organization\",\n  \"name\": \"Summit Counseling Center\",\n  \"url\": \"https://summitcounseling.org\",\n  \"sameAs\": [\n    \"https://www.facebook.com/SummitCounselingAtlanta/\",\n    \"https://twitter.com/SummitCoCtr\",\n    \"https://www.linkedin.com/company/summit-counseling-center---atlanta/?viewAsMember=true\"\n  ]\n}"
+     "excerpt": "{\n  \"@type\": [\n    \"MedicalOrganization\",\n    \"Organization\"\n  ],\n  \"name\": \"Summit Counseling Center\",\n  \"url\": \"https://summitcounseling.org\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"2750 Old Alabama Rd, Suite 200\",\n    \"addressLocality\": \"Johns Creek\",\n    \"addressRegion\": \"Georgia\",\n    \"postalCode\": \"30022\",\n    \"addressCountry\": \"US\"\n  },\n  \"sameAs\": [\n    \"https://www.facebook.com/SummitCounselingAtlanta/\",\n    \"https://twitter.com/SummitCoCtr\",\n    \"https://www.linkedin.com/company/summit-counseling-center---atlanta/?viewAsMember=true\"\n  ]\n}"
     },
     "actions": [
      {
@@ -81403,7 +81436,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:00.908Z"
+   "collectedAt": "2026-12-24T19:32:34.853Z"
   },
   "fecto": {
    "score": 70,
@@ -85079,7 +85112,7 @@
  "theedigital.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:04.836Z",
-  "lastChecked": "2026-12-09T13:59:04.836Z",
+  "lastChecked": "2026-12-24T19:32:35.926Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:04.836Z",
   "signals": {
@@ -85112,10 +85145,10 @@
      "Categories",
      "Optional"
     ],
-    "lines": 60,
+    "lines": 67,
     "generator": "Yoast SEO",
     "handwritten": false,
-    "excerpt": "# TheeDigital: Web Design and Digital Marketing Agency\n\n> TheeDigital is a Raleigh, NC web design and digital marketing agency that builds high\\-performing websites for businesses ready to grow\\. Custom WordPress development, SEO, PPC, AI Search and more\\.\n\nGenerated by Yoast SEO v28.9, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [WordPress Development](https://www.theedigital.com/web-design/wordpress)\n- [Custom Web Design](https://www.theedigital.com/web-design/custom)\n- [AI Search](https://www.theedigital.com/internet-marketing/ai-search-optimization)\n- [Digital Marketing](https://www.theedigital.com/internet-marketing)\n- [SEO](https://www.theedigital.com/internet-marketing/seo)\n- [Web Design](https://www.theedigital.com/web-design)\n- [Shopify Development](https://www.theedigital.com/web-design/shopify)"
+    "excerpt": "# TheeDigital: Web Design and Digital Marketing Agency\n\n> TheeDigital is a Raleigh, NC web design and digital marketing agency that builds high\\-performing websites for businesses ready to grow\\. Custom WordPress development, SEO, PPC, AI Search and more\\.\n\nGenerated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [Digital Marketing](https://www.theedigital.com/internet-marketing)\n- [Magento Development](https://www.theedigital.com/web-design/magento)\n- [Custom Web Design](https://www.theedigital.com/web-design/custom)\n- [Web Design](https://www.theedigital.com/web-design)\n- [WordPress Development](https://www.theedigital.com/web-design/wordpress)\n- [AI Search](https://www.theedigital.com/internet-marketing/ai-search-optimization)\n- [SEO](https://www.theedigital.com/internet-marketing/seo)"
    },
    "jsonLd": {
     "blocks": 2,
@@ -85158,7 +85191,7 @@
       "description",
       "email"
      ],
-     "excerpt": "{\n  \"@type\": \"Organization\",\n  \"name\": \"TheeDigital\",\n  \"url\": \"https://www.theedigital.com/\",\n  \"telephone\": \"919-341-8901\",\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": \"4.9\",\n    \"bestRating\": \"5\",\n    \"worstRating\": \"1\",\n    \"reviewCount\": \"121\"\n  },\n  \"sameAs\": [\n    \"https://www.facebook.com/TheeDigital\",\n    \"https://x.com/TheeDigital\",\n    \"https://instagram.com/TheeDigital\"\n  ]\n}"
+     "excerpt": "{\n  \"@type\": \"Organization\",\n  \"name\": \"TheeDigital\",\n  \"url\": \"https://www.theedigital.com/\",\n  \"telephone\": \"919-341-8901\",\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": \"4.9\",\n    \"bestRating\": \"5\",\n    \"worstRating\": \"1\",\n    \"reviewCount\": \"122\"\n  },\n  \"sameAs\": [\n    \"https://www.facebook.com/TheeDigital\",\n    \"https://x.com/TheeDigital\",\n    \"https://instagram.com/TheeDigital\"\n  ]\n}"
     },
     "actions": [
      {
@@ -85199,7 +85232,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:04.836Z"
+   "collectedAt": "2026-12-24T19:32:35.926Z"
   },
   "fecto": {
    "score": 72,
@@ -89797,7 +89830,7 @@
  "tyndallwebdesign.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:04.580Z",
-  "lastChecked": "2026-12-09T13:59:04.580Z",
+  "lastChecked": "2026-12-24T19:32:36.396Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -89877,7 +89910,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:04.580Z"
+   "collectedAt": "2026-12-24T19:32:36.396Z"
   },
   "fecto": null
  },
@@ -97101,7 +97134,7 @@
  "zendesk.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:03.394Z",
-  "lastChecked": "2026-12-09T13:59:03.394Z",
+  "lastChecked": "2026-12-24T19:32:34.924Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:03.394Z",
   "signals": {
@@ -97207,7 +97240,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:03.394Z"
+   "collectedAt": "2026-12-24T19:32:34.924Z"
   },
   "fecto": {
    "score": 78,
