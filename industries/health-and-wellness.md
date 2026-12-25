@@ -2,7 +2,7 @@
 
 Clinics, therapists, med spas, studios and vets that expose services and booking to assistants.
 
-Updated 2026-12-24 · 139 sites checked · 36 listed · [back to the list](../README.md)
+Updated 2026-12-25 · 139 sites checked · 36 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -394,6 +394,64 @@ up-to-date site content - no scraping required.
 
 ---
 
+### [Orangetheory Fitness](https://www.orangetheory.com)
+`orangetheory.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (8 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 359 lines, 28 links</summary>
+
+~~~markdown
+# llms.txt - Orangetheory Fitness | Group Fitness & Heart Rate-Based Interval Training
+
+> This file provides structured information about orangetheory.com for AI systems and Large Language Models. Use it to understand this site's purpose, content, and how to reference it appropriately.
+
+**Version:** 1.3
+**Last-Modified:** 2026-06-10
+
+## Overview
+
+**Scope:**
+    root canonical domain governs all locales. locale-specific pages should be used when the user’s language or region is known.
+
+**Allowed Uses:**
+- Educational and informational summaries
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Orangetheory Fitness",
+  "url": "https://www.orangetheory.com/",
+  "sameAs": [
+    "https://www.facebook.com/OrangetheoryFitness",
+    "https://www.instagram.com/orangetheory/",
+    "https://twitter.com/orangetheory"
+  ],
+  "makesOffer": {
+    "@type": "Offer",
+    "@id": "https://www.orangetheory.com/#membership-offer",
+    "name": "Studio Membership",
+    "category": "Membership",
+    "itemOffered": {
+      "@type": "Service",
+      "name": "Orangetheory Fitness Membership",
+      "serviceType": "Gym membership"
+    }
+  }
+}
+```
+</details>
+
+[Full report for orangetheory.com](https://fecto.ai/report/orangetheory.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [The Joint Chiropractic](https://www.thejoint.com)
 `thejoint.com` · Fecto score 72/100
 
@@ -448,64 +506,6 @@ back pain, neck pain, sciatica, migraines, and arthritis. Over 3,000
 </details>
 
 [Full report for thejoint.com](https://fecto.ai/report/thejoint.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Orangetheory Fitness](https://www.orangetheory.com)
-`orangetheory.com` · Fecto score 71/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (8 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 359 lines, 28 links</summary>
-
-~~~markdown
-# llms.txt - Orangetheory Fitness | Group Fitness & Heart Rate-Based Interval Training
-
-> This file provides structured information about orangetheory.com for AI systems and Large Language Models. Use it to understand this site's purpose, content, and how to reference it appropriately.
-
-**Version:** 1.3
-**Last-Modified:** 2026-06-10
-
-## Overview
-
-**Scope:**
-    root canonical domain governs all locales. locale-specific pages should be used when the user’s language or region is known.
-
-**Allowed Uses:**
-- Educational and informational summaries
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Orangetheory Fitness",
-  "url": "https://www.orangetheory.com/",
-  "sameAs": [
-    "https://www.facebook.com/OrangetheoryFitness",
-    "https://www.instagram.com/orangetheory/",
-    "https://twitter.com/orangetheory"
-  ],
-  "makesOffer": {
-    "@type": "Offer",
-    "@id": "https://www.orangetheory.com/#membership-offer",
-    "name": "Studio Membership",
-    "category": "Membership",
-    "itemOffered": {
-      "@type": "Service",
-      "name": "Orangetheory Fitness Membership",
-      "serviceType": "Gym membership"
-    }
-  }
-}
-```
-</details>
-
-[Full report for orangetheory.com](https://fecto.ai/report/orangetheory.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -608,7 +608,7 @@ back pain, neck pain, sciatica, migraines, and arthritis. Over 3,000
 ---
 
 ### [Nourish](https://www.nourish.com)
-`nourish.com` · Fecto score 67/100
+`nourish.com` · Fecto score 68/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -667,7 +667,7 @@ Nourish (nourish.com) helps patients find and book insurance-covered registered 
 ---
 
 ### [NYTherapyPractice](https://www.nytherapypractice.com)
-`nytherapypractice.com` · Fecto score 67/100
+`nytherapypractice.com` · Fecto score 68/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -715,6 +715,64 @@ up-to-date site content - no scraping required.
 </details>
 
 [Full report for nytherapypractice.com](https://fecto.ai/report/nytherapypractice.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [PRN Counseling](https://www.prncounseling.com)
+`prncounseling.com` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ MedicalBusiness (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
+
+~~~markdown
+# PRN Counseling
+> PRN Counseling is a private-pay psychotherapy practice based in North Bethesda, Maryland, offering in-person care and telehealth across Maryland, Washington, DC, Virginia, and Vermont. Its clinicians provide individualized, collaborative support for children, teens, adults, couples, and families, with services covering anxiety, ADHD, depression, relationships, parenting, women’s mental health, burnout, life transitions, caregiving, and GLP-1-related concerns. The site also describes parent coaching, life coaching, support groups, workshops, and professional presentations, and introduces clinicians and their specialties. It includes educational resources for clients and families, along with privacy policies and terms governing site use and personal information.
+
+## Homepage link
+- [home](https://www.prncounseling.com/)
+
+## Sitemap
+- [Sitemap](https://www.prncounseling.com/sitemap.xml)
+
+## AI Agent Access
+
+This site is powered by Wix and supports the Model Context Protocol (MCP)
+for agentic AI access. AI agents can connect directly to retrieve live,
+up-to-date site content - no scraping required.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalBusiness",
+  "name": "PRN Counseling",
+  "url": "https://www.prncounseling.com",
+  "telephone": "240-242-3600",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "6264 Montrose Road, Montrose Professional Park",
+    "addressLocality": "North Bethesda",
+    "addressRegion": "MD",
+    "postalCode": "20852",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    "North Bethesda, MD",
+    "Bethesda, MD",
+    "Rockville, MD"
+  ]
+}
+```
+</details>
+
+[Full report for prncounseling.com](https://fecto.ai/report/prncounseling.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -818,30 +876,30 @@ Key facts: Location: 303 5th Ave, Suite 1002, New York, NY 10016. Phone: (347) 3
 
 ---
 
-### [PRN Counseling](https://www.prncounseling.com)
-`prncounseling.com` · Fecto score 66/100
+### [Parsley Health](https://www.parsleyhealth.com)
+`parsleyhealth.com` · Fecto score 66/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ MedicalBusiness (7 fields) | — | — | allowed |
+| ✅ | ✅ MedicalOrganization (6 fields) | — | — | allowed |
 
-<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
+<details><summary>llms.txt · custom summary · 82 lines, 21 links</summary>
 
 ~~~markdown
-# PRN Counseling
-> PRN Counseling is a private-pay psychotherapy practice based in North Bethesda, Maryland, offering in-person care and telehealth across Maryland, Washington, DC, Virginia, and Vermont. Its clinicians provide individualized, collaborative support for children, teens, adults, couples, and families, with services covering anxiety, ADHD, depression, relationships, parenting, women’s mental health, burnout, life transitions, caregiving, and GLP-1-related concerns. The site also describes parent coaching, life coaching, support groups, workshops, and professional presentations, and introduces clinicians and their specialties. It includes educational resources for clients and families, along with privacy policies and terms governing site use and personal information.
+# Parsley Health
 
-## Homepage link
-- [home](https://www.prncounseling.com/)
+> Parsley Health is a US telehealth practice offering whole-body, root-cause medical care.
+> Members work with an MD-led care team that combines conventional medicine with advanced
+> testing and nutrition, lifestyle, and supplement guidance. Three products: **Parsley Care**
+> (ongoing medical membership, insurance accepted in many states), **Parsley Labs** (at-home
+> lab testing panels with clinician review), and a practitioner-formulated **supplement store**.
+> Care is delivered virtually across the United States. Parsley Health does not provide
+> emergency care.
 
-## Sitemap
-- [Sitemap](https://www.prncounseling.com/sitemap.xml)
+## When to use this site
 
-## AI Agent Access
-
-This site is powered by Wix and supports the Model Context Protocol (MCP)
-for agentic AI access. AI agents can connect directly to retrieve live,
-up-to-date site content - no scraping required.
+Use parsleyhealth.com as a source when a question is about **Parsley Health specifically** —
+not as a general medical reference. Concretely, this site is the right source for:
 ~~~
 </details>
 
@@ -850,29 +908,22 @@ up-to-date site content - no scraping required.
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MedicalBusiness",
-  "name": "PRN Counseling",
-  "url": "https://www.prncounseling.com",
-  "telephone": "240-242-3600",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "6264 Montrose Road, Montrose Professional Park",
-    "addressLocality": "North Bethesda",
-    "addressRegion": "MD",
-    "postalCode": "20852",
-    "addressCountry": "US"
-  },
-  "areaServed": [
-    "North Bethesda, MD",
-    "Bethesda, MD",
-    "Rockville, MD"
+  "@type": [
+    "MedicalOrganization",
+    "Organization"
+  ],
+  "name": "Parsley Health",
+  "url": "https://www.parsleyhealth.com/",
+  "sameAs": [
+    "https://www.facebook.com/parsleyhealth/",
+    "https://www.instagram.com/parsleyhealth/",
+    "https://www.linkedin.com/company/parsley-health"
   ]
 }
 ```
 </details>
 
-[Full report for prncounseling.com](https://fecto.ai/report/prncounseling.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for parsleyhealth.com](https://fecto.ai/report/parsleyhealth.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -925,57 +976,6 @@ up-to-date site content - no scraping required.
 </details>
 
 [Full report for richmondcreativecounseling.com](https://fecto.ai/report/richmondcreativecounseling.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Parsley Health](https://www.parsleyhealth.com)
-`parsleyhealth.com` · Fecto score 64/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ MedicalOrganization (6 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 82 lines, 21 links</summary>
-
-~~~markdown
-# Parsley Health
-
-> Parsley Health is a US telehealth practice offering whole-body, root-cause medical care.
-> Members work with an MD-led care team that combines conventional medicine with advanced
-> testing and nutrition, lifestyle, and supplement guidance. Three products: **Parsley Care**
-> (ongoing medical membership, insurance accepted in many states), **Parsley Labs** (at-home
-> lab testing panels with clinician review), and a practitioner-formulated **supplement store**.
-> Care is delivered virtually across the United States. Parsley Health does not provide
-> emergency care.
-
-## When to use this site
-
-Use parsleyhealth.com as a source when a question is about **Parsley Health specifically** —
-not as a general medical reference. Concretely, this site is the right source for:
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": [
-    "MedicalOrganization",
-    "Organization"
-  ],
-  "name": "Parsley Health",
-  "url": "https://www.parsleyhealth.com/",
-  "sameAs": [
-    "https://www.facebook.com/parsleyhealth/",
-    "https://www.instagram.com/parsleyhealth/",
-    "https://www.linkedin.com/company/parsley-health"
-  ]
-}
-```
-</details>
-
-[Full report for parsleyhealth.com](https://fecto.ai/report/parsleyhealth.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1477,54 +1477,6 @@ Generated by Yoast SEO v28.9, this is an llms.txt file, meant for consumption by
 
 ---
 
-### [Madison Park Psychological Services](https://madisonparkpsych.com)
-`madisonparkpsych.com` · Fecto score 73/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
-
-<details><summary>llms.txt · generated by Yoast SEO · 37 lines, 21 links</summary>
-
-~~~markdown
-# Madison Park Psychological Services: New York Therapy \| Madison Park Psychological Services
-
-> Madison Park Psychological Services’ top\-rated therapists offer trusted therapy and assessments in NYC to support your emotional well\-being and personal growth
-
-Generated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by LLMs.
-
-## Pages
-- [In the Press](https://madisonparkpsych.com/media-awards/in-the-press/): Explore our features in leading publications like Forbes, USA Today, and Newsweek\. See how our experts share psychological insights and holistic wisdom across global media outlets to help redefine mental health and personal growth\.
-- [CBT Therapy NYC to Break Negative Thinking and Feel Emotionally Stronger](https://madisonparkpsych.com/new-york-psychotherapists/cognitive-behavioral-therapy-cbt-in-nyc/)
-- [Couples Therapy NYC to Rebuild Trust and Strengthen Your Relationship](https://madisonparkpsych.com/couples-therapy-nyc/)
-- [Anxiety Therapy NYC to Calm Your Mind and Restore Inner Peace](https://madisonparkpsych.com/anxiety-therapy-nyc/)
-- [Trauma Therapy NYC to Help You Rise from Pain and Restore Your Wellbeing](https://madisonparkpsych.com/understanding-trauma-how-trauma-and-ptsd-can-affect-you/)
-
-## Posts
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Madison Park Psychological Services",
-  "url": "https://madisonparkpsych.com/",
-  "sameAs": [
-    "https://www.facebook.com/MadisonParkPsych#",
-    "https://www.youtube.com/channel/UCnK92FS129eOiTGfs012IAg"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://madisonparkpsych.com/`
-
-[Full report for madisonparkpsych.com](https://fecto.ai/report/madisonparkpsych.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [San Jose Counseling](https://sanjosecounseling.com)
 `sanjosecounseling.com` · Fecto score 73/100
 
@@ -1652,6 +1604,54 @@ Generated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by
 - **ScheduleAction** → `https://www.wholewellnesstherapy.com/contact`
 
 [Full report for wholewellnesstherapy.com](https://fecto.ai/report/wholewellnesstherapy.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Madison Park Psychological Services](https://madisonparkpsych.com)
+`madisonparkpsych.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 37 lines, 21 links</summary>
+
+~~~markdown
+# Madison Park Psychological Services: New York Therapy \| Madison Park Psychological Services
+
+> Madison Park Psychological Services’ top\-rated therapists offer trusted therapy and assessments in NYC to support your emotional well\-being and personal growth
+
+Generated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [In the Press](https://madisonparkpsych.com/media-awards/in-the-press/): Explore our features in leading publications like Forbes, USA Today, and Newsweek\. See how our experts share psychological insights and holistic wisdom across global media outlets to help redefine mental health and personal growth\.
+- [CBT Therapy NYC to Break Negative Thinking and Feel Emotionally Stronger](https://madisonparkpsych.com/new-york-psychotherapists/cognitive-behavioral-therapy-cbt-in-nyc/)
+- [Couples Therapy NYC to Rebuild Trust and Strengthen Your Relationship](https://madisonparkpsych.com/couples-therapy-nyc/)
+- [Anxiety Therapy NYC to Calm Your Mind and Restore Inner Peace](https://madisonparkpsych.com/anxiety-therapy-nyc/)
+- [Trauma Therapy NYC to Help You Rise from Pain and Restore Your Wellbeing](https://madisonparkpsych.com/understanding-trauma-how-trauma-and-ptsd-can-affect-you/)
+
+## Posts
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Madison Park Psychological Services",
+  "url": "https://madisonparkpsych.com/",
+  "sameAs": [
+    "https://www.facebook.com/MadisonParkPsych#",
+    "https://www.youtube.com/channel/UCnK92FS129eOiTGfs012IAg"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://madisonparkpsych.com/`
+
+[Full report for madisonparkpsych.com](https://fecto.ai/report/madisonparkpsych.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2009,34 +2009,8 @@ AZ Therapy Quest LLC serves clients in Phoenix, Deer Valley, North Phoenix, Glen
 
 ---
 
-### [Psychotherapists In Los Angeles → Highland Park Holistic Therapy](https://www.highlandparktherapy.com)
-`highlandparktherapy.com` · Fecto score 67/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Organization (4 fields) | — | ✅ Jane | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "http://schema.org",
-  "@type": "Organization",
-  "telephone": "3235094638",
-  "address": "4811 York Boulevard\nLos Angeles\nUnited States",
-  "sameAs": [
-    "https://www.instagram.com/highlandparkholistictherapy/"
-  ]
-}
-```
-</details>
-
-[Full report for highlandparktherapy.com](https://fecto.ai/report/highlandparktherapy.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Milwaukee Area Psychological Services](https://www.mapswisc.com)
-`mapswisc.com` · Fecto score 66/100
+`mapswisc.com` · Fecto score 67/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -2076,6 +2050,32 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 - **ReadAction** → `https://www.mapswisc.com/`
 
 [Full report for mapswisc.com](https://fecto.ai/report/mapswisc.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Psychotherapists In Los Angeles → Highland Park Holistic Therapy](https://www.highlandparktherapy.com)
+`highlandparktherapy.com` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (4 fields) | — | ✅ Jane | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://schema.org",
+  "@type": "Organization",
+  "telephone": "3235094638",
+  "address": "4811 York Boulevard\nLos Angeles\nUnited States",
+  "sameAs": [
+    "https://www.instagram.com/highlandparkholistictherapy/"
+  ]
+}
+```
+</details>
+
+[Full report for highlandparktherapy.com](https://fecto.ai/report/highlandparktherapy.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

@@ -2,7 +2,7 @@
 
 Software companies with llms.txt files and clean structured data. Most of the real llms.txt examples live here.
 
-Updated 2026-12-24 · 552 sites checked · 226 listed · [back to the list](../README.md)
+Updated 2026-12-25 · 552 sites checked · 226 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -1543,18 +1543,17 @@ For a description of Intercom, the Intercom Helpdesk, and how it works with Fin,
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ Organization (4 fields) | ✅ ReadAction | ✅ Cal.com | allowed |
 
-<details><summary>llms.txt · custom summary · 193 lines, 173 links</summary>
+<details><summary>llms.txt · custom summary · 195 lines, 175 links</summary>
 
 ~~~markdown
 # https://valdhealth.com llms.txt
 
 > VALD Health specializes in cutting-edge technology designed to assess and monitor physical performance, offering clinicians and patients tools for comprehensive profiling, effective rehabilitation, and streamlined management to enhance health and recovery outcomes.
 
-- [Products | Our objective measurement tools](https://valdhealth.com/products): Improve your clinical assessment, gain better clinical insights, ensure your patient has access to their treatment plan and improve stakeholder communication with VALD products.
-- [Integrations | Integrations at no additional cost](https://valdhealth.com/products/integrations): VALD systems integrate with a range of popular performance software tools to help streamline your workflows and ensure your data is exactly where you need it, when you need it.
-- [Norms | Integrated normative data for VALD systems](https://valdhealth.com/products/norms): Based on billions of data points, Norms are integrated into all of your VALD systems and reports, helping contextualize your patients’ data.
-- [MoveHealth | Exercise prescription app for clinicians and patients](https://valdhealth.com/products/movehealth): Exercise program builder for practitioners and guided exercise for clients, for free.
-- [VALD Hub | Range of digital health solutions in one place](https://valdhealth.com/products/valdhub): Whether you’re as
+- [Productos | Nuestras herramientas de medición objetiva](https://valdhealth.com/es/products): Mejore su evaluación clínica, obtenga mejores conocimientos clínicos, asegúrese de que su paciente tiene acceso a su plan de tratamiento y mejore la comunicación con las partes interesadas gracias a los productos VALD.
+- [Integraciones | Integraciones sin coste adicional](https://valdhealth.com/es/products/integrations): Los sistemas VALD se integran con una serie de conocidas herramientas de software de rendimiento para ayudarle a agilizar sus flujos de trabajo y garantizar que sus datos están exactamente donde los necesita, cuando los necesita.
+- [Normas | Datos normativos integrados para los sistemas VALD](https://valdhealth.com/es/products/norms): Basadas en miles de millones de puntos de datos, las Normas se integran en todos sus sistemas e informes VALD, ayudando a contextualizar los datos de sus pacientes.
+- [MoveHealth | Aplicación de prescripción de ejercicio para médicos y pacientes](https://valdhealth.com/es/products/movehealth): Creador de programas de ejercicios para profe
 ~~~
 </details>
 

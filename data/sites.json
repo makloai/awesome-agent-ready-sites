@@ -4729,7 +4729,7 @@
  "apollo.io": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:06.694Z",
-  "lastChecked": "2026-12-09T13:59:06.694Z",
+  "lastChecked": "2026-12-25T19:20:31.312Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:06.694Z",
   "signals": {
@@ -4825,7 +4825,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:06.694Z"
+   "collectedAt": "2026-12-25T19:20:31.312Z"
   },
   "fecto": {
    "score": 69,
@@ -15647,7 +15647,7 @@
  "charlottetilson.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:08.431Z",
-  "lastChecked": "2026-12-09T13:59:08.431Z",
+  "lastChecked": "2026-12-25T19:20:32.472Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -15678,12 +15678,13 @@
     "business": {
      "type": "Organization",
      "fields": [
+      "name",
       "address",
       "telephone",
       "sameAs",
       "email"
      ],
-     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"telephone\": \"4153358640\",\n  \"address\": \"399 Laurel Street, Suite 12\\nSan Francisco, CA 94118\",\n  \"sameAs\": []\n}"
+     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"Office Location\",\n  \"telephone\": \"4153358640\",\n  \"address\": \"399 Laurel Street, Suite 12\\nSan Francisco, CA 94118\",\n  \"sameAs\": []\n}"
     },
     "actions": []
    },
@@ -15702,7 +15703,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:08.431Z"
+   "collectedAt": "2026-12-25T19:20:32.472Z"
   },
   "fecto": null
  },
@@ -20017,7 +20018,7 @@
  "coloradodentalgroup.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:08.252Z",
-  "lastChecked": "2026-12-09T13:59:08.252Z",
+  "lastChecked": "2026-12-25T19:20:32.189Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:08.252Z",
   "signals": {
@@ -20108,7 +20109,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:08.252Z"
+   "collectedAt": "2026-12-25T19:20:32.189Z"
   },
   "fecto": {
    "score": 70,
@@ -22036,7 +22037,7 @@
  "coronadopsych.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:09.974Z",
-  "lastChecked": "2026-12-09T13:59:09.974Z",
+  "lastChecked": "2026-12-25T19:20:33.622Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -22109,7 +22110,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:09.974Z"
+   "collectedAt": "2026-12-25T19:20:33.622Z"
   },
   "fecto": null
  },
@@ -25673,7 +25674,7 @@
  "dentistinrenonv.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:06.227Z",
-  "lastChecked": "2026-12-09T13:59:06.227Z",
+  "lastChecked": "2026-12-25T19:20:31.139Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:06.227Z",
   "signals": {
@@ -25763,7 +25764,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:06.227Z"
+   "collectedAt": "2026-12-25T19:20:31.139Z"
   },
   "fecto": {
    "score": 80,
@@ -26696,7 +26697,7 @@
  "digitallyboosted.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:08.434Z",
-  "lastChecked": "2026-12-09T13:59:08.434Z",
+  "lastChecked": "2026-12-25T19:20:32.916Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -26756,7 +26757,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:08.434Z"
+   "collectedAt": "2026-12-25T19:20:32.916Z"
   },
   "fecto": null
  },
@@ -29019,7 +29020,7 @@
  "drlaurakaspertherapysf.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:08.265Z",
-  "lastChecked": "2026-12-09T13:59:08.265Z",
+  "lastChecked": "2026-12-25T19:20:32.262Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -29050,12 +29051,13 @@
     "business": {
      "type": "Organization",
      "fields": [
+      "name",
       "address",
       "telephone",
       "sameAs",
       "email"
      ],
-     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"telephone\": \"415.734.1969\",\n  \"address\": \"582 Market Street\\nFinancial District, CA, 94104\",\n  \"sameAs\": [\n    \"https://www.facebook.com/Laura-B-Kasper-PhD-Psychologist-2094817657214130/\",\n    \"https://www.linkedin.com/in/laura-b-kasper-phd-a525b19/\",\n    \"https://twitter.com/DrLauraKasper\"\n  ]\n}"
+     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"Hobart Building\",\n  \"telephone\": \"415.734.1969\",\n  \"address\": \"582 Market Street\\nFinancial District, CA, 94104\",\n  \"sameAs\": [\n    \"https://www.facebook.com/Laura-B-Kasper-PhD-Psychologist-2094817657214130/\",\n    \"https://www.linkedin.com/in/laura-b-kasper-phd-a525b19/\",\n    \"https://twitter.com/DrLauraKasper\"\n  ]\n}"
     },
     "actions": []
    },
@@ -29074,7 +29076,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:08.265Z"
+   "collectedAt": "2026-12-25T19:20:32.262Z"
   },
   "fecto": null
  },
@@ -35817,7 +35819,7 @@
    "score": 69,
    "grade": "needs-work",
    "findings": 3,
-   "scannedAt": "2026-12-11T06:38:20.856Z"
+   "scannedAt": "2026-12-25T19:20:46.354Z"
   }
  },
  "genzryan.com": {
@@ -37315,7 +37317,7 @@
  "goidp.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:08.856Z",
-  "lastChecked": "2026-12-09T13:59:08.856Z",
+  "lastChecked": "2026-12-25T19:20:38.941Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -37330,7 +37332,7 @@
    "url": "https://www.goidp.com",
    "reachable": true,
    "status": 200,
-   "title": "Kansas City Web Development &amp; Digital Agency | IDP",
+   "title": "Kansas City Digital Agency | Web Design and Development",
    "claudeBotStatus": 200,
    "llms": {
     "present": false
@@ -37397,7 +37399,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:08.856Z"
+   "collectedAt": "2026-12-25T19:20:38.941Z"
   },
   "fecto": null
  },
@@ -46761,7 +46763,7 @@
  "jceseo.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:08.666Z",
-  "lastChecked": "2026-12-09T13:59:08.666Z",
+  "lastChecked": "2026-12-25T19:20:33.175Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -46776,13 +46778,13 @@
    "url": "https://www.jceseo.com",
    "reachable": true,
    "status": 200,
-   "title": "San Antonio SEO Company | JCE SEO Web Design &amp; Digital Marketing Agency",
+   "title": "San Antonio SEO Company Since 2005 | 150+ Local Clients | JCE SEO",
    "claudeBotStatus": 200,
    "llms": {
     "present": true,
     "valid": false,
     "title": null,
-    "summary": "Generated by All in One SEO Pro v5.0.6.2, this is an llms.txt file, used by LLMs to index the site.",
+    "summary": "Generated by All in One SEO Pro v5.0.7, this is an llms.txt file, used by LLMs to index the site.",
     "links": 79,
     "sections": [
      "Sitemaps",
@@ -46792,7 +46794,7 @@
     "lines": 89,
     "generator": "All in One SEO",
     "handwritten": false,
-    "excerpt": "> Generated by All in One SEO Pro v5.0.6.2, this is an llms.txt file, used by LLMs to index the site.\n\n## Sitemaps\n\n- [XML Sitemap](https://www.jceseo.com/sitemap.xml): Contains all public & indexable URLs for this website.\n\n## Pages\n\n- [JCE SEO](https://www.jceseo.com/): San Antonio SEO company since 2005. We take only 3 clients per industry per city, so you never compete with our other clients. Free audit: Get started (210) 570-8874.\n- [Local SEO Tool](https://www.jceseo.com/local-seo-tool/): Free local SEO checker for San Antonio businesses. See your Google Maps ranking, check citations, analyze competitors. Improve local visibility.\n- [Paid Ads Services](https://www.jceseo.com/paid-ads/): Expert PPC management for San Antonio businesses. Google Ads, Facebook Ads, display advertising. Get more leads fast with targeted paid advertising campaigns.\n- [Law Firm SEO San Antonio](https://www.jceseo.com/law-firm-seo-san-antonio/): San Antonio law firm & attorney SEO built to rank and get clicked. 20+ years local experience, Bloomberg-featured, Texas Minority-Owned. Free audit.\n- [Immigration Law SEO San Antonio](https://www.jceseo.com/immigration-law-seo-san-antonio/)\n- [Local SEO](https://www.jceseo.com/seo-services/san-antonio-local-seo-service/): Dominate local search in San Antonio with our Local SEO services. Rank in Google Maps, get more calls & foot traffic. See how each lea"
+    "excerpt": "> Generated by All in One SEO Pro v5.0.7, this is an llms.txt file, used by LLMs to index the site.\n\n## Sitemaps\n\n- [XML Sitemap](https://www.jceseo.com/sitemap.xml): Contains all public & indexable URLs for this website.\n\n## Pages\n\n- [JCE SEO](https://www.jceseo.com/): Rated 4.7★ on Google. JCE SEO has helped 150+ San Antonio businesses rank since 2005. Only 3 clients per industry. Free consult: (210) 570-8874.\n- [Law Firm SEO San Antonio](https://www.jceseo.com/law-firm-seo-san-antonio/): SEO for San Antonio law firms from a FindLaw alum. 4.7★ on Google, 150+ local clients since 2005. Only 3 firms per city per practice. Call (210) 570-8874.\n- [Local SEO](https://www.jceseo.com/seo-services/san-antonio-local-seo-service/): Get found in Google Maps and the local 3-pack. 4.7★ on Google, 150+ local clients since 2005. Free local SEO consult: (210) 570-8874.\n- [San Antonio Organic Search Engine Results](https://www.jceseo.com/san-antonio-organic-search-engine-results/): JCE SEO specializes in delivering effective organic search engine results. Contact us today for comprehensive SEO and website design services!\n- [Restaurant Websites](https://www.jceseo.com/san-antonio-web-design/restaurant-websites/): Restaurant websites that help local diners find you and call. Built by our in-house San Antonio team since 2005. Call (210) 570-8874.\n- [Generative Engine Optimization](https://www.j"
    },
    "jsonLd": {
     "blocks": 2,
@@ -46860,7 +46862,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:08.666Z"
+   "collectedAt": "2026-12-25T19:20:33.175Z"
   },
   "fecto": null
  },
@@ -54778,7 +54780,7 @@
  "madisondentalhealth.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:05.992Z",
-  "lastChecked": "2026-12-09T13:59:05.992Z",
+  "lastChecked": "2026-12-25T19:20:31.333Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -54868,7 +54870,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:05.992Z"
+   "collectedAt": "2026-12-25T19:20:31.333Z"
   },
   "fecto": null
  },
@@ -54965,10 +54967,10 @@
    "collectedAt": "2026-12-21T21:41:06.056Z"
   },
   "fecto": {
-   "score": 73,
+   "score": 72,
    "grade": "good",
-   "findings": 5,
-   "scannedAt": "2026-12-09T15:19:10.363Z"
+   "findings": 4,
+   "scannedAt": "2026-12-25T19:20:52.151Z"
   }
  },
  "maersk.com": {
@@ -56216,10 +56218,10 @@
    "collectedAt": "2026-12-09T14:00:07.329Z"
   },
   "fecto": {
-   "score": 66,
+   "score": 67,
    "grade": "needs-work",
    "findings": 4,
-   "scannedAt": "2026-12-09T15:19:18.838Z"
+   "scannedAt": "2026-12-25T19:20:57.764Z"
   }
  },
  "marcloudconsulting.com": {
@@ -56407,7 +56409,7 @@
  "marimo.io": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:08.502Z",
-  "lastChecked": "2026-12-09T13:59:08.502Z",
+  "lastChecked": "2026-12-25T19:20:32.669Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:08.502Z",
   "signals": {
@@ -56480,7 +56482,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:08.502Z"
+   "collectedAt": "2026-12-25T19:20:32.669Z"
   },
   "fecto": {
    "score": 74,
@@ -57005,7 +57007,7 @@
  "medscanada.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:10.191Z",
-  "lastChecked": "2026-12-09T13:59:10.191Z",
+  "lastChecked": "2026-12-25T19:20:33.268Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -57072,7 +57074,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:10.191Z"
+   "collectedAt": "2026-12-25T19:20:33.268Z"
   },
   "fecto": null
  },
@@ -57493,10 +57495,10 @@
    "collectedAt": "2026-12-12T06:35:17.944Z"
   },
   "fecto": {
-   "score": 69,
-   "grade": "needs-work",
-   "findings": 3,
-   "scannedAt": "2026-12-11T06:38:23.853Z"
+   "score": 70,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-25T19:20:58.485Z"
   }
  },
  "miamipsychology.com": {
@@ -57811,7 +57813,7 @@
    "score": 31,
    "grade": "poor",
    "findings": 5,
-   "scannedAt": "2026-12-11T06:38:24.242Z"
+   "scannedAt": "2026-12-25T19:20:58.958Z"
   }
  },
  "middletondentistry.com": {
@@ -59902,7 +59904,7 @@
    "score": 71,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-11T06:38:25.480Z"
+   "scannedAt": "2026-12-25T19:21:00.318Z"
   }
  },
  "mrhandyman.com": {
@@ -59985,7 +59987,7 @@
    "score": 64,
    "grade": "needs-work",
    "findings": 2,
-   "scannedAt": "2026-12-11T06:38:26.798Z"
+   "scannedAt": "2026-12-25T19:21:02.097Z"
   }
  },
  "mrrooter.com": {
@@ -60083,7 +60085,7 @@
    "score": 69,
    "grade": "needs-work",
    "findings": 3,
-   "scannedAt": "2026-12-11T06:38:28.086Z"
+   "scannedAt": "2026-12-25T19:21:04.036Z"
   }
  },
  "mspplumbingheatingair.com": {
@@ -60631,7 +60633,7 @@
    "score": 77,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-11T06:38:30.033Z"
+   "scannedAt": "2026-12-25T19:21:05.389Z"
   }
  },
  "mydentistpensacola.com": {
@@ -61846,8 +61848,8 @@
   "fecto": {
    "score": 77,
    "grade": "good",
-   "findings": 2,
-   "scannedAt": "2026-12-11T06:38:34.036Z"
+   "findings": 1,
+   "scannedAt": "2026-12-25T19:31:40.035Z"
   }
  },
  "nicklesdental.com": {
@@ -61938,8 +61940,8 @@
   "fecto": {
    "score": 71,
    "grade": "good",
-   "findings": 5,
-   "scannedAt": "2026-12-11T06:38:34.568Z"
+   "findings": 4,
+   "scannedAt": "2026-12-25T19:31:41.102Z"
   }
  },
  "nmsmilecenter.com": {
@@ -62947,10 +62949,10 @@
    "collectedAt": "2026-12-20T17:48:10.210Z"
   },
   "fecto": {
-   "score": 67,
+   "score": 68,
    "grade": "needs-work",
-   "findings": 3,
-   "scannedAt": "2026-12-11T06:49:05.719Z"
+   "findings": 2,
+   "scannedAt": "2026-12-25T19:31:42.005Z"
   }
  },
  "nuxt.com": {
@@ -63197,7 +63199,7 @@
  "nxtgenweb.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:09.362Z",
-  "lastChecked": "2026-12-09T13:59:09.362Z",
+  "lastChecked": "2026-12-25T19:20:34.011Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:09.362Z",
   "signals": {
@@ -63212,7 +63214,7 @@
    "url": "https://nxtgenweb.com",
    "reachable": true,
    "status": 200,
-   "title": "San Antonio Web Design, SEO &amp; Google Ads | NXT GEN WEB",
+   "title": "San Antonio Web Design, SEO, Google Ads &amp; AI Automation | NXT GEN WEB",
    "claudeBotStatus": 200,
    "llms": {
     "present": true,
@@ -63265,7 +63267,7 @@
       "hasOfferCatalog",
       "email"
      ],
-     "excerpt": "{\n  \"@type\": \"ProfessionalService\",\n  \"name\": \"NXT GEN WEB\",\n  \"url\": \"https://nxtgenweb.com/\",\n  \"telephone\": \"+12103601643\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"700 N St Mary's St Suite 1400\",\n    \"addressLocality\": \"San Antonio\",\n    \"addressRegion\": \"TX\",\n    \"postalCode\": \"78205\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\",\n        \"Saturday\",\n        \"Sunday\"\n      ],\n      \"opens\": \"07:00\",\n      \"closes\": \"21:00\"\n    }\n  ],\n  \"areaServed\": [\n    {\n      \"@type\": \"Country\",\n      \"name\": \"United States\"\n    },\n    {\n      \"@type\": \"State\",\n      \"name\": \"Texas\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/nxtgenweb\",\n    \"https://twitter.com/nxtgenweb\",\n    \"https://www.instagram.com/nxtgenweb/\"\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Core Services\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Web Design\",\n          \"url\": \"https://nxtgenweb.com/solutions/web-design-agency-san-antonio/\",\n          \"provider\": {\n            \"@id\": \"https://nxtgenweb.com/#organization\"\n          }\n        }\n      },\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"SEO\",\n          \"url\": \"https://nxtgenweb.com/solutions/seo-agency-san-antonio/\",\n          \"provider\": {\n            \"@id\": \"https://nxtgenweb.com/#organization\"\n          }\n        }\n      }\n    ]\n  }\n}"
+     "excerpt": "{\n  \"@type\": \"ProfessionalService\",\n  \"name\": \"NXT GEN WEB\",\n  \"url\": \"https://nxtgenweb.com/\",\n  \"telephone\": \"+12103601643\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"700 N St Mary's St Suite 1400\",\n    \"addressLocality\": \"San Antonio\",\n    \"addressRegion\": \"TX\",\n    \"postalCode\": \"78205\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\",\n        \"Saturday\",\n        \"Sunday\"\n      ],\n      \"opens\": \"07:00\",\n      \"closes\": \"21:00\"\n    }\n  ],\n  \"areaServed\": [\n    {\n      \"@type\": \"Country\",\n      \"name\": \"United States\"\n    },\n    {\n      \"@type\": \"State\",\n      \"name\": \"Texas\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/nxtgenweb\",\n    \"https://twitter.com/nxtgenweb\",\n    \"https://www.instagram.com/nxtgenweb/\"\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Core Services\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Web Design\",\n          \"url\": \"https://nxtgenweb.com/solutions/web-design-agency-san-antonio/\",\n          \"provider\": {\n            \"@id\": \"https://nxtgenweb.com/#organization\"\n          }\n        }\n      },\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"SEO &amp; AI Search\",\n          \"url\": \"https://nxtgenweb.com/solutions/seo-agency-san-antonio/\",\n          \"provider\": {\n            \"@id\": \"https://nxtgenweb.com/#organization\"\n          }\n        }\n      }\n    ]\n  }\n}"
     },
     "actions": [
      {
@@ -63279,10 +63281,10 @@
     "links": [
      {
       "href": "https://nxtgenweb.com/get-a-quote/",
-      "label": "Get a Quote ⟶"
+      "label": "Get a Quote"
      },
      {
-      "href": "/get-a-quote/",
+      "href": "https://nxtgenweb.com/get-a-quote/",
       "label": "Get a Quote"
      },
      {
@@ -63302,13 +63304,13 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:09.362Z"
+   "collectedAt": "2026-12-25T19:20:34.011Z"
   },
   "fecto": {
-   "score": 82,
+   "score": 80,
    "grade": "good",
    "findings": 1,
-   "scannedAt": "2026-12-11T06:49:09.585Z"
+   "scannedAt": "2026-12-25T19:32:08.087Z"
   }
  },
  "nytherapypractice.com": {
@@ -63401,10 +63403,10 @@
    "collectedAt": "2026-12-09T13:59:48.298Z"
   },
   "fecto": {
-   "score": 67,
+   "score": 68,
    "grade": "needs-work",
-   "findings": 3,
-   "scannedAt": "2026-12-11T06:49:10.607Z"
+   "findings": 2,
+   "scannedAt": "2026-12-25T19:32:09.724Z"
   }
  },
  "oakharborwebdesigns.com": {
@@ -63568,7 +63570,7 @@
    "score": 69,
    "grade": "needs-work",
    "findings": 4,
-   "scannedAt": "2026-12-11T06:49:14.573Z"
+   "scannedAt": "2026-12-25T19:32:13.993Z"
   }
  },
  "oddduckaustin.com": {
@@ -63975,10 +63977,10 @@
    "collectedAt": "2026-12-22T19:55:47.219Z"
   },
   "fecto": {
-   "score": 70,
+   "score": 72,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-11T06:49:15.556Z"
+   "scannedAt": "2026-12-25T19:32:15.268Z"
   }
  },
  "once-ui.com": {
@@ -64169,7 +64171,7 @@
    "score": 67,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-11T06:49:17.222Z"
+   "scannedAt": "2026-12-25T19:32:16.941Z"
   }
  },
  "onemedical.com": {
@@ -64941,10 +64943,10 @@
    "collectedAt": "2026-12-12T06:35:18.559Z"
   },
   "fecto": {
-   "score": 71,
+   "score": 72,
    "grade": "good",
    "findings": 5,
-   "scannedAt": "2026-12-11T06:49:18.689Z"
+   "scannedAt": "2026-12-25T19:32:18.408Z"
   }
  },
  "orkin.com": {
@@ -65045,7 +65047,7 @@
    "score": 66,
    "grade": "needs-work",
    "findings": 4,
-   "scannedAt": "2026-12-11T06:49:20.211Z"
+   "scannedAt": "2026-12-25T19:42:50.405Z"
   }
  },
  "orm.drizzle.team": {
@@ -65384,10 +65386,10 @@
    "collectedAt": "2026-12-20T17:48:06.764Z"
   },
   "fecto": {
-   "score": 70,
-   "grade": "good",
+   "score": 31,
+   "grade": "poor",
    "findings": 5,
-   "scannedAt": "2026-12-11T06:49:21.282Z"
+   "scannedAt": "2026-12-25T19:42:51.257Z"
   }
  },
  "ovirank.com": {
@@ -66164,10 +66166,10 @@
    "collectedAt": "2026-12-09T13:59:16.319Z"
   },
   "fecto": {
-   "score": 40,
-   "grade": "poor",
-   "findings": 5,
-   "scannedAt": "2026-12-11T06:59:57.793Z"
+   "score": 72,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-25T19:42:56.378Z"
   }
  },
  "parkwaydentalnm.com": {
@@ -66277,10 +66279,10 @@
    "collectedAt": "2026-12-22T19:55:47.661Z"
   },
   "fecto": {
-   "score": 75,
+   "score": 76,
    "grade": "good",
-   "findings": 4,
-   "scannedAt": "2026-12-11T06:59:59.484Z"
+   "findings": 3,
+   "scannedAt": "2026-12-25T19:42:57.191Z"
   }
  },
  "parrbrown.com": {
@@ -66534,10 +66536,10 @@
    "collectedAt": "2026-12-16T06:35:13.527Z"
   },
   "fecto": {
-   "score": 64,
+   "score": 66,
    "grade": "needs-work",
-   "findings": 5,
-   "scannedAt": "2026-12-11T07:00:01.950Z"
+   "findings": 4,
+   "scannedAt": "2026-12-25T19:42:59.850Z"
   }
  },
  "pastaclean.tv": {
@@ -66759,7 +66761,7 @@
  "pdxtherapycenter.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:06.564Z",
-  "lastChecked": "2026-12-09T13:59:06.564Z",
+  "lastChecked": "2026-12-25T19:20:31.403Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -66803,7 +66805,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:06.564Z"
+   "collectedAt": "2026-12-25T19:20:31.403Z"
   },
   "fecto": null
  },
@@ -67012,7 +67014,7 @@
    "score": 72,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-11T07:00:11.355Z"
+   "scannedAt": "2026-12-25T19:43:08.590Z"
   }
  },
  "perfectteeth.com": {
@@ -67993,10 +67995,10 @@
    "collectedAt": "2026-12-09T13:59:31.222Z"
   },
   "fecto": {
-   "score": 81,
+   "score": 80,
    "grade": "good",
    "findings": 1,
-   "scannedAt": "2026-12-11T07:00:17.145Z"
+   "scannedAt": "2026-12-25T19:43:14.682Z"
   }
  },
  "pittsburghwebdevelopment.com": {
@@ -68932,7 +68934,7 @@
  "primewebdesign.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:06.981Z",
-  "lastChecked": "2026-12-09T13:59:06.981Z",
+  "lastChecked": "2026-12-25T19:20:32.081Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:06.981Z",
   "signals": {
@@ -68954,16 +68956,16 @@
     "valid": true,
     "title": "Prime Web Design",
     "summary": "Get More of Your Favorite Customers from The Internet",
-    "links": 82,
+    "links": 84,
     "sections": [
      "Sitemaps",
      "Pages",
      "Learning Center"
     ],
-    "lines": 96,
+    "lines": 98,
     "generator": "All in One SEO",
     "handwritten": false,
-    "excerpt": "# Prime Web Design\n\n> Get More of Your Favorite Customers from The Internet\n\n> Generated by All in One SEO v5.0.5.1, this is an llms.txt file, used by LLMs to index the site.\n\n## Sitemaps\n\n- [XML Sitemap](https://www.primewebdesign.com/sitemap.xml): Contains all public & indexable URLs for this website.\n\n## Pages\n\n- [Prime Web Design](https://www.primewebdesign.com/): Prime Web Design is a locally owned San Antonio web design company that helps local businesses get more of their favorite customers from the Internet using expert custom web design and local SEO services.\n- [Website Maintenance San Antonio for Wordpress](https://www.primewebdesign.com/services/web-design/maintenance/): Contract-free website maintenance services in San Antonio for Wordpress websites. Sleep easy knowing your #1 marketing asset is always working."
+    "excerpt": "# Prime Web Design\n\n> Get More of Your Favorite Customers from The Internet\n\n> Generated by All in One SEO v5.0.6.2, this is an llms.txt file, used by LLMs to index the site.\n\n## Sitemaps\n\n- [XML Sitemap](https://www.primewebdesign.com/sitemap.xml): Contains all public & indexable URLs for this website.\n\n## Pages\n\n- [Prime Web Design](https://www.primewebdesign.com/): Prime Web Design is a locally owned San Antonio web design company that helps local businesses get more of their favorite customers from the Internet using expert custom web design and local SEO services.\n- [Power Launch Framework](https://www.primewebdesign.com/power-launch-framework/): Check out our tested in the wild method that ranks quickly and gets traffic and leads for local service businesses."
    },
    "jsonLd": {
     "blocks": 5,
@@ -69030,13 +69032,13 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:06.981Z"
+   "collectedAt": "2026-12-25T19:20:32.081Z"
   },
   "fecto": {
-   "score": 76,
+   "score": 77,
    "grade": "good",
-   "findings": 3,
-   "scannedAt": "2026-12-11T07:00:20.063Z"
+   "findings": 2,
+   "scannedAt": "2026-12-25T19:43:17.701Z"
   }
  },
  "prisma.io": {
@@ -69294,10 +69296,10 @@
    "collectedAt": "2026-12-09T13:59:46.558Z"
   },
   "fecto": {
-   "score": 66,
+   "score": 67,
    "grade": "needs-work",
    "findings": 3,
-   "scannedAt": "2026-12-11T07:00:21.290Z"
+   "scannedAt": "2026-12-25T19:43:19.349Z"
   }
  },
  "prompt-kit.com": {
@@ -69548,10 +69550,10 @@
    "collectedAt": "2026-12-09T13:59:13.886Z"
   },
   "fecto": {
-   "score": 81,
+   "score": 75,
    "grade": "good",
-   "findings": 5,
-   "scannedAt": "2026-12-11T07:00:26.462Z"
+   "findings": 4,
+   "scannedAt": "2026-12-25T19:53:50.328Z"
   }
  },
  "psdentistry.com": {
@@ -69892,7 +69894,7 @@
    "score": 80,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-11T07:00:27.971Z"
+   "scannedAt": "2026-12-25T19:53:52.076Z"
   }
  },
  "purebarre.com": {
@@ -70759,7 +70761,7 @@
    "score": 70,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-11T07:11:07.229Z"
+   "scannedAt": "2026-12-25T19:54:00.490Z"
   }
  },
  "ramoslaw.com": {
@@ -71697,36 +71699,61 @@
  "renodentalcare.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:05.654Z",
-  "lastChecked": "2026-12-09T13:59:05.654Z",
+  "lastChecked": "2026-12-25T19:20:31.422Z",
   "listed": false,
   "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": false,
+   "businessRecord": true,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "renodentalcare.com",
-   "url": "https://renodentalcare.com",
-   "reachable": false,
-   "status": 403,
-   "title": null,
+   "url": "https://www.renodentalcare.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Reno, NV Dentist",
    "claudeBotStatus": 403,
    "llms": {
     "present": false
    },
    "jsonLd": {
-    "blocks": 0,
+    "blocks": 3,
     "parseErrors": 0,
-    "types": [],
-    "business": null,
+    "types": [
+     "MedicalBusiness",
+     "PostalAddress",
+     "OpeningHoursSpecification",
+     "WebSite"
+    ],
+    "business": {
+     "type": "MedicalBusiness",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "priceRange",
+      "sameAs",
+      "url",
+      "logo",
+      "description",
+      "email"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"MedicalBusiness\",\n  \"name\": \"Anastasia Owens, DDS LTD\",\n  \"url\": \"https://www.renodentalcare.com\",\n  \"telephone\": \"(775) 825-8990\",\n  \"priceRange\": \"Call for pricing options\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"Reno\",\n    \"addressRegion\": \"NV\",\n    \"postalCode\": \"89509\",\n    \"streetAddress\": \"601 W. Moana Ln\",\n    \"addressCountry\": \"United States\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Tuesday\",\n        \"Wednesday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"16:30\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Thursday\",\n        \"Friday\"\n      ],\n      \"opens\": \"07:00\",\n      \"closes\": \"15:00\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/renodentalcare/\"\n  ]\n}"
+    },
     "actions": []
    },
    "booking": {
     "providers": [],
-    "links": []
+    "links": [
+     {
+      "href": "appointment",
+      "label": "request an appointment"
+     }
+    ]
    },
    "robots": {
     "GPTBot": "allowed",
@@ -71738,8 +71765,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": false,
-   "collectedAt": "2026-12-09T13:59:05.654Z"
+   "sitemap": true,
+   "collectedAt": "2026-12-25T19:20:31.422Z"
   },
   "fecto": null
  },
@@ -73076,7 +73103,7 @@
  "rootedcounselingcenter.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:07.386Z",
-  "lastChecked": "2026-12-09T13:59:07.386Z",
+  "lastChecked": "2026-12-25T19:20:32.152Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -73097,21 +73124,12 @@
     "present": false
    },
    "jsonLd": {
-    "blocks": 3,
+    "blocks": 1,
     "parseErrors": 0,
     "types": [
-     "WebSite",
-     "Organization",
-     "LocalBusiness"
+     "WebSite"
     ],
-    "business": {
-     "type": "LocalBusiness",
-     "fields": [
-      "openingHours",
-      "image"
-     ],
-     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"\",\n  \"address\": \"\",\n  \"openingHours\": \", , , , , , \"\n}"
-    },
+    "business": null,
     "actions": []
    },
    "booking": {
@@ -73129,7 +73147,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:07.386Z"
+   "collectedAt": "2026-12-25T19:20:32.152Z"
   },
   "fecto": null
  },
@@ -86750,7 +86768,7 @@
  "thinkdesignsllc.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:07.734Z",
-  "lastChecked": "2026-12-09T13:59:07.734Z",
+  "lastChecked": "2026-12-25T19:20:44.022Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -86838,7 +86856,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:07.734Z"
+   "collectedAt": "2026-12-25T19:20:44.022Z"
   },
   "fecto": null
  },
@@ -91414,7 +91432,7 @@
  "vald.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:08.272Z",
-  "lastChecked": "2026-12-09T13:59:08.272Z",
+  "lastChecked": "2026-12-25T19:20:32.770Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:08.272Z",
   "signals": {
@@ -91487,7 +91505,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:08.272Z"
+   "collectedAt": "2026-12-25T19:20:32.770Z"
   },
   "fecto": {
    "score": 67,
@@ -91499,7 +91517,7 @@
  "valdhealth.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:07.074Z",
-  "lastChecked": "2026-12-09T13:59:07.074Z",
+  "lastChecked": "2026-12-25T19:20:32.418Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:07.074Z",
   "signals": {
@@ -91521,12 +91539,12 @@
     "valid": true,
     "title": "https://valdhealth.com llms.txt",
     "summary": "VALD Health specializes in cutting-edge technology designed to assess and monitor physical performance, offering clinicians and patients tools for comprehensive profiling, effective rehabilitation, and streamlined management to enhance health and recovery outcomes.",
-    "links": 173,
+    "links": 175,
     "sections": [],
-    "lines": 193,
+    "lines": 195,
     "generator": null,
     "handwritten": true,
-    "excerpt": "# https://valdhealth.com llms.txt\n\n> VALD Health specializes in cutting-edge technology designed to assess and monitor physical performance, offering clinicians and patients tools for comprehensive profiling, effective rehabilitation, and streamlined management to enhance health and recovery outcomes.\n\n- [Products | Our objective measurement tools](https://valdhealth.com/products): Improve your clinical assessment, gain better clinical insights, ensure your patient has access to their treatment plan and improve stakeholder communication with VALD products.\n- [Integrations | Integrations at no additional cost](https://valdhealth.com/products/integrations): VALD systems integrate with a range of popular performance software tools to help streamline your workflows and ensure your data is exactly where you need it, when you need it.\n- [Norms | Integrated normative data for VALD systems](https://valdhealth.com/products/norms): Based on billions of data points, Norms are integrated into all of your VALD systems and reports, helping contextualize your patients’ data.\n- [MoveHealth | Exercise prescription app for clinicians and patients](https://valdhealth.com/products/movehealth): Exercise program builder for practitioners and guided exercise for clients, for free.\n- [VALD Hub | Range of digital health solutions in one place](https://valdhealth.com/products/valdhub): Whether you’re as"
+    "excerpt": "# https://valdhealth.com llms.txt\n\n> VALD Health specializes in cutting-edge technology designed to assess and monitor physical performance, offering clinicians and patients tools for comprehensive profiling, effective rehabilitation, and streamlined management to enhance health and recovery outcomes.\n\n- [Productos | Nuestras herramientas de medición objetiva](https://valdhealth.com/es/products): Mejore su evaluación clínica, obtenga mejores conocimientos clínicos, asegúrese de que su paciente tiene acceso a su plan de tratamiento y mejore la comunicación con las partes interesadas gracias a los productos VALD.\n- [Integraciones | Integraciones sin coste adicional](https://valdhealth.com/es/products/integrations): Los sistemas VALD se integran con una serie de conocidas herramientas de software de rendimiento para ayudarle a agilizar sus flujos de trabajo y garantizar que sus datos están exactamente donde los necesita, cuando los necesita.\n- [Normas | Datos normativos integrados para los sistemas VALD](https://valdhealth.com/es/products/norms): Basadas en miles de millones de puntos de datos, las Normas se integran en todos sus sistemas e informes VALD, ayudando a contextualizar los datos de sus pacientes.\n- [MoveHealth | Aplicación de prescripción de ejercicio para médicos y pacientes](https://valdhealth.com/es/products/movehealth): Creador de programas de ejercicios para profe"
    },
    "jsonLd": {
     "blocks": 1,
@@ -91572,7 +91590,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:07.074Z"
+   "collectedAt": "2026-12-25T19:20:32.418Z"
   },
   "fecto": {
    "score": 68,

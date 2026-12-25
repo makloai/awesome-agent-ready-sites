@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "repo": "https://github.com/makloai/awesome-agent-ready-sites",
  "total": {
   "checked": 1185,
-  "reachable": 1066,
+  "reachable": 1067,
   "listed": 426,
   "pct": {
    "businessRecord": 65,
@@ -18,49 +18,49 @@
   },
   "counts": {
    "checked": 1185,
-   "reachable": 1066,
+   "reachable": 1067,
    "listed": 426,
    "llmsTxt": 556,
    "llmsGenerated": 155,
-   "businessRecord": 691,
+   "businessRecord": 692,
    "declaredAction": 26,
    "bookingProvider": 140,
-   "blocksAi": 104,
+   "blocksAi": 105,
    "blockedByRobots": 33,
-   "blockedByServer": 92,
-   "sitemap": 990
+   "blockedByServer": 93,
+   "sitemap": 991
   }
  },
  "industries": {
   "dental": {
    "name": "Dental",
    "checked": 137,
-   "reachable": 118,
+   "reachable": 119,
    "listed": 37,
    "pct": {
     "businessRecord": 78,
     "declaredAction": 3,
     "bookingProvider": 13,
-    "blocksAi": 20,
+    "blocksAi": 21,
     "blockedByRobots": 6,
-    "blockedByServer": 20,
+    "blockedByServer": 21,
     "llmsTxt": 32,
     "llmsGenerated": 47,
     "sitemap": 93
    },
    "counts": {
     "checked": 137,
-    "reachable": 118,
+    "reachable": 119,
     "listed": 37,
     "llmsTxt": 38,
     "llmsGenerated": 18,
-    "businessRecord": 92,
+    "businessRecord": 93,
     "declaredAction": 4,
     "bookingProvider": 15,
-    "blocksAi": 24,
+    "blocksAi": 25,
     "blockedByRobots": 7,
-    "blockedByServer": 24,
-    "sitemap": 110
+    "blockedByServer": 25,
+    "sitemap": 111
    },
    "businessTypes": [
     [
@@ -77,7 +77,7 @@
     ],
     [
      "MedicalBusiness",
-     4
+     5
     ],
     [
      "MedicalOrganization",
@@ -111,7 +111,7 @@
     ],
     [
      "aggregateRating",
-     14
+     13
     ],
     [
      "sameAs",
@@ -119,11 +119,11 @@
     ],
     [
      "description",
-     36
+     37
     ],
     [
      "image",
-     74
+     73
     ]
    ],
    "providers": [
@@ -175,6 +175,21 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#capital-dental"
     },
     {
+     "name": "Parkway Dental",
+     "domain": "parkwaydentalnm.com",
+     "url": "https://www.parkwaydentalnm.com",
+     "industry": "dental",
+     "businessType": "Dentist",
+     "fields": 16,
+     "actions": [],
+     "providers": [
+      "NexHealth"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 76,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#parkway-dental"
+    },
+    {
      "name": "Sheyenne Dental",
      "domain": "sheyennedental.com",
      "url": "https://sheyennedental.com",
@@ -188,21 +203,6 @@
      "llmsTxt": true,
      "fectoScore": 76,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#sheyenne-dental"
-    },
-    {
-     "name": "Parkway Dental",
-     "domain": "parkwaydentalnm.com",
-     "url": "https://www.parkwaydentalnm.com",
-     "industry": "dental",
-     "businessType": "Dentist",
-     "fields": 16,
-     "actions": [],
-     "providers": [
-      "NexHealth"
-     ],
-     "llmsTxt": true,
-     "fectoScore": 75,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#parkway-dental"
     },
     {
      "name": "Bowers & Oki Family Dentistry",
@@ -701,7 +701,7 @@
     ],
     [
      "LocalBusiness",
-     21
+     20
     ],
     [
      "MedicalBusiness",
@@ -723,27 +723,27 @@
    "fieldCoverage": [
     [
      "address",
-     66
+     67
     ],
     [
      "telephone",
-     58
+     59
     ],
     [
      "openingHours",
-     29
+     28
     ],
     [
      "geo",
-     17
+     18
     ],
     [
      "priceRange",
-     21
+     22
     ],
     [
      "areaServed",
-     23
+     24
     ],
     [
      "aggregateRating",
@@ -751,7 +751,7 @@
     ],
     [
      "sameAs",
-     63
+     64
     ],
     [
      "description",
@@ -837,6 +837,19 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#beyond-your-valley"
     },
     {
+     "name": "Orangetheory Fitness",
+     "domain": "orangetheory.com",
+     "url": "https://www.orangetheory.com",
+     "industry": "health-and-wellness",
+     "businessType": "Organization",
+     "fields": 8,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 72,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#orangetheory-fitness"
+    },
+    {
      "name": "The Joint Chiropractic",
      "domain": "thejoint.com",
      "url": "https://www.thejoint.com",
@@ -848,19 +861,6 @@
      "llmsTxt": true,
      "fectoScore": 72,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#the-joint-chiropractic"
-    },
-    {
-     "name": "Orangetheory Fitness",
-     "domain": "orangetheory.com",
-     "url": "https://www.orangetheory.com",
-     "industry": "health-and-wellness",
-     "businessType": "Organization",
-     "fields": 8,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": 71,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#orangetheory-fitness"
     }
    ],
    "sampleJsonLd": {
@@ -1225,7 +1225,7 @@
      "actions": [],
      "providers": [],
      "llmsTxt": true,
-     "fectoScore": 82,
+     "fectoScore": 80,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#nxt-gen-web"
     },
     {
@@ -1255,19 +1255,6 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#next-wave-services"
     },
     {
-     "name": "Shaun Wilson Designs",
-     "domain": "shaunwilsondesigns.com",
-     "url": "https://shaunwilsondesigns.com",
-     "industry": "agencies-and-consultants",
-     "businessType": "Organization",
-     "fields": 14,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": 77,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#shaun-wilson-designs"
-    },
-    {
      "name": "Prime Web Design",
      "domain": "primewebdesign.com",
      "url": "https://www.primewebdesign.com",
@@ -1279,8 +1266,21 @@
       "Calendly"
      ],
      "llmsTxt": true,
-     "fectoScore": 76,
+     "fectoScore": 77,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#prime-web-design"
+    },
+    {
+     "name": "Shaun Wilson Designs",
+     "domain": "shaunwilsondesigns.com",
+     "url": "https://shaunwilsondesigns.com",
+     "industry": "agencies-and-consultants",
+     "businessType": "Organization",
+     "fields": 14,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 77,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#shaun-wilson-designs"
     }
    ],
    "sampleJsonLd": {
@@ -2121,6 +2121,21 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#lindgren-dental"
     },
     {
+     "name": "Dentist Lexington KY",
+     "domain": "parkhillsfamilydentistry.com",
+     "url": "https://parkhillsfamilydentistry.com",
+     "industry": "dental",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [
+      "Flex Dental"
+     ],
+     "llmsTxt": false,
+     "fectoScore": 72,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#dentist-lexington-ky"
+    },
+    {
      "name": "Dental Care of Spokane",
      "domain": "dentalcareofspokane.com",
      "url": "https://www.dentalcareofspokane.com",
@@ -2134,21 +2149,6 @@
      "llmsTxt": false,
      "fectoScore": 70,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#dental-care-of-spokane"
-    },
-    {
-     "name": "Desert Ridge Dental",
-     "domain": "desertridgedental.com",
-     "url": "https://www.desertridgedental.com",
-     "industry": "dental",
-     "businessType": "Dentist",
-     "fields": 9,
-     "actions": [],
-     "providers": [
-      "Flex Dental"
-     ],
-     "llmsTxt": false,
-     "fectoScore": 69,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#desert-ridge-dental"
     }
    ]
   },
@@ -2377,7 +2377,7 @@
       "NexHealth"
      ],
      "llmsTxt": true,
-     "fectoScore": 75,
+     "fectoScore": 76,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#parkway-dental"
     },
     {
@@ -2900,7 +2900,7 @@
       "Zocdoc"
      ],
      "llmsTxt": false,
-     "fectoScore": 70,
+     "fectoScore": 31,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#osuna-dental-care"
     }
    ]
@@ -4164,6 +4164,95 @@
      "blocksAi": 20,
      "blockedByRobots": 6,
      "blockedByServer": 20,
+     "llmsTxt": 32,
+     "llmsGenerated": 47,
+     "sitemap": 93
+    },
+    "legal": {
+     "reachable": 68,
+     "businessRecord": 84,
+     "declaredAction": 1,
+     "bookingProvider": 6,
+     "blocksAi": 13,
+     "blockedByRobots": 1,
+     "blockedByServer": 13,
+     "llmsTxt": 43,
+     "llmsGenerated": 52,
+     "sitemap": 99
+    },
+    "home-services": {
+     "reachable": 70,
+     "businessRecord": 69,
+     "declaredAction": 1,
+     "bookingProvider": 40,
+     "blocksAi": 7,
+     "blockedByRobots": 0,
+     "blockedByServer": 7,
+     "llmsTxt": 46,
+     "llmsGenerated": 41,
+     "sitemap": 97
+    },
+    "health-and-wellness": {
+     "reachable": 125,
+     "businessRecord": 70,
+     "declaredAction": 2,
+     "bookingProvider": 6,
+     "blocksAi": 11,
+     "blockedByRobots": 2,
+     "blockedByServer": 10,
+     "llmsTxt": 32,
+     "llmsGenerated": 40,
+     "sitemap": 98
+    },
+    "restaurants-and-hospitality": {
+     "reachable": 60,
+     "businessRecord": 45,
+     "declaredAction": 10,
+     "bookingProvider": 45,
+     "blocksAi": 5,
+     "blockedByRobots": 0,
+     "blockedByServer": 5,
+     "llmsTxt": 12,
+     "llmsGenerated": 0,
+     "sitemap": 88
+    },
+    "agencies-and-consultants": {
+     "reachable": 119,
+     "businessRecord": 82,
+     "declaredAction": 0,
+     "bookingProvider": 13,
+     "blocksAi": 17,
+     "blockedByRobots": 6,
+     "blockedByServer": 15,
+     "llmsTxt": 43,
+     "llmsGenerated": 47,
+     "sitemap": 97
+    },
+    "saas-and-dev-tools": {
+     "reachable": 506,
+     "businessRecord": 56,
+     "declaredAction": 2,
+     "bookingProvider": 9,
+     "blocksAi": 6,
+     "blockedByRobots": 3,
+     "blockedByServer": 4,
+     "llmsTxt": 71,
+     "llmsGenerated": 19,
+     "sitemap": 90
+    }
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "industries": {
+    "dental": {
+     "reachable": 119,
+     "businessRecord": 78,
+     "declaredAction": 3,
+     "bookingProvider": 13,
+     "blocksAi": 21,
+     "blockedByRobots": 6,
+     "blockedByServer": 21,
      "llmsTxt": 32,
      "llmsGenerated": 47,
      "sitemap": 93

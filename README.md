@@ -4,7 +4,7 @@ Real websites that AI assistants can read, understand and act on, sorted by indu
 
 A bot re-checks the list every day, so entries come and go as sites change.
 
-**Updated 2026-12-24 · 1185 sites checked · 426 listed**
+**Updated 2026-12-25 · 1185 sites checked · 426 listed**
 
 People now ask ChatGPT, Claude, Gemini and Perplexity to find a dentist, a lawyer or a plumber, and more and more often to book one. The assistant can only recommend what it can read, and can only book what it can find a way to book. Most advice on this is abstract. This list is the concrete version: what the sites that get it right actually publish.
 
@@ -26,7 +26,7 @@ A site is listed when it lets AI crawlers in and shows at least two of the first
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| [Dental](industries/dental.md) | 137 | 37 | 32% | 47% | 78% | 3% | 13% | 20% |
+| [Dental](industries/dental.md) | 137 | 37 | 32% | 47% | 78% | 3% | 13% | 21% |
 | [Legal](industries/legal.md) | 76 | 26 | 43% | 52% | 84% | 1% | 6% | 13% |
 | [Home services](industries/home-services.md) | 78 | 40 | 46% | 41% | 69% | 1% | 40% | 7% |
 | [Health and wellness](industries/health-and-wellness.md) | 139 | 36 | 32% | 40% | 70% | 2% | 6% | 11% |
@@ -47,8 +47,8 @@ These are the sites in [`data/candidates`](data/candidates), not a random sample
 | [MSP Plumbing Heating Air](industries/home-services.md#msp-plumbing-heating-air) | Home services | ✅ | ✅ | — | ServiceTitan |
 | [Horizon](industries/home-services.md#horizon) | Home services | ✅ | ✅ | — | ServiceTitan |
 | [Sky Heating, AC, Plumbing & Electrical](industries/home-services.md#sky-heating-ac-plumbing--electrical) | Home services | ✅ | ✅ | — | ServiceTitan |
-| [Sheyenne Dental](industries/dental.md#sheyenne-dental) | Dental | ✅ | ✅ | ✅ | — |
 | [Parkway Dental](industries/dental.md#parkway-dental) | Dental | ✅ | ✅ | — | NexHealth |
+| [Sheyenne Dental](industries/dental.md#sheyenne-dental) | Dental | ✅ | ✅ | ✅ | — |
 | [Bowers & Oki Family Dentistry](industries/dental.md#bowers--oki-family-dentistry) | Dental | ✅ | ✅ | — | Flex Dental |
 | [The Porter Hotel](industries/restaurants-and-hospitality.md#the-porter-hotel) | Restaurants and hospitality | ✅ | ✅ | ✅ | — |
 | [Through Therapy Collective](industries/health-and-wellness.md#through-therapy-collective) | Health and wellness | ✅ | ✅ | ✅ | — |

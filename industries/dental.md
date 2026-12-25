@@ -2,11 +2,11 @@
 
 Practices where a patient's assistant can find hours, insurance, services and a way to book.
 
-Updated 2026-12-24 · 137 sites checked · 37 listed · [back to the list](../README.md)
+Updated 2026-12-25 · 137 sites checked · 37 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Dental | 137 | 37 | 32% | 47% | 78% | 3% | 13% | 20% |
+| Dental | 137 | 37 | 32% | 47% | 78% | 3% | 13% | 21% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -121,56 +121,8 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
 
 ---
 
-### [Sheyenne Dental](https://sheyennedental.com)
-`sheyennedental.com` · Fecto score 76/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | ✅ ReadAction, ScheduleAction | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 60 lines, 49 links</summary>
-
-~~~markdown
-# Sheyenne Dental
-
-> [et_pb_section fb_built=”1″ custom_padding_last_edited=”on|phone” disabled_on=”off|off|off” admin_label=”About Me” _builder_version=”4.27.0″ _module_preset=”default” background_color=”gcid-f79c55ad-d21f-4d59-92fa-3e34063c3a85″ background_image=”https://sheyennedental.com/wp-content/uploads/2023/05/Sheyenne-Graphic.png” background_size=”custom” background_image_width=”52%” background_position=”bottom_right” background_horizontal_offset=”10%” z_index=”10″ custom_margin=”||||false|false” custom_padding=”2em|0|4rem|0|false|false” custom_padding_tablet=”2em|0|4rem|0|false|false” custom_padding_phone=”2em|0|0px|0|false|false” top_divider_color=”rgba(182,160,159,0.07)” top_divider_height=”2vw” top_divider_flip=”horizontal” background_last_edited=”on|phone” background_enable_image_phone=”off” global_colors_info=”{%22gcid-f79c55ad-d21f-4d59-92fa-3e34063c3a85%22:%91%22background_color%22%93}”][et_pb_row column_structure=”1_2,1_2″ use_custom_gutter=”on” custom_padding_last_edited=”on|tablet” _builder_version=”4.27.0″ _module_preset=”default”
-
-
-## Pages
-
-- [Insurance & Financing](https://sheyennedental.com/insurance-and-financing/)
-- [Dental Blogs](https://sheyennedental.com/dental-blogs/)
-- [Cerec Same Day Crowns](https://sheyennedental.com/cerec-same-day-crowns/)
-- [Smile Makeover](https://sheyennedental.com/smile-makeover/)
-- [Composite Bonding](https://sheyennedent
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Sheyenne Dental",
-  "url": "https://sheyennedental.com",
-  "telephone": "701-850-8712",
-  "sameAs": [
-    "https://www.instagram.com/sheyenne_dental/",
-    "https://www.facebook.com/people/Sheyenne-Dental/100089477250706/?mibextid=LQQJ4d"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://sheyennedental.com/`
-- **ScheduleAction** → `https://patient.portal.archy.com/p/472f18b9-8ff8-476b-88f1-c3b34e330196/self-booking`
-
-[Full report for sheyennedental.com](https://fecto.ai/report/sheyennedental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Parkway Dental](https://www.parkwaydentalnm.com)
-`parkwaydentalnm.com` · Fecto score 75/100
+`parkwaydentalnm.com` · Fecto score 76/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -274,6 +226,54 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
 </details>
 
 [Full report for parkwaydentalnm.com](https://fecto.ai/report/parkwaydentalnm.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Sheyenne Dental](https://sheyennedental.com)
+`sheyennedental.com` · Fecto score 76/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | ✅ ReadAction, ScheduleAction | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 60 lines, 49 links</summary>
+
+~~~markdown
+# Sheyenne Dental
+
+> [et_pb_section fb_built=”1″ custom_padding_last_edited=”on|phone” disabled_on=”off|off|off” admin_label=”About Me” _builder_version=”4.27.0″ _module_preset=”default” background_color=”gcid-f79c55ad-d21f-4d59-92fa-3e34063c3a85″ background_image=”https://sheyennedental.com/wp-content/uploads/2023/05/Sheyenne-Graphic.png” background_size=”custom” background_image_width=”52%” background_position=”bottom_right” background_horizontal_offset=”10%” z_index=”10″ custom_margin=”||||false|false” custom_padding=”2em|0|4rem|0|false|false” custom_padding_tablet=”2em|0|4rem|0|false|false” custom_padding_phone=”2em|0|0px|0|false|false” top_divider_color=”rgba(182,160,159,0.07)” top_divider_height=”2vw” top_divider_flip=”horizontal” background_last_edited=”on|phone” background_enable_image_phone=”off” global_colors_info=”{%22gcid-f79c55ad-d21f-4d59-92fa-3e34063c3a85%22:%91%22background_color%22%93}”][et_pb_row column_structure=”1_2,1_2″ use_custom_gutter=”on” custom_padding_last_edited=”on|tablet” _builder_version=”4.27.0″ _module_preset=”default”
+
+
+## Pages
+
+- [Insurance & Financing](https://sheyennedental.com/insurance-and-financing/)
+- [Dental Blogs](https://sheyennedental.com/dental-blogs/)
+- [Cerec Same Day Crowns](https://sheyennedental.com/cerec-same-day-crowns/)
+- [Smile Makeover](https://sheyennedental.com/smile-makeover/)
+- [Composite Bonding](https://sheyennedent
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Sheyenne Dental",
+  "url": "https://sheyennedental.com",
+  "telephone": "701-850-8712",
+  "sameAs": [
+    "https://www.instagram.com/sheyenne_dental/",
+    "https://www.facebook.com/people/Sheyenne-Dental/100089477250706/?mibextid=LQQJ4d"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://sheyennedental.com/`
+- **ScheduleAction** → `https://patient.portal.archy.com/p/472f18b9-8ff8-476b-88f1-c3b34e330196/self-booking`
+
+[Full report for sheyennedental.com](https://fecto.ai/report/sheyennedental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1292,6 +1292,34 @@ We invite you to read our team&rsquo;s bios to learn more about us. We look forw
 
 ---
 
+### [Dentist Lexington KY](https://parkhillsfamilydentistry.com)
+`parkhillsfamilydentistry.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (5 fields) | ✅ ReadAction | ✅ Flex Dental | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Dentist Lexington KY | Park Hills Family Dentistry",
+  "url": "https://parkhillsfamilydentistry.com/",
+  "sameAs": [
+    "https://www.facebook.com/dmdjinyoung/",
+    "https://www.instagram.com/parkhills_dentistry/"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://parkhillsfamilydentistry.com/`
+
+[Full report for parkhillsfamilydentistry.com](https://fecto.ai/report/parkhillsfamilydentistry.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Functional Dentistry of Asheville](https://fdentistry.com)
 `fdentistry.com` · Fecto score 72/100
 
@@ -1337,6 +1365,127 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 - **ReadAction** → `https://fdentistry.com/`
 
 [Full report for fdentistry.com](https://fecto.ai/report/fdentistry.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Healthy Smiles Family Dentistry](https://omahahealthysmiles.com)
+`omahahealthysmiles.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Dentist (14 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · default summary · 452 lines, 66 links</summary>
+
+~~~markdown
+# Healthy Smiles Family Dentistry
+
+> Just another Your Dental Sites site
+
+
+## Pages
+
+- [Careers](https://omahahealthysmiles.com/about/careers/)
+- [Frequently Asked Questions](https://omahahealthysmiles.com/about/faqs/)
+- [Patient Reviews](https://omahahealthysmiles.com/about/patient-reviews/)
+- [Terms of Use](https://omahahealthysmiles.com/terms-of-use/): WEBSITE TERMS OF USE Last Modified: March 2023 BY USING THE WEBSITE https://omahahealthysmiles. com/ AND ALL ASSOCIATED SITES LINKED TO...
+- [Office Fees](https://omahahealthysmiles.com/financial/office-fees/)
+- [Intraoral Camera](https://omahahealthysmiles.com/intraoral-camera/)
+- [Digital Xrays](https://omahahealthysmiles.com/digital-xrays/)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Healthy Smiles Family Dentistry",
+  "url": "https://omahahealthysmiles.com/",
+  "telephone": "+1-402-431-1780",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "10635 Fort Street",
+    "addressLocality": "Omaha",
+    "addressRegion": "NE",
+    "postalCode": "68134",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "opens": "08:00",
+      "closes": "17:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Friday",
+      "opens": "08:00",
+      "closes": "15:00"
+    }
+  ],
+  "areaServed": {
+    "@type": "City",
+    "name": "Omaha",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Omaha",
+      "addressRegion": "NE",
+      "addressCountry": "US"
+    }
+  },
+  "medicalSpecialty": "Dentistry",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.9,
+    "bestRating": 5,
+    "worstRating": 1,
+    "ratingCount": 829,
+    "reviewCount": 829
+  },
+  "sameAs": [
+    "https://www.facebook.com/thehealthysmiles/",
+    "https://www.instagram.com/healthysmilesomaha/",
+    "https://g.page/CoryWilkinsonDDS?share"
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Dental Checkup",
+        "url": "https://omahahealthysmiles.com/services/dental-checkup/"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Fillings and Sealants",
+        "url": "https://omahahealthysmiles.com/services/fillings-and-sealants/"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Pediatric Dentistry",
+        "url": "https://omahahealthysmiles.com/services/pediatric-dentistry/"
+      }
+    }
+  ]
+}
+```
+</details>
+
+[Full report for omahahealthysmiles.com](https://fecto.ai/report/omahahealthysmiles.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1937,213 +2086,6 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 
 ---
 
-### [Healthy Smiles Family Dentistry](https://omahahealthysmiles.com)
-`omahahealthysmiles.com` · Fecto score 70/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Dentist (14 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · default summary · 452 lines, 66 links</summary>
-
-~~~markdown
-# Healthy Smiles Family Dentistry
-
-> Just another Your Dental Sites site
-
-
-## Pages
-
-- [Careers](https://omahahealthysmiles.com/about/careers/)
-- [Frequently Asked Questions](https://omahahealthysmiles.com/about/faqs/)
-- [Patient Reviews](https://omahahealthysmiles.com/about/patient-reviews/)
-- [Terms of Use](https://omahahealthysmiles.com/terms-of-use/): WEBSITE TERMS OF USE Last Modified: March 2023 BY USING THE WEBSITE https://omahahealthysmiles. com/ AND ALL ASSOCIATED SITES LINKED TO...
-- [Office Fees](https://omahahealthysmiles.com/financial/office-fees/)
-- [Intraoral Camera](https://omahahealthysmiles.com/intraoral-camera/)
-- [Digital Xrays](https://omahahealthysmiles.com/digital-xrays/)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Dentist",
-  "name": "Healthy Smiles Family Dentistry",
-  "url": "https://omahahealthysmiles.com/",
-  "telephone": "+1-402-431-1780",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "10635 Fort Street",
-    "addressLocality": "Omaha",
-    "addressRegion": "NE",
-    "postalCode": "68134",
-    "addressCountry": "US"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday"
-      ],
-      "opens": "08:00",
-      "closes": "17:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Friday",
-      "opens": "08:00",
-      "closes": "15:00"
-    }
-  ],
-  "areaServed": {
-    "@type": "City",
-    "name": "Omaha",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Omaha",
-      "addressRegion": "NE",
-      "addressCountry": "US"
-    }
-  },
-  "medicalSpecialty": "Dentistry",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": 4.9,
-    "bestRating": 5,
-    "worstRating": 1,
-    "ratingCount": 829,
-    "reviewCount": 829
-  },
-  "sameAs": [
-    "https://www.facebook.com/thehealthysmiles/",
-    "https://www.instagram.com/healthysmilesomaha/",
-    "https://g.page/CoryWilkinsonDDS?share"
-  ],
-  "makesOffer": [
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Dental Checkup",
-        "url": "https://omahahealthysmiles.com/services/dental-checkup/"
-      }
-    },
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Fillings and Sealants",
-        "url": "https://omahahealthysmiles.com/services/fillings-and-sealants/"
-      }
-    },
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Pediatric Dentistry",
-        "url": "https://omahahealthysmiles.com/services/pediatric-dentistry/"
-      }
-    }
-  ]
-}
-```
-</details>
-
-[Full report for omahahealthysmiles.com](https://fecto.ai/report/omahahealthysmiles.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Osuna Dental Care](https://osunadentalcare.com)
-`osunadentalcare.com` · Fecto score 70/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Dentist (14 fields) | — | ✅ Zocdoc | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": [
-    "Dentist",
-    "LocalBusiness",
-    "MedicalOrganization"
-  ],
-  "name": "Osuna Dental Care",
-  "url": "https://osunadentalcare.com",
-  "telephone": "+15058841989",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "5900 Cubero Dr NE STE B",
-    "addressLocality": "Albuquerque",
-    "addressRegion": "NM",
-    "postalCode": "87109",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 35.1465591,
-    "longitude": -106.5579091
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Friday"
-      ],
-      "opens": "07:00",
-      "closes": "16:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Wednesday",
-      "opens": "07:00",
-      "closes": "17:00"
-    }
-  ],
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Albuquerque"
-    },
-    {
-      "@type": "City",
-      "name": "Rio Rancho"
-    },
-    {
-      "@type": "City",
-      "name": "Los Ranchos De Albuquerque"
-    }
-  ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1638",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
-  "sameAs": [
-    "https://maps.app.goo.gl/Ze8KS6RY8Qet3P25A",
-    "https://www.facebook.com/OsunaDentalCare/",
-    "https://www.yelp.com/biz/osuna-dental-care-albuquerque-6"
-  ]
-}
-```
-</details>
-
-[Full report for osunadentalcare.com](https://fecto.ai/report/osunadentalcare.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Rainwater Drake Dental](https://rainwaterdrake.com)
 `rainwaterdrake.com` · Fecto score 70/100
 
@@ -2546,31 +2488,89 @@ Find a local dentist near you at one of our 40+ MA & NH locations. Gentle Dental
 
 ---
 
-### [Dentist Lexington KY](https://parkhillsfamilydentistry.com)
-`parkhillsfamilydentistry.com` · Fecto score 40/100
+### [Osuna Dental Care](https://osunadentalcare.com)
+`osunadentalcare.com` · Fecto score 31/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Organization (5 fields) | ✅ ReadAction | ✅ Flex Dental | allowed |
+| — | ✅ Dentist (14 fields) | — | ✅ Zocdoc | allowed |
 
 <details><summary>JSON-LD business record (trimmed)</summary>
 
 ```json
 {
-  "@type": "Organization",
-  "name": "Dentist Lexington KY | Park Hills Family Dentistry",
-  "url": "https://parkhillsfamilydentistry.com/",
+  "@context": "https://schema.org",
+  "@type": [
+    "Dentist",
+    "LocalBusiness",
+    "MedicalOrganization"
+  ],
+  "name": "Osuna Dental Care",
+  "url": "https://osunadentalcare.com",
+  "telephone": "+15058841989",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "5900 Cubero Dr NE STE B",
+    "addressLocality": "Albuquerque",
+    "addressRegion": "NM",
+    "postalCode": "87109",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 35.1465591,
+    "longitude": -106.5579091
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Friday"
+      ],
+      "opens": "07:00",
+      "closes": "16:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Wednesday",
+      "opens": "07:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Albuquerque"
+    },
+    {
+      "@type": "City",
+      "name": "Rio Rancho"
+    },
+    {
+      "@type": "City",
+      "name": "Los Ranchos De Albuquerque"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "1638",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
   "sameAs": [
-    "https://www.facebook.com/dmdjinyoung/",
-    "https://www.instagram.com/parkhills_dentistry/"
+    "https://maps.app.goo.gl/Ze8KS6RY8Qet3P25A",
+    "https://www.facebook.com/OsunaDentalCare/",
+    "https://www.yelp.com/biz/osuna-dental-care-albuquerque-6"
   ]
 }
 ```
 </details>
 
-- **ReadAction** → `https://parkhillsfamilydentistry.com/`
-
-[Full report for parkhillsfamilydentistry.com](https://fecto.ai/report/parkhillsfamilydentistry.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for osunadentalcare.com](https://fecto.ai/report/osunadentalcare.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
