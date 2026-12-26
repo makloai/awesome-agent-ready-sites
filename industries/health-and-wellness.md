@@ -2,11 +2,11 @@
 
 Clinics, therapists, med spas, studios and vets that expose services and booking to assistants.
 
-Updated 2026-12-25 · 139 sites checked · 36 listed · [back to the list](../README.md)
+Updated 2026-12-26 · 139 sites checked · 36 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Health and wellness | 139 | 36 | 32% | 40% | 70% | 2% | 6% | 11% |
+| Health and wellness | 139 | 36 | 31% | 40% | 71% | 2% | 6% | 13% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -210,6 +210,63 @@ up-to-date site content - no scraping required.
 </details>
 
 [Full report for pugetpsychotherapy.com](https://fecto.ai/report/pugetpsychotherapy.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [The Joint Chiropractic](https://www.thejoint.com)
+`thejoint.com` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (8 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 3154 lines, 2826 links</summary>
+
+~~~markdown
+# The Joint Chiropractic
+
+> The Joint Chiropractic is the nation's largest provider of walk-in
+> chiropractic care, operating 960+ clinics across the United States.
+> Founded in 1999, The Joint has delivered over 14.4 million patient
+> visits through a no-appointment, no-insurance-required model.
+> All care is provided by licensed Doctors of Chiropractic (DC).
+> Headquarters: Scottsdale, Arizona.
+
+The Joint Chiropractic removes the traditional barriers to chiropractic
+care - no appointments, no insurance required, affordable membership
+plans starting at $69/month. Clinics offer manual spinal adjustments,
+activator technique, and extremity adjustments for conditions including
+back pain, neck pain, sciatica, migraines, and arthritis. Over 3,000
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "The Joint Chiropractic",
+  "url": "https://www.thejoint.com/",
+  "telephone": "+1-480-245-5960",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "16767 N. Perimeter Dr., Suite 110",
+    "addressLocality": "Scottsdale",
+    "addressRegion": "AZ",
+    "postalCode": "85260",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.facebook.com/thejointchiro",
+    "https://www.instagram.com/thejointchiro/",
+    "https://x.com/thejointchiro"
+  ]
+}
+```
+</details>
+
+[Full report for thejoint.com](https://fecto.ai/report/thejoint.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -449,63 +506,6 @@ up-to-date site content - no scraping required.
 </details>
 
 [Full report for orangetheory.com](https://fecto.ai/report/orangetheory.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [The Joint Chiropractic](https://www.thejoint.com)
-`thejoint.com` · Fecto score 72/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (8 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 3154 lines, 2826 links</summary>
-
-~~~markdown
-# The Joint Chiropractic
-
-> The Joint Chiropractic is the nation's largest provider of walk-in
-> chiropractic care, operating 960+ clinics across the United States.
-> Founded in 1999, The Joint has delivered over 14.4 million patient
-> visits through a no-appointment, no-insurance-required model.
-> All care is provided by licensed Doctors of Chiropractic (DC).
-> Headquarters: Scottsdale, Arizona.
-
-The Joint Chiropractic removes the traditional barriers to chiropractic
-care - no appointments, no insurance required, affordable membership
-plans starting at $69/month. Clinics offer manual spinal adjustments,
-activator technique, and extremity adjustments for conditions including
-back pain, neck pain, sciatica, migraines, and arthritis. Over 3,000
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "The Joint Chiropractic",
-  "url": "https://www.thejoint.com/",
-  "telephone": "+1-480-245-5960",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "16767 N. Perimeter Dr., Suite 110",
-    "addressLocality": "Scottsdale",
-    "addressRegion": "AZ",
-    "postalCode": "85260",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://www.facebook.com/thejointchiro",
-    "https://www.instagram.com/thejointchiro/",
-    "https://x.com/thejointchiro"
-  ]
-}
-```
-</details>
-
-[Full report for thejoint.com](https://fecto.ai/report/thejoint.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -776,6 +776,58 @@ up-to-date site content - no scraping required.
 
 ---
 
+### [Richmond Creative Counseling](https://www.richmondcreativecounseling.com)
+`richmondcreativecounseling.com` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
+
+~~~markdown
+# Richmond Creative Counseling
+> Richmond Creative Counseling is a multidisciplinary mental health practice in Richmond, Virginia, offering therapy for children and adults, psychiatric evaluations and medication management, nutrition counseling, psychological testing, groups, and divorce and co-parenting mediation. The site explains therapy, confidentiality, insurance, fees, payment and cancellation policies, and how new or returning clients can request services; it also describes the practice’s inclusive, creative approach, locations, and professional team. RCC accepts several commercial and Medicaid plans, does not accept Medicare, and offers reduced-fee services through trainees. The site also provides mental health resources, play-therapy training and supervision information, career and student placement opportunities, and its privacy practices.
+
+## Homepage link
+- [home](https://www.richmondcreativecounseling.com/)
+
+## Sitemap
+- [Sitemap](https://www.richmondcreativecounseling.com/sitemap.xml)
+
+## AI Agent Access
+
+This site is powered by Wix and supports the Model Context Protocol (MCP)
+for agentic AI access. AI agents can connect directly to retrieve live,
+up-to-date site content - no scraping required.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org/",
+  "@type": "LocalBusiness",
+  "name": "Richmond Creative Counseling",
+  "url": "https://www.richmondcreativecounseling.com",
+  "telephone": "804-592-6311",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "US",
+    "addressLocality": "Richmond",
+    "addressRegion": "VA",
+    "postalCode": "23230-3033",
+    "streetAddress": "1900 Byrd Avenue"
+  }
+}
+```
+</details>
+
+[Full report for richmondcreativecounseling.com](https://fecto.ai/report/richmondcreativecounseling.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [The Compassion Practice](https://compassionify.com)
 `compassionify.com` · Fecto score 67/100
 
@@ -927,60 +979,8 @@ not as a general medical reference. Concretely, this site is the right source fo
 
 ---
 
-### [Richmond Creative Counseling](https://www.richmondcreativecounseling.com)
-`richmondcreativecounseling.com` · Fecto score 65/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
-
-~~~markdown
-# Richmond Creative Counseling
-> Richmond Creative Counseling is a multidisciplinary mental health practice in Richmond, Virginia, offering therapy for children and adults, psychiatric evaluations and medication management, nutrition counseling, psychological testing, groups, and divorce and co-parenting mediation. The site explains therapy, confidentiality, insurance, fees, payment and cancellation policies, and how new or returning clients can request services; it also describes the practice’s inclusive, creative approach, locations, and professional team. RCC accepts several commercial and Medicaid plans, does not accept Medicare, and offers reduced-fee services through trainees. The site also provides mental health resources, play-therapy training and supervision information, career and student placement opportunities, and its privacy practices.
-
-## Homepage link
-- [home](https://www.richmondcreativecounseling.com/)
-
-## Sitemap
-- [Sitemap](https://www.richmondcreativecounseling.com/sitemap.xml)
-
-## AI Agent Access
-
-This site is powered by Wix and supports the Model Context Protocol (MCP)
-for agentic AI access. AI agents can connect directly to retrieve live,
-up-to-date site content - no scraping required.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org/",
-  "@type": "LocalBusiness",
-  "name": "Richmond Creative Counseling",
-  "url": "https://www.richmondcreativecounseling.com",
-  "telephone": "804-592-6311",
-  "address": {
-    "@type": "PostalAddress",
-    "addressCountry": "US",
-    "addressLocality": "Richmond",
-    "addressRegion": "VA",
-    "postalCode": "23230-3033",
-    "streetAddress": "1900 Byrd Avenue"
-  }
-}
-```
-</details>
-
-[Full report for richmondcreativecounseling.com](https://fecto.ai/report/richmondcreativecounseling.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [\[solidcore\]](https://solidcore.co)
-`solidcore.co` · Fecto score 63/100
+`solidcore.co` · Fecto score 65/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1331,7 +1331,7 @@ up-to-date site content - no scraping required.
 ---
 
 ### [Tampa Bay Area Counseling](https://tbacgroup.com)
-`tbacgroup.com` · Fecto score 77/100
+`tbacgroup.com` · Fecto score 76/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1474,6 +1474,60 @@ Generated by Yoast SEO v28.9, this is an llms.txt file, meant for consumption by
 - **ReadAction** → `https://therapygroupdc.com/`
 
 [Full report for therapygroupdc.com](https://fecto.ai/report/therapygroupdc.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Summit Counseling Center](https://summitcounseling.org)
+`summitcounseling.org` · Fecto score 74/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ MedicalOrganization (6 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · generated by Rank Math · 376 lines, 359 links</summary>
+
+~~~markdown
+# Summit Counseling Center
+
+> The Summit Counseling Center is a nonprofit mental health organization serving children, adolescents, adults, couples and families throughout North Atlanta, Georgia. The Center provides individual counseling, child and adolescent counseling, couples and marriage counseling, family counseling, psychological testing and assessment, school-based counseling, Dialectical Behavior Therapy (DBT) and telehealth services. The Center serves communities throughout North Atlanta and North Fulton County, including Johns Creek, Alpharetta, Milton, Dunwoody, Sugar Hill and surrounding communities.
+
+## Sitemaps
+- [XML Sitemap](https://summitcounseling.org/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Posts
+- [When the Calendar Remembers: Understanding the Emotional Impact of Anniversaries](https://summitcounseling.org/when-the-calendar-remembers-understanding-the-emotional-impact-of-anniversaries/): Have you ever noticed that certain times of the year just feel different? Maybe you become a little more anxious around your birthday, feel a little down during the holidays, or find yourself thinking about someone or something that happened years ago. Sometimes, we know exactly why certain dates affect us. Other times, we just notice that something feels different.
+- [How to Process Anxious and Depressive Thoughts with Teens](https://summitcounse
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "MedicalOrganization",
+    "Organization"
+  ],
+  "name": "Summit Counseling Center",
+  "url": "https://summitcounseling.org",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2750 Old Alabama Rd, Suite 200",
+    "addressLocality": "Johns Creek",
+    "addressRegion": "Georgia",
+    "postalCode": "30022",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.facebook.com/SummitCounselingAtlanta/",
+    "https://twitter.com/SummitCoCtr",
+    "https://www.linkedin.com/company/summit-counseling-center---atlanta/?viewAsMember=true"
+  ]
+}
+```
+</details>
+
+[Full report for summitcounseling.org](https://fecto.ai/report/summitcounseling.org?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1847,60 +1901,6 @@ Generated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by
 - **ContactAction** → `https://www.lovehealgrow.com/contact-me/`
 
 [Full report for lovehealgrow.com](https://fecto.ai/report/lovehealgrow.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Summit Counseling Center](https://summitcounseling.org)
-`summitcounseling.org` · Fecto score 70/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ MedicalOrganization (6 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · generated by Rank Math · 376 lines, 359 links</summary>
-
-~~~markdown
-# Summit Counseling Center
-
-> The Summit Counseling Center is a nonprofit mental health organization serving children, adolescents, adults, couples and families throughout North Atlanta, Georgia. The Center provides individual counseling, child and adolescent counseling, couples and marriage counseling, family counseling, psychological testing and assessment, school-based counseling, Dialectical Behavior Therapy (DBT) and telehealth services. The Center serves communities throughout North Atlanta and North Fulton County, including Johns Creek, Alpharetta, Milton, Dunwoody, Sugar Hill and surrounding communities.
-
-## Sitemaps
-- [XML Sitemap](https://summitcounseling.org/sitemap_index.xml): Includes all crawlable and indexable pages.
-
-## Posts
-- [When the Calendar Remembers: Understanding the Emotional Impact of Anniversaries](https://summitcounseling.org/when-the-calendar-remembers-understanding-the-emotional-impact-of-anniversaries/): Have you ever noticed that certain times of the year just feel different? Maybe you become a little more anxious around your birthday, feel a little down during the holidays, or find yourself thinking about someone or something that happened years ago. Sometimes, we know exactly why certain dates affect us. Other times, we just notice that something feels different.
-- [How to Process Anxious and Depressive Thoughts with Teens](https://summitcounse
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "MedicalOrganization",
-    "Organization"
-  ],
-  "name": "Summit Counseling Center",
-  "url": "https://summitcounseling.org",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "2750 Old Alabama Rd, Suite 200",
-    "addressLocality": "Johns Creek",
-    "addressRegion": "Georgia",
-    "postalCode": "30022",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://www.facebook.com/SummitCounselingAtlanta/",
-    "https://twitter.com/SummitCoCtr",
-    "https://www.linkedin.com/company/summit-counseling-center---atlanta/?viewAsMember=true"
-  ]
-}
-```
-</details>
-
-[Full report for summitcounseling.org](https://fecto.ai/report/summitcounseling.org?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

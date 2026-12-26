@@ -2,7 +2,7 @@
 
 Law firms and legal services that tell assistants what they handle, where, and how to start a consultation.
 
-Updated 2026-12-25 · 76 sites checked · 26 listed · [back to the list](../README.md)
+Updated 2026-12-26 · 76 sites checked · 26 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|

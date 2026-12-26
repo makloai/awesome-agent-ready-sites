@@ -2,7 +2,7 @@
 
 Marketing agencies, coaches and consultants that make their offer and their intro call readable to assistants.
 
-Updated 2026-12-25 · 127 sites checked · 40 listed · [back to the list](../README.md)
+Updated 2026-12-26 · 127 sites checked · 40 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -11,7 +11,7 @@ Updated 2026-12-25 · 127 sites checked · 40 listed · [back to the list](../RE
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
 ### [7 Gold Agency](https://www.sevengoldagency.com)
-`sevengoldagency.com` · Fecto score 66/100
+`sevengoldagency.com` · Fecto score 68/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -232,6 +232,126 @@ Informations d'interprétation :
 
 ---
 
+### [Shaun Wilson Designs](https://shaunwilsondesigns.com)
+`shaunwilsondesigns.com` · Fecto score 78/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (14 fields) | ✅ ReadAction | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 216 lines, 182 links</summary>
+
+~~~markdown
+# Shaun Wilson Designs
+
+> Louisville, Kentucky web design and WordPress development studio run by one builder, Shaun Wilson, since 2000. Custom WordPress websites, WooCommerce stores, custom plugins and business systems, AI consulting (AI search optimization so businesses are found in ChatGPT and Google AI answers, and AI automation for small businesses), website redesigns that keep rankings, WordPress recovery, plus photography, video and aerial work. Serves Louisville, Kentucky and Southern Indiana (Jeffersonville, New Albany, Clarksville, Sellersburg).
+
+Phone +1 502-387-1142. Email shaun@shaunwilsondesigns.com. Hours Monday to Friday, 8am to 6pm Eastern. Every site in the portfolio was designed and built by Shaun Wilson Designs; most are hosted on infrastructure the studio runs.
+
+## Start here
+- [Shaun Wilson Designs home](https://shaunwilsondesigns.com/): Louisville web designer since 2000, rated 5.0 on Google. Custom WordPress sites, online stores, plugins and rescues, built start to finish by one person.
+- [Website design examples](https://shaunwilsondesigns.com/web-design-examples/): Live websites built in Louisville for bourbon, law, manufacturing and hospitality brands. See the work, then see how each site was put together.
+
+## Services
+- [Custom WordPress Website Design](https://shaunwilsondesigns.com/web-design/): Custom WordPress websites designed and built by one p
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "Organization",
+    "ProfessionalService"
+  ],
+  "name": "Shaun Wilson Designs",
+  "url": "https://shaunwilsondesigns.com/",
+  "telephone": "+1-502-387-1142",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Louisville",
+    "addressRegion": "KY",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "18:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Louisville",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Kentucky"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Lexington",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Kentucky"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Bardstown",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Kentucky"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/shaunwilsondesigns",
+    "https://x.com/SWilsonDesigns",
+    "https://www.instagram.com/shaunwilsondesigns/"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Web design",
+          "url": "https://shaunwilsondesigns.com/web-design/"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Louisville web design",
+          "url": "https://shaunwilsondesigns.com/"
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+- **ReadAction** → `https://shaunwilsondesigns.com/`
+
+[Full report for shaunwilsondesigns.com](https://fecto.ai/report/shaunwilsondesigns.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Next Wave Services](https://www.nextwaveservices.com)
 `nextwaveservices.com` · Fecto score 77/100
 
@@ -428,126 +548,6 @@ Informations d'interprétation :
 </details>
 
 [Full report for primewebdesign.com](https://fecto.ai/report/primewebdesign.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Shaun Wilson Designs](https://shaunwilsondesigns.com)
-`shaunwilsondesigns.com` · Fecto score 77/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (14 fields) | ✅ ReadAction | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 216 lines, 182 links</summary>
-
-~~~markdown
-# Shaun Wilson Designs
-
-> Louisville, Kentucky web design and WordPress development studio run by one builder, Shaun Wilson, since 2000. Custom WordPress websites, WooCommerce stores, custom plugins and business systems, AI consulting (AI search optimization so businesses are found in ChatGPT and Google AI answers, and AI automation for small businesses), website redesigns that keep rankings, WordPress recovery, plus photography, video and aerial work. Serves Louisville, Kentucky and Southern Indiana (Jeffersonville, New Albany, Clarksville, Sellersburg).
-
-Phone +1 502-387-1142. Email shaun@shaunwilsondesigns.com. Hours Monday to Friday, 8am to 6pm Eastern. Every site in the portfolio was designed and built by Shaun Wilson Designs; most are hosted on infrastructure the studio runs.
-
-## Start here
-- [Shaun Wilson Designs home](https://shaunwilsondesigns.com/): Louisville web designer since 2000, rated 5.0 on Google. Custom WordPress sites, online stores, plugins and rescues, built start to finish by one person.
-- [Website design examples](https://shaunwilsondesigns.com/web-design-examples/): Live websites built in Louisville for bourbon, law, manufacturing and hospitality brands. See the work, then see how each site was put together.
-
-## Services
-- [Custom WordPress Website Design](https://shaunwilsondesigns.com/web-design/): Custom WordPress websites designed and built by one p
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "Organization",
-    "ProfessionalService"
-  ],
-  "name": "Shaun Wilson Designs",
-  "url": "https://shaunwilsondesigns.com/",
-  "telephone": "+1-502-387-1142",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Louisville",
-    "addressRegion": "KY",
-    "addressCountry": "US"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "08:00",
-      "closes": "18:00"
-    }
-  ],
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Louisville",
-      "containedInPlace": {
-        "@type": "State",
-        "name": "Kentucky"
-      }
-    },
-    {
-      "@type": "City",
-      "name": "Lexington",
-      "containedInPlace": {
-        "@type": "State",
-        "name": "Kentucky"
-      }
-    },
-    {
-      "@type": "City",
-      "name": "Bardstown",
-      "containedInPlace": {
-        "@type": "State",
-        "name": "Kentucky"
-      }
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/shaunwilsondesigns",
-    "https://x.com/SWilsonDesigns",
-    "https://www.instagram.com/shaunwilsondesigns/"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Services",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Web design",
-          "url": "https://shaunwilsondesigns.com/web-design/"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Louisville web design",
-          "url": "https://shaunwilsondesigns.com/"
-        }
-      }
-    ]
-  }
-}
-```
-</details>
-
-- **ReadAction** → `https://shaunwilsondesigns.com/`
-
-[Full report for shaunwilsondesigns.com](https://fecto.ai/report/shaunwilsondesigns.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1534,7 +1534,7 @@ Digital Rabbit KC provides custom website design, search engine optimization (SE
 ---
 
 ### [Simple Design Websites](https://www.simpledesignwebsites.com)
-`simpledesignwebsites.com` · Fecto score 63/100
+`simpledesignwebsites.com` · Fecto score 65/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1763,6 +1763,63 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 - **ReadAction** → `https://pittsburghseoservices.com/`
 
 [Full report for pittsburghseoservices.com](https://fecto.ai/report/pittsburghseoservices.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [TheeDigital](https://www.theedigital.com)
+`theedigital.com` · Fecto score 79/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (9 fields) | ✅ ReadAction | link only | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 67 lines, 39 links</summary>
+
+~~~markdown
+# TheeDigital: Web Design and Digital Marketing Agency
+
+> TheeDigital is a Raleigh, NC web design and digital marketing agency that builds high\-performing websites for businesses ready to grow\. Custom WordPress development, SEO, PPC, AI Search and more\.
+
+Generated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [Digital Marketing](https://www.theedigital.com/internet-marketing)
+- [Magento Development](https://www.theedigital.com/web-design/magento)
+- [Custom Web Design](https://www.theedigital.com/web-design/custom)
+- [Web Design](https://www.theedigital.com/web-design)
+- [WordPress Development](https://www.theedigital.com/web-design/wordpress)
+- [AI Search](https://www.theedigital.com/internet-marketing/ai-search-optimization)
+- [SEO](https://www.theedigital.com/internet-marketing/seo)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "TheeDigital",
+  "url": "https://www.theedigital.com/",
+  "telephone": "919-341-8901",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "bestRating": "5",
+    "worstRating": "1",
+    "reviewCount": "122"
+  },
+  "sameAs": [
+    "https://www.facebook.com/TheeDigital",
+    "https://x.com/TheeDigital",
+    "https://instagram.com/TheeDigital"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://www.theedigital.com/`
+
+[Full report for theedigital.com](https://fecto.ai/report/theedigital.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2417,65 +2474,8 @@ Generated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by
 
 ---
 
-### [TheeDigital](https://www.theedigital.com)
-`theedigital.com` · Fecto score 72/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (9 fields) | ✅ ReadAction | link only | allowed |
-
-<details><summary>llms.txt · generated by Yoast SEO · 67 lines, 39 links</summary>
-
-~~~markdown
-# TheeDigital: Web Design and Digital Marketing Agency
-
-> TheeDigital is a Raleigh, NC web design and digital marketing agency that builds high\-performing websites for businesses ready to grow\. Custom WordPress development, SEO, PPC, AI Search and more\.
-
-Generated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by LLMs.
-
-## Pages
-- [Digital Marketing](https://www.theedigital.com/internet-marketing)
-- [Magento Development](https://www.theedigital.com/web-design/magento)
-- [Custom Web Design](https://www.theedigital.com/web-design/custom)
-- [Web Design](https://www.theedigital.com/web-design)
-- [WordPress Development](https://www.theedigital.com/web-design/wordpress)
-- [AI Search](https://www.theedigital.com/internet-marketing/ai-search-optimization)
-- [SEO](https://www.theedigital.com/internet-marketing/seo)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "TheeDigital",
-  "url": "https://www.theedigital.com/",
-  "telephone": "919-341-8901",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "bestRating": "5",
-    "worstRating": "1",
-    "reviewCount": "122"
-  },
-  "sameAs": [
-    "https://www.facebook.com/TheeDigital",
-    "https://x.com/TheeDigital",
-    "https://instagram.com/TheeDigital"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://www.theedigital.com/`
-
-[Full report for theedigital.com](https://fecto.ai/report/theedigital.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Salt Creative](https://www.sltcreative.com)
-`sltcreative.com` · Fecto score 71/100
+`sltcreative.com` · Fecto score 72/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -2612,6 +2612,47 @@ Generated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by
 
 ---
 
+### [The Lyon Brand](https://www.thelyonbrand.com)
+`thelyonbrand.com` · Fecto score 69/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (9 fields) | — | ✅ Cal.com, TidyCal | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "Organization",
+    "ProfessionalService"
+  ],
+  "name": "The Lyon Brand",
+  "url": "https://www.thelyonbrand.com/",
+  "telephone": "+13852101255",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "347 E 4020 S",
+    "addressLocality": "Murray",
+    "addressRegion": "UT",
+    "postalCode": "84107",
+    "addressCountry": "US"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "United States"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/the-lyon-brand"
+  ]
+}
+```
+</details>
+
+[Full report for thelyonbrand.com](https://fecto.ai/report/thelyonbrand.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Locallogy](https://www.locallogy.com)
 `locallogy.com` · Fecto score 68/100
 
@@ -2700,47 +2741,6 @@ Rise above your competition and attract more customers. From Website design to S
 </details>
 
 [Full report for thriveconsult.org](https://fecto.ai/report/thriveconsult.org?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [The Lyon Brand](https://www.thelyonbrand.com)
-`thelyonbrand.com` · Fecto score 65/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Organization (9 fields) | — | ✅ Cal.com, TidyCal | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "Organization",
-    "ProfessionalService"
-  ],
-  "name": "The Lyon Brand",
-  "url": "https://www.thelyonbrand.com/",
-  "telephone": "+13852101255",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "347 E 4020 S",
-    "addressLocality": "Murray",
-    "addressRegion": "UT",
-    "postalCode": "84107",
-    "addressCountry": "US"
-  },
-  "areaServed": {
-    "@type": "Country",
-    "name": "United States"
-  },
-  "sameAs": [
-    "https://www.linkedin.com/company/the-lyon-brand"
-  ]
-}
-```
-</details>
-
-[Full report for thelyonbrand.com](https://fecto.ai/report/thelyonbrand.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

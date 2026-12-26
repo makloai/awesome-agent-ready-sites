@@ -2,7 +2,7 @@
 
 Software companies with llms.txt files and clean structured data. Most of the real llms.txt examples live here.
 
-Updated 2026-12-25 · 552 sites checked · 226 listed · [back to the list](../README.md)
+Updated 2026-12-26 · 552 sites checked · 226 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -3092,7 +3092,7 @@ Ideogram's public website tools are hosted by Lazyweb and answer from the pages 
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ Organization (8 fields) | — | link only | allowed |
 
-<details><summary>llms.txt · custom summary · 967 lines, 844 links</summary>
+<details><summary>llms.txt · custom summary · 978 lines, 854 links</summary>
 
 ~~~markdown
 # Mastra
@@ -4721,7 +4721,7 @@ AI agents acting for a person: start at https://cloudfix.com/agent/. Ten free ch
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ Corporation (4 fields) | — | — | allowed |
 
-<details><summary>llms.txt · custom summary · 112 lines, 97 links</summary>
+<details><summary>llms.txt · custom summary · 116 lines, 101 links</summary>
 
 ~~~markdown
 # Opik Documentation
@@ -9645,7 +9645,7 @@ We serve marketing leaders, business owners, and growth-focused executives (COO,
 
 > Trail of Bits is a cybersecurity research and engineering firm, founded in 2012. The site is a research portal: open-source tools, public audit reports, academic papers, conference talks, and podcasts, organized by security domain.
 
-Library totals: 1097 publications — 668 reports, 134 talks, 40 papers, 44 catalog tools. 200+ public repositories across the Trail of Bits, Crytic, and Lifting Bits organizations.
+Library totals: 1099 publications — 669 reports, 134 talks, 40 papers, 44 catalog tools. 200+ public repositories across the Trail of Bits, Crytic, and Lifting Bits organizations.
 
 Content spans six security domains: AI/ML Security, Blockchain Security, Cryptography, Systems Security, Application Security, Software Supply Chain. Any of these can be used as a filter on the library.
 

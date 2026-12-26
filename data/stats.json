@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "total": {
     "checked": 1185,
-    "reachable": 1067,
+    "reachable": 1069,
     "listed": 426,
     "llmsTxt": 556,
     "llmsGenerated": 155,
-    "businessRecord": 692,
+    "businessRecord": 694,
     "declaredAction": 26,
     "bookingProvider": 140,
-    "blocksAi": 105,
+    "blocksAi": 107,
     "blockedByRobots": 33,
-    "blockedByServer": 93,
-    "sitemap": 991
+    "blockedByServer": 95,
+    "sitemap": 993
   },
   "industries": {
     "dental": {
@@ -59,17 +59,17 @@
     },
     "health-and-wellness": {
       "checked": 139,
-      "reachable": 125,
+      "reachable": 127,
       "listed": 36,
       "llmsTxt": 40,
       "llmsGenerated": 16,
-      "businessRecord": 88,
+      "businessRecord": 90,
       "declaredAction": 3,
       "bookingProvider": 7,
-      "blocksAi": 14,
+      "blocksAi": 16,
       "blockedByRobots": 2,
-      "blockedByServer": 13,
-      "sitemap": 122
+      "blockedByServer": 15,
+      "sitemap": 124
     },
     "restaurants-and-hospitality": {
       "checked": 76,

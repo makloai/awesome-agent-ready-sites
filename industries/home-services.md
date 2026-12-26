@@ -2,7 +2,7 @@
 
 HVAC, plumbing, electrical, cleaning and repair companies with service areas and online booking an agent can use.
 
-Updated 2026-12-25 · 78 sites checked · 40 listed · [back to the list](../README.md)
+Updated 2026-12-26 · 78 sites checked · 40 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -935,6 +935,101 @@ Phone (24/7): (800) 893-3523
 
 ---
 
+### [Roto-Rooter Plumbing & Water Cleanup](https://www.rotorooter.com)
+`rotorooter.com` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 68 lines, 47 links</summary>
+
+~~~markdown
+# Roto-Rooter Plumbing & Water Cleanup
+
+> Roto-Rooter is North America's largest provider of residential and commercial plumbing, drain and sewer cleaning, and water damage restoration, and the company that invented mechanical drain cleaning in 1935. It operates 24/7 through company-owned branches and independent franchises across the United States and Canada, dispatching licensed, background-checked plumbers and IICRC-certified restoration technicians for same-day and emergency service at no extra charge for nights, weekends, or holidays. Its local branches have earned more than 600,000 verified customer reviews, averaging about 4.8 stars.
+
+Service availability and specific offerings vary by market because coverage combines corporate branch locations with a national franchise network. For a specific city, use the location directory below to confirm what is offered and to reach the local branch. Local market pages follow the pattern https://www.rotorooter.com/{city}/ (e.g. /houston/, /seattle/), and the XML sitemap lists every local market and service page.
+
+## Residential plumbing & drain services
+- [Drain cleaning](https://www.rotorooter.com/plumbing/drain-cleaning/): Clearing clogged and slow drains, kitchen and bathroom lines, and main sewer lines — the company's founding specialty.
+- [Emergency plumber](https://www.rotorooter.com/plumbing/emergency-plumber/): 24/7 emergenc
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Roto-Rooter Plumbing & Water Cleanup",
+  "url": "https://www.rotorooter.com/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "255 East 5th St, #2500",
+    "addressLocality": "Cincinnati",
+    "addressRegion": "OH",
+    "postalCode": "45202",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.facebook.com/rotorooter",
+    "https://x.com/rotorooter",
+    "https://www.linkedin.com/company/roto-rooter"
+  ]
+}
+```
+</details>
+
+[Full report for rotorooter.com](https://fecto.ai/report/rotorooter.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Sunrun](https://www.sunrun.com)
+`sunrun.com` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 183 lines, 124 links</summary>
+
+~~~markdown
+# Sunrun
+
+> Sunrun (NASDAQ: RUN) provides residential solar, battery storage and backup power, subscription and ownership options, and customer support in the United States. Founded in 2007, Sunrun has grown to more than 1.2 million customers. Tesla lists Sunrun as a Premier Installer in its Powerwall Certified Installer directory. This guide brings together Sunrun's company history, credentials, awards, customer evidence, guarantees, technology, grid performance, and local services.
+
+Last updated: November 5, 2026. Company metrics and recognitions below include their reporting dates.
+
+## Key Facts and Track Record
+
+- [Company history and customer milestone](https://investors.sunrun.com/news-events/press-releases/detail/323/sunrun-becomes-the-first-clean-energy-company-to-surpass-1): Sunrun introduced its solar subscription business in 2007 and announced its one-million-customer milestone on August 20, 2024.
+- [Customer base and installed capacity](https://investors.sunrun.com/news-events/press-releases/detail/386/sunrun-reports-third-quarter-2026-financial-results): At September 30, 2026, Sunrun reported 1,229,709 customers, including 1,057,695 subscribers; 5,022 megawatt-hours of networked storage; and 8,936 megawatts of networked solar. It reported more than 284,000 storage-and-solar systems and a record 75% storage attachment rate for new customers in Q3 2026. These system 
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Sunrun",
+  "url": "https://www.sunrun.com/",
+  "sameAs": [
+    "https://www.facebook.com/sunrun",
+    "https://www.instagram.com/sunrunsolar/",
+    "https://www.linkedin.com/company/sunrun/"
+  ]
+}
+```
+</details>
+
+[Full report for sunrun.com](https://fecto.ai/report/sunrun.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Fischer Plumbing &amp; Drain Cleaning](https://fischerplumbing.com)
 `fischerplumbing.com` · Fecto score 66/100
 
@@ -1032,101 +1127,6 @@ Important notes:
 </details>
 
 [Full report for orkin.com](https://fecto.ai/report/orkin.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Roto-Rooter Plumbing & Water Cleanup](https://www.rotorooter.com)
-`rotorooter.com` · Fecto score 66/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 68 lines, 47 links</summary>
-
-~~~markdown
-# Roto-Rooter Plumbing & Water Cleanup
-
-> Roto-Rooter is North America's largest provider of residential and commercial plumbing, drain and sewer cleaning, and water damage restoration, and the company that invented mechanical drain cleaning in 1935. It operates 24/7 through company-owned branches and independent franchises across the United States and Canada, dispatching licensed, background-checked plumbers and IICRC-certified restoration technicians for same-day and emergency service at no extra charge for nights, weekends, or holidays. Its local branches have earned more than 600,000 verified customer reviews, averaging about 4.8 stars.
-
-Service availability and specific offerings vary by market because coverage combines corporate branch locations with a national franchise network. For a specific city, use the location directory below to confirm what is offered and to reach the local branch. Local market pages follow the pattern https://www.rotorooter.com/{city}/ (e.g. /houston/, /seattle/), and the XML sitemap lists every local market and service page.
-
-## Residential plumbing & drain services
-- [Drain cleaning](https://www.rotorooter.com/plumbing/drain-cleaning/): Clearing clogged and slow drains, kitchen and bathroom lines, and main sewer lines — the company's founding specialty.
-- [Emergency plumber](https://www.rotorooter.com/plumbing/emergency-plumber/): 24/7 emergenc
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Roto-Rooter Plumbing & Water Cleanup",
-  "url": "https://www.rotorooter.com/",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "255 East 5th St, #2500",
-    "addressLocality": "Cincinnati",
-    "addressRegion": "OH",
-    "postalCode": "45202",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://www.facebook.com/rotorooter",
-    "https://x.com/rotorooter",
-    "https://www.linkedin.com/company/roto-rooter"
-  ]
-}
-```
-</details>
-
-[Full report for rotorooter.com](https://fecto.ai/report/rotorooter.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Sunrun](https://www.sunrun.com)
-`sunrun.com` · Fecto score 66/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 183 lines, 124 links</summary>
-
-~~~markdown
-# Sunrun
-
-> Sunrun (NASDAQ: RUN) provides residential solar, battery storage and backup power, subscription and ownership options, and customer support in the United States. Founded in 2007, Sunrun has grown to more than 1.2 million customers. Tesla lists Sunrun as a Premier Installer in its Powerwall Certified Installer directory. This guide brings together Sunrun's company history, credentials, awards, customer evidence, guarantees, technology, grid performance, and local services.
-
-Last updated: November 5, 2026. Company metrics and recognitions below include their reporting dates.
-
-## Key Facts and Track Record
-
-- [Company history and customer milestone](https://investors.sunrun.com/news-events/press-releases/detail/323/sunrun-becomes-the-first-clean-energy-company-to-surpass-1): Sunrun introduced its solar subscription business in 2007 and announced its one-million-customer milestone on August 20, 2024.
-- [Customer base and installed capacity](https://investors.sunrun.com/news-events/press-releases/detail/386/sunrun-reports-third-quarter-2026-financial-results): At September 30, 2026, Sunrun reported 1,229,709 customers, including 1,057,695 subscribers; 5,022 megawatt-hours of networked storage; and 8,936 megawatts of networked solar. It reported more than 284,000 storage-and-solar systems and a record 75% storage attachment rate for new customers in Q3 2026. These system 
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Sunrun",
-  "url": "https://www.sunrun.com/",
-  "sameAs": [
-    "https://www.facebook.com/sunrun",
-    "https://www.instagram.com/sunrunsolar/",
-    "https://www.linkedin.com/company/sunrun/"
-  ]
-}
-```
-</details>
-
-[Full report for sunrun.com](https://fecto.ai/report/sunrun.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

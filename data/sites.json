@@ -4489,7 +4489,7 @@
  "apibara.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:13.324Z",
-  "lastChecked": "2026-12-09T13:59:13.324Z",
+  "lastChecked": "2026-12-26T18:06:44.939Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -4629,7 +4629,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:13.324Z"
+   "collectedAt": "2026-12-26T18:06:44.939Z"
   },
   "fecto": null
  },
@@ -8702,7 +8702,7 @@
  "bestrenodentists.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:10.869Z",
-  "lastChecked": "2026-12-09T13:59:10.869Z",
+  "lastChecked": "2026-12-26T18:06:42.138Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:10.869Z",
   "signals": {
@@ -8789,7 +8789,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:10.869Z"
+   "collectedAt": "2026-12-26T18:06:42.138Z"
   },
   "fecto": {
    "score": 81,
@@ -12163,7 +12163,7 @@
  "brightspacetherapy.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:11.789Z",
-  "lastChecked": "2026-12-09T13:59:11.789Z",
+  "lastChecked": "2026-12-26T18:06:40.988Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -12259,7 +12259,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:11.789Z"
+   "collectedAt": "2026-12-26T18:06:40.988Z"
   },
   "fecto": null
  },
@@ -18156,7 +18156,7 @@
  "clearmindcounselingsd.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:12.138Z",
-  "lastChecked": "2026-12-09T13:59:12.138Z",
+  "lastChecked": "2026-12-26T18:06:41.497Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -18229,7 +18229,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:12.138Z"
+   "collectedAt": "2026-12-26T18:06:41.497Z"
   },
   "fecto": null
  },
@@ -20293,7 +20293,7 @@
  "comet.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:11.770Z",
-  "lastChecked": "2026-12-09T13:59:11.770Z",
+  "lastChecked": "2026-12-26T18:06:41.223Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:11.770Z",
   "signals": {
@@ -20315,12 +20315,12 @@
     "valid": true,
     "title": "Opik Documentation",
     "summary": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
-    "links": 97,
+    "links": 101,
     "sections": [
      "Docs",
      "OpenAPI Specification"
     ],
-    "lines": 112,
+    "lines": 116,
     "generator": null,
     "handwritten": true,
     "excerpt": "# Opik Documentation\n\n> Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.\n\nInstructions for AI Agents:\n\n- For clean Markdown of any page, append `.md` to the page URL\n- For section-specific indexes, append `/llms.txt` to any section URL\n\n## Docs\n\n- [Home](https://www.comet.com/docs/opik.md): Build, test, and optimize GenAI apps from prototype to production. Comprehensive tracing, evaluation, and prompt optimization for RAG, agents, and more.\n- [Quickstart](https://www.comet.com/docs/opik/quickstart.md): Integrate Opik with your LLM application to log calls and chains efficiently. Get started with our step-by-step guide.\n- [Opik's MCP server](https://www.comet.com/docs/opik/mcp-server.md): Give your coding agent access to your traces — so it can find the failing ones, fix the code, and check its own work against real data. One command, no SDK."
@@ -20360,7 +20360,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:11.770Z"
+   "collectedAt": "2026-12-26T18:06:41.223Z"
   },
   "fecto": {
    "score": 72,
@@ -25482,7 +25482,7 @@
  "dentistcoloradosprings.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:13.236Z",
-  "lastChecked": "2026-12-09T13:59:13.236Z",
+  "lastChecked": "2026-12-26T18:06:41.747Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:13.236Z",
   "signals": {
@@ -25564,7 +25564,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:13.236Z"
+   "collectedAt": "2026-12-26T18:06:41.747Z"
   },
   "fecto": {
    "score": 59,
@@ -35516,7 +35516,7 @@
  "generatedesign.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:13.284Z",
-  "lastChecked": "2026-12-09T13:59:13.284Z",
+  "lastChecked": "2026-12-26T18:06:43.366Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:13.284Z",
   "signals": {
@@ -35564,14 +35564,14 @@
      "ImageObject",
      "WebPage",
      "Article",
-     "VideoObject",
      "ProfessionalService",
      "PostalAddress",
      "GeoCoordinates",
      "OpeningHoursSpecification",
      "City",
      "AdministrativeArea",
-     "Country"
+     "Country",
+     "VideoObject"
     ],
     "business": {
      "type": "ProfessionalService",
@@ -35614,7 +35614,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:13.284Z"
+   "collectedAt": "2026-12-26T18:06:43.366Z"
   },
   "fecto": {
    "score": 72,
@@ -38112,7 +38112,7 @@
  "graphicgato.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:11.945Z",
-  "lastChecked": "2026-12-09T13:59:11.945Z",
+  "lastChecked": "2026-12-26T18:06:41.147Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:11.945Z",
   "signals": {
@@ -38149,16 +38149,16 @@
     "blocks": 5,
     "parseErrors": 0,
     "types": [
-     "LocalBusiness",
-     "PostalAddress",
-     "GeoCoordinates",
-     "OpeningHoursSpecification",
-     "OfferCatalog",
      "Organization",
      "WebSite",
      "WebPage",
      "BreadcrumbList",
-     "ListItem"
+     "ListItem",
+     "LocalBusiness",
+     "PostalAddress",
+     "GeoCoordinates",
+     "OpeningHoursSpecification",
+     "OfferCatalog"
     ],
     "business": {
      "type": "LocalBusiness",
@@ -38199,7 +38199,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:11.945Z"
+   "collectedAt": "2026-12-26T18:06:41.147Z"
   },
   "fecto": {
    "score": 68,
@@ -39659,36 +39659,64 @@
  "healthymindsca.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:10.366Z",
-  "lastChecked": "2026-12-09T13:59:10.366Z",
+  "lastChecked": "2026-12-26T18:06:39.934Z",
   "listed": false,
   "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": false,
+   "businessRecord": true,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "healthymindsca.com",
-   "url": "https://healthymindsca.com",
-   "reachable": false,
-   "status": 403,
-   "title": null,
+   "url": "https://www.healthymindsca.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Healthy Minds Counseling Services | Therapist in San Diego, CA | Heal",
    "claudeBotStatus": 403,
    "llms": {
     "present": false
    },
    "jsonLd": {
-    "blocks": 0,
+    "blocks": 2,
     "parseErrors": 0,
-    "types": [],
-    "business": null,
+    "types": [
+     "MedicalBusiness",
+     "PostalAddress",
+     "GeoCoordinates",
+     "OpeningHoursSpecification",
+     "WebSite"
+    ],
+    "business": {
+     "type": "MedicalBusiness",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "geo",
+      "priceRange",
+      "sameAs",
+      "url",
+      "logo",
+      "image",
+      "description",
+      "email"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"MedicalBusiness\",\n  \"name\": \"Healthy Minds Counseling Services\",\n  \"url\": \"https://www.healthymindsca.com\",\n  \"telephone\": \"(619) 206-5271\",\n  \"priceRange\": \"Call for pricing options\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"San Diego\",\n    \"addressRegion\": \"CA\",\n    \"postalCode\": \"92108\",\n    \"streetAddress\": \"591 Camino De La Reina Suite 210\",\n    \"addressCountry\": \"United States\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 32.774149,\n    \"longitude\": -117.158732\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"18:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Friday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"16:00\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.instagram.com/healthyminds_counseling/\",\n    \"https://www.facebook.com/pages/category/Mental-Health-Service/Healthy-Minds-Counseling-Services-108197364245912/\"\n  ]\n}"
+    },
     "actions": []
    },
    "booking": {
     "providers": [],
-    "links": []
+    "links": [
+     {
+      "href": "https://www.healthymindsca.com/contact",
+      "label": "Book Appointment"
+     }
+    ]
    },
    "robots": {
     "GPTBot": "allowed",
@@ -39700,8 +39728,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": false,
-   "collectedAt": "2026-12-09T13:59:10.366Z"
+   "sitemap": true,
+   "collectedAt": "2026-12-26T18:06:39.934Z"
   },
   "fecto": null
  },
@@ -47027,7 +47055,7 @@
  "jemwellnesscenter.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:12.969Z",
-  "lastChecked": "2026-12-09T13:59:12.969Z",
+  "lastChecked": "2026-12-26T18:06:43.417Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -47104,7 +47132,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:12.969Z"
+   "collectedAt": "2026-12-26T18:06:43.417Z"
   },
   "fecto": null
  },
@@ -49896,7 +49924,7 @@
  "lakedesignmn.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:13.153Z",
-  "lastChecked": "2026-12-09T13:59:13.153Z",
+  "lastChecked": "2026-12-26T18:06:42.055Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -49917,19 +49945,12 @@
     "present": false
    },
    "jsonLd": {
-    "blocks": 2,
+    "blocks": 1,
     "parseErrors": 0,
     "types": [
-     "WebSite",
-     "LocalBusiness"
+     "WebSite"
     ],
-    "business": {
-     "type": "LocalBusiness",
-     "fields": [
-      "image"
-     ],
-     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"openingHours\": \"\"\n}"
-    },
+    "business": null,
     "actions": []
    },
    "booking": {
@@ -49960,7 +49981,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:13.153Z"
+   "collectedAt": "2026-12-26T18:06:42.055Z"
   },
   "fecto": null
  },
@@ -52303,31 +52324,51 @@
  "lindachaselcsw.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:13.024Z",
-  "lastChecked": "2026-12-09T13:59:13.024Z",
+  "lastChecked": "2026-12-26T18:06:41.551Z",
   "listed": false,
   "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": false,
+   "businessRecord": true,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "lindachaselcsw.com",
-   "url": "https://lindachaselcsw.com",
-   "reachable": false,
-   "status": 403,
-   "title": null,
+   "url": "https://www.lindachaselcsw.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Linda Chase, LCSW-S, CGP | In-Person & Online Therapy In Houston, TX",
    "claudeBotStatus": 403,
    "llms": {
     "present": false
    },
    "jsonLd": {
-    "blocks": 0,
+    "blocks": 3,
     "parseErrors": 0,
-    "types": [],
-    "business": null,
+    "types": [
+     "MedicalBusiness",
+     "PostalAddress",
+     "GeoCoordinates",
+     "WebSite",
+     "OpeningHoursSpecification"
+    ],
+    "business": {
+     "type": "MedicalBusiness",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "geo",
+      "priceRange",
+      "sameAs",
+      "url",
+      "description",
+      "email"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"MedicalBusiness\",\n  \"name\": \"Linda Chase, LCSW-S, CGP\",\n  \"url\": \"https://www.lindachaselcsw.com\",\n  \"telephone\": \"713-533-9335\",\n  \"priceRange\": \"Call for pricing options\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"Houston\",\n    \"addressRegion\": \"TX\",\n    \"postalCode\": \"77006\",\n    \"streetAddress\": \"4119 Montrose Boulevard Suite 220\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 29.735519,\n    \"longitude\": -95.390638\n  },\n  \"sameAs\": [\n    \"http://instagram.com/\",\n    \"http://www.yelp.com/\"\n  ]\n}"
+    },
     "actions": []
    },
    "booking": {
@@ -52344,8 +52385,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": false,
-   "collectedAt": "2026-12-09T13:59:13.024Z"
+   "sitemap": true,
+   "collectedAt": "2026-12-26T18:06:41.551Z"
   },
   "fecto": null
  },
@@ -56895,7 +56936,7 @@
  "mastra.ai": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:11.591Z",
-  "lastChecked": "2026-12-09T13:59:11.591Z",
+  "lastChecked": "2026-12-26T18:06:40.077Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:11.591Z",
   "signals": {
@@ -56917,7 +56958,7 @@
     "valid": true,
     "title": "Mastra",
     "summary": "Mastra is a framework for building AI-powered applications and agents with a modern TypeScript stack. It includes everything you need to go from early prototypes to production-ready applications. Mastra integrates with frontend and backend frameworks like React, Next.js, and Node, or you can deploy it anywhere as a standalone server. It's the easiest way to build, tune, and scale reliable AI products.",
-    "links": 844,
+    "links": 854,
     "sections": [
      "When to use Mastra",
      "How agents should use Mastra",
@@ -56928,7 +56969,7 @@
      "Integrations",
      "Reference"
     ],
-    "lines": 967,
+    "lines": 978,
     "generator": null,
     "handwritten": true,
     "excerpt": "# Mastra\n\n> Mastra is a framework for building AI-powered applications and agents with a modern TypeScript stack. It includes everything you need to go from early prototypes to production-ready applications. Mastra integrates with frontend and backend frameworks like React, Next.js, and Node, or you can deploy it anywhere as a standalone server. It's the easiest way to build, tune, and scale reliable AI products.\n\nUse this index to find machine-readable documentation for building with Mastra. Follow the linked pages when you need detail on a specific API, integration, or model.\n\nTo load every page in one request, fetch [llms-full.txt](https://mastra.ai/llms-full.txt). Each section is also available on its own: [Docs](https://mastra.ai/docs/llms-full.txt), [Models](https://mastra.ai/models/llms-full.txt), [Integrations](https://mastra.ai/integrations/llms-full.txt), and [Reference](https://mastra.ai/reference/llms-full.txt).\n\n## When to use Mastra\n\n- Build AI agents in TypeScript with tools, structured output, memory, and human-in-the-loop approvals.\n- Orchestrate multi-step workflows with branching, snapshots, suspend and resume, and scheduled runs.\n- Add AI capabilities to an existing app and expose them over HTTP with server adapters or Mastra Client.\n- Run agents in an isolated sandbox with a filesystem, shell commands, and code execution."
@@ -56995,7 +57036,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:11.591Z"
+   "collectedAt": "2026-12-26T18:06:40.077Z"
   },
   "fecto": {
    "score": 76,
@@ -58086,7 +58127,7 @@
  "midwestwebs.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:13.330Z",
-  "lastChecked": "2026-12-09T13:59:13.330Z",
+  "lastChecked": "2026-12-26T18:06:42.552Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -58163,7 +58204,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:13.330Z"
+   "collectedAt": "2026-12-26T18:06:42.552Z"
   },
   "fecto": null
  },
@@ -58479,7 +58520,7 @@
  "minnesotawebstudio.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:11.405Z",
-  "lastChecked": "2026-12-09T13:59:11.405Z",
+  "lastChecked": "2026-12-26T18:06:40.636Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -58501,16 +58542,16 @@
     "valid": true,
     "title": "Minnesota Web Studio",
     "summary": null,
-    "links": 39,
+    "links": 38,
     "sections": [
      "Sitemaps",
      "Posts",
      "Pages"
     ],
-    "lines": 48,
+    "lines": 47,
     "generator": "Rank Math",
     "handwritten": false,
-    "excerpt": "# Minnesota Web Studio\n\n## Sitemaps\n- [XML Sitemap](https://minnesotawebstudio.com/sitemap_index.xml): Includes all crawlable and indexable pages.\n\n## Posts\n- [How to Reduce No-Shows With Automated Appointment Reminders](https://minnesotawebstudio.com/blog/automation/reduce-no-shows-with-automated-appointment-reminders/): An empty appointment slot costs more than the hour it leaves behind. This guide covers how to build a reminder sequence that helps reduce no-shows, with message examples, timing, and a healthcare-safe version.\n- [HIPAA-Compliant Automation for Healthcare Practices: What to Automate and What to Check First](https://minnesotawebstudio.com/blog/automation/hipaa-compliant-automation-for-healthcare-practices/)\n- [Small Business Automation: How to Save Time, Win More Customers, and Keep Them](https://minnesotawebstudio.com/blog/automation/small-business-automation/)\n- [Physical Therapy Marketing: Building an Online Presence That Converts](https://minnesotawebstudio.com/blog/healthcare-web-design/physical-therapy-marketing/)\n- [Addiction Treatment Website Design: What Practices Need to Know](https://minnesotawebstudio.com/blog/healthcare-web-design/addiction-treatment-website-design/)\n- [How Much Should Local SEO Cost in Minnesota? A Pricing Breakdown](https://minnesotawebstudio.com/blog/minnesota-local-growth/local-seo-cost-in-minnesota/)\n- [SEO for Therapists and M"
+    "excerpt": "# Minnesota Web Studio\n\n## Sitemaps\n- [XML Sitemap](https://minnesotawebstudio.com/sitemap_index.xml): Includes all crawlable and indexable pages.\n\n## Posts\n- [Automated Review Requests: How to Get More Google Reviews for Your Business](https://minnesotawebstudio.com/blog/automation/automated-review-requests-get-more-google-reviews/): Your happiest customers mean to leave a review and then the week gets away from them. This guide covers how to build an automated review request sequence, with templates, timing, Google's rules, and a healthcare-safe version.\n- [How to Reduce No-Shows With Automated Appointment Reminders](https://minnesotawebstudio.com/blog/automation/reduce-no-shows-with-automated-appointment-reminders/): An empty appointment slot costs more than the hour it leaves behind. This guide covers how to build a reminder sequence that helps reduce no-shows, with message examples, timing, and a healthcare-safe version.\n- [HIPAA-Compliant Automation for Healthcare Practices: What to Automate and What to Check First](https://minnesotawebstudio.com/blog/automation/hipaa-compliant-automation-for-healthcare-practices/)\n- [Small Business Automation: How to Save Time, Win More Customers, and Keep Them](https://minnesotawebstudio.com/blog/automation/small-business-automation/)\n- [Physical Therapy Marketing: Building an Online Presence That Converts](https://minnesotawebstudio.co"
    },
    "jsonLd": {
     "blocks": 2,
@@ -58571,7 +58612,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:11.405Z"
+   "collectedAt": "2026-12-26T18:06:40.636Z"
   },
   "fecto": null
  },
@@ -63645,7 +63686,7 @@
  "odysseydesignco.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:10.213Z",
-  "lastChecked": "2026-12-09T13:59:10.213Z",
+  "lastChecked": "2026-12-26T18:06:39.972Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -63696,7 +63737,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:10.213Z"
+   "collectedAt": "2026-12-26T18:06:39.972Z"
   },
   "fecto": null
  },
@@ -70872,7 +70913,7 @@
    "score": 79,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-11T07:11:09.533Z"
+   "scannedAt": "2026-12-26T18:06:48.452Z"
   }
  },
  "randomizepro.com": {
@@ -71868,8 +71909,8 @@
   "fecto": {
    "score": 79,
    "grade": "good",
-   "findings": 5,
-   "scannedAt": "2026-12-11T07:11:10.155Z"
+   "findings": 4,
+   "scannedAt": "2026-12-26T18:06:49.116Z"
   }
  },
  "reown.com": {
@@ -72517,10 +72558,10 @@
    "collectedAt": "2026-12-09T14:00:10.183Z"
   },
   "fecto": {
-   "score": 65,
+   "score": 67,
    "grade": "needs-work",
    "findings": 3,
-   "scannedAt": "2026-12-12T06:35:24.798Z"
+   "scannedAt": "2026-12-26T18:06:50.513Z"
   }
  },
  "richmondpowerwash.com": {
@@ -73028,7 +73069,7 @@
    "score": 72,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-12T06:35:31.694Z"
+   "scannedAt": "2026-12-26T18:06:57.036Z"
   }
  },
  "rocketlawyer.com": {
@@ -73437,10 +73478,10 @@
    "collectedAt": "2026-12-12T06:35:15.555Z"
   },
   "fecto": {
-   "score": 66,
+   "score": 67,
    "grade": "needs-work",
-   "findings": 5,
-   "scannedAt": "2026-12-12T06:35:33.831Z"
+   "findings": 4,
+   "scannedAt": "2026-12-26T18:06:59.170Z"
   }
  },
  "rsacreativestudio.com": {
@@ -74015,7 +74056,7 @@
    "score": 28,
    "grade": "poor",
    "findings": 5,
-   "scannedAt": "2026-12-12T06:35:34.265Z"
+   "scannedAt": "2026-12-26T18:06:59.426Z"
   }
  },
  "sacramentowebdesigngroup.com": {
@@ -74114,7 +74155,7 @@
    "score": 69,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-12T06:35:50.769Z"
+   "scannedAt": "2026-12-26T18:07:07.642Z"
   }
  },
  "sageandfifththerapy.com": {
@@ -74314,8 +74355,8 @@
   "fecto": {
    "score": 71,
    "grade": "good",
-   "findings": 2,
-   "scannedAt": "2026-12-12T06:35:52.893Z"
+   "findings": 3,
+   "scannedAt": "2026-12-26T18:07:09.548Z"
   }
  },
  "sandlinfamilylaw.com": {
@@ -74598,7 +74639,7 @@
    "score": 73,
    "grade": "good",
    "findings": 5,
-   "scannedAt": "2026-12-12T06:36:01.733Z"
+   "scannedAt": "2026-12-26T18:07:18.286Z"
   }
  },
  "sankeydiagram.net": {
@@ -76086,7 +76127,7 @@
    "score": 58,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-12T06:36:03.894Z"
+   "scannedAt": "2026-12-26T18:17:51.305Z"
   }
  },
  "sellm.io": {
@@ -77060,10 +77101,10 @@
    "collectedAt": "2026-12-09T13:59:49.843Z"
   },
   "fecto": {
-   "score": 66,
+   "score": 68,
    "grade": "needs-work",
-   "findings": 2,
-   "scannedAt": "2026-12-12T06:36:09.291Z"
+   "findings": 1,
+   "scannedAt": "2026-12-26T18:17:54.584Z"
   }
  },
  "shakeshack.com": {
@@ -77251,10 +77292,10 @@
    "collectedAt": "2026-12-09T13:59:27.231Z"
   },
   "fecto": {
-   "score": 77,
+   "score": 78,
    "grade": "good",
-   "findings": 2,
-   "scannedAt": "2026-12-12T06:46:41.251Z"
+   "findings": 1,
+   "scannedAt": "2026-12-26T18:17:55.642Z"
   }
  },
  "sheyennedental.com": {
@@ -77375,7 +77416,7 @@
    "score": 76,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-12T06:46:43.628Z"
+   "scannedAt": "2026-12-26T18:17:57.414Z"
   }
  },
  "shopify.com": {
@@ -77889,7 +77930,7 @@
  "sierrasmiles.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:11.608Z",
-  "lastChecked": "2026-12-09T13:59:11.608Z",
+  "lastChecked": "2026-12-26T18:06:41.942Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -77955,7 +77996,7 @@
     "Applebot-Extended": "blocked"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:11.608Z"
+   "collectedAt": "2026-12-26T18:06:41.942Z"
   },
   "fecto": null
  },
@@ -78037,10 +78078,10 @@
    "collectedAt": "2026-12-16T06:35:13.947Z"
   },
   "fecto": {
-   "score": 63,
+   "score": 65,
    "grade": "needs-work",
    "findings": 3,
-   "scannedAt": "2026-12-12T06:46:45.082Z"
+   "scannedAt": "2026-12-26T18:17:59.574Z"
   }
  },
  "simplepdf.com": {
@@ -78621,7 +78662,7 @@
    "score": 68,
    "grade": "needs-work",
    "findings": 2,
-   "scannedAt": "2026-12-12T06:46:46.053Z"
+   "scannedAt": "2026-12-26T18:18:00.822Z"
   }
  },
  "slova.jenda.dev": {
@@ -78769,10 +78810,10 @@
    "collectedAt": "2026-12-23T19:37:01.762Z"
   },
   "fecto": {
-   "score": 71,
+   "score": 72,
    "grade": "good",
    "findings": 4,
-   "scannedAt": "2026-12-12T06:46:46.643Z"
+   "scannedAt": "2026-12-26T18:18:01.229Z"
   }
  },
  "smiledirectclub.com": {
@@ -79381,10 +79422,10 @@
    "collectedAt": "2026-12-13T05:15:00.733Z"
   },
   "fecto": {
-   "score": 63,
+   "score": 65,
    "grade": "needs-work",
-   "findings": 5,
-   "scannedAt": "2026-12-12T06:46:49.533Z"
+   "findings": 4,
+   "scannedAt": "2026-12-26T18:18:02.977Z"
   }
  },
  "sonofinance.com": {
@@ -79688,7 +79729,7 @@
    "score": 68,
    "grade": "needs-work",
    "findings": 2,
-   "scannedAt": "2026-12-12T06:46:50.445Z"
+   "scannedAt": "2026-12-26T18:18:03.926Z"
   }
  },
  "southmiamipsychologygroup.com": {
@@ -79850,7 +79891,7 @@
  "southrenodental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:10.219Z",
-  "lastChecked": "2026-12-09T13:59:10.219Z",
+  "lastChecked": "2026-12-26T18:06:41.018Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -79914,7 +79955,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:10.219Z"
+   "collectedAt": "2026-12-26T18:06:41.018Z"
   },
   "fecto": null
  },
@@ -80068,7 +80109,7 @@
  "springsdentistry.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:12.809Z",
-  "lastChecked": "2026-12-09T13:59:12.809Z",
+  "lastChecked": "2026-12-26T18:06:41.603Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -80123,7 +80164,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:12.809Z"
+   "collectedAt": "2026-12-26T18:06:41.603Z"
   },
   "fecto": null
  },
@@ -80229,7 +80270,7 @@
    "score": 74,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-12T06:46:51.361Z"
+   "scannedAt": "2026-12-26T18:28:35.014Z"
   }
  },
  "springvalleydentalcare.com": {
@@ -81457,10 +81498,10 @@
    "collectedAt": "2026-12-24T19:32:34.853Z"
   },
   "fecto": {
-   "score": 70,
+   "score": 74,
    "grade": "good",
-   "findings": 4,
-   "scannedAt": "2026-12-12T06:46:54.697Z"
+   "findings": 3,
+   "scannedAt": "2026-12-26T18:28:38.016Z"
   }
  },
  "sunrisedental.com": {
@@ -81677,10 +81718,10 @@
    "collectedAt": "2026-12-19T17:39:04.569Z"
   },
   "fecto": {
-   "score": 66,
+   "score": 67,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-12T06:57:27.638Z"
+   "scannedAt": "2026-12-26T18:28:41.506Z"
   }
  },
  "sunshinecitycounseling.com": {
@@ -82330,7 +82371,7 @@
    "score": 66,
    "grade": "needs-work",
    "findings": 4,
-   "scannedAt": "2026-12-12T06:57:30.649Z"
+   "scannedAt": "2026-12-26T18:28:43.323Z"
   }
  },
  "sweetjames.com": {
@@ -82427,7 +82468,7 @@
    "score": 80,
    "grade": "good",
    "findings": 0,
-   "scannedAt": "2026-12-12T06:57:35.623Z"
+   "scannedAt": "2026-12-26T18:28:48.527Z"
   }
  },
  "sylvaindelaporte.com": {
@@ -82784,7 +82825,7 @@
    "score": 70,
    "grade": "good",
    "findings": 4,
-   "scannedAt": "2026-12-12T06:57:36.242Z"
+   "scannedAt": "2026-12-26T18:28:49.514Z"
   }
  },
  "tally.so": {
@@ -84236,10 +84277,10 @@
    "collectedAt": "2026-12-09T13:59:51.486Z"
   },
   "fecto": {
-   "score": 77,
+   "score": 76,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-12T06:57:42.340Z"
+   "scannedAt": "2026-12-26T18:28:56.714Z"
   }
  },
  "teamaustin.com": {
@@ -85253,10 +85294,10 @@
    "collectedAt": "2026-12-24T19:32:35.926Z"
   },
   "fecto": {
-   "score": 72,
+   "score": 79,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-12T06:57:45.088Z"
+   "scannedAt": "2026-12-26T18:28:59.834Z"
   }
  },
  "thefrancismaine.com": {
@@ -85452,10 +85493,10 @@
    "collectedAt": "2026-12-16T21:46:30.255Z"
   },
   "fecto": {
-   "score": 71,
+   "score": 72,
    "grade": "good",
-   "findings": 4,
-   "scannedAt": "2026-12-12T06:57:48.583Z"
+   "findings": 3,
+   "scannedAt": "2026-12-26T18:29:02.793Z"
   }
  },
  "theirstack.com": {
@@ -85643,10 +85684,10 @@
    "collectedAt": "2026-12-17T18:27:29.730Z"
   },
   "fecto": {
-   "score": 72,
+   "score": 73,
    "grade": "good",
-   "findings": 2,
-   "scannedAt": "2026-12-12T06:57:49.291Z"
+   "findings": 1,
+   "scannedAt": "2026-12-26T18:39:34.269Z"
   }
  },
  "thelyonbrand.com": {
@@ -85733,10 +85774,10 @@
    "collectedAt": "2026-12-23T19:37:02.889Z"
   },
   "fecto": {
-   "score": 65,
+   "score": 69,
    "grade": "needs-work",
-   "findings": 3,
-   "scannedAt": "2026-12-12T06:57:49.713Z"
+   "findings": 2,
+   "scannedAt": "2026-12-26T18:39:34.876Z"
   }
  },
  "thenile.dev": {
@@ -86076,7 +86117,7 @@
    "score": 70,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-12T07:08:21.549Z"
+   "scannedAt": "2026-12-26T18:39:35.362Z"
   }
  },
  "therapyaustin.com": {
@@ -88464,7 +88505,7 @@
  "trailofbits.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:10.905Z",
-  "lastChecked": "2026-12-09T13:59:10.905Z",
+  "lastChecked": "2026-12-26T18:06:39.723Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:10.905Z",
   "signals": {
@@ -88497,7 +88538,7 @@
     "lines": 87,
     "generator": null,
     "handwritten": true,
-    "excerpt": "# Trail of Bits\n\n> Trail of Bits is a cybersecurity research and engineering firm, founded in 2012. The site is a research portal: open-source tools, public audit reports, academic papers, conference talks, and podcasts, organized by security domain.\n\nLibrary totals: 1097 publications — 668 reports, 134 talks, 40 papers, 44 catalog tools. 200+ public repositories across the Trail of Bits, Crytic, and Lifting Bits organizations.\n\nContent spans six security domains: AI/ML Security, Blockchain Security, Cryptography, Systems Security, Application Security, Software Supply Chain. Any of these can be used as a filter on the library.\n\n## Key pages\n- [Explore — full library](https://trailofbits.com/library/): every report, paper, talk, podcast, and policy comment, searchable.\n- [Open-source tools](https://trailofbits.com/tools/): the tool catalog, organized by the problem each solves.\n- [Reports](https://trailofbits.com/reports/): security reviews with cover thumbnails.\n- [Talks](https://trailofbits.com/talks/): conference talks and presentations.\n- [Services](https://trailofbits.com/services/): how engagements work."
+    "excerpt": "# Trail of Bits\n\n> Trail of Bits is a cybersecurity research and engineering firm, founded in 2012. The site is a research portal: open-source tools, public audit reports, academic papers, conference talks, and podcasts, organized by security domain.\n\nLibrary totals: 1099 publications — 669 reports, 134 talks, 40 papers, 44 catalog tools. 200+ public repositories across the Trail of Bits, Crytic, and Lifting Bits organizations.\n\nContent spans six security domains: AI/ML Security, Blockchain Security, Cryptography, Systems Security, Application Security, Software Supply Chain. Any of these can be used as a filter on the library.\n\n## Key pages\n- [Explore — full library](https://trailofbits.com/library/): every report, paper, talk, podcast, and policy comment, searchable.\n- [Open-source tools](https://trailofbits.com/tools/): the tool catalog, organized by the problem each solves.\n- [Reports](https://trailofbits.com/reports/): security reviews with cover thumbnails.\n- [Talks](https://trailofbits.com/talks/): conference talks and presentations.\n- [Services](https://trailofbits.com/services/): how engagements work."
    },
    "jsonLd": {
     "blocks": 1,
@@ -88534,7 +88575,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:10.905Z"
+   "collectedAt": "2026-12-26T18:06:39.723Z"
   },
   "fecto": {
    "score": 61,
