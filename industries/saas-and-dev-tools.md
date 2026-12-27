@@ -2,7 +2,7 @@
 
 Software companies with llms.txt files and clean structured data. Most of the real llms.txt examples live here.
 
-Updated 2026-12-26 · 552 sites checked · 226 listed · [back to the list](../README.md)
+Updated 2026-12-27 · 552 sites checked · 226 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|

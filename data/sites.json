@@ -688,10 +688,10 @@
    "collectedAt": "2026-12-12T06:35:10.738Z"
   },
   "fecto": {
-   "score": 75,
+   "score": 74,
    "grade": "good",
-   "findings": 2,
-   "scannedAt": "2026-12-13T05:15:09.618Z"
+   "findings": 3,
+   "scannedAt": "2026-12-27T18:29:39.526Z"
   }
  },
  "abarestaurants.com": {
@@ -4962,7 +4962,7 @@
    "score": 75,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-13T05:15:11.019Z"
+   "scannedAt": "2026-12-27T18:29:41.440Z"
   }
  },
  "appliancerepairservirep.com": {
@@ -6487,7 +6487,7 @@
    "score": 79,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-13T05:15:13.857Z"
+   "scannedAt": "2026-12-27T18:29:44.900Z"
   }
  },
  "austincitycounseling.com": {
@@ -6761,7 +6761,7 @@
  "avacloud.io": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:14.016Z",
-  "lastChecked": "2026-12-09T13:59:14.016Z",
+  "lastChecked": "2026-12-27T18:29:27.606Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -6814,7 +6814,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:14.016Z"
+   "collectedAt": "2026-12-27T18:29:27.606Z"
   },
   "fecto": null
  },
@@ -8042,8 +8042,8 @@
   "fecto": {
    "score": 63,
    "grade": "needs-work",
-   "findings": 3,
-   "scannedAt": "2026-12-13T05:15:14.480Z"
+   "findings": 2,
+   "scannedAt": "2026-12-27T18:29:45.490Z"
   }
  },
  "befortplumbingandheating.com": {
@@ -8169,10 +8169,10 @@
    "collectedAt": "2026-12-12T06:35:11.821Z"
   },
   "fecto": {
-   "score": 80,
+   "score": 81,
    "grade": "good",
    "findings": 1,
-   "scannedAt": "2026-12-13T05:15:21.341Z"
+   "scannedAt": "2026-12-27T18:29:49.696Z"
   }
  },
  "behavioralhealthdallas.com": {
@@ -9454,7 +9454,7 @@
    "score": 74,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-13T05:15:22.178Z"
+   "scannedAt": "2026-12-27T18:29:50.792Z"
   }
  },
  "bitcoin.com": {
@@ -10620,10 +10620,10 @@
    "collectedAt": "2026-12-12T06:35:13.702Z"
   },
   "fecto": {
-   "score": 78,
+   "score": 79,
    "grade": "good",
-   "findings": 1,
-   "scannedAt": "2026-12-13T05:15:30.092Z"
+   "findings": 0,
+   "scannedAt": "2026-12-27T18:29:58.983Z"
   }
  },
  "bolddental.com": {
@@ -12056,10 +12056,10 @@
    "collectedAt": "2026-12-12T06:35:12.151Z"
   },
   "fecto": {
-   "score": 57,
+   "score": 59,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-13T05:15:30.740Z"
+   "scannedAt": "2026-12-27T18:30:00.106Z"
   }
  },
  "brightnow.com": {
@@ -12428,10 +12428,10 @@
    "collectedAt": "2026-12-12T06:35:12.496Z"
   },
   "fecto": {
-   "score": 83,
+   "score": 81,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-13T05:15:35.833Z"
+   "scannedAt": "2026-12-27T18:30:06.369Z"
   }
  },
  "browsee.io": {
@@ -13563,7 +13563,7 @@
  "calmandsense.org": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:16.347Z",
-  "lastChecked": "2026-12-09T13:59:16.347Z",
+  "lastChecked": "2026-12-27T18:29:37.859Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:16.347Z",
   "signals": {
@@ -13644,7 +13644,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:16.347Z"
+   "collectedAt": "2026-12-27T18:29:37.859Z"
   },
   "fecto": {
    "score": 71,
@@ -17891,7 +17891,7 @@
    "score": 72,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-13T05:26:07.452Z"
+   "scannedAt": "2026-12-27T18:40:37.756Z"
   }
  },
  "clay.com": {
@@ -18399,7 +18399,7 @@
  "clever-cloud.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:17.375Z",
-  "lastChecked": "2026-12-09T13:59:17.375Z",
+  "lastChecked": "2026-12-27T18:29:29.302Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:17.375Z",
   "signals": {
@@ -18487,7 +18487,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:17.375Z"
+   "collectedAt": "2026-12-27T18:29:29.302Z"
   },
   "fecto": {
    "score": 72,
@@ -18967,7 +18967,7 @@
    "score": 64,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-13T05:26:09.119Z"
+   "scannedAt": "2026-12-27T18:40:39.311Z"
   }
  },
  "clubpilates.com": {
@@ -20216,10 +20216,10 @@
    "collectedAt": "2026-12-12T06:35:13.124Z"
   },
   "fecto": {
-   "score": 81,
+   "score": 76,
    "grade": "good",
    "findings": 4,
-   "scannedAt": "2026-12-13T05:26:13.501Z"
+   "scannedAt": "2026-12-27T18:40:43.941Z"
   }
  },
  "coloradolawyers.net": {
@@ -20700,10 +20700,10 @@
    "collectedAt": "2026-12-12T06:35:11.939Z"
   },
   "fecto": {
-   "score": 66,
+   "score": 63,
    "grade": "needs-work",
-   "findings": 3,
-   "scannedAt": "2026-12-13T05:26:14.208Z"
+   "findings": 5,
+   "scannedAt": "2026-12-27T18:40:44.703Z"
   }
  },
  "comparisonator.com": {
@@ -21889,7 +21889,7 @@
  "cornerstone.studio": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:15.790Z",
-  "lastChecked": "2026-12-09T13:59:15.790Z",
+  "lastChecked": "2026-12-27T18:29:28.610Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -21960,7 +21960,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:15.790Z"
+   "collectedAt": "2026-12-27T18:29:28.610Z"
   },
   "fecto": null
  },
@@ -22880,7 +22880,7 @@
    "score": 76,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-13T05:26:15.826Z"
+   "scannedAt": "2026-12-27T18:40:45.665Z"
   }
  },
  "cursor.com": {
@@ -23127,10 +23127,10 @@
    "collectedAt": "2026-12-12T06:35:12.894Z"
   },
   "fecto": {
-   "score": 69,
-   "grade": "needs-work",
-   "findings": 5,
-   "scannedAt": "2026-12-13T05:26:16.793Z"
+   "score": 70,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-27T18:40:46.921Z"
   }
  },
  "daisyui.com": {
@@ -23465,7 +23465,7 @@
    "score": 72,
    "grade": "good",
    "findings": 5,
-   "scannedAt": "2026-12-13T05:26:19.796Z"
+   "scannedAt": "2026-12-27T18:40:53.525Z"
   }
  },
  "danielvoelk.de": {
@@ -24128,14 +24128,14 @@
   "fecto": {
    "score": 74,
    "grade": "good",
-   "findings": 2,
-   "scannedAt": "2026-12-13T05:26:21.180Z"
+   "findings": 1,
+   "scannedAt": "2026-12-27T18:40:55.190Z"
   }
  },
  "daytona.io": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:16.528Z",
-  "lastChecked": "2026-12-09T13:59:16.528Z",
+  "lastChecked": "2026-12-27T18:29:28.346Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -24157,12 +24157,12 @@
     "valid": true,
     "title": "Daytona",
     "summary": "Daytona is a secure and elastic infrastructure for running AI-generated code. It provides isolated sandboxes with dedicated compute, filesystem, and network resources for AI agent workflows via SDKs, API, and CLI.",
-    "links": 2433,
+    "links": 2449,
     "sections": [
      "Daytona API Specifications",
      "Daytona Documentation"
     ],
-    "lines": 2449,
+    "lines": 2465,
     "generator": null,
     "handwritten": true,
     "excerpt": "# Daytona\n\n> Daytona is a secure and elastic infrastructure for running AI-generated code. It provides isolated sandboxes with dedicated compute, filesystem, and network resources for AI agent workflows via SDKs, API, and CLI.\n\nDaytona provides full composable computers — [sandboxes](https://daytona.io/docs/en/sandboxes.md) — with complete isolation, a dedicated kernel, filesystem, network stack, and allocated vCPU, RAM, and disk.\n\nSandboxes are the core component of the Daytona platform, spinning up in under 90ms from code to execution and running any code in Python, TypeScript, and JavaScript. Built on OCI/Docker compatibility, massive parallelization, and unlimited persistence, sandboxes deliver consistent, predictable environments for agent workflows.\n\nAgents and developers interact with sandboxes programmatically using the Daytona SDKs, API, and CLI. Operations span sandbox lifecycle management, filesystem operations, process and code execution, and runtime configuration. Our stateful environment snapshots enable persistent agent operations across sessions, making Daytona the ideal foundation for AI agent architectures.\n\nFull documentation: https://www.daytona.io/docs/llms-full.txt\n\n## Daytona API Specifications\n"
@@ -24189,7 +24189,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:16.528Z"
+   "collectedAt": "2026-12-27T18:29:28.346Z"
   },
   "fecto": null
  },
@@ -30205,10 +30205,10 @@
    "collectedAt": "2026-12-12T06:35:13.587Z"
   },
   "fecto": {
-   "score": 65,
+   "score": 66,
    "grade": "needs-work",
-   "findings": 4,
-   "scannedAt": "2026-12-13T05:26:21.875Z"
+   "findings": 3,
+   "scannedAt": "2026-12-27T18:40:55.784Z"
   }
  },
  "eataly.com": {
@@ -30981,10 +30981,10 @@
    "collectedAt": "2026-12-12T06:35:13.429Z"
   },
   "fecto": {
-   "score": 76,
+   "score": 77,
    "grade": "good",
    "findings": 1,
-   "scannedAt": "2026-12-13T05:36:58.900Z"
+   "scannedAt": "2026-12-27T18:51:35.437Z"
   }
  },
  "energyweb.org": {
@@ -31639,7 +31639,7 @@
    "score": 72,
    "grade": "good",
    "findings": 4,
-   "scannedAt": "2026-12-13T05:36:59.928Z"
+   "scannedAt": "2026-12-27T18:51:36.445Z"
   }
  },
  "etf.capital": {
@@ -33665,10 +33665,10 @@
    "collectedAt": "2026-12-12T06:35:14.227Z"
   },
   "fecto": {
-   "score": 66,
+   "score": 67,
    "grade": "needs-work",
    "findings": 4,
-   "scannedAt": "2026-12-13T05:37:08.393Z"
+   "scannedAt": "2026-12-27T18:51:41.959Z"
   }
  },
  "fisherdentalomaha.com": {
@@ -36610,10 +36610,10 @@
    "collectedAt": "2026-12-12T06:35:14.823Z"
   },
   "fecto": {
-   "score": 77,
+   "score": 79,
    "grade": "good",
-   "findings": 2,
-   "scannedAt": "2026-12-13T05:37:09.561Z"
+   "findings": 1,
+   "scannedAt": "2026-12-27T18:51:43.456Z"
   }
  },
  "gilesthomas.com": {
@@ -37575,7 +37575,7 @@
  "goodlocalwebstudio.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:15.268Z",
-  "lastChecked": "2026-12-09T13:59:15.268Z",
+  "lastChecked": "2026-12-27T18:29:28.192Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -37617,7 +37617,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:15.268Z"
+   "collectedAt": "2026-12-27T18:29:28.192Z"
   },
   "fecto": null
  },
@@ -40234,10 +40234,10 @@
    "collectedAt": "2026-12-12T06:35:13.846Z"
   },
   "fecto": {
-   "score": 72,
+   "score": 73,
    "grade": "good",
-   "findings": 2,
-   "scannedAt": "2026-12-13T05:37:10.602Z"
+   "findings": 1,
+   "scannedAt": "2026-12-27T18:51:45.071Z"
   }
  },
  "hers.com": {
@@ -41580,10 +41580,10 @@
    "collectedAt": "2026-12-12T06:35:14.657Z"
   },
   "fecto": {
-   "score": 63,
+   "score": 65,
    "grade": "needs-work",
    "findings": 4,
-   "scannedAt": "2026-12-13T05:37:14.239Z"
+   "scannedAt": "2026-12-27T18:51:47.903Z"
   }
  },
  "hotelsantafe.com": {
@@ -42097,7 +42097,7 @@
  "hunchtheory.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:17.218Z",
-  "lastChecked": "2026-12-09T13:59:17.218Z",
+  "lastChecked": "2026-12-27T18:29:28.488Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -42156,12 +42156,7 @@
    },
    "booking": {
     "providers": [],
-    "links": [
-     {
-      "href": "https://hello.dubsado.com/public/form/view/693477741a4ecb8e4aec4edc",
-      "label": "SET UP A CONSULT CALL"
-     }
-    ]
+    "links": []
    },
    "robots": {
     "GPTBot": "allowed",
@@ -42174,7 +42169,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:17.218Z"
+   "collectedAt": "2026-12-27T18:29:28.488Z"
   },
   "fecto": null
  },
@@ -46285,7 +46280,7 @@
    "score": 66,
    "grade": "needs-work",
    "findings": 4,
-   "scannedAt": "2026-12-13T05:37:14.746Z"
+   "scannedAt": "2026-12-27T18:51:48.275Z"
   }
  },
  "jacquelinerosewellness.com": {
@@ -54763,10 +54758,10 @@
    "collectedAt": "2026-12-12T06:35:19.176Z"
   },
   "fecto": {
-   "score": 24,
-   "grade": "poor",
+   "score": 76,
+   "grade": "good",
    "findings": 5,
-   "scannedAt": "2026-12-13T05:37:34.260Z"
+   "scannedAt": "2026-12-27T18:51:54.368Z"
   }
  },
  "lyrachicago.com": {
@@ -55170,10 +55165,10 @@
    "collectedAt": "2026-12-12T06:35:16.370Z"
   },
   "fecto": {
-   "score": 75,
+   "score": 74,
    "grade": "good",
-   "findings": 3,
-   "scannedAt": "2026-12-13T05:37:46.228Z"
+   "findings": 2,
+   "scannedAt": "2026-12-27T18:52:06.447Z"
   }
  },
  "maidtoclean.com": {
@@ -55584,12 +55579,12 @@
  "mankatowebdesign.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:14.374Z",
-  "lastChecked": "2026-12-09T13:59:14.374Z",
+  "lastChecked": "2026-12-27T18:29:27.495Z",
   "listed": false,
   "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": true,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": true
@@ -55598,57 +55593,22 @@
    "domain": "mankatowebdesign.com",
    "url": "https://mankatowebdesign.com",
    "reachable": true,
-   "status": 200,
-   "title": "Minneapolis WordPress Web Design, SEO &amp; AI SEO",
-   "claudeBotStatus": 200,
+   "status": 202,
+   "title": null,
+   "claudeBotStatus": 202,
    "llms": {
     "present": false
    },
    "jsonLd": {
-    "blocks": 2,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "ProfessionalService",
-     "PostalAddress",
-     "State",
-     "WebSite",
-     "WebPage",
-     "BreadcrumbList",
-     "ListItem",
-     "FAQPage",
-     "Question",
-     "Answer"
-    ],
-    "business": {
-     "type": "ProfessionalService",
-     "fields": [
-      "name",
-      "address",
-      "telephone",
-      "areaServed",
-      "url",
-      "email"
-     ],
-     "excerpt": "{\n  \"@type\": \"ProfessionalService\",\n  \"name\": \"Mankato Web Design\",\n  \"url\": \"https://www.mankatowebdesign.com/\",\n  \"telephone\": \"+1-612-558-1020\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"Minneapolis\",\n    \"addressRegion\": \"MN\",\n    \"addressCountry\": \"US\"\n  },\n  \"areaServed\": {\n    \"@type\": \"State\",\n    \"name\": \"Minnesota\"\n  }\n}"
-    },
+    "types": [],
+    "business": null,
     "actions": []
    },
    "booking": {
     "providers": [],
-    "links": [
-     {
-      "href": "/contact/",
-      "label": "Free Website Quote"
-     },
-     {
-      "href": "/contact/",
-      "label": "Free Website Quote"
-     },
-     {
-      "href": "/contact/",
-      "label": "Free Website Quote"
-     }
-    ]
+    "links": []
    },
    "robots": {
     "GPTBot": "allowed",
@@ -55661,7 +55621,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:14.374Z"
+   "collectedAt": "2026-12-27T18:29:27.495Z"
   },
   "fecto": null
  },
@@ -60821,7 +60781,7 @@
  "mystery-o-matic.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:16.478Z",
-  "lastChecked": "2026-12-09T13:59:16.478Z",
+  "lastChecked": "2026-12-27T18:29:27.982Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -60852,7 +60812,7 @@
      "Statements & Clues",
      "Solution"
     ],
-    "lines": 375,
+    "lines": 387,
     "generator": null,
     "handwritten": false,
     "excerpt": "# mystery-o-matic puzzle of the day\n\n🕵️ Welcome Detective!\n\nOur mission is to solve a murder mystery by uncovering who the killer is, which weapon was used, and when the crime occurred. It’s up to you to piece together the puzzle by examining the following key elements:\n\nThe suspects: you'll meet a colorful cast of characters including Alice, Bob, Carol, Dave, Frida and Eddie. One of them has met an unfortunate end while some of the others are our prime suspects. Spoiler alert: in this tutorial, poor Alice is our victim so we'll focus on Bob and Carol as suspects.\n\nThe crime: a gruesome murder has taken place, and we need to determine how it happened. Once the fatal act occurs, the victim's body remains exactly where they fell–this is a crucial detail for your investigation.\n\nThe location: each place can be connected with the others, allowing characters to move freely. For this tutorial, we’ll explore a chilling mystery set in an eerie Victorian mansion, where people have been mysteriously disappearing from time to time. The layout changes from case to case, with three to five rooms to explore. For our tutorial, here's how the rooms connect:\n  - The kitchen is connected with the dining room and the bedroom.\n  - The dining room is only connected with the kitchen.\n  - The bedroom is connected with the kitchen and the bathroom."
@@ -60879,7 +60839,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:16.478Z"
+   "collectedAt": "2026-12-27T18:29:27.982Z"
   },
   "fecto": null
  },
@@ -66125,7 +66085,7 @@
  "parkhillsfamilydentistry.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:16.319Z",
-  "lastChecked": "2026-12-09T13:59:16.319Z",
+  "lastChecked": "2026-12-27T18:29:28.294Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:16.319Z",
   "signals": {
@@ -66140,13 +66100,13 @@
    "url": "https://parkhillsfamilydentistry.com",
    "reachable": true,
    "status": 200,
-   "title": "Family Dentist Lexington Ky | DLK|PHFD",
+   "title": "Dental Appointment in Lexington, KY",
    "claudeBotStatus": 200,
    "llms": {
     "present": false
    },
    "jsonLd": {
-    "blocks": 1,
+    "blocks": 2,
     "parseErrors": 0,
     "types": [
      "WebPage",
@@ -66158,7 +66118,10 @@
      "SearchAction",
      "EntryPoint",
      "PropertyValueSpecification",
-     "Organization"
+     "Organization",
+     "FAQPage",
+     "Question",
+     "Answer"
     ],
     "business": {
      "type": "Organization",
@@ -66188,6 +66151,10 @@
     ],
     "links": [
      {
+      "href": "https://parkhillsfamilydentistry.com/about/",
+      "label": "dental appointment"
+     },
+     {
       "href": "https://www.flexbook.me/parkhills/Website/1",
       "label": "Schedule Online"
      }
@@ -66204,7 +66171,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:16.319Z"
+   "collectedAt": "2026-12-27T18:29:28.294Z"
   },
   "fecto": {
    "score": 72,
@@ -69482,11 +69449,11 @@
  "proweb365.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:13.886Z",
-  "lastChecked": "2026-12-09T13:59:13.886Z",
-  "listed": true,
-  "listedSince": "2026-12-09T13:59:13.886Z",
+  "lastChecked": "2026-12-27T18:29:27.383Z",
+  "listed": false,
+  "listedSince": null,
   "signals": {
-   "llmsTxt": true,
+   "llmsTxt": false,
    "businessRecord": true,
    "actionPath": false,
    "declaredAction": false,
@@ -69497,59 +69464,42 @@
    "url": "https://proweb365.com",
    "reachable": true,
    "status": 200,
-   "title": "Minnesota Web Design Company | Serving The Twin Cities Area",
+   "title": "Minnesota Web Design | Twin Cities Web Design | ProWeb365",
    "claudeBotStatus": 200,
    "llms": {
-    "present": true,
-    "valid": true,
-    "title": "ProWeb365",
-    "summary": null,
-    "links": 97,
-    "sections": [
-     "Sitemaps",
-     "Posts",
-     "Pages"
-    ],
-    "lines": 196,
-    "generator": "Rank Math",
-    "handwritten": false,
-    "excerpt": "# ProWeb365\n\n## Sitemaps\n- [XML Sitemap](https://proweb365.com/sitemap_index.xml): Includes all crawlable and indexable pages.\n\n## Posts\n- [The Minnesota Insurance Claims Blueprint: How to Speak Insurance and Win Direct Jobs](https://proweb365.com/blog/marketing/the-minnesota-insurance-claims-blueprint-how-to-speak-insurance-and-win-direct-jobs/): An expert local contractor understands the technical mechanics of the insurance claims process, protecting both the homeowner's property and the business's bottom line.\n- [The $29 Website Trap: Why Cheap Templates Cost Minnesota Roofers Six Figures](https://proweb365.com/blog/web-design/the-29-dollar-website-trap-why-cheap-templates-cost-minnesota-roofers-six-figures/): For Minnesota roofing contractors, a cheap twenty-nine-dollar-a-month DIY template website is a financial drain costing six figures in lost revenue. While drag-and-drop platforms promise simplicity, their slow load times, restricted search engine optimization capabilities, and generic designs actively repel high-value local leads. Rebuilding on a fast, professional, and AI-crawlable framework like WordPress allows local roofers to triple their conversion rates, command premium pricing, and rank ahead of transient storm chasers. By owning your digital footprint, you capture exclusive direct-to-consumer replacements and secure long-term business equity in the competitive"
+    "present": false
    },
    "jsonLd": {
-    "blocks": 2,
+    "blocks": 1,
     "parseErrors": 0,
     "types": [
      "Place",
      "GeoCoordinates",
      "PostalAddress",
-     "Organization",
+     "ProfessionalService",
      "ImageObject",
+     "State",
+     "City",
+     "OpeningHoursSpecification",
      "ContactPoint",
+     "Person",
      "WebSite",
      "SearchAction",
      "WebPage",
-     "LocalBusiness",
-     "State",
-     "City",
      "FAQPage",
      "Question",
      "Answer",
      "VideoObject",
-     "SeekToAction",
-     "Product",
-     "Brand",
-     "AggregateRating",
-     "Review",
-     "Person",
-     "Rating"
+     "SeekToAction"
     ],
     "business": {
-     "type": "LocalBusiness",
+     "type": "ProfessionalService",
      "fields": [
       "name",
       "address",
       "telephone",
       "openingHours",
+      "openingHoursSpecification",
       "geo",
       "priceRange",
       "sameAs",
@@ -69558,9 +69508,10 @@
       "logo",
       "image",
       "description",
+      "founder",
       "email"
      ],
-     "excerpt": "{\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"ProWeb365\",\n  \"url\": \"https://proweb365.com/\",\n  \"telephone\": \"+1-612-590-8080\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"1145 County Road B2 West\",\n    \"addressLocality\": \"Roseville\",\n    \"addressRegion\": \"MN\",\n    \"postalCode\": \"55113\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": \"45.013431\",\n    \"longitude\": \"-93.117394\"\n  },\n  \"openingHours\": \"Mo-Fr 09:00-17:00\",\n  \"areaServed\": [\n    {\n      \"@type\": \"State\",\n      \"name\": \"Minnesota\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Minneapolis\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Saint Paul\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/ProWeb365/\",\n    \"https://twitter.com/proweb365\"\n  ]\n}"
+     "excerpt": "{\n  \"@type\": \"ProfessionalService\",\n  \"name\": \"ProWeb365\",\n  \"url\": \"https://proweb365.com/\",\n  \"telephone\": \"+1-612-590-8080\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"1145 County Road B2 West\",\n    \"addressLocality\": \"Roseville\",\n    \"addressRegion\": \"MN\",\n    \"postalCode\": \"55113\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 45.013431,\n    \"longitude\": -93.117394\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"19:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Saturday\",\n        \"Sunday\"\n      ],\n      \"opens\": \"10:00\",\n      \"closes\": \"14:00\"\n    }\n  ],\n  \"openingHours\": \"Mo-Fr 08:00-19:00\",\n  \"areaServed\": [\n    {\n      \"@type\": \"State\",\n      \"name\": \"Minnesota\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Minneapolis\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Saint Paul\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/ProWeb365/\",\n    \"https://x.com/proweb365/\",\n    \"https://www.linkedin.com/company/proweb365/\"\n  ]\n}"
     },
     "actions": [
      {
@@ -69569,7 +69520,7 @@
      },
      {
       "type": "SeekToAction",
-      "target": "https://www.youtube.com/watch?v=NiP4A41uy8M={seek_to_second_number}"
+      "target": "https://www.youtube.com/watch?v=NiP4A41uy8M&t={seek_to_second_number}"
      }
     ]
    },
@@ -69588,7 +69539,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:13.886Z"
+   "collectedAt": "2026-12-27T18:29:27.383Z"
   },
   "fecto": {
    "score": 75,
@@ -70578,7 +70529,7 @@
  "rainbowkit.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:16.501Z",
-  "lastChecked": "2026-12-09T13:59:16.501Z",
+  "lastChecked": "2026-12-27T18:29:28.087Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -70629,7 +70580,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:16.501Z"
+   "collectedAt": "2026-12-27T18:29:28.087Z"
   },
   "fecto": null
  },
@@ -73960,12 +73911,12 @@
  "sacramento-therapist.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:14.717Z",
-  "lastChecked": "2026-12-09T13:59:14.717Z",
-  "listed": true,
-  "listedSince": "2026-12-09T13:59:14.717Z",
+  "lastChecked": "2026-12-27T18:29:27.426Z",
+  "listed": false,
+  "listedSince": null,
   "signals": {
-   "llmsTxt": true,
-   "businessRecord": true,
+   "llmsTxt": false,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": true
@@ -73973,67 +73924,19 @@
   "site": {
    "domain": "sacramento-therapist.com",
    "url": "https://sacramento-therapist.com",
-   "reachable": true,
-   "status": 200,
-   "title": "Sacramento Therapist: Individual &amp; Couples Counseling",
+   "reachable": false,
+   "status": 403,
+   "title": null,
    "claudeBotStatus": 200,
    "llms": {
-    "present": true,
-    "valid": true,
-    "title": "Kathleen Oravec LMFT",
-    "summary": null,
-    "links": 106,
-    "sections": [
-     "Sitemaps",
-     "Posts",
-     "Pages",
-     "Reviews"
-    ],
-    "lines": 117,
-    "generator": "Rank Math",
-    "handwritten": false,
-    "excerpt": "# Kathleen Oravec LMFT\n\n## Sitemaps\n- [XML Sitemap](https://sacramento-therapist.com/sitemap_index.xml): Includes all crawlable and indexable pages.\n\n## Posts\n- [Cognitive-Behavioral Therapy for Couples in Sacramento](https://sacramento-therapist.com/cognitive-behavioral-therapy-for-couples-in-sacramento/): Sacramento couples therapy using cognitive-behavioral techniques to identify negative patterns, improve communication, and rebuild trust with evidence-based.\n- [Affordable Local Therapy Services in Sacramento](https://sacramento-therapist.com/affordable-local-therapy-services-in-sacramento/): Find affordable therapy in Sacramento with sliding-scale fees, insurance options, and licensed therapists. Compassionate counseling for individuals, couples.\n- [Effective Couples Therapy Strategies Sacramento](https://sacramento-therapist.com/effective-couples-therapy-strategies-sacramento/): Discover evidence-based couples therapy strategies in Sacramento. Gottman Method and infidelity counseling help rebuild trust and improve communication.\n- [Depression Therapy Options Sacramento](https://sacramento-therapist.com/depression-therapy-options-sacramento/): Explore depression therapy options in Sacramento including CBT, interpersonal therapy, and psychodynamic approaches. Evidence-based care for lasting relief.\n- [Professional Pet Grief Counseling in Sacramento](https://sacramento-therap"
+    "present": false
    },
    "jsonLd": {
-    "blocks": 4,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "ProfilePage",
-     "Person",
-     "Thing",
-     "Organization",
-     "Action",
-     "EntryPoint",
-     "FAQPage",
-     "Question",
-     "Answer",
-     "ImageObject",
-     "PostalAddress"
-    ],
-    "business": {
-     "type": "Organization",
-     "fields": [
-      "name",
-      "address",
-      "telephone",
-      "sameAs",
-      "url",
-      "logo",
-      "image",
-      "description"
-     ],
-     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"Sacramento Therapist\",\n  \"url\": \"https://sacramento-therapist.com\",\n  \"telephone\": \"+1\",\n  \"address\": [\n    {\n      \"@type\": \"PostalAddress\",\n      \"streetAddress\": \"2118 P St\",\n      \"addressLocality\": \"Sacramento\",\n      \"addressCountry\": \"US\",\n      \"addressRegion\": \"Sacramento County\",\n      \"postalCode\": \"95816\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://x.com/KathleenOravec\",\n    \"https://www.facebook.com/people/Kathleen-Oravec-LMFT/100054616351857/#\",\n    \"https://www.youtube.com/user/sacramentotherapist\"\n  ]\n}"
-    },
-    "actions": [
-     {
-      "type": "Action",
-      "target": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6Ijg2NDUiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"
-     },
-     {
-      "type": "Action",
-      "target": "tel:916-619-5374"
-     }
-    ]
+    "types": [],
+    "business": null,
+    "actions": []
    },
    "booking": {
     "providers": [],
@@ -74049,8 +73952,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:14.717Z"
+   "sitemap": false,
+   "collectedAt": "2026-12-27T18:29:27.426Z"
   },
   "fecto": {
    "score": 28,
@@ -74530,7 +74433,7 @@
  "sanjosecounseling.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:14.367Z",
-  "lastChecked": "2026-12-09T13:59:14.367Z",
+  "lastChecked": "2026-12-27T18:29:29.466Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:14.367Z",
   "signals": {
@@ -74561,7 +74464,7 @@
     "lines": 100,
     "generator": "Rank Math",
     "handwritten": false,
-    "excerpt": "# San Jose Counseling\n\n## Sitemaps\n- [XML Sitemap](https://sanjosecounseling.com/sitemap_index.xml): Includes all crawlable and indexable pages.\n\n## Posts\n- [Valentine's Day After Infidelity: Coping With Betrayal](https://sanjosecounseling.com/blog/valentines-day-after-infidelity/): Relief, then guilt, then the promise to stop — and the cycle starts again. Compulsive sexual behavior isn't a willpower problem or a high sex drive. It's a recognized, treatable pattern of impaired control. Here's what separates CSBD from sex addiction and moral conflict, and what therapy actually addresses...\n- [How to Heal From Infidelity and Save Your Marriage in California](https://sanjosecounseling.com/blog/heal-from-infidelity-save-marriage-california/): Relief, then guilt, then the promise to stop — and the cycle starts again. Compulsive sexual behavior isn't a willpower problem or a high sex drive. It's a recognized, treatable pattern of impaired control. Here's what separates CSBD from sex addiction and moral conflict, and what therapy actually addresses...\n- [Compulsive Sexual Behavior or Just Shame? How to Tell](https://sanjosecounseling.com/blog/compulsive-sexual-behavior/): Relief, then guilt, then the promise to stop — and the cycle starts again. Compulsive sexual behavior isn't a willpower problem or a high sex drive. It's a recognized, treatable pattern of impaired control. Here's wh"
+    "excerpt": "# San Jose Counseling\n\n## Sitemaps\n- [XML Sitemap](https://sanjosecounseling.com/sitemap_index.xml): Includes all crawlable and indexable pages.\n\n## Posts\n- [Can You Overcome Betrayal in a Relationship? How to Heal](https://sanjosecounseling.com/blog/overcome-betrayal-in-a-relationship/): Yes, you can overcome betrayal in a relationship, but healing is not about forgetting. Learn the signs of betrayal trauma, the 3 stages of recovery, the mistakes that reopen the wound, and when individual or couples therapy helps...\n- [Silicon Valley Burnout: How to Deal With Chronic Stress](https://sanjosecounseling.com/blog/silicon-valley-burnout-how-to-deal-with-chronic-stress/): Always-on Slack, layoffs and equity cliffs keep Silicon Valley tech workers in chronic stress. Learn how stress becomes burnout, how it differs from depression and anxiety, the warning signs to watch, and when therapy helps...\n- [Valentine's Day After Infidelity: Coping With Betrayal](https://sanjosecounseling.com/blog/valentines-day-after-infidelity/): Relief, then guilt, then the promise to stop — and the cycle starts again. Compulsive sexual behavior isn't a willpower problem or a high sex drive. It's a recognized, treatable pattern of impaired control. Here's what separates CSBD from sex addiction and moral conflict, and what therapy actually addresses...\n- [How to Heal From Infidelity and Save Your Marriage in"
    },
    "jsonLd": {
     "blocks": 2,
@@ -74633,7 +74536,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:14.367Z"
+   "collectedAt": "2026-12-27T18:29:29.466Z"
   },
   "fecto": {
    "score": 73,
@@ -78567,12 +78470,12 @@
  "skyviewfamilydental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:15.411Z",
-  "lastChecked": "2026-12-09T13:59:15.411Z",
-  "listed": true,
-  "listedSince": "2026-12-09T13:59:15.411Z",
+  "lastChecked": "2026-12-27T18:29:27.799Z",
+  "listed": false,
+  "listedSince": null,
   "signals": {
-   "llmsTxt": true,
-   "businessRecord": true,
+   "llmsTxt": false,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": true
@@ -78581,69 +78484,22 @@
    "domain": "skyviewfamilydental.com",
    "url": "https://skyviewfamilydental.com",
    "reachable": true,
-   "status": 200,
-   "title": "Family Dentist in Tulsa, OK - Skyview Family Dental",
-   "claudeBotStatus": 200,
+   "status": 202,
+   "title": null,
+   "claudeBotStatus": 202,
    "llms": {
-    "present": true,
-    "valid": true,
-    "title": "Skyview Family Dental",
-    "summary": "Skyview Family Dental is a family dentist in Tulsa, OK, across from the YMCA and LaFortune Park. Now accepting new patients of all ages. Call 918-492-3003.",
-    "links": 31,
-    "sections": [
-     "Doctors",
-     "Services",
-     "Key pages",
-     "Policies"
-    ],
-    "lines": 48,
-    "generator": null,
-    "handwritten": true,
-    "excerpt": "# Skyview Family Dental\n\n> Skyview Family Dental is a family dentist in Tulsa, OK, across from the YMCA and LaFortune Park. Now accepting new patients of all ages. Call 918-492-3003.\n\n- Address: 5021 S Fulton Ave, Tulsa, OK 74135\n- Phone: 918-492-3003\n- Hours: Monday: 8:00 am to 5:00 pm; Tuesday: 8:00 am to 5:00 pm; Wednesday: 8:00 am to 5:00 pm; Thursday: 8:00 am to 5:00 pm; Friday: Closed\n- Online booking: https://book.modento.io/skyviewfamilydental/patient-details\n- Website: https://skyviewfamilydental.com/\n\n## Doctors\n- [Dr. Adam Pfeifer](https://skyviewfamilydental.com/about/doctors/dr-adam-pfeifer/)\n\n## Services"
+    "present": false
    },
    "jsonLd": {
-    "blocks": 1,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "Dentist",
-     "PostalAddress",
-     "OpeningHoursSpecification",
-     "AggregateRating",
-     "WebSite",
-     "WebPage"
-    ],
-    "business": {
-     "type": "Dentist",
-     "fields": [
-      "name",
-      "address",
-      "telephone",
-      "openingHoursSpecification",
-      "aggregateRating",
-      "areaServed",
-      "url",
-      "email"
-     ],
-     "excerpt": "{\n  \"@type\": \"Dentist\",\n  \"name\": \"Skyview Family Dental\",\n  \"url\": \"https://skyviewfamilydental.com/\",\n  \"telephone\": \"+1-918-492-3003\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"5021 S Fulton Ave\",\n    \"addressLocality\": \"Tulsa\",\n    \"addressRegion\": \"OK\",\n    \"postalCode\": \"74135\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"17:00\"\n    }\n  ],\n  \"areaServed\": \"Tulsa, OK\",\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": \"4.96\",\n    \"reviewCount\": 726,\n    \"bestRating\": \"5\",\n    \"worstRating\": \"1\"\n  }\n}"
-    },
+    "types": [],
+    "business": null,
     "actions": []
    },
    "booking": {
     "providers": [],
-    "links": [
-     {
-      "href": "https://book.modento.io/skyviewfamilydental/patient-details",
-      "label": "Schedule Online"
-     },
-     {
-      "href": "https://book.modento.io/skyviewfamilydental/patient-details",
-      "label": "Schedule Online"
-     },
-     {
-      "href": "https://book.modento.io/skyviewfamilydental/patient-details",
-      "label": "Schedule Online"
-     }
-    ]
+    "links": []
    },
    "robots": {
     "GPTBot": "allowed",
@@ -78655,8 +78511,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:15.411Z"
+   "sitemap": false,
+   "collectedAt": "2026-12-27T18:29:27.799Z"
   },
   "fecto": {
    "score": 68,
@@ -79630,12 +79486,12 @@
  "southernpointedental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:14.900Z",
-  "lastChecked": "2026-12-09T13:59:14.900Z",
-  "listed": true,
-  "listedSince": "2026-12-09T13:59:14.900Z",
+  "lastChecked": "2026-12-27T18:29:27.612Z",
+  "listed": false,
+  "listedSince": null,
   "signals": {
-   "llmsTxt": true,
-   "businessRecord": true,
+   "llmsTxt": false,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": true
@@ -79644,73 +79500,22 @@
    "domain": "southernpointedental.com",
    "url": "https://southernpointedental.com",
    "reachable": true,
-   "status": 200,
-   "title": "Dentist in Tulsa, OK - Southern Pointe Dental",
-   "claudeBotStatus": 200,
+   "status": 202,
+   "title": null,
+   "claudeBotStatus": 202,
    "llms": {
-    "present": true,
-    "valid": true,
-    "title": "Southern Pointe Dental and Implants",
-    "summary": "Changing Lives One Smile at a Time",
-    "links": 36,
-    "sections": [
-     "Pages",
-     "Posts",
-     "Services",
-     "Doctors",
-     "Pages",
-     "Posts",
-     "Services",
-     "Doctors"
-    ],
-    "lines": 184,
-    "generator": null,
-    "handwritten": true,
-    "excerpt": "# Southern Pointe Dental and Implants\n\n> Changing Lives One Smile at a Time\n\n\n## Pages\n\n- [Careers](http://www.southernpointedental.com/careers/)\n- [Office Fees](http://www.southernpointedental.com/financial/office-fees/)\n- [Dental Membership Plan](https://southernpointedental.com/financial/dental-payment-plan/)\n- [Terms of Use](http://www.southernpointedental.com/terms-of-use/): WEBSITE TERMS OF USE Last Modified: February 28, 2023 BY USING THE WEBSITE www. southernpointedental. com AND ALL ASSOCIATED SITES...\n- [Contact](https://southernpointedental.com/contact/)\n- [New Patient Resources](http://www.southernpointedental.com/about/new-patient-resources/)\n- [Accessibility Statement](http://www.southernpointedental.com/accessibility/): Please find a few resources below to help make your experience on our site more accessible: If you have trouble..."
+    "present": false
    },
    "jsonLd": {
-    "blocks": 1,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "Dentist",
-     "PostalAddress",
-     "OpeningHoursSpecification",
-     "AggregateRating",
-     "WebSite",
-     "WebPage"
-    ],
-    "business": {
-     "type": "Dentist",
-     "fields": [
-      "name",
-      "address",
-      "telephone",
-      "openingHoursSpecification",
-      "aggregateRating",
-      "areaServed",
-      "url",
-      "email"
-     ],
-     "excerpt": "{\n  \"@type\": \"Dentist\",\n  \"name\": \"Southern Pointe Dental and Implants\",\n  \"url\": \"https://southernpointedental.com/\",\n  \"telephone\": \"+1-918-492-8577\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"6139 E 91st St\",\n    \"addressLocality\": \"Tulsa\",\n    \"addressRegion\": \"OK\",\n    \"postalCode\": \"74137\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"12:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\"\n      ],\n      \"opens\": \"12:30\",\n      \"closes\": \"16:30\"\n    }\n  ],\n  \"areaServed\": \"Tulsa, OK\",\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": \"4.86\",\n    \"reviewCount\": 584,\n    \"bestRating\": \"5\",\n    \"worstRating\": \"1\"\n  }\n}"
-    },
+    "types": [],
+    "business": null,
     "actions": []
    },
    "booking": {
     "providers": [],
-    "links": [
-     {
-      "href": "https://book.modento.io/southernpointedentalandimplants",
-      "label": "Schedule Online"
-     },
-     {
-      "href": "https://book.modento.io/southernpointedentalandimplants",
-      "label": "Schedule Online"
-     },
-     {
-      "href": "https://book.modento.io/southernpointedentalandimplants",
-      "label": "Schedule Online"
-     }
-    ]
+    "links": []
    },
    "robots": {
     "GPTBot": "allowed",
@@ -79722,8 +79527,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:14.900Z"
+   "sitemap": false,
+   "collectedAt": "2026-12-27T18:29:27.612Z"
   },
   "fecto": {
    "score": 68,
@@ -80171,7 +79976,7 @@
  "springsfamilydental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:14.889Z",
-  "lastChecked": "2026-12-09T13:59:14.889Z",
+  "lastChecked": "2026-12-27T18:29:27.671Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:14.889Z",
   "signals": {
@@ -80236,7 +80041,7 @@
       "image",
       "medicalSpecialty"
      ],
-     "excerpt": "{\n  \"@type\": \"Dentist\",\n  \"name\": \"Springs Family Dental\",\n  \"url\": \"https://www.springsfamilydental.com/\",\n  \"telephone\": \"(719) 634-4805\",\n  \"priceRange\": \"$-$$$$\",\n  \"address\": {\n    \"postalCode\": \"80909\",\n    \"addressLocality\": \"Colorado Springs\",\n    \"@type\": \"PostalAddress\",\n    \"addressRegion\": \"CO\",\n    \"streetAddress\": \"1935 N Union Blvd\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"longitude\": -104.793724060059,\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 38.860443115234\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"opens\": \"08:00\",\n      \"closes\": \"17:00\",\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"https://schema.org/Monday\"\n    },\n    {\n      \"opens\": \"08:00\",\n      \"closes\": \"17:00\",\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"https://schema.org/Tuesday\"\n    }\n  ],\n  \"areaServed\": [\n    \"Colorado Springs\",\n    \"Fountain\",\n    \"Falcon\"\n  ],\n  \"medicalSpecialty\": \"Dentistry\",\n  \"sameAs\": [\n    \"https://www.facebook.com/SpringsFamilyDental\",\n    \"https://www.yelp.com/biz/springs-family-dental-colorado-springs\",\n    \"https://www.youtube.com/channel/UCqPfShrvG7Qie6YrrMJt3fQ\"\n  ]\n}"
+     "excerpt": "{\n  \"@type\": \"Dentist\",\n  \"name\": \"Springs Family Dental\",\n  \"url\": \"https://www.springsfamilydental.com/\",\n  \"telephone\": \"(719) 634-4805\",\n  \"priceRange\": \"$-$$$$\",\n  \"address\": {\n    \"postalCode\": \"80909\",\n    \"addressLocality\": \"Colorado Springs\",\n    \"@type\": \"PostalAddress\",\n    \"addressRegion\": \"CO\",\n    \"streetAddress\": \"1935 N Union Blvd\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"longitude\": -104.793724060059,\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 38.860443115234\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"opens\": \"08:00\",\n      \"closes\": \"17:00\",\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"https://schema.org/Monday\"\n    },\n    {\n      \"opens\": \"08:00\",\n      \"closes\": \"17:00\",\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"https://schema.org/Tuesday\"\n    }\n  ],\n  \"areaServed\": [\n    \"Colorado Springs\",\n    \"Fountain\",\n    \"Falcon\"\n  ],\n  \"medicalSpecialty\": \"Dentistry\",\n  \"sameAs\": [\n    \"https://www.facebook.com/SpringsFamilyDental/\",\n    \"https://www.yelp.com/writeareview/biz/qh2ZO9kjYzKA-KdLAit7xg\",\n    \"https://www.youtube.com/channel/UCqPfShrvG7Qie6YrrMJt3fQ\"\n  ]\n}"
     },
     "actions": []
    },
@@ -80264,7 +80069,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:14.889Z"
+   "collectedAt": "2026-12-27T18:29:27.671Z"
   },
   "fecto": {
    "score": 74,
@@ -86232,7 +86037,7 @@
    "score": 28,
    "grade": "poor",
    "findings": 5,
-   "scannedAt": "2026-12-12T07:08:21.743Z"
+   "scannedAt": "2026-12-27T19:02:36.787Z"
   }
  },
  "therapycenterofny.com": {
@@ -86333,13 +86138,13 @@
    "score": 73,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-12T07:08:32.253Z"
+   "scannedAt": "2026-12-27T19:02:49.363Z"
   }
  },
  "therapygroupdc.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:15.072Z",
-  "lastChecked": "2026-12-09T13:59:15.072Z",
+  "lastChecked": "2026-12-27T18:29:27.689Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:15.072Z",
   "signals": {
@@ -86371,7 +86176,7 @@
     "lines": 44,
     "generator": "Yoast SEO",
     "handwritten": false,
-    "excerpt": "# Therapy Group of DC\n\n> Compassionate psychologists and licensed therapists in DC since 2003\\. Specialized care for anxiety, depression, trauma, relationships, and life transitions\\.\n\nGenerated by Yoast SEO v28.9, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [Home](https://therapygroupdc.com/)\n- [Contact Us \\- Accepting New Patients](https://therapygroupdc.com/contact-us/)\n- [Marriage and Couples Therapy in Washington DC](https://therapygroupdc.com/marriage-counseling-therapy-washington-dc/)\n- [Anxiety Therapy in Washington DC](https://therapygroupdc.com/anxiety-therapy-treatment-washington-dc/)\n- [Depression Therapy in Washington DC](https://therapygroupdc.com/depression-therapy-washington-dc/)\n- [Our Process](https://therapygroupdc.com/therapists-in-dc-our-process/)\n- [Payment](https://therapygroupdc.com/payment/)"
+    "excerpt": "# Therapy Group of DC\n\n> Compassionate psychologists and licensed therapists in DC since 2003\\. Specialized care for anxiety, depression, trauma, relationships, and life transitions\\.\n\nGenerated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [Home](https://therapygroupdc.com/)\n- [Contact Us \\- Accepting New Patients](https://therapygroupdc.com/contact-us/)\n- [Marriage and Couples Therapy in Washington DC](https://therapygroupdc.com/marriage-counseling-therapy-washington-dc/)\n- [Anxiety Therapy in Washington DC](https://therapygroupdc.com/anxiety-therapy-treatment-washington-dc/)\n- [Depression Therapy in Washington DC](https://therapygroupdc.com/depression-therapy-washington-dc/)\n- [Our Process](https://therapygroupdc.com/therapists-in-dc-our-process/)\n- [Payment](https://therapygroupdc.com/payment/)"
    },
    "jsonLd": {
     "blocks": 2,
@@ -86454,13 +86259,13 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:15.072Z"
+   "collectedAt": "2026-12-27T18:29:27.689Z"
   },
   "fecto": {
    "score": 76,
    "grade": "good",
    "findings": 0,
-   "scannedAt": "2026-12-13T05:48:19.170Z"
+   "scannedAt": "2026-12-27T19:02:52.232Z"
   }
  },
  "therapymindbodysoul.com": {
@@ -89376,7 +89181,7 @@
  "tulsatimedentaldesign.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:17.185Z",
-  "lastChecked": "2026-12-09T13:59:17.185Z",
+  "lastChecked": "2026-12-27T18:29:28.459Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -89433,7 +89238,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:17.185Z"
+   "collectedAt": "2026-12-27T18:29:28.459Z"
   },
   "fecto": null
  },
@@ -95627,7 +95432,7 @@
  "wized.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:15.069Z",
-  "lastChecked": "2026-12-09T13:59:15.069Z",
+  "lastChecked": "2026-12-27T18:29:27.627Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -95669,7 +95474,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:15.069Z"
+   "collectedAt": "2026-12-27T18:29:27.627Z"
   },
   "fecto": null
  },

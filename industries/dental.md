@@ -2,11 +2,11 @@
 
 Practices where a patient's assistant can find hours, insurance, services and a way to book.
 
-Updated 2026-12-26 · 137 sites checked · 37 listed · [back to the list](../README.md)
+Updated 2026-12-27 · 137 sites checked · 35 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Dental | 137 | 37 | 32% | 47% | 78% | 3% | 13% | 21% |
+| Dental | 137 | 35 | 30% | 50% | 76% | 3% | 13% | 21% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -716,8 +716,8 @@ Jul 14, 2026
   ],
   "medicalSpecialty": "Dentistry",
   "sameAs": [
-    "https://www.facebook.com/SpringsFamilyDental",
-    "https://www.yelp.com/biz/springs-family-dental-colorado-springs",
+    "https://www.facebook.com/SpringsFamilyDental/",
+    "https://www.yelp.com/writeareview/biz/qh2ZO9kjYzKA-KdLAit7xg",
     "https://www.youtube.com/channel/UCqPfShrvG7Qie6YrrMJt3fQ"
   ]
 }
@@ -1033,161 +1033,6 @@ We invite you to read our team&rsquo;s bios to learn more about us. We look forw
 </details>
 
 [Full report for lemontreedentalgvl.com](https://fecto.ai/report/lemontreedentalgvl.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Skyview Family Dental](https://skyviewfamilydental.com)
-`skyviewfamilydental.com` · Fecto score 68/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Dentist (8 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 48 lines, 31 links</summary>
-
-~~~markdown
-# Skyview Family Dental
-
-> Skyview Family Dental is a family dentist in Tulsa, OK, across from the YMCA and LaFortune Park. Now accepting new patients of all ages. Call 918-492-3003.
-
-- Address: 5021 S Fulton Ave, Tulsa, OK 74135
-- Phone: 918-492-3003
-- Hours: Monday: 8:00 am to 5:00 pm; Tuesday: 8:00 am to 5:00 pm; Wednesday: 8:00 am to 5:00 pm; Thursday: 8:00 am to 5:00 pm; Friday: Closed
-- Online booking: https://book.modento.io/skyviewfamilydental/patient-details
-- Website: https://skyviewfamilydental.com/
-
-## Doctors
-- [Dr. Adam Pfeifer](https://skyviewfamilydental.com/about/doctors/dr-adam-pfeifer/)
-
-## Services
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Dentist",
-  "name": "Skyview Family Dental",
-  "url": "https://skyviewfamilydental.com/",
-  "telephone": "+1-918-492-3003",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "5021 S Fulton Ave",
-    "addressLocality": "Tulsa",
-    "addressRegion": "OK",
-    "postalCode": "74135",
-    "addressCountry": "US"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday"
-      ],
-      "opens": "08:00",
-      "closes": "17:00"
-    }
-  ],
-  "areaServed": "Tulsa, OK",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.96",
-    "reviewCount": 726,
-    "bestRating": "5",
-    "worstRating": "1"
-  }
-}
-```
-</details>
-
-[Full report for skyviewfamilydental.com](https://fecto.ai/report/skyviewfamilydental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Southern Pointe Dental and Implants](https://southernpointedental.com)
-`southernpointedental.com` · Fecto score 68/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Dentist (8 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 184 lines, 36 links</summary>
-
-~~~markdown
-# Southern Pointe Dental and Implants
-
-> Changing Lives One Smile at a Time
-
-
-## Pages
-
-- [Careers](http://www.southernpointedental.com/careers/)
-- [Office Fees](http://www.southernpointedental.com/financial/office-fees/)
-- [Dental Membership Plan](https://southernpointedental.com/financial/dental-payment-plan/)
-- [Terms of Use](http://www.southernpointedental.com/terms-of-use/): WEBSITE TERMS OF USE Last Modified: February 28, 2023 BY USING THE WEBSITE www. southernpointedental. com AND ALL ASSOCIATED SITES...
-- [Contact](https://southernpointedental.com/contact/)
-- [New Patient Resources](http://www.southernpointedental.com/about/new-patient-resources/)
-- [Accessibility Statement](http://www.southernpointedental.com/accessibility/): Please find a few resources below to help make your experience on our site more accessible: If you have trouble...
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Dentist",
-  "name": "Southern Pointe Dental and Implants",
-  "url": "https://southernpointedental.com/",
-  "telephone": "+1-918-492-8577",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "6139 E 91st St",
-    "addressLocality": "Tulsa",
-    "addressRegion": "OK",
-    "postalCode": "74137",
-    "addressCountry": "US"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday"
-      ],
-      "opens": "08:00",
-      "closes": "12:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday"
-      ],
-      "opens": "12:30",
-      "closes": "16:30"
-    }
-  ],
-  "areaServed": "Tulsa, OK",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.86",
-    "reviewCount": 584,
-    "bestRating": "5",
-    "worstRating": "1"
-  }
-}
-```
-</details>
-
-[Full report for southernpointedental.com](https://fecto.ai/report/southernpointedental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

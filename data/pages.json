@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "repo": "https://github.com/makloai/awesome-agent-ready-sites",
  "total": {
   "checked": 1185,
-  "reachable": 1069,
-  "listed": 426,
+  "reachable": 1068,
+  "listed": 422,
   "pct": {
    "businessRecord": 65,
    "declaredAction": 2,
@@ -18,17 +18,17 @@
   },
   "counts": {
    "checked": 1185,
-   "reachable": 1069,
-   "listed": 426,
-   "llmsTxt": 556,
-   "llmsGenerated": 155,
-   "businessRecord": 694,
+   "reachable": 1068,
+   "listed": 422,
+   "llmsTxt": 552,
+   "llmsGenerated": 153,
+   "businessRecord": 690,
    "declaredAction": 26,
    "bookingProvider": 140,
    "blocksAi": 107,
    "blockedByRobots": 33,
    "blockedByServer": 95,
-   "sitemap": 993
+   "sitemap": 990
   }
  },
  "industries": {
@@ -36,36 +36,36 @@
    "name": "Dental",
    "checked": 137,
    "reachable": 119,
-   "listed": 37,
+   "listed": 35,
    "pct": {
-    "businessRecord": 78,
+    "businessRecord": 76,
     "declaredAction": 3,
     "bookingProvider": 13,
     "blocksAi": 21,
     "blockedByRobots": 6,
     "blockedByServer": 21,
-    "llmsTxt": 32,
-    "llmsGenerated": 47,
-    "sitemap": 93
+    "llmsTxt": 30,
+    "llmsGenerated": 50,
+    "sitemap": 92
    },
    "counts": {
     "checked": 137,
     "reachable": 119,
-    "listed": 37,
-    "llmsTxt": 38,
+    "listed": 35,
+    "llmsTxt": 36,
     "llmsGenerated": 18,
-    "businessRecord": 93,
+    "businessRecord": 91,
     "declaredAction": 4,
     "bookingProvider": 15,
     "blocksAi": 25,
     "blockedByRobots": 7,
     "blockedByServer": 25,
-    "sitemap": 111
+    "sitemap": 109
    },
    "businessTypes": [
     [
      "Dentist",
-     61
+     59
     ],
     [
      "Organization",
@@ -95,35 +95,35 @@
     ],
     [
      "openingHours",
-     68
+     67
     ],
     [
      "geo",
-     55
+     56
     ],
     [
      "priceRange",
-     48
+     49
     ],
     [
      "areaServed",
-     31
+     29
     ],
     [
      "aggregateRating",
-     13
+     12
     ],
     [
      "sameAs",
-     71
+     73
     ],
     [
      "description",
-     37
+     38
     ],
     [
      "image",
-     73
+     75
     ]
    ],
    "providers": [
@@ -643,19 +643,19 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#cundiff-heating-and-air-conditioning"
     },
     {
-     "name": "Brothers Plumbing, Heating, &amp; Electric",
-     "domain": "brothersplumbing.com",
-     "url": "https://www.brothersplumbing.com",
+     "name": "Befort Plumbing & Heating",
+     "domain": "befortplumbingandheating.com",
+     "url": "https://befortplumbingandheating.com",
      "industry": "home-services",
-     "businessType": "LocalBusiness",
-     "fields": 10,
+     "businessType": "Plumber",
+     "fields": 14,
      "actions": [],
      "providers": [
       "ServiceTitan"
      ],
      "llmsTxt": true,
-     "fectoScore": 83,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#brothers-plumbing-heating-amp-electric"
+     "fectoScore": 81,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#befort-plumbing--heating"
     }
    ],
    "sampleJsonLd": {
@@ -667,8 +667,8 @@
   "health-and-wellness": {
    "name": "Health and wellness",
    "checked": 139,
-   "reachable": 127,
-   "listed": 36,
+   "reachable": 126,
+   "listed": 35,
    "pct": {
     "businessRecord": 71,
     "declaredAction": 2,
@@ -677,27 +677,27 @@
     "blockedByRobots": 2,
     "blockedByServer": 12,
     "llmsTxt": 31,
-    "llmsGenerated": 40,
+    "llmsGenerated": 38,
     "sitemap": 98
    },
    "counts": {
     "checked": 139,
-    "reachable": 127,
-    "listed": 36,
-    "llmsTxt": 40,
-    "llmsGenerated": 16,
-    "businessRecord": 90,
+    "reachable": 126,
+    "listed": 35,
+    "llmsTxt": 39,
+    "llmsGenerated": 15,
+    "businessRecord": 89,
     "declaredAction": 3,
     "bookingProvider": 7,
     "blocksAi": 16,
     "blockedByRobots": 2,
     "blockedByServer": 15,
-    "sitemap": 124
+    "sitemap": 123
    },
    "businessTypes": [
     [
      "Organization",
-     48
+     47
     ],
     [
      "LocalBusiness",
@@ -723,15 +723,15 @@
    "fieldCoverage": [
     [
      "address",
-     68
+     67
     ],
     [
      "telephone",
-     60
+     59
     ],
     [
      "openingHours",
-     28
+     29
     ],
     [
      "geo",
@@ -751,7 +751,7 @@
     ],
     [
      "sameAs",
-     65
+     64
     ],
     [
      "description",
@@ -759,7 +759,7 @@
     ],
     [
      "image",
-     60
+     59
     ]
    ],
    "providers": [
@@ -1091,7 +1091,7 @@
    "name": "Agencies and consultants",
    "checked": 127,
    "reachable": 119,
-   "listed": 40,
+   "listed": 39,
    "pct": {
     "businessRecord": 82,
     "declaredAction": 0,
@@ -1099,17 +1099,17 @@
     "blocksAi": 17,
     "blockedByRobots": 6,
     "blockedByServer": 15,
-    "llmsTxt": 43,
-    "llmsGenerated": 47,
+    "llmsTxt": 42,
+    "llmsGenerated": 46,
     "sitemap": 97
    },
    "counts": {
     "checked": 127,
     "reachable": 119,
-    "listed": 40,
-    "llmsTxt": 51,
-    "llmsGenerated": 24,
-    "businessRecord": 98,
+    "listed": 39,
+    "llmsTxt": 50,
+    "llmsGenerated": 23,
+    "businessRecord": 97,
     "declaredAction": 0,
     "bookingProvider": 15,
     "blocksAi": 20,
@@ -1128,7 +1128,7 @@
     ],
     [
      "LocalBusiness",
-     18
+     17
     ],
     [
      "HomeAndConstructionBusiness",
@@ -1138,11 +1138,11 @@
    "fieldCoverage": [
     [
      "address",
-     70
+     69
     ],
     [
      "telephone",
-     65
+     64
     ],
     [
      "openingHours",
@@ -1158,15 +1158,15 @@
     ],
     [
      "areaServed",
-     46
+     45
     ],
     [
      "aggregateRating",
-     11
+     12
     ],
     [
      "sameAs",
-     71
+     72
     ],
     [
      "description",
@@ -1924,7 +1924,7 @@
       "Tock"
      ],
      "llmsTxt": false,
-     "fectoScore": 69,
+     "fectoScore": 70,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#daisies"
     },
     {
@@ -2201,7 +2201,7 @@
       "ServiceTitan Scheduler"
      ],
      "llmsTxt": false,
-     "fectoScore": 77,
+     "fectoScore": 79,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#getzschman-heating"
     },
     {
@@ -2318,7 +2318,7 @@
       "Clio"
      ],
      "llmsTxt": false,
-     "fectoScore": 24,
+     "fectoScore": 76,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#lobo-law"
     },
     {
@@ -2540,7 +2540,7 @@
       "Tock"
      ],
      "llmsTxt": false,
-     "fectoScore": 69,
+     "fectoScore": 70,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#daisies"
     }
    ]
@@ -4404,6 +4404,95 @@
      "blockedByServer": 15,
      "llmsTxt": 43,
      "llmsGenerated": 47,
+     "sitemap": 97
+    },
+    "saas-and-dev-tools": {
+     "reachable": 506,
+     "businessRecord": 56,
+     "declaredAction": 2,
+     "bookingProvider": 9,
+     "blocksAi": 6,
+     "blockedByRobots": 3,
+     "blockedByServer": 4,
+     "llmsTxt": 71,
+     "llmsGenerated": 19,
+     "sitemap": 90
+    }
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "industries": {
+    "dental": {
+     "reachable": 119,
+     "businessRecord": 76,
+     "declaredAction": 3,
+     "bookingProvider": 13,
+     "blocksAi": 21,
+     "blockedByRobots": 6,
+     "blockedByServer": 21,
+     "llmsTxt": 30,
+     "llmsGenerated": 50,
+     "sitemap": 92
+    },
+    "legal": {
+     "reachable": 68,
+     "businessRecord": 84,
+     "declaredAction": 1,
+     "bookingProvider": 6,
+     "blocksAi": 13,
+     "blockedByRobots": 1,
+     "blockedByServer": 13,
+     "llmsTxt": 43,
+     "llmsGenerated": 52,
+     "sitemap": 99
+    },
+    "home-services": {
+     "reachable": 70,
+     "businessRecord": 69,
+     "declaredAction": 1,
+     "bookingProvider": 40,
+     "blocksAi": 7,
+     "blockedByRobots": 0,
+     "blockedByServer": 7,
+     "llmsTxt": 46,
+     "llmsGenerated": 41,
+     "sitemap": 97
+    },
+    "health-and-wellness": {
+     "reachable": 126,
+     "businessRecord": 71,
+     "declaredAction": 2,
+     "bookingProvider": 6,
+     "blocksAi": 13,
+     "blockedByRobots": 2,
+     "blockedByServer": 12,
+     "llmsTxt": 31,
+     "llmsGenerated": 38,
+     "sitemap": 98
+    },
+    "restaurants-and-hospitality": {
+     "reachable": 60,
+     "businessRecord": 45,
+     "declaredAction": 10,
+     "bookingProvider": 45,
+     "blocksAi": 5,
+     "blockedByRobots": 0,
+     "blockedByServer": 5,
+     "llmsTxt": 12,
+     "llmsGenerated": 0,
+     "sitemap": 88
+    },
+    "agencies-and-consultants": {
+     "reachable": 119,
+     "businessRecord": 82,
+     "declaredAction": 0,
+     "bookingProvider": 13,
+     "blocksAi": 17,
+     "blockedByRobots": 6,
+     "blockedByServer": 15,
+     "llmsTxt": 42,
+     "llmsGenerated": 46,
      "sitemap": 97
     },
     "saas-and-dev-tools": {

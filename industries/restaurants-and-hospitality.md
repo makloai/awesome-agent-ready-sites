@@ -2,7 +2,7 @@
 
 Restaurants and hotels with reservations an assistant can see and act on.
 
-Updated 2026-12-26 · 76 sites checked · 21 listed · [back to the list](../README.md)
+Updated 2026-12-27 · 76 sites checked · 21 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -423,7 +423,7 @@ sweetgreen's mission is to build healthy communities by connecting people to rea
 ---
 
 ### [Hotel Max](https://www.hotelmaxseattle.com)
-`hotelmaxseattle.com` · Fecto score 63/100
+`hotelmaxseattle.com` · Fecto score 65/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -674,7 +674,7 @@ up-to-date site content - no scraping required.
 ---
 
 ### [Daisies](https://www.daisieschicago.com)
-`daisieschicago.com` · Fecto score 69/100
+`daisieschicago.com` · Fecto score 70/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -737,75 +737,6 @@ up-to-date site content - no scraping required.
 </details>
 
 [Full report for thechloenola.com](https://fecto.ai/report/thechloenola.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [COMMUNION Restaurant & Bar](https://www.communionseattle.com)
-`communionseattle.com` · Fecto score 66/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Restaurant (12 fields) | — | ✅ OpenTable | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Restaurant",
-  "name": "COMMUNION Restaurant & Bar",
-  "url": "https://www.communionseattle.com",
-  "telephone": "+12068061916",
-  "priceRange": "$$–$$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "2350 E Union St",
-    "addressLocality": "Seattle",
-    "addressRegion": "WA",
-    "postalCode": "98122",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 47.6131,
-    "longitude": -122.3016
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Wednesday",
-        "Thursday"
-      ],
-      "opens": "16:00",
-      "closes": "21:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Friday",
-        "Saturday"
-      ],
-      "opens": "16:00",
-      "closes": "22:30"
-    }
-  ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.5",
-    "reviewCount": "558",
-    "bestRating": "5"
-  },
-  "sameAs": [
-    "https://www.instagram.com/communionseattle",
-    "https://www.facebook.com/communionseattle",
-    "https://www.opentable.com/r/communion-restaurant-and-bar-seattle"
-  ]
-}
-```
-</details>
-
-[Full report for communionseattle.com](https://fecto.ai/report/communionseattle.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -914,6 +845,75 @@ up-to-date site content - no scraping required.
 </details>
 
 [Full report for beckon-denver.com](https://fecto.ai/report/beckon-denver.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [COMMUNION Restaurant & Bar](https://www.communionseattle.com)
+`communionseattle.com` · Fecto score 63/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Restaurant (12 fields) | — | ✅ OpenTable | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "COMMUNION Restaurant & Bar",
+  "url": "https://www.communionseattle.com",
+  "telephone": "+12068061916",
+  "priceRange": "$$–$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2350 E Union St",
+    "addressLocality": "Seattle",
+    "addressRegion": "WA",
+    "postalCode": "98122",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 47.6131,
+    "longitude": -122.3016
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Wednesday",
+        "Thursday"
+      ],
+      "opens": "16:00",
+      "closes": "21:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "16:00",
+      "closes": "22:30"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.5",
+    "reviewCount": "558",
+    "bestRating": "5"
+  },
+  "sameAs": [
+    "https://www.instagram.com/communionseattle",
+    "https://www.facebook.com/communionseattle",
+    "https://www.opentable.com/r/communion-restaurant-and-bar-seattle"
+  ]
+}
+```
+</details>
+
+[Full report for communionseattle.com](https://fecto.ai/report/communionseattle.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
