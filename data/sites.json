@@ -992,10 +992,10 @@
    "collectedAt": "2026-12-09T14:00:12.582Z"
   },
   "fecto": {
-   "score": 68,
+   "score": 69,
    "grade": "needs-work",
-   "findings": 5,
-   "scannedAt": "2026-12-14T04:47:47.806Z"
+   "findings": 4,
+   "scannedAt": "2026-12-28T23:45:46.619Z"
   }
  },
  "abundancetherapycenter.com": {
@@ -1299,10 +1299,10 @@
    "collectedAt": "2026-12-09T13:59:33.621Z"
   },
   "fecto": {
-   "score": 63,
+   "score": 64,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-14T04:58:19.752Z"
+   "scannedAt": "2026-12-28T23:45:46.982Z"
   }
  },
  "across.to": {
@@ -1454,10 +1454,10 @@
    "collectedAt": "2026-12-17T18:27:31.095Z"
   },
   "fecto": {
-   "score": 66,
+   "score": 68,
    "grade": "needs-work",
-   "findings": 5,
-   "scannedAt": "2026-12-14T04:58:20.646Z"
+   "findings": 4,
+   "scannedAt": "2026-12-28T23:56:18.539Z"
   }
  },
  "adgatemedia.com": {
@@ -1600,10 +1600,10 @@
    "collectedAt": "2026-12-09T14:00:59.756Z"
   },
   "fecto": {
-   "score": 71,
+   "score": 72,
    "grade": "good",
-   "findings": 3,
-   "scannedAt": "2026-12-14T04:58:23.791Z"
+   "findings": 2,
+   "scannedAt": "2026-12-28T23:56:21.320Z"
   }
  },
  "admira.com": {
@@ -3887,7 +3887,7 @@
  "amsdentalcare.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:21.534Z",
-  "lastChecked": "2026-12-09T13:59:21.534Z",
+  "lastChecked": "2026-12-28T23:23:38.009Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -3929,7 +3929,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:59:21.534Z"
+   "collectedAt": "2026-12-28T23:23:38.009Z"
   },
   "fecto": null
  },
@@ -11634,7 +11634,7 @@
  "breakthroughlocal.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:20.326Z",
-  "lastChecked": "2026-12-09T13:59:20.326Z",
+  "lastChecked": "2026-12-28T23:23:36.890Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:20.326Z",
   "signals": {
@@ -11656,7 +11656,7 @@
     "valid": true,
     "title": "Breakthrough Local SEO",
     "summary": null,
-    "links": 48,
+    "links": 96,
     "sections": [
      "Pages",
      "Español",
@@ -11665,7 +11665,7 @@
     "lines": 110,
     "generator": null,
     "handwritten": false,
-    "excerpt": "# Breakthrough Local SEO\n\nBreakthrough Local is an SEO Agency helping businesses in Portland, OR with Local SEO, Web Design, Google Maps Management and Review Management Services.\n\n## Pages\n\n\n- [AI Visibility](https://www.breakthroughlocal.com/ai-visibility): Track your business in ChatGPT and AI search with AI Visibility services from Breakthrough Local SEO. Compare competitors and uncover opportunities to improve.\n\n- [Media Room](https://www.breakthroughlocal.com/media-room): This media room holds the various press releases and news articles for Breakthrough Local SEO who serves clients in Portland Oregon and Boise Idaho\n\n- [HOME](https://www.breakthroughlocal.com/): Get found on Google Search, Maps, and AI-powered search with Portland Local SEO and AI Visibility services. Attract more customers and generate qualified leads.\n\n- [Boise, ID](https://www.breakthroughlocal.com/Boise): Help your Boise business get found in Google Search and Maps with Local SEO, website optimization, and strategies tailored to the Treasure Valley."
+    "excerpt": "# Breakthrough Local SEO\n\nProfessional service serving Portland and Boise. Breakthrough Local is a local marketing agency located near Portland, Oregon, helping businesses across the West, from startups to established multi-location businesses.\n\n## Pages\n\n\n- [AI Visibility](https://www.breakthroughlocal.com/ai-visibility): Track your business in ChatGPT and AI search with AI Visibility services from Breakthrough Local SEO. Compare competitors and uncover opportunities to improve. [Markdown](https://www.breakthroughlocal.com/ai-visibility.md)\n\n- [Media Room](https://www.breakthroughlocal.com/media-room): This media room holds the various press releases and news articles for Breakthrough Local SEO who serves clients in Portland Oregon and Boise Idaho [Markdown](https://www.breakthroughlocal.com/media-room.md)\n\n- [HOME](https://www.breakthroughlocal.com/): Get found on Google Search, Maps, and AI-powered search with Portland Local SEO and AI Visibility services. Attract more customers and generate qualified leads. [Markdown](https://www.breakthroughlocal.com/home.md)\n\n- [Boise, ID](https://www.breakthroughlocal.com/Boise): Help your Boise business get found in Google Search and Maps with Local SEO, website optimization, and strategies tailored to the Treasure Valley. [Markdown](https://www.breakthroughlocal.com/Boise.md)"
    },
    "jsonLd": {
     "blocks": 4,
@@ -11717,7 +11717,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:20.326Z"
+   "collectedAt": "2026-12-28T23:23:36.890Z"
   },
   "fecto": {
    "score": 72,
@@ -11729,7 +11729,7 @@
  "briargatedental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:19.954Z",
-  "lastChecked": "2026-12-09T13:59:19.954Z",
+  "lastChecked": "2026-12-28T23:23:38.230Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -11836,7 +11836,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:19.954Z"
+   "collectedAt": "2026-12-28T23:23:38.230Z"
   },
   "fecto": null
  },
@@ -13656,7 +13656,7 @@
  "cambridgepsych.org": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:18.321Z",
-  "lastChecked": "2026-12-09T13:59:18.321Z",
+  "lastChecked": "2026-12-28T23:23:35.763Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -13690,7 +13690,7 @@
     "lines": 33,
     "generator": "Yoast SEO",
     "handwritten": false,
-    "excerpt": "# Cambridge Psychology Group: Mental Health Services in Cambridge, MA\n\n> At Cambridge Psychology Group, we provide evidence\\-based therapy delivered from a community of compassionate psychologists and behavioral health specialists\\.\n\nGenerated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [Madeleine McGuire, Psy\\.D\\.](https://cambridgepsych.org/clinicians/madeleine-mcguire-psyd/)\n- [Jonah Kildon, Psy\\.D\\.](https://cambridgepsych.org/clinicians/jonah-kildon-psyd/)\n- [Jasmine Mote, Ph\\.D\\.](https://cambridgepsych.org/clinicians/jasmine-mote/)\n- [Thank You](https://cambridgepsych.org/thank-you/)\n- [CE Events](https://cambridgepsych.org/ce-events/)\n\n## Posts"
+    "excerpt": "# Cambridge Psychology Group: Mental Health Services in Cambridge, MA\n\n> At Cambridge Psychology Group, we provide evidence\\-based therapy delivered from a community of compassionate psychologists and behavioral health specialists\\.\n\nGenerated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [CE Events](https://cambridgepsych.org/ce-events/)\n- [Madeleine McGuire, Psy\\.D\\.](https://cambridgepsych.org/clinicians/madeleine-mcguire-psyd/)\n- [Jonah Kildon, Psy\\.D\\.](https://cambridgepsych.org/clinicians/jonah-kildon-psyd/)\n- [Jasmine Mote, Ph\\.D\\.](https://cambridgepsych.org/clinicians/jasmine-mote/)\n- [Thank You](https://cambridgepsych.org/thank-you/)\n\n## Posts"
    },
    "jsonLd": {
     "blocks": 1,
@@ -13744,7 +13744,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:18.321Z"
+   "collectedAt": "2026-12-28T23:23:35.763Z"
   },
   "fecto": null
  },
@@ -14814,7 +14814,7 @@
  "centerstreetdigital.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:21.743Z",
-  "lastChecked": "2026-12-09T13:59:21.743Z",
+  "lastChecked": "2026-12-28T23:23:41.736Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -14845,7 +14845,7 @@
     "lines": 25,
     "generator": null,
     "handwritten": true,
-    "excerpt": "# Center Street Digital\n\n> Build a Smarter &amp; More Visible Website\n> Last updated: 2026-12-09\n\n## Search\n\n- Search URL: `https://www.centerstreetdigital.com?s={query}`\n\n## Recent Content\n\n- [How Much Does a WordPress Website Cost? Pricing and Timelines for Small Businesses](https://www.centerstreetdigital.com/how-much-does-a-wordpress-website-cost/): What does a small business WordPress website really cost, and how long does it take to build? Here is how we price projects, real timelines, and what to budget after launch.\n- [From Building Websites to Becoming Your Thinking Partner](https://www.centerstreetdigital.com/from-building-websites-to-becoming-your-thinking-partner/): For most of the years I&#8217;ve run Center Street Digital, the job was simple to describe. You needed a website, so we built one. You needed it kept safe and current? We look after it. You wanted to be found on Google? We run an SEO campaign. We delivered a thing, and the thing was ... Read more\n- [AI and Website Builds: Our Current Hot Take](https://www.centerstreetdigital.com/ai-and-website-builds-our-current-hot-take/): I get asked about AI a lot these days. Usually it&#8217;s some version of &#8220;Can&#8217;t I just have ChatGPT build my website?&#8221; It&#8217;s a fair question, and I don&#8217;t think the answer is a simple yes or no. We have begun testing certain aspects of AI as part of our se"
+    "excerpt": "# Center Street Digital\n\n> Build a Smarter &amp; More Visible Website\n> Last updated: 2026-12-28\n\n## Search\n\n- Search URL: `https://www.centerstreetdigital.com?s={query}`\n\n## Recent Content\n\n- [Google Search Console now shows generative AI clicks](https://www.centerstreetdigital.com/google-search-console-now-shows-generative-ai-clicks/): Almost every week, I hear a version of this question&#8230;&#8221;Is AI search actually sending anyone to my website?&#8221; Until now we&#8217;ve only been able to partly tell. On December 1, 2026, Google changed that. Google Search Console now reports clicks and click-through rate from Google&#8217;s generative AI features, right next to impressions. For those of ... Read more\n- [How Much Does a WordPress Website Cost? Pricing and Timelines for Small Businesses](https://www.centerstreetdigital.com/how-much-does-a-wordpress-website-cost/): What does a small business WordPress website really cost, and how long does it take to build? Here is how we price projects, real timelines, and what to budget after launch.\n- [From Building Websites to Becoming Your Thinking Partner](https://www.centerstreetdigital.com/from-building-websites-to-becoming-your-thinking-partner/): For most of the years I&#8217;ve run Center Street Digital, the job was simple to describe. You needed a website, so we built one. You needed it kept safe and current? We look after "
    },
    "jsonLd": {
     "blocks": 3,
@@ -14891,7 +14891,7 @@
     "Applebot-Extended": "blocked"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:21.743Z"
+   "collectedAt": "2026-12-28T23:23:41.736Z"
   },
   "fecto": null
  },
@@ -23690,7 +23690,7 @@
  "datadrivenmarketer.me": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:19.642Z",
-  "lastChecked": "2026-12-09T13:59:19.642Z",
+  "lastChecked": "2026-12-28T23:23:35.583Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -23712,15 +23712,15 @@
     "valid": true,
     "title": "The Data Driven Marketer",
     "summary": "Notes on making marketing measurable. Digital analytics, data quality and the tools in between, by David Pombar.",
-    "links": 175,
+    "links": 182,
     "sections": [
      "Posts",
      "Pages"
     ],
-    "lines": 182,
+    "lines": 189,
     "generator": null,
     "handwritten": true,
-    "excerpt": "# The Data Driven Marketer\n\n> Notes on making marketing measurable. Digital analytics, data quality and the tools in between, by David Pombar.\n\n## Posts\n- [B2B marketing analytics: track pipeline, not vanity metrics](https://datadrivenmarketer.me/10-b2b-marketing-analytics-tips-to-boost-lead-generation-and-drive-revenue.md): If you’re running B2B marketing campaigns, you already know that tracking performance is essential. But how do you measure B2B marketing success…\n- [A Practical Guide to Adobe Analytics Attribution Models](https://datadrivenmarketer.me/adobe-analytics-attribution-models.md): Think of Adobe Analytics attribution models as the rulebook for giving credit where it's due. They're what help you decide which marketing touchpoints get a…\n- [Adobe Analytics vs Google Analytics: which fits your team](https://datadrivenmarketer.me/adobe-analytics-vs-google-analytics.md): Adobe Analytics and GA4 compared on data model, latency, retention, warehouse export, consent and cost, so you can pick by use case, not by brand.\n- [Advanced marketing metrics start with data quality controls](https://datadrivenmarketer.me/advanced-marketing-metrics-guide-2026-success.md): Master advanced marketing metrics and data quality controls to optimize digital performance in 2026. Discover frameworks for reliable measurement and…\n- [AI Revolutionizing Digital Marketing Strategies](https://dat"
+    "excerpt": "# The Data Driven Marketer\n\n> Notes on making marketing measurable. Digital analytics, data quality and the tools in between, by David Pombar.\n\n## Posts\n- [B2B marketing analytics: track pipeline, not vanity metrics](https://datadrivenmarketer.me/10-b2b-marketing-analytics-tips-to-boost-lead-generation-and-drive-revenue.md): If you’re running B2B marketing campaigns, you already know that tracking performance is essential. But how do you measure B2B marketing success…\n- [A Practical Guide to Adobe Analytics Attribution Models](https://datadrivenmarketer.me/adobe-analytics-attribution-models.md): Think of Adobe Analytics attribution models as the rulebook for giving credit where it's due. They're what help you decide which marketing touchpoints get a…\n- [Adobe Analytics audit tools vs consultancies: the time cost](https://datadrivenmarketer.me/adobe-analytics-audit-tools-services.md): Four Adobe Analytics audit tools and two consultancies compared on what they check, who does the work, how long it takes and what each one costs.\n- [Adobe Analytics vs Google Analytics: which fits your team](https://datadrivenmarketer.me/adobe-analytics-vs-google-analytics.md): Adobe Analytics and GA4 compared on data model, latency, retention, warehouse export, consent and cost, so you can pick by use case, not by brand.\n- [Advanced marketing metrics start with data quality controls](https://datad"
    },
    "jsonLd": {
     "blocks": 1,
@@ -23764,7 +23764,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:19.642Z"
+   "collectedAt": "2026-12-28T23:23:35.583Z"
   },
   "fecto": null
  },
@@ -28067,11 +28067,11 @@
  "docs.skydeck.ai": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:21.354Z",
-  "lastChecked": "2026-12-09T13:59:21.354Z",
+  "lastChecked": "2026-12-28T23:23:37.144Z",
   "listed": false,
   "listedSince": null,
   "signals": {
-   "llmsTxt": true,
+   "llmsTxt": false,
    "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
@@ -28082,29 +28082,10 @@
    "url": "https://docs.skydeck.ai",
    "reachable": true,
    "status": 200,
-   "title": "SkyDeck.ai Documentation",
+   "title": "SkyDeck.ai GenStudio",
    "claudeBotStatus": 200,
    "llms": {
-    "present": true,
-    "valid": true,
-    "title": "SkyDeck.ai Documentation",
-    "summary": "Documentation for SkyDeck.ai — GenStudio, Control Center, and Agent Pods.",
-    "links": 175,
-    "sections": [
-     "GenStudio Workspace",
-     "Use Cases",
-     "Control Center",
-     "Integrations",
-     "Developers",
-     "Notices",
-     "Releases",
-     "Security",
-     "AI Documentation"
-    ],
-    "lines": 206,
-    "generator": null,
-    "handwritten": true,
-    "excerpt": "# SkyDeck.ai Documentation\n\n> Documentation for SkyDeck.ai — GenStudio, Control Center, and Agent Pods.\n\n- [SkyDeck.ai](https://docs.skydeck.ai//)\n## GenStudio Workspace\n- [Overview](https://docs.skydeck.ai/genstudio-workspace/)\n- [Conversations](https://docs.skydeck.ai/genstudio-workspace/conversations/)\n- [Document Upload](https://docs.skydeck.ai/genstudio-workspace/document-upload/)\n- [Sharing and Collaboration](https://docs.skydeck.ai/genstudio-workspace/sharing-and-collaboration/)\n- [Slack Synchronization](https://docs.skydeck.ai/genstudio-workspace/slack-synchronization/)\n- [Public Snapshots](https://docs.skydeck.ai/genstudio-workspace/public-snapshots/)\n- [Web Browsing](https://docs.skydeck.ai/genstudio-workspace/web-browsing/)\n- [Pods](https://docs.skydeck.ai/genstudio-workspace/pods/)"
+    "present": false
    },
    "jsonLd": {
     "blocks": 0,
@@ -28127,8 +28108,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:21.354Z"
+   "sitemap": false,
+   "collectedAt": "2026-12-28T23:23:37.144Z"
   },
   "fecto": null
  },
@@ -29808,84 +29789,36 @@
  "duckercreative.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:21.032Z",
-  "lastChecked": "2026-12-09T13:59:21.032Z",
+  "lastChecked": "2026-12-28T23:23:36.872Z",
   "listed": false,
   "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": true,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
-   "aiCrawlersAllowed": true
+   "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "duckercreative.com",
    "url": "https://duckercreative.com",
-   "reachable": true,
-   "status": 200,
-   "title": "Digital Marketing and AI Agency in Springfield, OR",
-   "claudeBotStatus": 200,
+   "reachable": false,
+   "status": 0,
+   "title": null,
+   "claudeBotStatus": 0,
    "llms": {
     "present": false
    },
    "jsonLd": {
-    "blocks": 1,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "ProfessionalService",
-     "OpeningHoursSpecification",
-     "PostalAddress",
-     "City",
-     "AdministrativeArea",
-     "Place",
-     "Person",
-     "OfferCatalog",
-     "Offer",
-     "Service",
-     "WebSite",
-     "WebPage",
-     "FAQPage",
-     "Question",
-     "Answer"
-    ],
-    "business": {
-     "type": "ProfessionalService",
-     "fields": [
-      "name",
-      "address",
-      "telephone",
-      "openingHoursSpecification",
-      "priceRange",
-      "sameAs",
-      "areaServed",
-      "url",
-      "logo",
-      "image",
-      "description",
-      "hasOfferCatalog",
-      "founder",
-      "email"
-     ],
-     "excerpt": "{\n  \"@type\": \"ProfessionalService\",\n  \"name\": \"Ducker Creative\",\n  \"url\": \"https://duckercreative.com/\",\n  \"telephone\": \"+1-541-234-8407\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"3436 Olympic St\",\n    \"addressLocality\": \"Springfield\",\n    \"addressRegion\": \"OR\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"17:00\"\n    }\n  ],\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Springfield\",\n      \"containedInPlace\": {\n        \"@type\": \"AdministrativeArea\",\n        \"name\": \"Lane County, Oregon\"\n      }\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Eugene\",\n      \"containedInPlace\": {\n        \"@type\": \"AdministrativeArea\",\n        \"name\": \"Lane County, Oregon\"\n      }\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Coburg\",\n      \"containedInPlace\": {\n        \"@type\": \"AdministrativeArea\",\n        \"name\": \"Lane County, Oregon\"\n      }\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/profile.php?id=61584491602987\",\n    \"https://www.instagram.com/duckercreative1/\",\n    \"https://www.youtube.com/channel/UCAPP78CdGHG9na1zqlYmeZw\"\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Digital marketing services\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Local SEO and Google Maps optimization\",\n          \"url\": \"https://duckercreative.com/local-seo/\"\n        }\n      },\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Web design\",\n          \"url\": \"https://duckercreative.com/web-design/\"\n        }\n      }\n    ]\n  }\n}"
-    },
+    "types": [],
+    "business": null,
     "actions": []
    },
    "booking": {
     "providers": [],
-    "links": [
-     {
-      "href": "/ai-agents/",
-      "label": "AI Agents Assistants that answer and book any hour"
-     },
-     {
-      "href": "/book-a-call/",
-      "label": "Book a call"
-     },
-     {
-      "href": "/book-a-call/",
-      "label": "Book a consultation"
-     }
-    ]
+    "links": []
    },
    "robots": {
     "GPTBot": "allowed",
@@ -29897,8 +29830,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:21.032Z"
+   "sitemap": false,
+   "collectedAt": "2026-12-28T23:23:36.872Z"
   },
   "fecto": null
  },
@@ -33531,7 +33464,7 @@
  "firstcitystudio.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:17.975Z",
-  "lastChecked": "2026-12-09T13:59:17.975Z",
+  "lastChecked": "2026-12-28T23:23:34.771Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -33590,7 +33523,7 @@
     "Applebot-Extended": "blocked"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:17.975Z"
+   "collectedAt": "2026-12-28T23:23:34.771Z"
   },
   "fecto": null
  },
@@ -40472,7 +40405,7 @@
  "highlandparktherapy.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:21.887Z",
-  "lastChecked": "2026-12-09T13:59:21.887Z",
+  "lastChecked": "2026-12-28T23:23:37.780Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:21.887Z",
   "signals": {
@@ -40504,12 +40437,13 @@
     "business": {
      "type": "Organization",
      "fields": [
+      "name",
       "address",
       "telephone",
       "sameAs",
       "email"
      ],
-     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"telephone\": \"3235094638\",\n  \"address\": \"4811 York Boulevard\\nLos Angeles\\nUnited States\",\n  \"sameAs\": [\n    \"https://www.instagram.com/highlandparkholistictherapy/\"\n  ]\n}"
+     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"Highland Park Holistic Therapy\",\n  \"telephone\": \"3235094638\",\n  \"address\": \"4811 York Boulevard\\nLos Angeles\\nUnited States\",\n  \"sameAs\": [\n    \"https://www.instagram.com/highlandparkholistictherapy/\"\n  ]\n}"
     },
     "actions": []
    },
@@ -40543,7 +40477,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:21.887Z"
+   "collectedAt": "2026-12-28T23:23:37.780Z"
   },
   "fecto": {
    "score": 67,
@@ -50604,13 +50538,13 @@
  "laurenlester.net": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:17.515Z",
-  "lastChecked": "2026-12-09T13:59:17.515Z",
+  "lastChecked": "2026-12-28T23:23:35.112Z",
   "listed": false,
   "listedSince": null,
   "signals": {
-   "llmsTxt": true,
+   "llmsTxt": false,
    "businessRecord": true,
-   "actionPath": true,
+   "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": false
   },
@@ -50619,50 +50553,38 @@
    "url": "https://www.laurenlester.net",
    "reachable": true,
    "status": 200,
-   "title": "Web Design for Nonprofits and Small Businesses",
+   "title": "Web Design for Nonprofits and Small Businesses | Lauren Lester",
    "claudeBotStatus": 200,
    "llms": {
-    "present": true,
-    "valid": true,
-    "title": "Lauren Lester Consulting &amp; Design",
-    "summary": null,
-    "links": 46,
-    "sections": [
-     "Pages",
-     "Blog Posts"
-    ],
-    "lines": 104,
-    "generator": null,
-    "handwritten": false,
-    "excerpt": "# Lauren Lester Consulting &amp; Design\n\nOperational infrastructure for nonprofits and small businesses. Integrated brand strategy, web design, and SEO. Portland, OR.\n\n## Pages\n\n\n- [HOME](https://www.laurenlester.net/): Brand and operational infrastructure for nonprofits and small businesses. Integrated brand strategy, operations, web design, and SEO. Portland, OR.\n\n- [Food On The Street](https://www.laurenlester.net/food-on-the-street): An urban photography series. A quiet snapshot of the city, the people who move through it, and the things that go unnoticed. \n\n- [Responsive Web Design Services](https://www.laurenlester.net/responsive-web-design-services): Custom responsive web design services for nonprofits, businesses, and creatives. Mobile-first, SEO-optimized, accessible. \n\n- [INQUIRE](https://www.laurenlester.net/contact): Ready for clarity in your nonprofit or business? Contact Lauren Lester Consulting & Design."
+    "present": false
    },
    "jsonLd": {
-    "blocks": 2,
+    "blocks": 1,
     "parseErrors": 0,
     "types": [
-     "WebSite",
      "ProfessionalService",
      "PostalAddress",
-     "Place"
+     "Person"
     ],
     "business": {
      "type": "ProfessionalService",
      "fields": [
       "name",
       "address",
+      "sameAs",
       "areaServed",
       "url",
       "logo",
+      "image",
+      "founder",
       "email"
      ],
-     "excerpt": "{\n  \"@context\": {\n    \"@vocab\": \"http://schema.org/\"\n  },\n  \"@type\": \"ProfessionalService\",\n  \"name\": \"Lauren Lester Consulting & Design\",\n  \"url\": \"https://www.laurenlester.net\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"Portland\",\n    \"addressRegion\": \"OR\"\n  },\n  \"areaServed\": [\n    {\n      \"@type\": \"Place\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"United States\"\n      }\n    },\n    {\n      \"@type\": \"Place\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"United Kingdom\"\n      }\n    },\n    {\n      \"@type\": \"Place\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressRegion\": \"US Virgin Islands\"\n      }\n    }\n  ]\n}"
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"ProfessionalService\",\n  \"name\": \"Lauren Lester Consulting & Design\",\n  \"url\": \"https://www.laurenlester.net\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"Portland\",\n    \"addressRegion\": \"OR\",\n    \"addressCountry\": \"US\"\n  },\n  \"areaServed\": [\n    \"United States\",\n    \"United Kingdom\",\n    \"Canada\"\n  ],\n  \"sameAs\": [\n    \"https://www.linkedin.com/in/lauren--lester/\"\n  ]\n}"
     },
     "actions": []
    },
    "booking": {
-    "providers": [
-     "Cal.com"
-    ],
+    "providers": [],
     "links": []
    },
    "robots": {
@@ -50676,7 +50598,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:17.515Z"
+   "collectedAt": "2026-12-28T23:23:35.112Z"
   },
   "fecto": null
  },
@@ -51554,10 +51476,10 @@
    "collectedAt": "2026-12-13T05:14:55.172Z"
   },
   "fecto": {
-   "score": 64,
+   "score": 63,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-14T04:25:43.626Z"
+   "scannedAt": "2026-12-28T23:23:43.200Z"
   }
  },
  "levinperconti.com": {
@@ -51699,7 +51621,7 @@
  "lexingtonky.dental": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:22.188Z",
-  "lastChecked": "2026-12-09T13:59:22.188Z",
+  "lastChecked": "2026-12-28T23:23:38.761Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -51782,7 +51704,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:22.188Z"
+   "collectedAt": "2026-12-28T23:23:38.761Z"
   },
   "fecto": null
  },
@@ -56594,10 +56516,10 @@
    "collectedAt": "2026-12-13T05:14:55.329Z"
   },
   "fecto": {
-   "score": 64,
+   "score": 62,
    "grade": "needs-work",
-   "findings": 4,
-   "scannedAt": "2026-12-14T04:25:46.063Z"
+   "findings": 5,
+   "scannedAt": "2026-12-28T23:23:44.796Z"
   }
  },
  "marriott.com": {
@@ -58405,7 +58327,7 @@
  "mindwellcare.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:19.265Z",
-  "lastChecked": "2026-12-09T13:59:19.265Z",
+  "lastChecked": "2026-12-28T23:23:36.750Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -58473,7 +58395,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:19.265Z"
+   "collectedAt": "2026-12-28T23:23:36.750Z"
   },
   "fecto": null
  },
@@ -60252,7 +60174,7 @@
  "musiccitypsych.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:20.849Z",
-  "lastChecked": "2026-12-09T13:59:20.849Z",
+  "lastChecked": "2026-12-28T23:23:37.729Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -60324,7 +60246,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:20.849Z"
+   "collectedAt": "2026-12-28T23:23:37.729Z"
   },
   "fecto": null
  },
@@ -63194,7 +63116,7 @@
    "score": 76,
    "grade": "good",
    "findings": 4,
-   "scannedAt": "2026-12-14T04:25:54.261Z"
+   "scannedAt": "2026-12-28T23:23:51.706Z"
   }
  },
  "nxtgenweb.com": {
@@ -63637,10 +63559,10 @@
    "collectedAt": "2026-12-13T05:14:55.739Z"
   },
   "fecto": {
-   "score": 63,
+   "score": 59,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-14T04:25:54.916Z"
+   "scannedAt": "2026-12-28T23:23:53.820Z"
   }
  },
  "odysseydesignco.com": {
@@ -66028,7 +65950,7 @@
    "score": 72,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-14T04:26:00.782Z"
+   "scannedAt": "2026-12-28T23:23:58.694Z"
   }
  },
  "parkerandsons.com": {
@@ -66911,10 +66833,10 @@
    "collectedAt": "2026-12-13T05:14:56.062Z"
   },
   "fecto": {
-   "score": 72,
+   "score": 73,
    "grade": "good",
-   "findings": 3,
-   "scannedAt": "2026-12-14T04:26:06.318Z"
+   "findings": 2,
+   "scannedAt": "2026-12-28T23:24:01.824Z"
   }
  },
  "perfectsmiletulsa.com": {
@@ -70523,7 +70445,7 @@
    "score": 84,
    "grade": "good",
    "findings": 1,
-   "scannedAt": "2026-12-14T04:26:08.550Z"
+   "scannedAt": "2026-12-28T23:24:04.658Z"
   }
  },
  "rainbowkit.com": {
@@ -72349,7 +72271,7 @@
    "score": 81,
    "grade": "good",
    "findings": 4,
-   "scannedAt": "2026-12-14T04:26:09.475Z"
+   "scannedAt": "2026-12-28T23:24:05.641Z"
   }
  },
  "richardsbrandt.com": {
@@ -77538,7 +77460,7 @@
    "score": 64,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-14T04:26:12.920Z"
+   "scannedAt": "2026-12-28T23:24:10.203Z"
   }
  },
  "sidespace.app": {
@@ -77827,7 +77749,7 @@
    "score": 84,
    "grade": "good",
    "findings": 1,
-   "scannedAt": "2026-12-14T04:36:48.048Z"
+   "scannedAt": "2026-12-28T23:34:43.988Z"
   }
  },
  "sierrasmiles.com": {
@@ -78461,10 +78383,10 @@
    "collectedAt": "2026-12-13T05:14:56.832Z"
   },
   "fecto": {
-   "score": 77,
+   "score": 78,
    "grade": "good",
-   "findings": 3,
-   "scannedAt": "2026-12-14T04:36:48.448Z"
+   "findings": 2,
+   "scannedAt": "2026-12-28T23:34:44.410Z"
   }
  },
  "skyviewfamilydental.com": {
@@ -79767,7 +79689,7 @@
  "speakeasy.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:18.915Z",
-  "lastChecked": "2026-12-09T13:59:18.915Z",
+  "lastChecked": "2026-12-28T23:23:35.618Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:18.915Z",
   "signals": {
@@ -79802,7 +79724,7 @@
      "Important links",
      "Agent discovery"
     ],
-    "lines": 217,
+    "lines": 295,
     "generator": null,
     "handwritten": true,
     "excerpt": "# Speakeasy\n\n> Speakeasy is the AI control plane for the AI-native enterprise, and its MCP Gateway is the enterprise-grade MCP gateway at the center of it. The MCP Gateway gives a company one governed path between every AI agent (Claude, ChatGPT, Cursor, Copilot, Codex, backend agents) and every MCP server it uses: an official registry of servers, access provisioned by role from the identity provider, and every tool call authenticated, inspected, and logged at one control point. The AI control plane extends the same identity, policy, and audit across agents, skills, and AI spend.\n\nAgents setting up the MCP gateway or the Platform MCP server should read [agents.md](https://www.speakeasy.com/agents.md) first.\n\n- [Speakeasy Platform MCP server](https://www.speakeasy.com/platform-mcp.md): Connect your agent to the AI control plane, install the plugin, and explore platform workflows.\n\n## The MCP Gateway\n\nMCP adoption inside a company outruns anyone's ability to manage it. Employees in every function connect their AI clients to whatever MCP servers they find. Soon there is no inventory of what is in use, no agreed way to get a server approved, and an IT admin hand-provisioning servers as requests arrive. The MCP Gateway replaces that with a golden, governed path for MCP:\n\n- **Official MCP registry**: One inventory of every approved MCP server, from the MCP catalog, remote servers, tu"
@@ -79851,7 +79773,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:18.915Z"
+   "collectedAt": "2026-12-28T23:23:35.618Z"
   },
   "fecto": {
    "score": 77,
@@ -81092,8 +81014,8 @@
   "fecto": {
    "score": 76,
    "grade": "good",
-   "findings": 1,
-   "scannedAt": "2026-12-14T04:36:50.207Z"
+   "findings": 0,
+   "scannedAt": "2026-12-28T23:34:46.266Z"
   }
  },
  "studyfetch.com": {
@@ -81532,7 +81454,7 @@
  "sunshinecitycounseling.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:17.386Z",
-  "lastChecked": "2026-12-09T13:59:17.386Z",
+  "lastChecked": "2026-12-28T23:23:35.071Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -81559,11 +81481,11 @@
      "WebSite",
      "Organization",
      "LocalBusiness",
+     "OpeningHoursSpecification",
      "SearchAction",
      "MedicalClinic",
      "PostalAddress",
      "GeoCoordinates",
-     "OpeningHoursSpecification",
      "City",
      "State",
      "AggregateRating"
@@ -81624,7 +81546,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:17.386Z"
+   "collectedAt": "2026-12-28T23:23:35.071Z"
   },
   "fecto": null
  },
@@ -83917,7 +83839,7 @@
  "tavus.io": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:20.147Z",
-  "lastChecked": "2026-12-09T13:59:20.147Z",
+  "lastChecked": "2026-12-28T23:23:36.641Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -83985,7 +83907,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:20.147Z"
+   "collectedAt": "2026-12-28T23:23:36.641Z"
   },
   "fecto": null
  },
@@ -84809,10 +84731,10 @@
    "collectedAt": "2026-12-13T05:14:59.288Z"
   },
   "fecto": {
-   "score": 67,
+   "score": 60,
    "grade": "needs-work",
    "findings": 4,
-   "scannedAt": "2026-12-14T04:36:50.870Z"
+   "scannedAt": "2026-12-28T23:34:47.284Z"
   }
  },
  "theconnective.com": {
@@ -85840,7 +85762,7 @@
    "score": 71,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-14T04:36:53.111Z"
+   "scannedAt": "2026-12-28T23:34:49.828Z"
   }
  },
  "therapy-mn.com": {
@@ -86608,7 +86530,7 @@
    "score": 71,
    "grade": "good",
    "findings": 1,
-   "scannedAt": "2026-12-13T05:48:26.501Z"
+   "scannedAt": "2026-12-28T23:34:57.746Z"
   }
  },
  "thinkdesignsllc.com": {
@@ -86976,7 +86898,7 @@
    "score": 65,
    "grade": "needs-work",
    "findings": 2,
-   "scannedAt": "2026-12-13T05:48:27.361Z"
+   "scannedAt": "2026-12-28T23:34:58.646Z"
   }
  },
  "thrivecounselingabq.com": {
@@ -87072,7 +86994,7 @@
    "score": 63,
    "grade": "needs-work",
    "findings": 4,
-   "scannedAt": "2026-12-14T04:36:53.830Z"
+   "scannedAt": "2026-12-28T23:35:00.544Z"
   }
  },
  "thrivetherapyphx.com": {
@@ -87245,10 +87167,10 @@
    "collectedAt": "2026-12-09T13:59:31.034Z"
   },
   "fecto": {
-   "score": 71,
-   "grade": "good",
-   "findings": 1,
-   "scannedAt": "2026-12-14T04:36:55.386Z"
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 2,
+   "scannedAt": "2026-12-28T23:35:02.330Z"
   }
  },
  "tidio.com": {
@@ -87714,36 +87636,67 @@
  "tlcdentistry.net": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:18.730Z",
-  "lastChecked": "2026-12-09T13:59:18.730Z",
+  "lastChecked": "2026-12-28T23:23:35.920Z",
   "listed": false,
   "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": false,
+   "businessRecord": true,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "tlcdentistry.net",
-   "url": "https://tlcdentistry.net",
-   "reachable": false,
-   "status": 403,
-   "title": null,
+   "url": "https://www.tlcdentistry.net",
+   "reachable": true,
+   "status": 200,
+   "title": "Welcome | TLC Dentistry - Family & Implant Dentist in Lexington, KY",
    "claudeBotStatus": 403,
    "llms": {
     "present": false
    },
    "jsonLd": {
-    "blocks": 0,
-    "parseErrors": 0,
-    "types": [],
-    "business": null,
+    "blocks": 3,
+    "parseErrors": 1,
+    "types": [
+     "MedicalBusiness",
+     "PostalAddress",
+     "GeoCoordinates",
+     "OpeningHoursSpecification",
+     "WebSite"
+    ],
+    "business": {
+     "type": "MedicalBusiness",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "geo",
+      "priceRange",
+      "sameAs",
+      "url",
+      "logo",
+      "description",
+      "email"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"MedicalBusiness\",\n  \"name\": \"TLC DENTISTRY\",\n  \"url\": \"https://www.tlcdentistry.net\",\n  \"telephone\": \"(859) 223-8987\",\n  \"priceRange\": \"Call for pricing options\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"Lexington\",\n    \"addressRegion\": \"KY\",\n    \"postalCode\": \"40503\",\n    \"streetAddress\": \"3070 Harrodsburg Rd # 100\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 38.012513,\n    \"longitude\": -84.554937\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"17:00\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://my.officite.com/0045748/blog\",\n    \"https://www.facebook.com/Dr-William-Cartee-Jr-2009663545714048\",\n    \"https://twitter.com/TLC_Dentistry\"\n  ]\n}"
+    },
     "actions": []
    },
    "booking": {
     "providers": [],
-    "links": []
+    "links": [
+     {
+      "href": "https://www.tlcdentistry.net/appointment",
+      "label": "Request Appointment"
+     },
+     {
+      "href": "appointment",
+      "label": "request an appointment"
+     }
+    ]
    },
    "robots": {
     "GPTBot": "allowed",
@@ -87755,8 +87708,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": false,
-   "collectedAt": "2026-12-09T13:59:18.730Z"
+   "sitemap": true,
+   "collectedAt": "2026-12-28T23:23:35.920Z"
   },
   "fecto": null
  },
@@ -88069,7 +88022,7 @@
  "trackingplan.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:21.712Z",
-  "lastChecked": "2026-12-09T13:59:21.712Z",
+  "lastChecked": "2026-12-28T23:23:37.604Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:21.712Z",
   "signals": {
@@ -88091,7 +88044,7 @@
     "valid": true,
     "title": "Trackingplan",
     "summary": "Trackingplan — your digital analytics agent. Answers your team’s performance, consent and martech questions. Automates the routine work. Audits your data before it lies to you.",
-    "links": 1358,
+    "links": 1399,
     "sections": [
      "Site",
      "Product",
@@ -88108,6 +88061,7 @@
      "Partner programs",
      "Partner directory",
      "Compare",
+     "Papers",
      "Guides",
      "Guide topics",
      "Blog",
@@ -88128,17 +88082,19 @@
      "Data Studio",
      "Demo",
      "Free Analytics Audit",
+     "Free Tools",
      "Google Spreadsheets",
      "Pricing",
      "Privacy Hub",
      "Privacy Policy",
      "Regex Tester",
+     "Roas Calculator",
      "Terms Conditions",
      "Utm Builder Tool",
      "Utm Checker",
      "Other languages"
     ],
-    "lines": 1449,
+    "lines": 1496,
     "generator": null,
     "handwritten": true,
     "excerpt": "# Trackingplan\n\n> Trackingplan — your digital analytics agent. Answers your team’s performance, consent and martech questions. Automates the routine work. Audits your data before it lies to you.\n\n## Site\n- [Trackingplan — your digital analytics agent](https://www.trackingplan.com/index.md): Answers your team’s performance, consent and martech questions. Automates the routine work. Audits your data before it lies to you.\n\n## Product\n- [Always accurate mobile analytics, even as your apps evolve](https://www.trackingplan.com/landings/app-tracking-monitoring.md): Gain full confidence in your app data with 24/7 automated monitoring, real-time alerts, and instant insights.\n- [An AI analytics agent that tells you why conversions dropped.](https://www.trackingplan.com/landings/ai-analytics-agent.md): Agentic analytics that starts where the numbers do.\n- [Automate the work that consumes your analytics capacity.](https://www.trackingplan.com/landings/data-analyst.md): 70% of your analytics capacity goes to work that never makes it into the dashboard: verifying data, maintaining implementations, diagnosing issues, debugging…\n- [Automated analytics: reports, checks and tag changes](https://www.trackingplan.com/landings/automations.md): Hand Trackingplan the repetitive part of the job, in your own words. Reports that land on the day you choose, every week.\n- [Automated reporting for analyti"
@@ -88211,7 +88167,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:21.712Z"
+   "collectedAt": "2026-12-28T23:23:37.604Z"
   },
   "fecto": {
    "score": 75,
@@ -89599,7 +89555,7 @@
    "score": 70,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-14T04:36:59.891Z"
+   "scannedAt": "2026-12-28T23:45:37.158Z"
   }
  },
  "twoshoes.be": {
@@ -91185,7 +91141,7 @@
    "score": 79,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-14T04:37:00.503Z"
+   "scannedAt": "2026-12-28T23:45:37.942Z"
   }
  },
  "vaima.com": {
@@ -93172,7 +93128,7 @@
    "score": 69,
    "grade": "needs-work",
    "findings": 3,
-   "scannedAt": "2026-12-14T04:47:32.969Z"
+   "scannedAt": "2026-12-28T23:45:39.475Z"
   }
  },
  "we-in-style.com": {
@@ -93875,7 +93831,7 @@
    "score": 74,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-14T04:47:38.967Z"
+   "scannedAt": "2026-12-28T23:45:40.714Z"
   }
  },
  "webrecorder.net": {
@@ -94035,13 +93991,13 @@
    "score": 72,
    "grade": "good",
    "findings": 1,
-   "scannedAt": "2026-12-14T04:47:39.488Z"
+   "scannedAt": "2026-12-28T23:45:41.199Z"
   }
  },
  "webxdesignstudio.net": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:22.261Z",
-  "lastChecked": "2026-12-09T13:59:22.261Z",
+  "lastChecked": "2026-12-28T23:23:38.843Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -94056,7 +94012,7 @@
    "url": "https://www.webxdesignstudio.net",
    "reachable": true,
    "status": 200,
-   "title": "WebXDesign Studio | Custom Web Design &amp; SEO Services in Portland, OR &amp; Beaverton",
+   "title": "WebXDesign Studio | Portland Web Design &amp; SEO from $199",
    "claudeBotStatus": 200,
    "llms": {
     "present": true,
@@ -94071,10 +94027,10 @@
      "Core Topics",
      "Contact"
     ],
-    "lines": 39,
+    "lines": 42,
     "generator": null,
     "handwritten": true,
-    "excerpt": "# WebXDesign Studio\n\n> Professional web design, ecommerce development, and local SEO services in Oregon and Vancouver WA.\n\n## Canonical\n- https://webxdesignstudio.net/\n\n## Primary Service Pages\n- https://webxdesignstudio.net/\n- https://webxdesignstudio.net/packages.html\n- https://webxdesignstudio.net/about.html\n- https://webxdesignstudio.net/faq.html\n- https://webxdesignstudio.net/referral.html\n"
+    "excerpt": "# WebXDesign Studio\n\n> Professional web design, ecommerce development, and local SEO services in Oregon and Vancouver WA.\n\n## Canonical\n- https://www.webxdesignstudio.net/\n\n## Primary Service Pages\n- https://www.webxdesignstudio.net/\n- https://www.webxdesignstudio.net/motion-graphics-video.html\n- https://www.webxdesignstudio.net/logo-animation.html\n- https://www.webxdesignstudio.net/custom-web-apps.html\n- https://www.webxdesignstudio.net/resume-portfolio-website.html\n- https://www.webxdesignstudio.net/shopify-store-setup.html"
    },
    "jsonLd": {
     "blocks": 4,
@@ -94091,6 +94047,7 @@
      "ContactPoint",
      "OfferCatalog",
      "Offer",
+     "PriceSpecification",
      "WebSite",
      "SearchAction",
      "EntryPoint",
@@ -94116,12 +94073,12 @@
       "hasOfferCatalog",
       "email"
      ],
-     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": [\n    \"LocalBusiness\",\n    \"ProfessionalService\"\n  ],\n  \"name\": \"WebXDesign Studio\",\n  \"url\": \"https://webxdesignstudio.net\",\n  \"telephone\": \"+15035648039\",\n  \"priceRange\": \"$299 - $1299\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"Portland\",\n    \"addressRegion\": \"OR\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 45.5152,\n    \"longitude\": -122.6784\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\",\n        \"Saturday\",\n        \"Sunday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"21:00\"\n    }\n  ],\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Portland\",\n      \"sameAs\": \"https://en.wikipedia.org/wiki/Portland,_Oregon\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Beaverton\",\n      \"sameAs\": \"https://en.wikipedia.org/wiki/Beaverton,_Oregon\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Hillsboro\",\n      \"sameAs\": \"https://en.wikipedia.org/wiki/Hillsboro,_Oregon\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.linkedin.com/in/webxdesign-studio-3794183b7\",\n    \"https://www.facebook.com/share/15awWeqsGsE/\",\n    \"https://www.instagram.com/webxdesign.studio\"\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Web Design Packages\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"name\": \"Starter Website\",\n        \"description\": \"1-3 page responsive website with mobile-friendly design, contact form, speed optimization, and local-ready metadata for small businesses in Portland and Beaverton.\",\n        \"price\": \"299\",\n        \"priceCurrency\": \"USD\"\n      },\n      {\n        \"@type\": \"Offer\",\n        \"name\": \"Business Growth Website\",\n        \"description\": \"Up to 5 pages with full SEO optimization, logo creation, speed optimization, lead capture forms, and custom website design support for Portland-area growth.\",\n        \"price\": \"599\",\n        \"priceCurrency\": \"USD\"\n      }\n    ]\n  }\n}"
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": [\n    \"LocalBusiness\",\n    \"ProfessionalService\"\n  ],\n  \"name\": \"WebXDesign Studio\",\n  \"url\": \"https://www.webxdesignstudio.net\",\n  \"telephone\": \"+15035648039\",\n  \"priceRange\": \"$199 - $899\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"Portland\",\n    \"addressRegion\": \"OR\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 45.5152,\n    \"longitude\": -122.6784\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\",\n        \"Saturday\",\n        \"Sunday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"21:00\"\n    }\n  ],\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Portland\",\n      \"sameAs\": \"https://en.wikipedia.org/wiki/Portland,_Oregon\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Beaverton\",\n      \"sameAs\": \"https://en.wikipedia.org/wiki/Beaverton,_Oregon\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Hillsboro\",\n      \"sameAs\": \"https://en.wikipedia.org/wiki/Hillsboro,_Oregon\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.linkedin.com/in/webxdesign-studio-3794183b7\",\n    \"https://www.facebook.com/share/15awWeqsGsE/\",\n    \"https://www.instagram.com/webxdesign.studio\"\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Web Design Packages\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"name\": \"Starter Website\",\n        \"description\": \"1-3 page responsive website with mobile-friendly design, contact form, speed optimization, and local-ready metadata for small businesses in Portland and Beaverton.\",\n        \"price\": \"199\",\n        \"priceCurrency\": \"USD\"\n      },\n      {\n        \"@type\": \"Offer\",\n        \"name\": \"Business Growth Website\",\n        \"description\": \"Up to 5 pages with full SEO optimization, logo creation, speed optimization, lead capture forms, and custom website design support for Portland-area growth.\",\n        \"price\": \"499\",\n        \"priceCurrency\": \"USD\"\n      }\n    ]\n  }\n}"
     },
     "actions": [
      {
       "type": "SearchAction",
-      "target": "https://webxdesignstudio.net/?s={search_term_string}"
+      "target": "https://www.webxdesignstudio.net/?s={search_term_string}"
      }
     ]
    },
@@ -94140,7 +94097,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:22.261Z"
+   "collectedAt": "2026-12-28T23:23:38.843Z"
   },
   "fecto": null
  },
@@ -94534,7 +94491,7 @@
    "score": 77,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-14T04:47:43.328Z"
+   "scannedAt": "2026-12-28T23:45:44.664Z"
   }
  },
  "westsidepsychla.com": {
@@ -95220,10 +95177,10 @@
    "collectedAt": "2026-12-09T13:59:43.738Z"
   },
   "fecto": {
-   "score": 73,
+   "score": 74,
    "grade": "good",
-   "findings": 3,
-   "scannedAt": "2026-12-14T04:47:44.204Z"
+   "findings": 2,
+   "scannedAt": "2026-12-28T23:45:45.422Z"
   }
  },
  "wideeye.co": {

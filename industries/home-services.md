@@ -2,7 +2,7 @@
 
 HVAC, plumbing, electrical, cleaning and repair companies with service areas and online booking an agent can use.
 
-Updated 2026-12-27 · 78 sites checked · 40 listed · [back to the list](../README.md)
+Updated 2026-12-28 · 78 sites checked · 40 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -193,55 +193,8 @@ City pages describe areas MSP serves. They do not identify separate branch offic
 
 ---
 
-### [Horizon](https://www.horizonservices.com)
-`horizonservices.com` · Fecto score 77/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | ✅ ServiceTitan | allowed |
-
-<details><summary>llms.txt · custom summary · 109 lines, 86 links</summary>
-
-~~~markdown
-# Horizon Services
-
-> Full-service home services provider offering HVAC, plumbing, and electrical solutions with fast response times, transparent pricing, and strong service guarantees across Pennsylvania, Maryland, New Jersey, and Delaware.
-
-Horizon Services focuses on residential air conditioning, heating, plumbing, and electrical services with an emphasis on reliability, emergency availability, financing flexibility, and customer-first service.
-
-## Key Pages
-
-- [Home Service Booking](https://www.horizonservices.com/): Primary conversion hub for scheduling HVAC, plumbing, and electrical services.
-- [Horizon Services Service Locations](https://www.horizonservices.com/locations/): Pennsylvania, Maryland, New Jersey, and Delaware service coverage.
-- [Pennsylvania Locations](https://www.horizonservices.com/locations/pennsylvania/): HVAC, plumbing, and electrical services across Pennsylvania.
-- [Maryland Locations](https://www.horizonservices.com/locations/maryland/): HVAC, plumbing, and electrical services across Maryland.
-- [New Jersey Locations](https://www.horizonservices.com/locations/new-jersey/): HVAC, plumbing, and electrical services across New Jersey.
-- [Delaware Locations](https://www.horizonservices.com/locations/delaware/): HVAC, plumbing, and electrical services across Delaware.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Horizon",
-  "url": "https://www.horizonservices.com",
-  "sameAs": [
-    "https://www.facebook.com/HorizonServices/",
-    "https://twitter.com/horizonservices",
-    "https://www.instagram.com/horizonservices/"
-  ]
-}
-```
-</details>
-
-[Full report for horizonservices.com](https://fecto.ai/report/horizonservices.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Sky Heating, AC, Plumbing & Electrical](https://skyheating.com)
-`skyheating.com` · Fecto score 77/100
+`skyheating.com` · Fecto score 78/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -303,6 +256,53 @@ Sky Heating, AC, Plumbing & Electrical has served the Portland metro, The Dalles
 </details>
 
 [Full report for skyheating.com](https://fecto.ai/report/skyheating.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Horizon](https://www.horizonservices.com)
+`horizonservices.com` · Fecto score 77/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | ✅ ServiceTitan | allowed |
+
+<details><summary>llms.txt · custom summary · 109 lines, 86 links</summary>
+
+~~~markdown
+# Horizon Services
+
+> Full-service home services provider offering HVAC, plumbing, and electrical solutions with fast response times, transparent pricing, and strong service guarantees across Pennsylvania, Maryland, New Jersey, and Delaware.
+
+Horizon Services focuses on residential air conditioning, heating, plumbing, and electrical services with an emphasis on reliability, emergency availability, financing flexibility, and customer-first service.
+
+## Key Pages
+
+- [Home Service Booking](https://www.horizonservices.com/): Primary conversion hub for scheduling HVAC, plumbing, and electrical services.
+- [Horizon Services Service Locations](https://www.horizonservices.com/locations/): Pennsylvania, Maryland, New Jersey, and Delaware service coverage.
+- [Pennsylvania Locations](https://www.horizonservices.com/locations/pennsylvania/): HVAC, plumbing, and electrical services across Pennsylvania.
+- [Maryland Locations](https://www.horizonservices.com/locations/maryland/): HVAC, plumbing, and electrical services across Maryland.
+- [New Jersey Locations](https://www.horizonservices.com/locations/new-jersey/): HVAC, plumbing, and electrical services across New Jersey.
+- [Delaware Locations](https://www.horizonservices.com/locations/delaware/): HVAC, plumbing, and electrical services across Delaware.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Horizon",
+  "url": "https://www.horizonservices.com",
+  "sameAs": [
+    "https://www.facebook.com/HorizonServices/",
+    "https://twitter.com/horizonservices",
+    "https://www.instagram.com/horizonservices/"
+  ]
+}
+```
+</details>
+
+[Full report for horizonservices.com](https://fecto.ai/report/horizonservices.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2738,6 +2738,55 @@ NW Maids
 
 ---
 
+### [Perfect Plumbing, Heating &amp; Air](https://perfectplumbingheatingair.com)
+`perfectplumbingheatingair.com` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ HomeAndConstructionBusiness (8 fields) | — | — | allowed |
+
+<details><summary>llms.txt · generated by Rank Math · 194 lines, 179 links</summary>
+
+~~~markdown
+# Perfect Plumbing, Heating & Air
+
+## Sitemaps
+- [XML Sitemap](https://perfectplumbingheatingair.com/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Posts
+- [When to Call for Emergency Furnace Repair](https://perfectplumbingheatingair.com/blog/when-to-call-for-emergency-furnace-repair/): You should call for emergency furnace repair when your furnace stops heating in freezing weather, when you smell gas or burning, or when your carbon monoxide alarm goes off. Those situations affect your safety or your home, and they shouldn’t wait until morning. Other furnace problems are real but can usually be scheduled for a regular visit.
+- [Winter Safety Tips for the Whole Home](https://perfectplumbingheatingair.com/blog/winter-safety-tips-whole-home-boise/): Treasure Valley winters can settle in for weeks at a time. Cold air gets trapped under inversions in the valley, while McCall, Cascade, and the mountain towns dig out from heavy snow. In both places, your furnace runs harder, doors and windows stay shut, and small safety issues get more chances to become big ones. These winter safety tips for the whole home walk through your house room by room so nothing gets missed.
+- [The FORTRESS-Inspired Home Preparedness Checklist for Boise Homeowners](https://perfectplumbingheatingair.com/blog/fortress-plan-boise-power-outage-checklist/): When the Pentagon announced its FORTR
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "HomeAndConstructionBusiness",
+    "Organization"
+  ],
+  "name": "Perfect Plumbing, Heating &amp; Air",
+  "url": "https://perfectplumbingheatingair.com",
+  "telephone": "208-845-5572",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "109 W 44th St",
+    "addressLocality": "Garden City",
+    "addressRegion": "ID",
+    "postalCode": "83714"
+  }
+}
+```
+</details>
+
+[Full report for perfectplumbingheatingair.com](https://fecto.ai/report/perfectplumbingheatingair.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Burkhardt Heating, Cooling, Plumbing & Electric](https://www.burkhardtheating.com)
 `burkhardtheating.com` · Fecto score 72/100
 
@@ -2950,55 +2999,6 @@ NW Maids
 </details>
 
 [Full report for dandfplumbing.com](https://fecto.ai/report/dandfplumbing.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Perfect Plumbing, Heating &amp; Air](https://perfectplumbingheatingair.com)
-`perfectplumbingheatingair.com` · Fecto score 72/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ HomeAndConstructionBusiness (8 fields) | — | — | allowed |
-
-<details><summary>llms.txt · generated by Rank Math · 194 lines, 179 links</summary>
-
-~~~markdown
-# Perfect Plumbing, Heating & Air
-
-## Sitemaps
-- [XML Sitemap](https://perfectplumbingheatingair.com/sitemap_index.xml): Includes all crawlable and indexable pages.
-
-## Posts
-- [When to Call for Emergency Furnace Repair](https://perfectplumbingheatingair.com/blog/when-to-call-for-emergency-furnace-repair/): You should call for emergency furnace repair when your furnace stops heating in freezing weather, when you smell gas or burning, or when your carbon monoxide alarm goes off. Those situations affect your safety or your home, and they shouldn’t wait until morning. Other furnace problems are real but can usually be scheduled for a regular visit.
-- [Winter Safety Tips for the Whole Home](https://perfectplumbingheatingair.com/blog/winter-safety-tips-whole-home-boise/): Treasure Valley winters can settle in for weeks at a time. Cold air gets trapped under inversions in the valley, while McCall, Cascade, and the mountain towns dig out from heavy snow. In both places, your furnace runs harder, doors and windows stay shut, and small safety issues get more chances to become big ones. These winter safety tips for the whole home walk through your house room by room so nothing gets missed.
-- [The FORTRESS-Inspired Home Preparedness Checklist for Boise Homeowners](https://perfectplumbingheatingair.com/blog/fortress-plan-boise-power-outage-checklist/): When the Pentagon announced its FORTR
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "HomeAndConstructionBusiness",
-    "Organization"
-  ],
-  "name": "Perfect Plumbing, Heating &amp; Air",
-  "url": "https://perfectplumbingheatingair.com",
-  "telephone": "208-845-5572",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "109 W 44th St",
-    "addressLocality": "Garden City",
-    "addressRegion": "ID",
-    "postalCode": "83714"
-  }
-}
-```
-</details>
-
-[Full report for perfectplumbingheatingair.com](https://fecto.ai/report/perfectplumbingheatingair.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

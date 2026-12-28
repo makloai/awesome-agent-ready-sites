@@ -2,7 +2,7 @@
 
 Restaurants and hotels with reservations an assistant can see and act on.
 
-Updated 2026-12-27 · 76 sites checked · 21 listed · [back to the list](../README.md)
+Updated 2026-12-28 · 76 sites checked · 21 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -713,33 +713,6 @@ up-to-date site content - no scraping required.
 
 ---
 
-### [The Chloe](https://thechloenola.com)
-`thechloenola.com` · Fecto score 67/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Organization (4 fields) | — | ✅ OpenTable, Resy | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "http://schema.org",
-  "@type": "Organization",
-  "telephone": "(504) 541-5500 ",
-  "address": "4125 Saint Charles Avenue\nNew Orleans, LA, 70115\nUnited States",
-  "sameAs": [
-    "https://www.instagram.com/thechloenola/",
-    "https://www.facebook.com/TheChloeNOLA/"
-  ]
-}
-```
-</details>
-
-[Full report for thechloenola.com](https://fecto.ai/report/thechloenola.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Jacqueline](https://jacquelinepdx.com)
 `jacquelinepdx.com` · Fecto score 66/100
 
@@ -788,30 +761,6 @@ up-to-date site content - no scraping required.
 </details>
 
 [Full report for palomasantafe.com](https://fecto.ai/report/palomasantafe.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Le Pigeon](https://www.lepigeon.com)
-`lepigeon.com` · Fecto score 64/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ LocalBusiness (4 fields) | — | ✅ Square, OpenTable | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "http://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Le Pigeon",
-  "address": "738 East Burnside Street\nPortland, OR, 97214\nUnited States",
-  "openingHours": ", , , , , , "
-}
-```
-</details>
-
-[Full report for lepigeon.com](https://fecto.ai/report/lepigeon.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -917,31 +866,27 @@ up-to-date site content - no scraping required.
 
 ---
 
-### [Odd Duck](https://www.oddduckaustin.com)
-`oddduckaustin.com` · Fecto score 63/100
+### [Le Pigeon](https://www.lepigeon.com)
+`lepigeon.com` · Fecto score 63/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Organization (4 fields) | — | ✅ Resy | allowed |
+| — | ✅ LocalBusiness (4 fields) | — | ✅ Square, OpenTable | allowed |
 
 <details><summary>JSON-LD business record (trimmed)</summary>
 
 ```json
 {
   "@context": "http://schema.org",
-  "@type": "Organization",
-  "telephone": "512-433-6521",
-  "address": "1201 S Lamar Blvd\nAustin\nUnited States",
-  "sameAs": [
-    "https://www.instagram.com/oddduckaustin/",
-    "https://www.facebook.com/oddduckaustin",
-    "https://twitter.com/oddduckaustin"
-  ]
+  "@type": "LocalBusiness",
+  "name": "Le Pigeon",
+  "address": "738 East Burnside Street\nPortland, OR, 97214\nUnited States",
+  "openingHours": ", , , , , , "
 }
 ```
 </details>
 
-[Full report for oddduckaustin.com](https://fecto.ai/report/oddduckaustin.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for lepigeon.com](https://fecto.ai/report/lepigeon.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -969,4 +914,59 @@ up-to-date site content - no scraping required.
 </details>
 
 [Full report for josephsculinarypub.com](https://fecto.ai/report/josephsculinarypub.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [The Chloe](https://thechloenola.com)
+`thechloenola.com` · Fecto score 60/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (4 fields) | — | ✅ OpenTable, Resy | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://schema.org",
+  "@type": "Organization",
+  "telephone": "(504) 541-5500 ",
+  "address": "4125 Saint Charles Avenue\nNew Orleans, LA, 70115\nUnited States",
+  "sameAs": [
+    "https://www.instagram.com/thechloenola/",
+    "https://www.facebook.com/TheChloeNOLA/"
+  ]
+}
+```
+</details>
+
+[Full report for thechloenola.com](https://fecto.ai/report/thechloenola.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Odd Duck](https://www.oddduckaustin.com)
+`oddduckaustin.com` · Fecto score 59/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (4 fields) | — | ✅ Resy | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://schema.org",
+  "@type": "Organization",
+  "telephone": "512-433-6521",
+  "address": "1201 S Lamar Blvd\nAustin\nUnited States",
+  "sameAs": [
+    "https://www.instagram.com/oddduckaustin/",
+    "https://www.facebook.com/oddduckaustin",
+    "https://twitter.com/oddduckaustin"
+  ]
+}
+```
+</details>
+
+[Full report for oddduckaustin.com](https://fecto.ai/report/oddduckaustin.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 

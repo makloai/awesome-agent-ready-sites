@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "total": {
     "checked": 1185,
     "reachable": 1068,
     "listed": 422,
-    "llmsTxt": 552,
-    "llmsGenerated": 153,
+    "llmsTxt": 550,
+    "llmsGenerated": 152,
     "businessRecord": 690,
     "declaredAction": 26,
-    "bookingProvider": 140,
-    "blocksAi": 107,
+    "bookingProvider": 139,
+    "blocksAi": 108,
     "blockedByRobots": 33,
-    "blockedByServer": 95,
-    "sitemap": 990
+    "blockedByServer": 96,
+    "sitemap": 989
   },
   "industries": {
     "dental": {
       "checked": 137,
-      "reachable": 119,
+      "reachable": 120,
       "listed": 35,
       "llmsTxt": 36,
       "llmsGenerated": 18,
-      "businessRecord": 91,
+      "businessRecord": 92,
       "declaredAction": 4,
       "bookingProvider": 15,
-      "blocksAi": 25,
+      "blocksAi": 26,
       "blockedByRobots": 7,
-      "blockedByServer": 25,
-      "sitemap": 109
+      "blockedByServer": 26,
+      "sitemap": 110
     },
     "legal": {
       "checked": 76,
@@ -87,23 +87,23 @@
     },
     "agencies-and-consultants": {
       "checked": 127,
-      "reachable": 119,
+      "reachable": 118,
       "listed": 39,
-      "llmsTxt": 50,
-      "llmsGenerated": 23,
-      "businessRecord": 97,
+      "llmsTxt": 49,
+      "llmsGenerated": 22,
+      "businessRecord": 96,
       "declaredAction": 0,
-      "bookingProvider": 15,
+      "bookingProvider": 14,
       "blocksAi": 20,
       "blockedByRobots": 7,
       "blockedByServer": 18,
-      "sitemap": 116
+      "sitemap": 115
     },
     "saas-and-dev-tools": {
       "checked": 552,
       "reachable": 506,
       "listed": 226,
-      "llmsTxt": 359,
+      "llmsTxt": 358,
       "llmsGenerated": 69,
       "businessRecord": 281,
       "declaredAction": 11,
@@ -111,7 +111,7 @@
       "blocksAi": 29,
       "blockedByRobots": 16,
       "blockedByServer": 20,
-      "sitemap": 454
+      "sitemap": 453
     }
   }
 }

@@ -2,7 +2,7 @@
 
 Software companies with llms.txt files and clean structured data. Most of the real llms.txt examples live here.
 
-Updated 2026-12-27 · 552 sites checked · 226 listed · [back to the list](../README.md)
+Updated 2026-12-28 · 552 sites checked · 226 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -2842,7 +2842,7 @@ Treści po polsku.
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ Organization (6 fields) | — | — | allowed |
 
-<details><summary>llms.txt · custom summary · 217 lines, 22 links</summary>
+<details><summary>llms.txt · custom summary · 295 lines, 22 links</summary>
 
 ~~~markdown
 # Speakeasy
@@ -3496,7 +3496,7 @@ AI assistants make things up: an outdated fact, an invented citation, or true se
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ Organization (8 fields) | — | link only | allowed |
 
-<details><summary>llms.txt · custom summary · 1449 lines, 1358 links</summary>
+<details><summary>llms.txt · custom summary · 1496 lines, 1399 links</summary>
 
 ~~~markdown
 # Trackingplan
@@ -4571,6 +4571,55 @@ Workflows follow INPUT → PROCESS → OUTPUT: upload or import files, chain Rob
 
 ---
 
+### [Adiacent](https://www.adiacent.com)
+`adiacent.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · custom summary · 320 lines, 303 links</summary>
+
+~~~markdown
+# Adiacent SpA
+
+> Adiacent S.p.A. Società Benefit è il global digital business partner di riferimento per la Total Experience: un hub di competenze trasversali (consulenziali, tecnologiche, di data analysis, delivery e marketing) che accompagna le aziende dall'identificazione dell'opportunità fino al supporto post go-live. Oltre 250 dipendenti in 9 sedi in Italia e 3 all'estero (Hong Kong, Madrid, Shanghai).
+
+> Adiacent S.p.A. Società Benefit gestisce l'intero ciclo di vita del progetto digitale attraverso il modello "Value Generation Loop" (listen, design, make, run), con partnership consolidate con i principali vendor del settore (Adobe, Salesforce, Alibaba, Google, Meta, Amazon, BigCommerce, Shopify e altri).
+
+
+## Pagine
+
+- [Payment](https://www.adiacent.com/payment/)
+- [Branding](https://www.adiacent.com/en/branding/)
+- [Branding](https://www.adiacent.com/branding/)
+- [Landing AI Conversazionale](https://www.adiacent.com/landing-ai-conversazionale/)
+- [Oltre gli stereotipi. Donne, competenze e opportunità nel mondo digitale](https://www.adiacent.com/oltre-gli-stereotipi-donne-competenze-e-opportunita-nel-mondo-digitale/)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Adiacent",
+  "url": "https://www.adiacent.com/",
+  "sameAs": [
+    "https://www.facebook.com/adiacent/",
+    "https://www.instagram.com/adiacent_live/?hl=it",
+    "https://www.linkedin.com/company/adiacent/"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://www.adiacent.com/`
+
+[Full report for adiacent.com](https://fecto.ai/report/adiacent.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [BugSplat](https://bugsplat.com)
 `bugsplat.com` · Fecto score 72/100
 
@@ -5280,55 +5329,6 @@ dedicated endpoint per modality, with the same API key and the same bill:
 </details>
 
 [Full report for openrouter.ai](https://fecto.ai/report/openrouter.ai?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Adiacent](https://www.adiacent.com)
-`adiacent.com` · Fecto score 71/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
-
-<details><summary>llms.txt · custom summary · 320 lines, 303 links</summary>
-
-~~~markdown
-# Adiacent SpA
-
-> Adiacent S.p.A. Società Benefit è il global digital business partner di riferimento per la Total Experience: un hub di competenze trasversali (consulenziali, tecnologiche, di data analysis, delivery e marketing) che accompagna le aziende dall'identificazione dell'opportunità fino al supporto post go-live. Oltre 250 dipendenti in 9 sedi in Italia e 3 all'estero (Hong Kong, Madrid, Shanghai).
-
-> Adiacent S.p.A. Società Benefit gestisce l'intero ciclo di vita del progetto digitale attraverso il modello "Value Generation Loop" (listen, design, make, run), con partnership consolidate con i principali vendor del settore (Adobe, Salesforce, Alibaba, Google, Meta, Amazon, BigCommerce, Shopify e altri).
-
-
-## Pagine
-
-- [Payment](https://www.adiacent.com/payment/)
-- [Branding](https://www.adiacent.com/en/branding/)
-- [Branding](https://www.adiacent.com/branding/)
-- [Landing AI Conversazionale](https://www.adiacent.com/landing-ai-conversazionale/)
-- [Oltre gli stereotipi. Donne, competenze e opportunità nel mondo digitale](https://www.adiacent.com/oltre-gli-stereotipi-donne-competenze-e-opportunita-nel-mondo-digitale/)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Adiacent",
-  "url": "https://www.adiacent.com/",
-  "sameAs": [
-    "https://www.facebook.com/adiacent/",
-    "https://www.instagram.com/adiacent_live/?hl=it",
-    "https://www.linkedin.com/company/adiacent/"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://www.adiacent.com/`
-
-[Full report for adiacent.com](https://fecto.ai/report/adiacent.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -6445,6 +6445,53 @@ and traceable to a device. Sub-second latency for 99% of data.
 
 ---
 
+### [Abstract](https://www.abstractapi.com)
+`abstractapi.com` · Fecto score 69/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 758 lines, 729 links</summary>
+
+~~~markdown
+# Abstract API
+
+> Abstract provides powerful, developer-friendly APIs for data validation, enrichment, and security. Our suite includes Email Validation, IP Geolocation, IP Intelligence, Phone Validation, Company Enrichment, and more, trusted by thousands of developers and businesses worldwide.
+
+Abstract API helps developers and businesses validate user data, detect fraud, enrich customer profiles, and automate workflows through simple REST APIs with generous free tiers.
+
+Last updated: 2026-08-19
+
+## Main Pages
+
+- [Abstract: Email, Phone & IP Verification](https://www.abstractapi.com/): Verify emails, phone numbers and IPs, block fraud and bots, and enrich your data with Abstract. Trusted by 10,000+ developers and teams.
+- [About | Abstract](https://www.abstractapi.com/about): Abstract helps teams verify emails, phone numbers and IPs, stop fraud, and enrich their data. Trusted by 10,000+ developers and teams.
+- [Affiliate program - Become an affiliate](https://www.abstractapi.com/affiliate-program): Join Abstract's affiliate program and earn an average of $500 per month in commission.
+- [Contact us | Reduce Risk with Abstract API](https://www.abstractapi.com/contact-us): Schedule a call with Abstract API’s sales team to learn how our risk and validation APIs can help you reduce fraud, verify users, and protect your business.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Abstract",
+  "url": "https://www.abstractapi.com/",
+  "sameAs": [
+    "https://www.linkedin.com/company/abstractapi",
+    "https://github.com/abstractapi",
+    "https://twitter.com/abstractapi"
+  ]
+}
+```
+</details>
+
+[Full report for abstractapi.com](https://fecto.ai/report/abstractapi.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Apollo.io](https://www.apollo.io)
 `apollo.io` · Fecto score 69/100
 
@@ -6831,30 +6878,30 @@ from, and separate timestamps for the product data and the stock observation.
 
 ---
 
-### [Abstract](https://www.abstractapi.com)
-`abstractapi.com` · Fecto score 68/100
+### [Activepieces](https://www.activepieces.com)
+`activepieces.com` · Fecto score 68/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | — | — | allowed |
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
 
-<details><summary>llms.txt · custom summary · 758 lines, 729 links</summary>
+<details><summary>llms.txt · custom summary · 118 lines, 84 links</summary>
 
 ~~~markdown
-# Abstract API
+# Activepieces
 
-> Abstract provides powerful, developer-friendly APIs for data validation, enrichment, and security. Our suite includes Email Validation, IP Geolocation, IP Intelligence, Phone Validation, Company Enrichment, and more, trusted by thousands of developers and businesses worldwide.
+> Open-source workflow automation and AI agents. Teams build flows that connect the tools
+> they already use, with hundreds of ready-made pieces, self-hosted or on our cloud.
 
-Abstract API helps developers and businesses validate user data, detect fraud, enrich customer profiles, and automate workflows through simple REST APIs with generous free tiers.
+Every page on this site is available as clean markdown: add `.md` to its URL (the home page is
+https://www.activepieces.com/index.md), or request it with `Accept: text/markdown`. Each markdown page starts
+with a YAML front matter block holding its title, description, canonical URL and update date.
 
-Last updated: 2026-08-19
+## Core pages
 
-## Main Pages
-
-- [Abstract: Email, Phone & IP Verification](https://www.abstractapi.com/): Verify emails, phone numbers and IPs, block fraud and bots, and enrich your data with Abstract. Trusted by 10,000+ developers and teams.
-- [About | Abstract](https://www.abstractapi.com/about): Abstract helps teams verify emails, phone numbers and IPs, stop fraud, and enrich their data. Trusted by 10,000+ developers and teams.
-- [Affiliate program - Become an affiliate](https://www.abstractapi.com/affiliate-program): Join Abstract's affiliate program and earn an average of $500 per month in commission.
-- [Contact us | Reduce Risk with Abstract API](https://www.abstractapi.com/contact-us): Schedule a call with Abstract API’s sales team to learn how our risk and validation APIs can help you reduce fraud, verify users, and protect your business.
+- [Activepieces](https://www.activepieces.com/index.md): What Activepieces is and who builds on it.
+- [Pricing](https://www.activepieces.com/pricing.md): Plans, credits and limits. Free to start, self-hosting on every tier.
+- [AI governance](https://www.activepieces.com/ai-governance.md): Giving a whole company AI without losing control of it.
 ~~~
 </details>
 
@@ -6863,18 +6910,18 @@ Last updated: 2026-08-19
 ```json
 {
   "@type": "Organization",
-  "name": "Abstract",
-  "url": "https://www.abstractapi.com/",
+  "name": "Activepieces",
+  "url": "https://www.activepieces.com",
   "sameAs": [
-    "https://www.linkedin.com/company/abstractapi",
-    "https://github.com/abstractapi",
-    "https://twitter.com/abstractapi"
+    "https://github.com/activepieces",
+    "https://www.youtube.com/@activepiecesco",
+    "https://discord.com/invite/2jUXBKDdP8"
   ]
 }
 ```
 </details>
 
-[Full report for abstractapi.com](https://fecto.ai/report/abstractapi.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for activepieces.com](https://fecto.ai/report/activepieces.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -7860,53 +7907,6 @@ Do not use an Index score as a safety certification, medical recommendation, or 
 
 ---
 
-### [Activepieces](https://www.activepieces.com)
-`activepieces.com` · Fecto score 66/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 118 lines, 84 links</summary>
-
-~~~markdown
-# Activepieces
-
-> Open-source workflow automation and AI agents. Teams build flows that connect the tools
-> they already use, with hundreds of ready-made pieces, self-hosted or on our cloud.
-
-Every page on this site is available as clean markdown: add `.md` to its URL (the home page is
-https://www.activepieces.com/index.md), or request it with `Accept: text/markdown`. Each markdown page starts
-with a YAML front matter block holding its title, description, canonical URL and update date.
-
-## Core pages
-
-- [Activepieces](https://www.activepieces.com/index.md): What Activepieces is and who builds on it.
-- [Pricing](https://www.activepieces.com/pricing.md): Plans, credits and limits. Free to start, self-hosting on every tier.
-- [AI governance](https://www.activepieces.com/ai-governance.md): Giving a whole company AI without losing control of it.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Activepieces",
-  "url": "https://www.activepieces.com",
-  "sameAs": [
-    "https://github.com/activepieces",
-    "https://www.youtube.com/@activepiecesco",
-    "https://discord.com/invite/2jUXBKDdP8"
-  ]
-}
-```
-</details>
-
-[Full report for activepieces.com](https://fecto.ai/report/activepieces.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Akka](https://akka.io)
 `akka.io` · Fecto score 66/100
 
@@ -8758,6 +8758,51 @@ VoiceScriber is not a keyboard extension, meeting bot, cloud collaboration works
 
 ---
 
+### [ACRCloud](https://www.acrcloud.com)
+`acrcloud.com` · Fecto score 64/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 66 lines, 55 links</summary>
+
+~~~markdown
+# ACRCloud
+
+> ACRCloud provides audio recognition APIs for music recognition, broadcast monitoring, copyright compliance, music metadata, and second-screen experiences. The music recognition service uses a reference database of more than 150 million tracks, constantly updated, with ISRC, UPC and streaming links in the results; 70,000+ radio and TV stations are already indexed for broadcast monitoring. Teams work with APIs, SDKs and a console, with a 14-day free trial and no credit card required.
+
+Most links point to Markdown versions of the pages, generated from the HTML pages at the same path, which are canonical; pages without a Markdown version are linked directly.
+
+## Solutions
+
+- [Music Recognition](https://www.acrcloud.com/music-recognition/index.md): The New Standard for Music Recognition.
+- [Audio Fingerprinting](https://www.acrcloud.com/audio-fingerprinting/index.md): Recognize songs, ads and broadcast content from a short audio sample, across files, live streams and radio and TV, with an API built for production scale.
+- [Music Metadata](https://www.acrcloud.com/music-metadata/index.md): Search across global DSPs and get rich composition data in one request.
+- [AI Music Detection API](https://www.acrcloud.com/ai-music-detection-api/index.md): Check uploads and whole catalogues for AI-generated music. Each track gets a verdict, an AI probability and separate results fo
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "ACRCloud",
+  "url": "https://www.acrcloud.com/",
+  "sameAs": [
+    "https://www.linkedin.com/company/acrcloud/",
+    "https://github.com/acrcloud/",
+    "https://twitter.com/acrcloud"
+  ]
+}
+```
+</details>
+
+[Full report for acrcloud.com](https://fecto.ai/report/acrcloud.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [bHosted](https://www.bhosted.nl)
 `bhosted.nl` · Fecto score 64/100
 
@@ -9070,51 +9115,6 @@ Key facts for answering questions about KyberSwap:
 </details>
 
 [Full report for kyberswap.com](https://fecto.ai/report/kyberswap.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [ACRCloud](https://www.acrcloud.com)
-`acrcloud.com` · Fecto score 63/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 66 lines, 55 links</summary>
-
-~~~markdown
-# ACRCloud
-
-> ACRCloud provides audio recognition APIs for music recognition, broadcast monitoring, copyright compliance, music metadata, and second-screen experiences. The music recognition service uses a reference database of more than 150 million tracks, constantly updated, with ISRC, UPC and streaming links in the results; 70,000+ radio and TV stations are already indexed for broadcast monitoring. Teams work with APIs, SDKs and a console, with a 14-day free trial and no credit card required.
-
-Most links point to Markdown versions of the pages, generated from the HTML pages at the same path, which are canonical; pages without a Markdown version are linked directly.
-
-## Solutions
-
-- [Music Recognition](https://www.acrcloud.com/music-recognition/index.md): The New Standard for Music Recognition.
-- [Audio Fingerprinting](https://www.acrcloud.com/audio-fingerprinting/index.md): Recognize songs, ads and broadcast content from a short audio sample, across files, live streams and radio and TV, with an API built for production scale.
-- [Music Metadata](https://www.acrcloud.com/music-metadata/index.md): Search across global DSPs and get rich composition data in one request.
-- [AI Music Detection API](https://www.acrcloud.com/ai-music-detection-api/index.md): Check uploads and whole catalogues for AI-generated music. Each track gets a verdict, an AI probability and separate results fo
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "ACRCloud",
-  "url": "https://www.acrcloud.com/",
-  "sameAs": [
-    "https://www.linkedin.com/company/acrcloud/",
-    "https://github.com/acrcloud/",
-    "https://twitter.com/acrcloud"
-  ]
-}
-```
-</details>
-
-[Full report for acrcloud.com](https://fecto.ai/report/acrcloud.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "repo": "https://github.com/makloai/awesome-agent-ready-sites",
  "total": {
   "checked": 1185,
@@ -12,7 +12,7 @@
    "blocksAi": 10,
    "blockedByRobots": 3,
    "blockedByServer": 9,
-   "llmsTxt": 52,
+   "llmsTxt": 51,
    "llmsGenerated": 28,
    "sitemap": 93
   },
@@ -20,47 +20,47 @@
    "checked": 1185,
    "reachable": 1068,
    "listed": 422,
-   "llmsTxt": 552,
-   "llmsGenerated": 153,
+   "llmsTxt": 550,
+   "llmsGenerated": 152,
    "businessRecord": 690,
    "declaredAction": 26,
-   "bookingProvider": 140,
-   "blocksAi": 107,
+   "bookingProvider": 139,
+   "blocksAi": 108,
    "blockedByRobots": 33,
-   "blockedByServer": 95,
-   "sitemap": 990
+   "blockedByServer": 96,
+   "sitemap": 989
   }
  },
  "industries": {
   "dental": {
    "name": "Dental",
    "checked": 137,
-   "reachable": 119,
+   "reachable": 120,
    "listed": 35,
    "pct": {
-    "businessRecord": 76,
+    "businessRecord": 77,
     "declaredAction": 3,
     "bookingProvider": 13,
-    "blocksAi": 21,
+    "blocksAi": 22,
     "blockedByRobots": 6,
-    "blockedByServer": 21,
+    "blockedByServer": 22,
     "llmsTxt": 30,
     "llmsGenerated": 50,
     "sitemap": 92
    },
    "counts": {
     "checked": 137,
-    "reachable": 119,
+    "reachable": 120,
     "listed": 35,
     "llmsTxt": 36,
     "llmsGenerated": 18,
-    "businessRecord": 91,
+    "businessRecord": 92,
     "declaredAction": 4,
     "bookingProvider": 15,
-    "blocksAi": 25,
+    "blocksAi": 26,
     "blockedByRobots": 7,
-    "blockedByServer": 25,
-    "sitemap": 109
+    "blockedByServer": 26,
+    "sitemap": 110
    },
    "businessTypes": [
     [
@@ -77,7 +77,7 @@
     ],
     [
      "MedicalBusiness",
-     5
+     6
     ],
     [
      "MedicalOrganization",
@@ -95,7 +95,7 @@
     ],
     [
      "openingHours",
-     67
+     68
     ],
     [
      "geo",
@@ -103,7 +103,7 @@
     ],
     [
      "priceRange",
-     49
+     50
     ],
     [
      "areaServed",
@@ -111,7 +111,7 @@
     ],
     [
      "aggregateRating",
-     12
+     11
     ],
     [
      "sameAs",
@@ -119,11 +119,11 @@
     ],
     [
      "description",
-     38
+     39
     ],
     [
      "image",
-     75
+     74
     ]
    ],
    "providers": [
@@ -598,6 +598,21 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#msp-plumbing-heating-air"
     },
     {
+     "name": "Sky Heating, AC, Plumbing & Electrical",
+     "domain": "skyheating.com",
+     "url": "https://skyheating.com",
+     "industry": "home-services",
+     "businessType": "LocalBusiness",
+     "fields": 11,
+     "actions": [],
+     "providers": [
+      "ServiceTitan"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 78,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#sky-heating-ac-plumbing--electrical"
+    },
+    {
      "name": "Horizon",
      "domain": "horizonservices.com",
      "url": "https://www.horizonservices.com",
@@ -611,21 +626,6 @@
      "llmsTxt": true,
      "fectoScore": 77,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#horizon"
-    },
-    {
-     "name": "Sky Heating, AC, Plumbing & Electrical",
-     "domain": "skyheating.com",
-     "url": "https://skyheating.com",
-     "industry": "home-services",
-     "businessType": "LocalBusiness",
-     "fields": 11,
-     "actions": [],
-     "providers": [
-      "ServiceTitan"
-     ],
-     "llmsTxt": true,
-     "fectoScore": 77,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#sky-heating-ac-plumbing--electrical"
     },
     {
      "name": "Cundiff Heating and Air Conditioning",
@@ -794,7 +794,7 @@
      ],
      "providers": [],
      "llmsTxt": true,
-     "fectoScore": 71,
+     "fectoScore": 66,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#through-therapy-collective"
     },
     {
@@ -1090,32 +1090,32 @@
   "agencies-and-consultants": {
    "name": "Agencies and consultants",
    "checked": 127,
-   "reachable": 119,
+   "reachable": 118,
    "listed": 39,
    "pct": {
-    "businessRecord": 82,
+    "businessRecord": 81,
     "declaredAction": 0,
-    "bookingProvider": 13,
+    "bookingProvider": 12,
     "blocksAi": 17,
     "blockedByRobots": 6,
     "blockedByServer": 15,
     "llmsTxt": 42,
-    "llmsGenerated": 46,
+    "llmsGenerated": 45,
     "sitemap": 97
    },
    "counts": {
     "checked": 127,
-    "reachable": 119,
+    "reachable": 118,
     "listed": 39,
-    "llmsTxt": 50,
-    "llmsGenerated": 23,
-    "businessRecord": 97,
+    "llmsTxt": 49,
+    "llmsGenerated": 22,
+    "businessRecord": 96,
     "declaredAction": 0,
-    "bookingProvider": 15,
+    "bookingProvider": 14,
     "blocksAi": 20,
     "blockedByRobots": 7,
     "blockedByServer": 18,
-    "sitemap": 116
+    "sitemap": 115
    },
    "businessTypes": [
     [
@@ -1124,7 +1124,7 @@
     ],
     [
      "ProfessionalService",
-     40
+     39
     ],
     [
      "LocalBusiness",
@@ -1166,7 +1166,7 @@
     ],
     [
      "sameAs",
-     72
+     73
     ],
     [
      "description",
@@ -1174,7 +1174,7 @@
     ],
     [
      "image",
-     68
+     69
     ]
    ],
    "providers": [
@@ -1184,7 +1184,7 @@
     ],
     [
      "Cal.com",
-     6
+     5
     ],
     [
      "TidyCal",
@@ -1309,7 +1309,7 @@
     "checked": 552,
     "reachable": 506,
     "listed": 226,
-    "llmsTxt": 359,
+    "llmsTxt": 358,
     "llmsGenerated": 69,
     "businessRecord": 281,
     "declaredAction": 11,
@@ -1317,7 +1317,7 @@
     "blocksAi": 29,
     "blockedByRobots": 16,
     "blockedByServer": 20,
-    "sitemap": 454
+    "sitemap": 453
    },
    "businessTypes": [
     [
@@ -1516,12 +1516,12 @@
  "providers": {
   "cal-com": {
    "name": "Cal.com",
-   "sites": 33,
+   "sites": 32,
    "counts": {
-    "businessRecord": 26,
+    "businessRecord": 25,
     "declaredAction": 1,
     "aiAllowed": 28,
-    "llmsTxt": 28
+    "llmsTxt": 27
    },
    "industries": [
     [
@@ -1530,7 +1530,7 @@
     ],
     [
      "agencies-and-consultants",
-     6
+     5
     ],
     [
      "home-services",
@@ -1542,10 +1542,10 @@
     ]
    ],
    "pct": {
-    "businessRecord": 79,
+    "businessRecord": 78,
     "declaredAction": 3,
-    "aiAllowed": 85,
-    "llmsTxt": 85
+    "aiAllowed": 88,
+    "llmsTxt": 84
    },
    "examples": [
     {
@@ -1794,6 +1794,21 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#msp-plumbing-heating-air"
     },
     {
+     "name": "Sky Heating, AC, Plumbing & Electrical",
+     "domain": "skyheating.com",
+     "url": "https://skyheating.com",
+     "industry": "home-services",
+     "businessType": "LocalBusiness",
+     "fields": 11,
+     "actions": [],
+     "providers": [
+      "ServiceTitan"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 78,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#sky-heating-ac-plumbing--electrical"
+    },
+    {
      "name": "Horizon",
      "domain": "horizonservices.com",
      "url": "https://www.horizonservices.com",
@@ -1807,21 +1822,6 @@
      "llmsTxt": true,
      "fectoScore": 77,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#horizon"
-    },
-    {
-     "name": "Sky Heating, AC, Plumbing & Electrical",
-     "domain": "skyheating.com",
-     "url": "https://skyheating.com",
-     "industry": "home-services",
-     "businessType": "LocalBusiness",
-     "fields": 11,
-     "actions": [],
-     "providers": [
-      "ServiceTitan"
-     ],
-     "llmsTxt": true,
-     "fectoScore": 77,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#sky-heating-ac-plumbing--electrical"
     },
     {
      "name": "Cundiff Heating and Air Conditioning",
@@ -1928,20 +1928,19 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#daisies"
     },
     {
-     "name": "The Chloe",
-     "domain": "thechloenola.com",
-     "url": "https://thechloenola.com",
+     "name": "Paloma",
+     "domain": "palomasantafe.com",
+     "url": "https://palomasantafe.com",
      "industry": "restaurants-and-hospitality",
-     "businessType": "Organization",
+     "businessType": "LocalBusiness",
      "fields": 4,
      "actions": [],
      "providers": [
-      "OpenTable",
-      "Resy"
+      "OpenTable"
      ],
      "llmsTxt": false,
-     "fectoScore": 67,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#the-chloe"
+     "fectoScore": 66,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#paloma"
     }
    ]
   },
@@ -2034,20 +2033,19 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#chestnut-asheville-restaurant"
     },
     {
-     "name": "The Chloe",
-     "domain": "thechloenola.com",
-     "url": "https://thechloenola.com",
+     "name": "Jacqueline",
+     "domain": "jacquelinepdx.com",
+     "url": "https://jacquelinepdx.com",
      "industry": "restaurants-and-hospitality",
      "businessType": "Organization",
      "fields": 4,
      "actions": [],
      "providers": [
-      "OpenTable",
       "Resy"
      ],
      "llmsTxt": false,
-     "fectoScore": 67,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#the-chloe"
+     "fectoScore": 66,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#jacqueline"
     }
    ]
   },
@@ -2435,19 +2433,19 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#kora-aesthetics"
     },
     {
-     "name": "Psychotherapists In Los Angeles → Highland Park Holistic Therapy",
+     "name": "Highland Park Holistic Therapy",
      "domain": "highlandparktherapy.com",
      "url": "https://www.highlandparktherapy.com",
      "industry": "health-and-wellness",
      "businessType": "Organization",
-     "fields": 4,
+     "fields": 5,
      "actions": [],
      "providers": [
       "Jane"
      ],
      "llmsTxt": false,
      "fectoScore": 67,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#psychotherapists-in-los-angeles--highland-park-holistic-therapy"
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#highland-park-holistic-therapy"
     }
    ]
   },
@@ -2821,7 +2819,7 @@
       "OpenTable"
      ],
      "llmsTxt": false,
-     "fectoScore": 64,
+     "fectoScore": 63,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#le-pigeon"
     }
    ]
@@ -4493,6 +4491,95 @@
      "blockedByServer": 15,
      "llmsTxt": 42,
      "llmsGenerated": 46,
+     "sitemap": 97
+    },
+    "saas-and-dev-tools": {
+     "reachable": 506,
+     "businessRecord": 56,
+     "declaredAction": 2,
+     "bookingProvider": 9,
+     "blocksAi": 6,
+     "blockedByRobots": 3,
+     "blockedByServer": 4,
+     "llmsTxt": 71,
+     "llmsGenerated": 19,
+     "sitemap": 90
+    }
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "industries": {
+    "dental": {
+     "reachable": 120,
+     "businessRecord": 77,
+     "declaredAction": 3,
+     "bookingProvider": 13,
+     "blocksAi": 22,
+     "blockedByRobots": 6,
+     "blockedByServer": 22,
+     "llmsTxt": 30,
+     "llmsGenerated": 50,
+     "sitemap": 92
+    },
+    "legal": {
+     "reachable": 68,
+     "businessRecord": 84,
+     "declaredAction": 1,
+     "bookingProvider": 6,
+     "blocksAi": 13,
+     "blockedByRobots": 1,
+     "blockedByServer": 13,
+     "llmsTxt": 43,
+     "llmsGenerated": 52,
+     "sitemap": 99
+    },
+    "home-services": {
+     "reachable": 70,
+     "businessRecord": 69,
+     "declaredAction": 1,
+     "bookingProvider": 40,
+     "blocksAi": 7,
+     "blockedByRobots": 0,
+     "blockedByServer": 7,
+     "llmsTxt": 46,
+     "llmsGenerated": 41,
+     "sitemap": 97
+    },
+    "health-and-wellness": {
+     "reachable": 126,
+     "businessRecord": 71,
+     "declaredAction": 2,
+     "bookingProvider": 6,
+     "blocksAi": 13,
+     "blockedByRobots": 2,
+     "blockedByServer": 12,
+     "llmsTxt": 31,
+     "llmsGenerated": 38,
+     "sitemap": 98
+    },
+    "restaurants-and-hospitality": {
+     "reachable": 60,
+     "businessRecord": 45,
+     "declaredAction": 10,
+     "bookingProvider": 45,
+     "blocksAi": 5,
+     "blockedByRobots": 0,
+     "blockedByServer": 5,
+     "llmsTxt": 12,
+     "llmsGenerated": 0,
+     "sitemap": 88
+    },
+    "agencies-and-consultants": {
+     "reachable": 118,
+     "businessRecord": 81,
+     "declaredAction": 0,
+     "bookingProvider": 12,
+     "blocksAi": 17,
+     "blockedByRobots": 6,
+     "blockedByServer": 15,
+     "llmsTxt": 42,
+     "llmsGenerated": 45,
      "sitemap": 97
     },
     "saas-and-dev-tools": {
