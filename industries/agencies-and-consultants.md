@@ -2,11 +2,11 @@
 
 Marketing agencies, coaches and consultants that make their offer and their intro call readable to assistants.
 
-Updated 2026-12-28 · 127 sites checked · 39 listed · [back to the list](../README.md)
+Updated 2026-12-29 · 127 sites checked · 39 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Agencies and consultants | 127 | 39 | 42% | 45% | 81% | 0% | 12% | 17% |
+| Agencies and consultants | 127 | 39 | 41% | 46% | 80% | 0% | 12% | 17% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 

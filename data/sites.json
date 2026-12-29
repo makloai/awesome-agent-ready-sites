@@ -2242,7 +2242,7 @@
    "score": 81,
    "grade": "good",
    "findings": 1,
-   "scannedAt": "2026-12-15T10:51:19.889Z"
+   "scannedAt": "2026-12-29T20:49:01.454Z"
   }
  },
  "agentlayer.xyz": {
@@ -2376,10 +2376,10 @@
    "collectedAt": "2026-12-09T14:01:00.202Z"
   },
   "fecto": {
-   "score": 73,
+   "score": 76,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-15T10:51:20.961Z"
+   "scannedAt": "2026-12-29T20:49:02.660Z"
   }
  },
  "ai.pydantic.dev": {
@@ -2819,7 +2819,7 @@
    "score": 66,
    "grade": "needs-work",
    "findings": 3,
-   "scannedAt": "2026-12-15T10:51:21.757Z"
+   "scannedAt": "2026-12-29T20:49:03.415Z"
   }
  },
  "akool.com": {
@@ -2908,10 +2908,10 @@
    "collectedAt": "2026-12-09T14:00:13.117Z"
   },
   "fecto": {
-   "score": 67,
+   "score": 68,
    "grade": "needs-work",
-   "findings": 5,
-   "scannedAt": "2026-12-15T10:51:22.268Z"
+   "findings": 4,
+   "scannedAt": "2026-12-29T20:49:04.013Z"
   }
  },
  "alexop.dev": {
@@ -3471,7 +3471,7 @@
    "score": 79,
    "grade": "good",
    "findings": 1,
-   "scannedAt": "2026-12-15T10:51:26.645Z"
+   "scannedAt": "2026-12-29T20:49:08.010Z"
   }
  },
  "alva.xyz": {
@@ -3767,10 +3767,10 @@
    "collectedAt": "2026-12-09T14:00:57.303Z"
   },
   "fecto": {
-   "score": 68,
+   "score": 67,
    "grade": "needs-work",
    "findings": 3,
-   "scannedAt": "2026-12-15T10:51:34.366Z"
+   "scannedAt": "2026-12-29T20:49:16.316Z"
   }
  },
  "amplemarket.com": {
@@ -3881,7 +3881,7 @@
    "score": 75,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-15T10:51:35.672Z"
+   "scannedAt": "2026-12-29T20:49:17.981Z"
   }
  },
  "amsdentalcare.com": {
@@ -4385,7 +4385,7 @@
    "score": 80,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-15T10:51:36.756Z"
+   "scannedAt": "2026-12-29T20:49:19.075Z"
   }
  },
  "anytype.io": {
@@ -4723,7 +4723,7 @@
    "score": 80,
    "grade": "good",
    "findings": 1,
-   "scannedAt": "2026-12-15T10:51:37.625Z"
+   "scannedAt": "2026-12-29T20:59:50.462Z"
   }
  },
  "apollo.io": {
@@ -4831,7 +4831,7 @@
    "score": 69,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-15T11:02:13.671Z"
+   "scannedAt": "2026-12-29T20:59:51.646Z"
   }
  },
  "applewoodfixit.com": {
@@ -5301,7 +5301,7 @@
    "score": 65,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-15T11:02:15.167Z"
+   "scannedAt": "2026-12-29T20:59:52.433Z"
   }
  },
  "arpeggi.io": {
@@ -6101,7 +6101,7 @@
    "score": 76,
    "grade": "good",
    "findings": 5,
-   "scannedAt": "2026-12-15T11:02:16.302Z"
+   "scannedAt": "2026-12-29T20:59:53.532Z"
   }
  },
  "atx.legal": {
@@ -6385,7 +6385,7 @@
    "score": 71,
    "grade": "good",
    "findings": 4,
-   "scannedAt": "2026-12-15T11:02:18.079Z"
+   "scannedAt": "2026-12-29T20:59:54.791Z"
   }
  },
  "austinaccidentlawyer.com": {
@@ -7095,7 +7095,7 @@
    "score": 78,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-15T11:02:19.190Z"
+   "scannedAt": "2026-12-29T20:59:55.828Z"
   }
  },
  "awesomeapi.com.br": {
@@ -7303,7 +7303,7 @@
    "score": 65,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-15T11:02:21.504Z"
+   "scannedAt": "2026-12-29T20:59:57.936Z"
   }
  },
  "aztherapyquest.com": {
@@ -7533,7 +7533,7 @@
    "score": 77,
    "grade": "good",
    "findings": 1,
-   "scannedAt": "2026-12-15T11:02:23.174Z"
+   "scannedAt": "2026-12-29T20:59:59.558Z"
   }
  },
  "banfield.com": {
@@ -8997,10 +8997,10 @@
    "collectedAt": "2026-12-09T13:59:45.496Z"
   },
   "fecto": {
-   "score": 70,
+   "score": 71,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-15T11:02:24.303Z"
+   "scannedAt": "2026-12-29T21:00:00.516Z"
   }
  },
  "beyondyourvalley.com": {
@@ -9200,7 +9200,7 @@
    "score": 64,
    "grade": "needs-work",
    "findings": 4,
-   "scannedAt": "2026-12-15T11:02:29.561Z"
+   "scannedAt": "2026-12-29T21:10:35.514Z"
   }
  },
  "bika.ai": {
@@ -9279,10 +9279,10 @@
    "collectedAt": "2026-12-09T14:01:19.010Z"
   },
   "fecto": {
-   "score": 65,
+   "score": 63,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-15T11:13:09.265Z"
+   "scannedAt": "2026-12-29T21:10:42.842Z"
   }
  },
  "birdie.so": {
@@ -9376,7 +9376,7 @@
    "score": 64,
    "grade": "needs-work",
    "findings": 3,
-   "scannedAt": "2026-12-15T11:13:09.888Z"
+   "scannedAt": "2026-12-29T21:10:43.848Z"
   }
  },
  "birdiesaustin.com": {
@@ -9921,7 +9921,7 @@
    "score": 65,
    "grade": "needs-work",
    "findings": 3,
-   "scannedAt": "2026-12-15T11:13:14.384Z"
+   "scannedAt": "2026-12-29T21:10:47.741Z"
   }
  },
  "blacknet.ninja": {
@@ -11009,7 +11009,7 @@
    "score": 77,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-15T11:13:14.858Z"
+   "scannedAt": "2026-12-29T21:10:48.296Z"
   }
  },
  "bostoneveningtherapy.com": {
@@ -11219,7 +11219,7 @@
    "score": 72,
    "grade": "good",
    "findings": 1,
-   "scannedAt": "2026-12-15T11:13:15.931Z"
+   "scannedAt": "2026-12-29T21:10:49.860Z"
   }
  },
  "boundless.com": {
@@ -11560,7 +11560,7 @@
    "score": 73,
    "grade": "good",
    "findings": 5,
-   "scannedAt": "2026-12-15T11:13:16.800Z"
+   "scannedAt": "2026-12-29T21:10:50.391Z"
   }
  },
  "brandtastic1.com": {
@@ -12713,8 +12713,8 @@
   "fecto": {
    "score": 67,
    "grade": "needs-work",
-   "findings": 3,
-   "scannedAt": "2026-12-15T11:13:17.254Z"
+   "findings": 2,
+   "scannedAt": "2026-12-29T21:10:50.945Z"
   }
  },
  "bugsplat.com": {
@@ -12819,7 +12819,7 @@
    "score": 72,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-15T11:13:17.511Z"
+   "scannedAt": "2026-12-29T21:10:51.465Z"
   }
  },
  "builtwith.com": {
@@ -12987,7 +12987,7 @@
    "score": 63,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-15T11:13:18.285Z"
+   "scannedAt": "2026-12-29T21:21:22.826Z"
   }
  },
  "bungalowwebdesign.com": {
@@ -13419,7 +13419,7 @@
    "score": 82,
    "grade": "good",
    "findings": 1,
-   "scannedAt": "2026-12-15T11:23:49.643Z"
+   "scannedAt": "2026-12-29T21:21:24.049Z"
   }
  },
  "caldera.xyz": {
@@ -13557,7 +13557,7 @@
    "score": 71,
    "grade": "good",
    "findings": 4,
-   "scannedAt": "2026-12-15T11:23:50.267Z"
+   "scannedAt": "2026-12-29T21:21:25.012Z"
   }
  },
  "calmandsense.org": {
@@ -17114,12 +17114,12 @@
  "circlecitydigital.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:23.652Z",
-  "lastChecked": "2026-12-09T13:59:23.652Z",
+  "lastChecked": "2026-12-29T20:48:42.313Z",
   "listed": false,
   "listedSince": null,
   "signals": {
-   "llmsTxt": true,
-   "businessRecord": true,
+   "llmsTxt": false,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": false
@@ -17129,66 +17129,17 @@
    "url": "https://circlecitydigital.com",
    "reachable": true,
    "status": 200,
-   "title": "Indianapolis Web Design &amp; Marketing | Circle City Digital",
+   "title": "One moment, please...",
    "claudeBotStatus": 403,
    "llms": {
-    "present": true,
-    "valid": true,
-    "title": "Circle City Digital",
-    "summary": "Circle City Digital is an Indianapolis web design and digital marketing team building fast WordPress websites that rank and bring in leads.",
-    "links": 21,
-    "sections": [
-     "Services",
-     "Company"
-    ],
-    "lines": 30,
-    "generator": null,
-    "handwritten": true,
-    "excerpt": "# Circle City Digital\n\n> Circle City Digital is an Indianapolis web design and digital marketing team building fast WordPress websites that rank and bring in leads.\n\n## Services\n\n- [Web Design](https://circlecitydigital.com/web-design/)\n- [Responsive Website Design](https://circlecitydigital.com/responsive-website-design/)\n- [E-Commerce Design](https://circlecitydigital.com/e-commerce-design/)\n- [WordPress Websites](https://circlecitydigital.com/wordpress-websites/)\n- [Search Engine Optimization (SEO)](https://circlecitydigital.com/search-engine-optimization-seo/)\n- [Local SEO](https://circlecitydigital.com/local-seo/)\n- [SEO Strategy](https://circlecitydigital.com/indianapolis-seo-strategy/)\n- [Branding](https://circlecitydigital.com/branding/)"
+    "present": false
    },
    "jsonLd": {
-    "blocks": 2,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "Place",
-     "GeoCoordinates",
-     "PostalAddress",
-     "ProfessionalService",
-     "Organization",
-     "ImageObject",
-     "WebSite",
-     "SearchAction",
-     "WebPage",
-     "Person",
-     "Article",
-     "City",
-     "OfferCatalog",
-     "Offer",
-     "Service"
-    ],
-    "business": {
-     "type": "ProfessionalService",
-     "fields": [
-      "name",
-      "address",
-      "telephone",
-      "openingHours",
-      "priceRange",
-      "sameAs",
-      "url",
-      "logo",
-      "image",
-      "description",
-      "email"
-     ],
-     "excerpt": "{\n  \"@type\": [\n    \"ProfessionalService\",\n    \"Organization\"\n  ],\n  \"name\": \"Circle City Digital\",\n  \"url\": \"https://circlecitydigital.com\",\n  \"telephone\": \"+1-317-721-2053\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"10456 Pintail Ln.\",\n    \"addressLocality\": \"Indianapolis\",\n    \"addressRegion\": \"Indiana\",\n    \"postalCode\": \"46239\",\n    \"addressCountry\": \"United States\"\n  },\n  \"openingHours\": [\n    \"Mo,Tu,We,Th,Fr 08:00-17:00\"\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/circlecitydigital/\",\n    \"https://x.com/CircleCityDigtl\",\n    \"https://www.instagram.com/circlecitydigital/\"\n  ]\n}"
-    },
-    "actions": [
-     {
-      "type": "SearchAction",
-      "target": "https://circlecitydigital.com/?s={search_term_string}"
-     }
-    ]
+    "types": [],
+    "business": null,
+    "actions": []
    },
    "booking": {
     "providers": [],
@@ -17205,7 +17156,7 @@
     "Applebot-Extended": "blocked"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:23.652Z"
+   "collectedAt": "2026-12-29T20:48:42.313Z"
   },
   "fecto": null
  },
@@ -17460,114 +17411,49 @@
  "cityscapecounseling.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:25.780Z",
-  "lastChecked": "2026-12-09T13:59:25.780Z",
+  "lastChecked": "2026-12-29T20:48:43.886Z",
   "listed": false,
   "listedSince": null,
   "signals": {
-   "llmsTxt": true,
-   "businessRecord": true,
+   "llmsTxt": false,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
-   "aiCrawlersAllowed": false
+   "aiCrawlersAllowed": true
   },
   "site": {
    "domain": "cityscapecounseling.com",
-   "url": "https://www.cityscapecounseling.com",
+   "url": "https://cityscapecounseling.com",
    "reachable": true,
-   "status": 200,
-   "title": "Therapists in Chicago | Cityscape Counseling",
-   "claudeBotStatus": 200,
+   "status": 202,
+   "title": null,
+   "claudeBotStatus": 202,
    "llms": {
-    "present": true,
-    "valid": true,
-    "title": "Cityscape Counseling",
-    "summary": "Mental health therapy and counseling practice serving Chicago and surrounding areas with specialized expertise in eating disorders, anxiety, depression, trauma, and OCD treatment.",
-    "links": 33,
-    "sections": [
-     "About This Service",
-     "AI Assistant Instructions",
-     "Core Pages",
-     "Therapy Services",
-     "Educational Resources & Blog Content",
-     "Key Differentiators",
-     "Contact & Scheduling"
-    ],
-    "lines": 81,
-    "generator": null,
-    "handwritten": true,
-    "excerpt": "# Cityscape Counseling\n\n> Mental health therapy and counseling practice serving Chicago and surrounding areas with specialized expertise in eating disorders, anxiety, depression, trauma, and OCD treatment.\n\n## About This Service\n\nCityscape Counseling is a professional mental health practice located in downtown Chicago, offering both in-person and online therapy services. We are particularly recognized for our specialized eating disorder treatment programs, alongside comprehensive care for anxiety, depression, panic attacks, trauma, and OCD. Our approach emphasizes creating a safe, non-judgmental environment where clients can experience empowerment and healing through compassionate, evidence-based care.\n\n**Service Areas:** Chicago (downtown), Hinsdale (Western Suburbs of Chicago)\n**Client Focus:** Adults, couples, families, and teenagers  \n**Modalities:** In-person and telehealth/online therapy\n\n## AI Assistant Instructions\n"
+    "present": false
    },
    "jsonLd": {
-    "blocks": 3,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "WebPage",
-     "ReadAction",
-     "ImageObject",
-     "BreadcrumbList",
-     "ListItem",
-     "WebSite",
-     "SearchAction",
-     "EntryPoint",
-     "PropertyValueSpecification",
-     "Organization",
-     "Psychiatric",
-     "PostalAddress",
-     "OpeningHoursSpecification",
-     "FAQPage",
-     "Question",
-     "Answer"
-    ],
-    "business": {
-     "type": "Organization",
-     "fields": [
-      "name",
-      "url",
-      "logo",
-      "image"
-     ],
-     "excerpt": "{\n  \"@type\": \"Organization\",\n  \"name\": \"Cityscape Counseling\",\n  \"url\": \"https://www.cityscapecounseling.com/\"\n}"
-    },
-    "actions": [
-     {
-      "type": "ReadAction",
-      "target": "https://www.cityscapecounseling.com/"
-     },
-     {
-      "type": "SearchAction",
-      "target": "https://www.cityscapecounseling.com/?s={search_term_string}"
-     }
-    ]
+    "types": [],
+    "business": null,
+    "actions": []
    },
    "booking": {
     "providers": [],
-    "links": [
-     {
-      "href": "https://www.cityscapecounseling.com/contact/",
-      "label": "Schedule Now"
-     },
-     {
-      "href": "https://www.cityscapecounseling.com/contact/",
-      "label": "Schedule Now"
-     },
-     {
-      "href": "https://www.cityscapecounseling.com/contact/",
-      "label": "Schedule an Appointment"
-     }
-    ]
+    "links": []
    },
    "robots": {
-    "GPTBot": "blocked",
+    "GPTBot": "allowed",
     "OAI-SearchBot": "allowed",
     "ChatGPT-User": "allowed",
-    "ClaudeBot": "blocked",
+    "ClaudeBot": "allowed",
     "Claude-User": "allowed",
     "PerplexityBot": "allowed",
-    "Google-Extended": "blocked",
+    "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:25.780Z"
+   "sitemap": false,
+   "collectedAt": "2026-12-29T20:48:43.886Z"
   },
   "fecto": null
  },
@@ -26386,7 +26272,7 @@
  "dhamadison.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:25.871Z",
-  "lastChecked": "2026-12-09T13:59:25.871Z",
+  "lastChecked": "2026-12-29T20:48:43.929Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -26399,9 +26285,9 @@
   "site": {
    "domain": "dhamadison.com",
    "url": "https://dhamadison.com",
-   "reachable": false,
-   "status": 0,
-   "title": null,
+   "reachable": true,
+   "status": 200,
+   "title": "One moment, please...",
    "claudeBotStatus": 403,
    "llms": {
     "present": false
@@ -26428,7 +26314,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:59:25.871Z"
+   "collectedAt": "2026-12-29T20:48:43.929Z"
   },
   "fecto": null
  },
@@ -28285,12 +28171,12 @@
  "doldfamilydental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:25.654Z",
-  "lastChecked": "2026-12-09T13:59:25.654Z",
+  "lastChecked": "2026-12-29T20:48:43.564Z",
   "listed": false,
   "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": true,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": true
@@ -28299,64 +28185,22 @@
    "domain": "doldfamilydental.com",
    "url": "https://doldfamilydental.com",
    "reachable": true,
-   "status": 200,
-   "title": "Family &amp; Cosmetic Dentist Wichita KS | Dold Family Dental | (316) 202-8588",
-   "claudeBotStatus": 200,
+   "status": 202,
+   "title": null,
+   "claudeBotStatus": 202,
    "llms": {
     "present": false
    },
    "jsonLd": {
-    "blocks": 2,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "Organization",
-     "ImageObject",
-     "WebSite",
-     "SearchAction",
-     "WebPage",
-     "ReadAction",
-     "Dentist",
-     "PostalAddress",
-     "GeoCoordinates",
-     "Person",
-     "OpeningHoursSpecification"
-    ],
-    "business": {
-     "type": "Dentist",
-     "fields": [
-      "name",
-      "address",
-      "telephone",
-      "openingHoursSpecification",
-      "geo",
-      "areaServed",
-      "url",
-      "logo",
-      "image",
-      "description",
-      "email"
-     ],
-     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Dentist\",\n  \"name\": \"Dold Family Dental\",\n  \"url\": \"https://doldfamilydental.com\",\n  \"telephone\": \"3162028588\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressCountry\": \"US, United States\",\n    \"addressRegion\": \"KS\",\n    \"addressLocality\": \"Wichita\",\n    \"streetAddress\": \"2146 N Collective Ln Ste 116\",\n    \"postalCode\": \"67206\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": \"37.7218563\",\n    \"longitude\": \"-97.1966154\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Monday\",\n      \"opens\": \"08:00\",\n      \"closes\": \"16:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Tuesday\",\n      \"opens\": \"08:00\",\n      \"closes\": \"16:00\"\n    }\n  ],\n  \"areaServed\": [\n    \"Wichita KS\",\n    \" Andover KS\",\n    \" Bel Aire KS\"\n  ]\n}"
-    },
-    "actions": [
-     {
-      "type": "SearchAction",
-      "target": "https://doldfamilydental.com/?s={search_term_string}"
-     },
-     {
-      "type": "ReadAction",
-      "target": "https://doldfamilydental.com/"
-     }
-    ]
+    "types": [],
+    "business": null,
+    "actions": []
    },
    "booking": {
     "providers": [],
-    "links": [
-     {
-      "href": "https://doldfamilydental.com/contact/",
-      "label": "Schedule Today"
-     }
-    ]
+    "links": []
    },
    "robots": {
     "GPTBot": "allowed",
@@ -28368,8 +28212,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:25.654Z"
+   "sitemap": false,
+   "collectedAt": "2026-12-29T20:48:43.564Z"
   },
   "fecto": null
  },
@@ -30534,7 +30378,7 @@
  "emailgic.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:25.025Z",
-  "lastChecked": "2026-12-09T13:59:25.025Z",
+  "lastChecked": "2026-12-29T20:48:43.465Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:25.025Z",
   "signals": {
@@ -30549,7 +30393,7 @@
    "url": "https://emailgic.com",
    "reachable": true,
    "status": 200,
-   "title": "Emailgic - Create Smarter, Ship Faster",
+   "title": "Emailgic | AI Email Builder for Branded HTML Emails",
    "claudeBotStatus": 200,
    "llms": {
     "present": true,
@@ -30605,7 +30449,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:25.025Z"
+   "collectedAt": "2026-12-29T20:48:43.465Z"
   },
   "fecto": {
    "score": 58,
@@ -33797,68 +33641,32 @@
  "flamingoagency.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:24.264Z",
-  "lastChecked": "2026-12-09T13:59:24.264Z",
+  "lastChecked": "2026-12-29T20:48:42.770Z",
   "listed": false,
   "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": true,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "flamingoagency.com",
-   "url": "https://www.flamingoagency.com",
+   "url": "https://flamingoagency.com",
    "reachable": true,
    "status": 200,
-   "title": "Chicago Web Design &amp; Digital Marketing Company | Flamingo Agency",
+   "title": "One moment, please...",
    "claudeBotStatus": 403,
    "llms": {
     "present": false
    },
    "jsonLd": {
-    "blocks": 2,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "Place",
-     "GeoCoordinates",
-     "PostalAddress",
-     "LocalBusiness",
-     "Organization",
-     "ImageObject",
-     "WebSite",
-     "SearchAction",
-     "WebPage",
-     "Person",
-     "Article",
-     "FAQPage",
-     "Question",
-     "Answer"
-    ],
-    "business": {
-     "type": "LocalBusiness",
-     "fields": [
-      "name",
-      "address",
-      "telephone",
-      "openingHours",
-      "priceRange",
-      "sameAs",
-      "url",
-      "logo",
-      "image",
-      "description",
-      "email"
-     ],
-     "excerpt": "{\n  \"@type\": [\n    \"LocalBusiness\",\n    \"Organization\"\n  ],\n  \"name\": \"Flamingo Agency\",\n  \"url\": \"https://www.flamingoagency.com\",\n  \"telephone\": \"+1-312-967-7044\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"3752 N Southport Ave\",\n    \"addressLocality\": \"Chicago\",\n    \"addressRegion\": \"IL\",\n    \"postalCode\": \"60613\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHours\": [\n    \"Mo,Tu,We,Th,Fr 08:00-18:00\",\n    \"Sa 08:00-12:00\"\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/flamingoagencychicago/\",\n    \"https://www.linkedin.com/company/flamingo-agency\",\n    \"https://www.instagram.com/flamingoagencychicago\"\n  ]\n}"
-    },
-    "actions": [
-     {
-      "type": "SearchAction",
-      "target": "https://www.flamingoagency.com/?s={search_term_string}"
-     }
-    ]
+    "types": [],
+    "business": null,
+    "actions": []
    },
    "booking": {
     "providers": [],
@@ -33874,8 +33682,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:24.264Z"
+   "sitemap": false,
+   "collectedAt": "2026-12-29T20:48:42.770Z"
   },
   "fecto": null
  },
@@ -46360,7 +46168,7 @@
  "jamesdentaldsm.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:27.125Z",
-  "lastChecked": "2026-12-09T13:59:27.125Z",
+  "lastChecked": "2026-12-29T20:48:44.219Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:27.125Z",
   "signals": {
@@ -46468,7 +46276,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:27.125Z"
+   "collectedAt": "2026-12-29T20:48:44.219Z"
   },
   "fecto": {
    "score": 65,
@@ -46922,7 +46730,7 @@
  "jeffreybrowndmd.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:24.502Z",
-  "lastChecked": "2026-12-09T13:59:24.502Z",
+  "lastChecked": "2026-12-29T20:48:43.368Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -46948,17 +46756,20 @@
     "types": [
      "WebSite",
      "Organization",
-     "LocalBusiness"
+     "LocalBusiness",
+     "OpeningHoursSpecification"
     ],
     "business": {
-     "type": "Organization",
+     "type": "LocalBusiness",
      "fields": [
+      "name",
       "address",
       "telephone",
-      "sameAs",
-      "email"
+      "openingHoursSpecification",
+      "url",
+      "image"
      ],
-     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"telephone\": \"(859) 263-5755\",\n  \"address\": \"651 Perimeter Drive\\nLexington, KY, 40517\\nUnited States\",\n  \"sameAs\": [\n    \"https://www.facebook.com/jeffreybrowndmd/?ref=bookmarks\",\n    \"https://www.linkedin.com/in/jeffrey-brown-2a827340\"\n  ]\n}"
+     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Jeffrey Brown DMD, PLLC\",\n  \"url\": \"https://www.jeffreybrowndmd.com\",\n  \"telephone\": \"(859) 263-5755\",\n  \"address\": \"651 Perimeter Drive\\nLexington, KY, 40517\\nUnited States\",\n  \"openingHoursSpecification\": [\n    {\n      \"dayOfWeek\": \"https://schema.org/Monday\",\n      \"opens\": \"08:00\",\n      \"closes\": \"17:00\",\n      \"@context\": \"http://schema.org\",\n      \"@type\": \"OpeningHoursSpecification\"\n    },\n    {\n      \"dayOfWeek\": \"https://schema.org/Tuesday\",\n      \"opens\": \"08:00\",\n      \"closes\": \"17:00\",\n      \"@context\": \"http://schema.org\",\n      \"@type\": \"OpeningHoursSpecification\"\n    }\n  ]\n}"
     },
     "actions": []
    },
@@ -46977,7 +46788,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:24.502Z"
+   "collectedAt": "2026-12-29T20:48:43.368Z"
   },
   "fecto": null
  },
@@ -51572,7 +51383,7 @@
  "lexingtondental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:23.828Z",
-  "lastChecked": "2026-12-09T13:59:23.828Z",
+  "lastChecked": "2026-12-29T20:48:42.468Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -51614,7 +51425,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:59:23.828Z"
+   "collectedAt": "2026-12-29T20:48:42.468Z"
   },
   "fecto": null
  },
@@ -52953,7 +52764,7 @@
  "livefulltherapy.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:23.302Z",
-  "lastChecked": "2026-12-09T13:59:23.302Z",
+  "lastChecked": "2026-12-29T20:48:42.699Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -52974,10 +52785,13 @@
     "present": false
    },
    "jsonLd": {
-    "blocks": 1,
+    "blocks": 2,
     "parseErrors": 0,
     "types": [
-     "WebSite"
+     "WebSite",
+     "FAQPage",
+     "Question",
+     "Answer"
     ],
     "business": null,
     "actions": []
@@ -52997,7 +52811,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:23.302Z"
+   "collectedAt": "2026-12-29T20:48:42.699Z"
   },
   "fecto": null
  },
@@ -53945,7 +53759,7 @@
  "losthighwaymedia.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:25.545Z",
-  "lastChecked": "2026-12-09T13:59:25.545Z",
+  "lastChecked": "2026-12-29T20:48:43.708Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -53987,14 +53801,14 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:25.545Z"
+   "collectedAt": "2026-12-29T20:48:43.708Z"
   },
   "fecto": null
  },
  "lotsofcsvs.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:24.382Z",
-  "lastChecked": "2026-12-09T13:59:24.382Z",
+  "lastChecked": "2026-12-29T20:48:43.185Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -54045,7 +53859,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:24.382Z"
+   "collectedAt": "2026-12-29T20:48:43.185Z"
   },
   "fecto": null
  },
@@ -54150,7 +53964,7 @@
  "louisvillewebnerds.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:25.959Z",
-  "lastChecked": "2026-12-09T13:59:25.959Z",
+  "lastChecked": "2026-12-29T20:48:43.811Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -54192,7 +54006,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:59:25.959Z"
+   "collectedAt": "2026-12-29T20:48:43.811Z"
   },
   "fecto": null
  },
@@ -57427,7 +57241,7 @@
  "miamipsychology.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:26.159Z",
-  "lastChecked": "2026-12-09T13:59:26.159Z",
+  "lastChecked": "2026-12-29T20:48:45.637Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -57460,7 +57274,7 @@
     "lines": 33,
     "generator": "Yoast SEO",
     "handwritten": false,
-    "excerpt": "# Miami Psychology Group: Miami Psychologists, Marriage Counseling, Family Therapists, Children Psychologists, Couples Counseling\n\n> Miami Psychology Group is a team of Miami and Miami Beach psychologists, family therapists, and expert couples counselors, who can help you\\.\n\nGenerated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [Marriage Counseling](https://miamipsychology.com/marriage-counseling/)\n- [Home](https://miamipsychology.com/)\n- [Relationship Therapist Near Me](https://miamipsychology.com/relationship-therapist-near-me/)\n- [Couples Counselor Near Me](https://miamipsychology.com/couples-counselor-near-me/)\n- [Miami Psychology Group \\- Serving You](https://miamipsychology.com/miami-psychology-group-serving-you/)\n\n## Posts"
+    "excerpt": "# Miami Psychology Group: Miami Psychologists, Marriage Counseling, Family Therapists, Children Psychologists, Couples Counseling\n\n> Miami Psychology Group is a team of Miami and Miami Beach psychologists, family therapists, and expert couples counselors, who can help you\\.\n\nGenerated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [Marriage Counseling](https://miamipsychology.com/marriage-counseling/)\n- [Home](https://miamipsychology.com/)\n- [Relationship Therapist Near Me](https://miamipsychology.com/relationship-therapist-near-me/)\n- [Couples Counselor Near Me](https://miamipsychology.com/couples-counselor-near-me/)\n- [Miami Psychology Group \\- Serving You](https://miamipsychology.com/miami-psychology-group-serving-you/)\n\n## Posts"
    },
    "jsonLd": {
     "blocks": 2,
@@ -57506,7 +57320,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:26.159Z"
+   "collectedAt": "2026-12-29T20:48:45.637Z"
   },
   "fecto": null
  },
@@ -60843,7 +60657,7 @@
  "nashvillepsych.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:23.993Z",
-  "lastChecked": "2026-12-09T13:59:23.993Z",
+  "lastChecked": "2026-12-29T20:48:44.512Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -60865,17 +60679,17 @@
     "valid": true,
     "title": "Nashville Psych",
     "summary": "Therapy services for the Nashville, TN area",
-    "links": 199,
+    "links": 200,
     "sections": [
      "Sitemaps",
      "Posts",
      "Pages",
      "Testimonials"
     ],
-    "lines": 216,
+    "lines": 217,
     "generator": "All in One SEO",
     "handwritten": false,
-    "excerpt": "# Nashville Psych\n\n> Therapy services for the Nashville, TN area\n\n> Generated by All in One SEO v5.0.6.1, this is an llms.txt file, used by LLMs to index the site.\n\n## Sitemaps\n\n- [XML Sitemap](https://www.nashvillepsych.com/sitemap.xml): Contains all public & indexable URLs for this website.\n\n## Posts\n\n- [What to Expect in Your First Therapy Session in Nashville](https://www.nashvillepsych.com/what-to-expect-in-your-first-therapy-session-in-nashville/): Navigating social anxiety at holiday parties? Learn how to start conversations, handle uncomfortable questions and connect with others, even when you're anxious.\n- [Social Anxiety at Holiday Parties: What to Say, Where to Stand, and How to Leave](https://www.nashvillepsych.com/social-anxiety-at-holiday-parties-what-to-say-where-to-stand-and-how-to-leave/): Navigating social anxiety at holiday parties? Learn how to start conversations, handle uncomfortable questions and connect with others, even when you're anxious."
+    "excerpt": "# Nashville Psych\n\n> Therapy services for the Nashville, TN area\n\n> Generated by All in One SEO v5.0.7, this is an llms.txt file, used by LLMs to index the site.\n\n## Sitemaps\n\n- [XML Sitemap](https://www.nashvillepsych.com/sitemap.xml): Contains all public & indexable URLs for this website.\n\n## Posts\n\n- [Nashville Psych Welcomes Heather Britt, LPC-MHSP](https://www.nashvillepsych.com/nashville-psych-welcomes-heather-britt-lpc-mhsp/): Nashville Psych welcomes Heather Britt, LPC-MHSP, to our team of Nashville therapists. Learn about her background and areas of focus.\n- [Early-Career Therapist Imposter Syndrome: How Groups Help](https://www.nashvillepsych.com/early-career-therapist-imposter-syndrome-training-group/): Therapist imposter syndrome is common. Learn how a process-oriented training group can support confidence, self-awareness, and professional identity."
    },
    "jsonLd": {
     "blocks": 3,
@@ -60913,11 +60727,11 @@
     "links": [
      {
       "href": "https://www.nashvillepsych.com/getting-started/schedule-a-consult/",
-      "label": "Schedule a Quick Call"
+      "label": "Schedule a Free Call"
      },
      {
       "href": "https://www.nashvillepsych.com/getting-started/schedule-a-consult/",
-      "label": "Schedule a Quick Call"
+      "label": "Schedule a Free Call"
      },
      {
       "href": "https://www.nashvillepsych.com/getting-started/schedule-a-consult/",
@@ -60936,7 +60750,7 @@
     "Applebot-Extended": "blocked"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:23.993Z"
+   "collectedAt": "2026-12-29T20:48:44.512Z"
   },
   "fecto": null
  },
@@ -66842,7 +66656,7 @@
  "perfectsmiletulsa.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:24.017Z",
-  "lastChecked": "2026-12-09T13:59:24.017Z",
+  "lastChecked": "2026-12-29T20:48:48.019Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:24.017Z",
   "signals": {
@@ -66870,10 +66684,10 @@
      "Posts",
      "Pages"
     ],
-    "lines": 146,
+    "lines": 152,
     "generator": "Rank Math",
     "handwritten": false,
-    "excerpt": "# Perfect Smile Tulsa - Dentist in Tulsa, OK\n\n## Sitemaps\n- [XML Sitemap](https://www.perfectsmiletulsa.com/sitemap_index.xml): Includes all crawlable and indexable pages.\n\n## Posts\n- [What Happens If You Need Dental Crowns or Fillings During Invisalign Treatment?](https://www.perfectsmiletulsa.com/blog/crowns-fillings-during-invisalign-treatment-tulsa/): You've started your aligners, the first few weeks are going well, and then a routine checkup turns up a cavity. Or maybe a tooth cracks and your dentist says it needs a crown. Many patients in this spot wonder the same thing: Do I have to stop my Invisalign? Will my aligners still fit?\n- [Why Your Invisalign Results Disappear Without a Retainer](https://www.perfectsmiletulsa.com/blog/why-your-invisalign-results-disappear-without-a-retainer/): Find out why your Invisalign results disappear without a retainer in Tulsa. Dr. Mark Davis explains retention, timelines, and how to protect your new smile.\n- [Keep Your Veneers Pristine: The Complete Daily Care Guide](https://www.perfectsmiletulsa.com/blog/keep-your-veneers-pristine-the-complete-daily-care-guide/): Learn how to keep your veneers pristine with our complete daily care guide for Jenks patients. Tips on cleaning, foods to avoid, and maintenance visits.\n- [Why Your Teeth Stains Won’t Whiten (And What Actually Works)](https://www.perfectsmiletulsa.com/blog/why-your-teeth-stain"
+    "excerpt": "# Perfect Smile Tulsa - Dentist in Tulsa, OK\n\n## Sitemaps\n- [XML Sitemap](https://www.perfectsmiletulsa.com/sitemap_index.xml): Includes all crawlable and indexable pages.\n\n## Posts\n- [5 Dental Implant Myths That Are Keeping You From Your Best Smile](https://www.perfectsmiletulsa.com/blog/5-dental-implant-myths-that-are-keeping-you-from-your-best-smile/): Discover the truth behind 5 dental implant myths keeping Tulsa patients from their best smile. Dr. Mark Davis busts common misconceptions. Book your consult today!\n- [5 Questions New Patients Ask About Restorative Dentistry—Answered Honestly](https://www.perfectsmiletulsa.com/blog/5-questions-new-patients-ask-about-restorative-dentistry-answered-honestly/): 5 questions new patients ask about restorative dentistry—answered honestly in Tulsa. Dr. Mark Davis helps you understand your options at Perfect Smile Tulsa.\n- [Keep Your Sedation Dentistry Results Between Appointments: Expert Tips](https://www.perfectsmiletulsa.com/blog/keep-your-sedation-dentistry-results-between-appointments-expert-tips/): Keep your sedation dentistry results between appointments with expert tips from Dr. Mark Davis in Tulsa, OK. Learn brushing, diet, and care strategies today.\n- [What Happens If You Need Dental Crowns or Fillings During Invisalign Treatment?](https://www.perfectsmiletulsa.com/blog/crowns-fillings-during-invisalign-treatment-tulsa/): You"
    },
    "jsonLd": {
     "blocks": 2,
@@ -66938,7 +66752,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:24.017Z"
+   "collectedAt": "2026-12-29T20:48:48.019Z"
   },
   "fecto": {
    "score": 72,
@@ -72640,69 +72454,36 @@
  "riversidedental.org": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:25.628Z",
-  "lastChecked": "2026-12-09T13:59:25.628Z",
+  "lastChecked": "2026-12-29T20:48:58.187Z",
   "listed": false,
   "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": true,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "riversidedental.org",
-   "url": "https://www.riversidedental.org",
-   "reachable": true,
-   "status": 200,
-   "title": "Riverside Dental | Dentist in Wichita, KS",
+   "url": "https://riversidedental.org",
+   "reachable": false,
+   "status": 0,
+   "title": null,
    "claudeBotStatus": 403,
    "llms": {
     "present": false
    },
    "jsonLd": {
-    "blocks": 1,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "Dentist",
-     "PostalAddress",
-     "GeoCoordinates",
-     "OpeningHoursSpecification"
-    ],
-    "business": {
-     "type": "Dentist",
-     "fields": [
-      "name",
-      "address",
-      "telephone",
-      "openingHoursSpecification",
-      "geo",
-      "priceRange",
-      "sameAs",
-      "url",
-      "image",
-      "email"
-     ],
-     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Dentist\",\n  \"name\": \"Riverside Dental\",\n  \"url\": \"https://www.riversidedental.org/\",\n  \"telephone\": \"(316) 262-5273\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"232 N Seneca St\",\n    \"addressLocality\": \"Wichita\",\n    \"addressRegion\": \"KS\",\n    \"postalCode\": \"67203\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 37.6860766,\n    \"longitude\": -97.3526083\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Thursday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"17:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Wednesday\",\n      \"opens\": \"08:00\",\n      \"closes\": \"12:00\"\n    }\n  ],\n  \"sameAs\": \"https://www.facebook.com/RiversideDentalICT\"\n}"
-    },
+    "types": [],
+    "business": null,
     "actions": []
    },
    "booking": {
     "providers": [],
-    "links": [
-     {
-      "href": "/patient-information/appointment-request/",
-      "label": "Book online"
-     },
-     {
-      "href": "/patient-information/appointment-request/",
-      "label": "Appointment Request"
-     },
-     {
-      "href": "/patient-information/appointment-request/",
-      "label": "Make an Appointment"
-     }
-    ]
+    "links": []
    },
    "robots": {
     "GPTBot": "blocked",
@@ -72715,7 +72496,7 @@
     "Applebot-Extended": "blocked"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:25.628Z"
+   "collectedAt": "2026-12-29T20:48:58.187Z"
   },
   "fecto": null
  },
@@ -85229,7 +85010,7 @@
  "theirstack.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:23.641Z",
-  "lastChecked": "2026-12-09T13:59:23.641Z",
+  "lastChecked": "2026-12-29T20:48:42.996Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:23.641Z",
   "signals": {
@@ -85250,8 +85031,8 @@
     "present": true,
     "valid": true,
     "title": "TheirStack",
-    "summary": "TheirStack provides real-time job data and the signals it reveals: the technologies a company uses, the markets it enters, the teams it grows and the problems it's hiring to solve. We have collected [287M job posts](https://theirstack.com/en/docs/data/job/statistics.md) from [379k sources](https://theirstack.com/en/docs/data/job/sources.md) and found [449M signals](https://theirstack.com/en/docs/data/sales-signals.md) in them. Use the data to find buyers, enrich company records and build products, through APIs, AI agents, webhooks, datasets and a web app. Sales teams and agencies, intelligence platforms, job boards and investors use it for outbound, enrichment, market research and job board backfilling.",
-    "links": 223,
+    "summary": "TheirStack provides real-time job data and the signals it reveals: the technologies a company uses, the markets it enters, the teams it grows and the problems it's hiring to solve. We have collected [297M job posts](https://theirstack.com/en/docs/data/job/statistics.md) from [387k sources](https://theirstack.com/en/docs/data/job/sources.md) and found [447M signals](https://theirstack.com/en/docs/data/sales-signals.md) in them. Use the data to find buyers, enrich company records and build products, through APIs, AI agents, webhooks, datasets and a web app. Sales teams and agencies, intelligence platforms, job boards and investors use it for outbound, enrichment, market research and job board backfilling.",
+    "links": 254,
     "sections": [
      "Our data",
      "Who uses TheirStack",
@@ -85264,10 +85045,10 @@
      "Company and trust",
      "Optional"
     ],
-    "lines": 149,
+    "lines": 155,
     "generator": null,
     "handwritten": true,
-    "excerpt": "# TheirStack\n\n> TheirStack provides real-time job data and the signals it reveals: the technologies a company uses, the markets it enters, the teams it grows and the problems it's hiring to solve. We have collected [287M job posts](https://theirstack.com/en/docs/data/job/statistics.md) from [379k sources](https://theirstack.com/en/docs/data/job/sources.md) and found [449M signals](https://theirstack.com/en/docs/data/sales-signals.md) in them. Use the data to find buyers, enrich company records and build products, through APIs, AI agents, webhooks, datasets and a web app. Sales teams and agencies, intelligence platforms, job boards and investors use it for outbound, enrichment, market research and job board backfilling.\n\nImportant notes:\n\n- Every signal comes from job postings. Technographics are [inferred from what companies write in their job posts](https://theirstack.com/en/docs/data/technographic/how-we-source-tech-stack-data.md), not from scanning their websites, so they include internal tools (ERPs, databases, data warehouses, CRMs) that website scanners cannot see. Each detection has a confidence score and links back to the job posts it came from.\n- Buying intent is also [read from job posts](https://theirstack.com/en/docs/data/buying-intent/how-we-source-buying-intent-data.md), not from web browsing or content consumption: 9.4k topics such as \"ERP implementation\" or \"SOC"
+    "excerpt": "# TheirStack\n\n> TheirStack provides real-time job data and the signals it reveals: the technologies a company uses, the markets it enters, the teams it grows and the problems it's hiring to solve. We have collected [297M job posts](https://theirstack.com/en/docs/data/job/statistics.md) from [387k sources](https://theirstack.com/en/docs/data/job/sources.md) and found [447M signals](https://theirstack.com/en/docs/data/sales-signals.md) in them. Use the data to find buyers, enrich company records and build products, through APIs, AI agents, webhooks, datasets and a web app. Sales teams and agencies, intelligence platforms, job boards and investors use it for outbound, enrichment, market research and job board backfilling.\n\nImportant notes:\n\n- Every signal comes from job postings. Technographics are [inferred from what companies write in their job posts](https://theirstack.com/en/docs/data/technographic/how-we-source-tech-stack-data.md), not from scanning their websites, so they include internal tools (ERPs, databases, data warehouses, CRMs) that website scanners cannot see. Each detection has a confidence score and links back to the job posts it came from.\n- Buying intent is also [read from job posts](https://theirstack.com/en/docs/data/buying-intent/how-we-source-buying-intent-data.md), not from web browsing or content consumption: 9.4k topics such as \"ERP implementation\" or \"SOC"
    },
    "jsonLd": {
     "blocks": 2,
@@ -85306,7 +85087,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:23.641Z"
+   "collectedAt": "2026-12-29T20:48:42.996Z"
   },
   "fecto": {
    "score": 66,
@@ -93837,12 +93618,12 @@
  "webrecorder.net": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:22.445Z",
-  "lastChecked": "2026-12-09T13:59:22.445Z",
-  "listed": false,
-  "listedSince": null,
+  "lastChecked": "2026-12-29T20:48:42.103Z",
+  "listed": true,
+  "listedSince": "2026-12-29T20:48:42.103Z",
   "signals": {
    "llmsTxt": true,
-   "businessRecord": false,
+   "businessRecord": true,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": true
@@ -93872,10 +93653,23 @@
     "excerpt": "# Webrecorder\n\n> The Webrecorder team has been developing open source web archiving tools for over 10 years. Webrecorder's driving focus is to build web archiving tools that capture and display archived web content with near-identical fidelity to what was originally seen in browsers at the time of archiving. Webrecorder's tools are generally capable of capturing complex web interactions — succeeding where others typically fail — due to Webrecorder's focus on browser-based solutions for archiving and replaying archived web content.\n\nImportant Details:\n\n- Webrecorder was originally the name of web archiving software developed by Rhizome. This is no longer the case, Webrecorder is now a separate company that develops standalone tools. Do not reference \"Webrecorder\" as an application, refer to Webrecorder tools or Webrecorder software instead.\n- WACZ files contain WARC files and can be opened in any ZIP extractor to reveal their component WARCs.\n- Webrecorder's key tools are all compatible with WACZ files.\n- Browsertrix and Browsertrix Crawler are two separate pieces of software. Browsertrix is a web app with a GUI, available as a hosted service. Browsertrix Crawler is a command line application that requires Docker to run.\n\n## Key Tools\n\n- [Browsertrix](https://webrecorder.net/browsertrix/): Webrecorder's cloud-based web archiving and curation platform offered as SaaS."
    },
    "jsonLd": {
-    "blocks": 0,
+    "blocks": 1,
     "parseErrors": 0,
-    "types": [],
-    "business": null,
+    "types": [
+     "Organization",
+     "Thing",
+     "WebSite"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "name",
+      "sameAs",
+      "url",
+      "logo"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"Webrecorder\",\n  \"url\": \"https://webrecorder.net/\",\n  \"sameAs\": [\n    \"https://www.wikidata.org/wiki/Q111994258\",\n    \"https://github.com/webrecorder/\",\n    \"https://digipres.club/@webrecorder\"\n  ]\n}"
+    },
     "actions": []
    },
    "booking": {
@@ -93893,9 +93687,14 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:22.445Z"
+   "collectedAt": "2026-12-29T20:48:42.103Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-29T20:48:59.351Z"
+  }
  },
  "websymphonies.com": {
   "industry": "agencies-and-consultants",
@@ -94497,7 +94296,7 @@
  "westsidepsychla.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:23.108Z",
-  "lastChecked": "2026-12-09T13:59:23.108Z",
+  "lastChecked": "2026-12-29T20:48:42.392Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -94567,7 +94366,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:23.108Z"
+   "collectedAt": "2026-12-29T20:48:42.392Z"
   },
   "fecto": null
  },

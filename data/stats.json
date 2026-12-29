@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "total": {
     "checked": 1185,
     "reachable": 1068,
-    "listed": 422,
-    "llmsTxt": 550,
+    "listed": 423,
+    "llmsTxt": 548,
     "llmsGenerated": 152,
-    "businessRecord": 690,
+    "businessRecord": 686,
     "declaredAction": 26,
     "bookingProvider": 139,
-    "blocksAi": 108,
-    "blockedByRobots": 33,
+    "blocksAi": 107,
+    "blockedByRobots": 31,
     "blockedByServer": 96,
-    "sitemap": 989
+    "sitemap": 985
   },
   "industries": {
     "dental": {
@@ -21,13 +21,13 @@
       "listed": 35,
       "llmsTxt": 36,
       "llmsGenerated": 18,
-      "businessRecord": 92,
+      "businessRecord": 90,
       "declaredAction": 4,
       "bookingProvider": 15,
       "blocksAi": 26,
-      "blockedByRobots": 7,
+      "blockedByRobots": 6,
       "blockedByServer": 26,
-      "sitemap": 110
+      "sitemap": 108
     },
     "legal": {
       "checked": 76,
@@ -61,15 +61,15 @@
       "checked": 139,
       "reachable": 126,
       "listed": 35,
-      "llmsTxt": 39,
+      "llmsTxt": 38,
       "llmsGenerated": 15,
-      "businessRecord": 89,
+      "businessRecord": 88,
       "declaredAction": 3,
       "bookingProvider": 7,
-      "blocksAi": 16,
-      "blockedByRobots": 2,
+      "blocksAi": 15,
+      "blockedByRobots": 1,
       "blockedByServer": 15,
-      "sitemap": 123
+      "sitemap": 122
     },
     "restaurants-and-hospitality": {
       "checked": 76,
@@ -89,23 +89,23 @@
       "checked": 127,
       "reachable": 118,
       "listed": 39,
-      "llmsTxt": 49,
+      "llmsTxt": 48,
       "llmsGenerated": 22,
-      "businessRecord": 96,
+      "businessRecord": 94,
       "declaredAction": 0,
       "bookingProvider": 14,
       "blocksAi": 20,
       "blockedByRobots": 7,
       "blockedByServer": 18,
-      "sitemap": 115
+      "sitemap": 114
     },
     "saas-and-dev-tools": {
       "checked": 552,
       "reachable": 506,
-      "listed": 226,
+      "listed": 227,
       "llmsTxt": 358,
       "llmsGenerated": 69,
-      "businessRecord": 281,
+      "businessRecord": 282,
       "declaredAction": 11,
       "bookingProvider": 44,
       "blocksAi": 29,

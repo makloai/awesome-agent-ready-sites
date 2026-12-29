@@ -2,11 +2,11 @@
 
 Software companies with llms.txt files and clean structured data. Most of the real llms.txt examples live here.
 
-Updated 2026-12-28 · 552 sites checked · 226 listed · [back to the list](../README.md)
+Updated 2026-12-29 · 552 sites checked · 227 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| SaaS and developer tools | 552 | 226 | 71% | 19% | 56% | 2% | 9% | 6% |
+| SaaS and developer tools | 552 | 227 | 71% | 19% | 56% | 2% | 9% | 6% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -2937,6 +2937,54 @@ MCP adoption inside a company outruns anyone's ability to manage it. Employees i
 
 ---
 
+### [Agno](https://www.agno.com)
+`agno.com` · Fecto score 76/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 75 lines, 44 links</summary>
+
+~~~markdown
+# Agno
+
+> Agno is an agent platform for customer-facing and internal agents. Build agents, teams and workflows with the Agno SDK, run them on AgentOS in your own infrastructure, and manage them from the Control Plane. Serve agents through your product over REST and through MCP clients.
+
+Use this index to choose what to read. Follow the linked indexes rather than guessing page URLs. Summaries help select a source; consult the linked page for details and the documentation for version-specific APIs.
+
+To set up Agno or build a new agent, start with [Set up Agno](https://www.agno.com/start.md).
+To serve agents you already have, see [Run existing agents](https://www.agno.com/run-existing-agents.md).
+For a specific use case, choose its Build guide below. Product pages explain the components.
+
+## Build
+
+- [Set up Agno and build your first agent](https://www.agno.com/start.md): Type: Build. Choose a deployment target, run the shared setup prompt, and verify your first agent.
+- [Build a docs agent](https://www.agno.com/build/docs-agent.md): Type: Build. Build an assistant grounded in your documentation and serve it over MCP.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Agno",
+  "url": "https://www.agno.com",
+  "sameAs": [
+    "https://github.com/agno-agi/agno",
+    "https://x.com/AgnoHQ",
+    "https://linkedin.com/company/agno-agi"
+  ]
+}
+```
+</details>
+
+[Full report for agno.com](https://fecto.ai/report/agno.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Attio](https://attio.com)
 `attio.com` · Fecto score 76/100
 
@@ -4052,54 +4100,6 @@ WoowUp es una empresa SaaS B2B fundada en 2015 en Argentina (razón social: Mark
 </details>
 
 [Full report for woowup.com](https://fecto.ai/report/woowup.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Agno](https://www.agno.com)
-`agno.com` · Fecto score 73/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 75 lines, 44 links</summary>
-
-~~~markdown
-# Agno
-
-> Agno is an agent platform for customer-facing and internal agents. Build agents, teams and workflows with the Agno SDK, run them on AgentOS in your own infrastructure, and manage them from the Control Plane. Serve agents through your product over REST and through MCP clients.
-
-Use this index to choose what to read. Follow the linked indexes rather than guessing page URLs. Summaries help select a source; consult the linked page for details and the documentation for version-specific APIs.
-
-To set up Agno or build a new agent, start with [Set up Agno](https://www.agno.com/start.md).
-To serve agents you already have, see [Run existing agents](https://www.agno.com/run-existing-agents.md).
-For a specific use case, choose its Build guide below. Product pages explain the components.
-
-## Build
-
-- [Set up Agno and build your first agent](https://www.agno.com/start.md): Type: Build. Choose a deployment target, run the shared setup prompt, and verify your first agent.
-- [Build a docs agent](https://www.agno.com/build/docs-agent.md): Type: Build. Build an assistant grounded in your documentation and serve it over MCP.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Agno",
-  "url": "https://www.agno.com",
-  "sameAs": [
-    "https://github.com/agno-agi/agno",
-    "https://x.com/AgnoHQ",
-    "https://linkedin.com/company/agno-agi"
-  ]
-}
-```
-</details>
-
-[Full report for agno.com](https://fecto.ai/report/agno.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -5380,6 +5380,60 @@ Augment Code provides:
 
 ---
 
+### [BeyondWords](https://beyondwords.io)
+`beyondwords.io` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 55 lines, 29 links</summary>
+
+~~~markdown
+# BeyondWords
+
+> Get more from everything you publish. Deliver audio and chat experiences across your website, apps, and beyond, with no complex build or maintenance.
+
+BeyondWords offers publishers three products: audio, the agent, and the Connector. Publishers can use any combination of them.
+
+Use the links below as the source of truth. For implementation details, prefer the documentation and API reference. For real-world examples, use the publisher stories.
+
+The links under Pages and Policies go to Markdown copies of the pages, and [llms-full.txt](https://beyondwords.io/llms-full.txt) has all of them in one file.
+
+## Pages
+
+- [Home](https://beyondwords.io/index.html.md): What BeyondWords is and who it's for, including products, use cases, platform features, publisher stories, and FAQs.
+- [Pricing](https://beyondwords.io/pricing/index.html.md): Plans and prices: Starter ($99 a month, 500k credits), Standard ($330 a month, 2M credits) and Enterprise (custom pricing), with the rate for additional credits, a feature comparison across audio, the agent, the Connector and the platform, and pricing FAQs.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "BeyondWords",
+  "url": "https://beyondwords.io/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "32 Sackville Street",
+    "addressLocality": "London",
+    "postalCode": "W1S 3EA",
+    "addressCountry": "GB"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/beyondwordsio",
+    "https://x.com/BeyondWords_io",
+    "https://github.com/beyondwords-io"
+  ]
+}
+```
+</details>
+
+[Full report for beyondwords.io](https://fecto.ai/report/beyondwords.io?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Calendly](https://calendly.com)
 `calendly.com` · Fecto score 71/100
 
@@ -5929,60 +5983,6 @@ Zapier lets AI agents take actions in 10,000+ apps, with 90,000+ triggers and ac
 </details>
 
 [Full report for zapier.com](https://fecto.ai/report/zapier.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [BeyondWords](https://beyondwords.io)
-`beyondwords.io` · Fecto score 70/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 55 lines, 29 links</summary>
-
-~~~markdown
-# BeyondWords
-
-> Get more from everything you publish. Deliver audio and chat experiences across your website, apps, and beyond, with no complex build or maintenance.
-
-BeyondWords offers publishers three products: audio, the agent, and the Connector. Publishers can use any combination of them.
-
-Use the links below as the source of truth. For implementation details, prefer the documentation and API reference. For real-world examples, use the publisher stories.
-
-The links under Pages and Policies go to Markdown copies of the pages, and [llms-full.txt](https://beyondwords.io/llms-full.txt) has all of them in one file.
-
-## Pages
-
-- [Home](https://beyondwords.io/index.html.md): What BeyondWords is and who it's for, including products, use cases, platform features, publisher stories, and FAQs.
-- [Pricing](https://beyondwords.io/pricing/index.html.md): Plans and prices: Starter ($99 a month, 500k credits), Standard ($330 a month, 2M credits) and Enterprise (custom pricing), with the rate for additional credits, a feature comparison across audio, the agent, the Connector and the platform, and pricing FAQs.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "BeyondWords",
-  "url": "https://beyondwords.io/",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "32 Sackville Street",
-    "addressLocality": "London",
-    "postalCode": "W1S 3EA",
-    "addressCountry": "GB"
-  },
-  "sameAs": [
-    "https://www.linkedin.com/company/beyondwordsio",
-    "https://x.com/BeyondWords_io",
-    "https://github.com/beyondwords-io"
-  ]
-}
-```
-</details>
-
-[Full report for beyondwords.io](https://fecto.ai/report/beyondwords.io?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -6925,27 +6925,30 @@ with a YAML front matter block holding its title, description, canonical URL and
 
 ---
 
-### [amema](https://www.amema.at)
-`amema.at` · Fecto score 68/100
+### [Akool](https://akool.com)
+`akool.com` · Fecto score 68/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ HealthAndBeautyBusiness (9 fields) | — | — | allowed |
+| ✅ | ✅ Organization (4 fields) | — | — | allowed |
 
-<details><summary>llms.txt · custom summary · 93 lines, 49 links</summary>
+<details><summary>llms.txt · custom summary · 127 lines, 70 links</summary>
 
 ~~~markdown
-# amema – Massage, Breathwork und Körperarbeit in Innsbruck & Tirol
+# AKOOL
 
-> amema ist die Praxis von Lars Boob für Wellness-Massagen, Atemtraining, Lightwork und Qigong in Innsbruck sowie mobile Massagen im Zillertal und am Achensee.
+> AKOOL is an AI video creation platform for businesses. Teams use it to make marketing, training and sales videos with realistic AI avatars, real-time streaming avatars, video translation with lip-sync, and more than 30 AI video and image models (AKOOL's own plus Google Veo, Sora, Kling, Seedance, Wan, Nano Banana, GPT Image and more) in one place, with an open API for developers.
 
-Meine Behandlungen und Kurse dienen der Entspannung, Stressreduktion und Förderung des allgemeinen Wohlbefindens. Sie ersetzen keinen Arztbesuch, keine medizinischen Behandlungen und keine therapeutischen Maßnahmen.
+AKOOL Inc. is headquartered in Palo Alto, California, and was founded in 2022. More than 10 million users and 73,000 companies use AKOOL, and the platform has generated over 300 million AI assets. AKOOL serves enterprise brands, agencies and developers, with enterprise plans, dedicated support, and published trust and safety, content moderation and biometric privacy policies.
 
-Lars arbeitet allein, mit freiwilliger Teilnahme, Zustimmung bei Berührung und individuell abgestimmten Grenzen. Qualifikationen: gewerblicher Masseur, diplomierter Qigong-Lehrer, zertifizierter Breathwork Instructor und zertifizierter Oxygen Advantage® Functional Breathing Instructor; Weiterbildung in traumasensibler Berührung. Advanced Instructor ist noch in Ausbildung. Ein SE-Einführungsworkshop ist keine abgeschlossene Traumatherapie-Ausbildung.
+## Key facts
 
-Praxis: Amberggasse 1, 6020 Innsbruck, Tirol, Österreich. Mobile Massage: Zillertal und Achensee, auch in Hotels, Chalets und Ferienwohnungen. Workshops in weiteren Tiroler Orten nur nach Absprache. Kontakt: hallo@amema.at, +43 680 23 11 738; Anfragen über https://www.amema.at/kontakt.
+- Category: AI video creation platform for business
+- Core products: AI video avatars, streaming (real-time) avatars, video translation, 30+ AI video and image models, text-to-video and image-to-video, Live Camera, developer API
+- Customers: enterprise brands and agencies (examples: Coca-Cola, Calvin Klein)
+- Headquarters: Palo Alto, California
+- Responsible AI: consent-based use, content moderation, biometric data protections
 
-Feste Massagedauern: Lomi Lomi Nui und Nuad Thai je 90 Minuten; Kahi Loa und Nuad Tao je 60 Minuten; Alpenkräuter Rückenmassage und Russisch-Tibetische Honigmassage je 45 Minuten. Andere Sessionzeiten stehen be
 ~~~
 </details>
 
@@ -6953,42 +6956,19 @@ Feste Massagedauern: Lomi Lomi Nui und Nuad Thai je 90 Minuten; Kahi Loa und Nua
 
 ```json
 {
-  "@context": "https://schema.org",
-  "@type": "HealthAndBeautyBusiness",
-  "name": "amema",
-  "url": "https://www.amema.at",
-  "telephone": "+43 680 23 11 738",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Amberggasse 1",
-    "postalCode": "6020",
-    "addressLocality": "Innsbruck",
-    "addressRegion": "Tirol",
-    "addressCountry": "AT"
-  },
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Innsbruck"
-    },
-    {
-      "@type": "AdministrativeArea",
-      "name": "Tirol"
-    },
-    {
-      "@type": "Place",
-      "name": "Zillertal"
-    }
-  ],
+  "@type": "Organization",
+  "name": "Akool",
+  "url": "https://akool.com/",
   "sameAs": [
-    "https://www.instagram.com/amema_at/",
-    "https://www.facebook.com/amema.at/"
+    "https://www.tiktok.com/@akool.inc",
+    "https://www.youtube.com/@akoolinc",
+    "https://x.com/AkoolInc"
   ]
 }
 ```
 </details>
 
-[Full report for amema.at](https://fecto.ai/report/amema.at?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for akool.com](https://fecto.ai/report/akool.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -7333,30 +7313,27 @@ It integrates natively with Shopify and Shopify Plus, and also supports Magento,
 
 ---
 
-### [Akool](https://akool.com)
-`akool.com` · Fecto score 67/100
+### [amema](https://www.amema.at)
+`amema.at` · Fecto score 67/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | — | allowed |
+| ✅ | ✅ HealthAndBeautyBusiness (9 fields) | — | — | allowed |
 
-<details><summary>llms.txt · custom summary · 127 lines, 70 links</summary>
+<details><summary>llms.txt · custom summary · 93 lines, 49 links</summary>
 
 ~~~markdown
-# AKOOL
+# amema – Massage, Breathwork und Körperarbeit in Innsbruck & Tirol
 
-> AKOOL is an AI video creation platform for businesses. Teams use it to make marketing, training and sales videos with realistic AI avatars, real-time streaming avatars, video translation with lip-sync, and more than 30 AI video and image models (AKOOL's own plus Google Veo, Sora, Kling, Seedance, Wan, Nano Banana, GPT Image and more) in one place, with an open API for developers.
+> amema ist die Praxis von Lars Boob für Wellness-Massagen, Atemtraining, Lightwork und Qigong in Innsbruck sowie mobile Massagen im Zillertal und am Achensee.
 
-AKOOL Inc. is headquartered in Palo Alto, California, and was founded in 2022. More than 10 million users and 73,000 companies use AKOOL, and the platform has generated over 300 million AI assets. AKOOL serves enterprise brands, agencies and developers, with enterprise plans, dedicated support, and published trust and safety, content moderation and biometric privacy policies.
+Meine Behandlungen und Kurse dienen der Entspannung, Stressreduktion und Förderung des allgemeinen Wohlbefindens. Sie ersetzen keinen Arztbesuch, keine medizinischen Behandlungen und keine therapeutischen Maßnahmen.
 
-## Key facts
+Lars arbeitet allein, mit freiwilliger Teilnahme, Zustimmung bei Berührung und individuell abgestimmten Grenzen. Qualifikationen: gewerblicher Masseur, diplomierter Qigong-Lehrer, zertifizierter Breathwork Instructor und zertifizierter Oxygen Advantage® Functional Breathing Instructor; Weiterbildung in traumasensibler Berührung. Advanced Instructor ist noch in Ausbildung. Ein SE-Einführungsworkshop ist keine abgeschlossene Traumatherapie-Ausbildung.
 
-- Category: AI video creation platform for business
-- Core products: AI video avatars, streaming (real-time) avatars, video translation, 30+ AI video and image models, text-to-video and image-to-video, Live Camera, developer API
-- Customers: enterprise brands and agencies (examples: Coca-Cola, Calvin Klein)
-- Headquarters: Palo Alto, California
-- Responsible AI: consent-based use, content moderation, biometric data protections
+Praxis: Amberggasse 1, 6020 Innsbruck, Tirol, Österreich. Mobile Massage: Zillertal und Achensee, auch in Hotels, Chalets und Ferienwohnungen. Workshops in weiteren Tiroler Orten nur nach Absprache. Kontakt: hallo@amema.at, +43 680 23 11 738; Anfragen über https://www.amema.at/kontakt.
 
+Feste Massagedauern: Lomi Lomi Nui und Nuad Thai je 90 Minuten; Kahi Loa und Nuad Tao je 60 Minuten; Alpenkräuter Rückenmassage und Russisch-Tibetische Honigmassage je 45 Minuten. Andere Sessionzeiten stehen be
 ~~~
 </details>
 
@@ -7364,19 +7341,42 @@ AKOOL Inc. is headquartered in Palo Alto, California, and was founded in 2022. M
 
 ```json
 {
-  "@type": "Organization",
-  "name": "Akool",
-  "url": "https://akool.com/",
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "amema",
+  "url": "https://www.amema.at",
+  "telephone": "+43 680 23 11 738",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Amberggasse 1",
+    "postalCode": "6020",
+    "addressLocality": "Innsbruck",
+    "addressRegion": "Tirol",
+    "addressCountry": "AT"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Innsbruck"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Tirol"
+    },
+    {
+      "@type": "Place",
+      "name": "Zillertal"
+    }
+  ],
   "sameAs": [
-    "https://www.tiktok.com/@akool.inc",
-    "https://www.youtube.com/@akoolinc",
-    "https://x.com/AkoolInc"
+    "https://www.instagram.com/amema_at/",
+    "https://www.facebook.com/amema.at/"
   ]
 }
 ```
 </details>
 
-[Full report for akool.com](https://fecto.ai/report/akool.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for amema.at](https://fecto.ai/report/amema.at?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -8238,12 +8238,12 @@ Inspector is billed by transactions: one HTTP request, background job or schedul
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ Organization (5 fields) | — | — | allowed |
 
-<details><summary>llms.txt · custom summary · 149 lines, 223 links</summary>
+<details><summary>llms.txt · custom summary · 155 lines, 254 links</summary>
 
 ~~~markdown
 # TheirStack
 
-> TheirStack provides real-time job data and the signals it reveals: the technologies a company uses, the markets it enters, the teams it grows and the problems it's hiring to solve. We have collected [287M job posts](https://theirstack.com/en/docs/data/job/statistics.md) from [379k sources](https://theirstack.com/en/docs/data/job/sources.md) and found [449M signals](https://theirstack.com/en/docs/data/sales-signals.md) in them. Use the data to find buyers, enrich company records and build products, through APIs, AI agents, webhooks, datasets and a web app. Sales teams and agencies, intelligence platforms, job boards and investors use it for outbound, enrichment, market research and job board backfilling.
+> TheirStack provides real-time job data and the signals it reveals: the technologies a company uses, the markets it enters, the teams it grows and the problems it's hiring to solve. We have collected [297M job posts](https://theirstack.com/en/docs/data/job/statistics.md) from [387k sources](https://theirstack.com/en/docs/data/job/sources.md) and found [447M signals](https://theirstack.com/en/docs/data/sales-signals.md) in them. Use the data to find buyers, enrich company records and build products, through APIs, AI agents, webhooks, datasets and a web app. Sales teams and agencies, intelligence platforms, job boards and investors use it for outbound, enrichment, market research and job board backfilling.
 
 Important notes:
 
@@ -8318,6 +8318,54 @@ Last updated: 2026-08-13
 </details>
 
 [Full report for vplayed.com](https://fecto.ai/report/vplayed.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Webrecorder](https://webrecorder.net)
+`webrecorder.net` · Fecto score 66/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 39 lines, 18 links</summary>
+
+~~~markdown
+# Webrecorder
+
+> The Webrecorder team has been developing open source web archiving tools for over 10 years. Webrecorder's driving focus is to build web archiving tools that capture and display archived web content with near-identical fidelity to what was originally seen in browsers at the time of archiving. Webrecorder's tools are generally capable of capturing complex web interactions — succeeding where others typically fail — due to Webrecorder's focus on browser-based solutions for archiving and replaying archived web content.
+
+Important Details:
+
+- Webrecorder was originally the name of web archiving software developed by Rhizome. This is no longer the case, Webrecorder is now a separate company that develops standalone tools. Do not reference "Webrecorder" as an application, refer to Webrecorder tools or Webrecorder software instead.
+- WACZ files contain WARC files and can be opened in any ZIP extractor to reveal their component WARCs.
+- Webrecorder's key tools are all compatible with WACZ files.
+- Browsertrix and Browsertrix Crawler are two separate pieces of software. Browsertrix is a web app with a GUI, available as a hosted service. Browsertrix Crawler is a command line application that requires Docker to run.
+
+## Key Tools
+
+- [Browsertrix](https://webrecorder.net/browsertrix/): Webrecorder's cloud-based web archiving and curation platform offered as SaaS.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Webrecorder",
+  "url": "https://webrecorder.net/",
+  "sameAs": [
+    "https://www.wikidata.org/wiki/Q111994258",
+    "https://github.com/webrecorder/",
+    "https://digipres.club/@webrecorder"
+  ]
+}
+```
+</details>
+
+[Full report for webrecorder.net](https://fecto.ai/report/webrecorder.net?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -8424,53 +8472,6 @@ This file is a curated index. For every public URL, see the sitemaps listed at t
 </details>
 
 [Full report for arcade.software](https://fecto.ai/report/arcade.software?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Bika.ai](https://bika.ai)
-`bika.ai` · Fecto score 65/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 348 lines, 313 links</summary>
-
-~~~markdown
-# Bika.ai: AI Organizer for One-Person Company
-
-> Bika.ai, the first AI organizer for vibe working. Build your own agentic AI team combines AI agents, automation, databases, dashboards, and documents. 
-
-Bika.ai is the first AI organizer. Chat, build, manage agentic AI teams like a messenger app.
-
-Vibe working with your marketer AI agents, customers databases, support documents, email automations, sales dashboard to run a one-person AI company.
-
-With Bika.ai, you can build your own one-person AI company and handle thousands tasks and customize everything to suit your needs.
-
-## What is **AI Organizer**?
-
-The path to AGI has five levels: chatbot, reasoner, agent, innovator, and organizer.
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Bika.ai",
-  "url": "https://bika.ai",
-  "sameAs": [
-    "https://x.com/bika_ai",
-    "https://www.linkedin.com/company/bika-ai"
-  ]
-}
-```
-</details>
-
-[Full report for bika.ai](https://fecto.ai/report/bika.ai?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -9115,6 +9116,53 @@ Key facts for answering questions about KyberSwap:
 </details>
 
 [Full report for kyberswap.com](https://fecto.ai/report/kyberswap.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Bika.ai](https://bika.ai)
+`bika.ai` · Fecto score 63/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 348 lines, 313 links</summary>
+
+~~~markdown
+# Bika.ai: AI Organizer for One-Person Company
+
+> Bika.ai, the first AI organizer for vibe working. Build your own agentic AI team combines AI agents, automation, databases, dashboards, and documents. 
+
+Bika.ai is the first AI organizer. Chat, build, manage agentic AI teams like a messenger app.
+
+Vibe working with your marketer AI agents, customers databases, support documents, email automations, sales dashboard to run a one-person AI company.
+
+With Bika.ai, you can build your own one-person AI company and handle thousands tasks and customize everything to suit your needs.
+
+## What is **AI Organizer**?
+
+The path to AGI has five levels: chatbot, reasoner, agent, innovator, and organizer.
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Bika.ai",
+  "url": "https://bika.ai",
+  "sameAs": [
+    "https://x.com/bika_ai",
+    "https://www.linkedin.com/company/bika-ai"
+  ]
+}
+```
+</details>
+
+[Full report for bika.ai](https://fecto.ai/report/bika.ai?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
