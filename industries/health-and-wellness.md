@@ -2,116 +2,13 @@
 
 Clinics, therapists, med spas, studios and vets that expose services and booking to assistants.
 
-Updated 2026-12-29 · 139 sites checked · 35 listed · [back to the list](../README.md)
+Updated 2026-12-30 · 139 sites checked · 34 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Health and wellness | 139 | 35 | 30% | 39% | 70% | 2% | 6% | 12% |
+| Health and wellness | 139 | 34 | 29% | 38% | 70% | 2% | 6% | 12% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
-
-### [Through Therapy Collective](https://www.throughtherapy.com)
-`throughtherapy.com` · Fecto score 66/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (10 fields) | ✅ ContactAction, ReserveAction | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
-
-~~~markdown
-# Through Therapy
-> Through Therapy Collective is a Minnesota mental health practice with more than 30 therapists offering trauma-informed, affirming individual, couples, and family therapy. It serves clients in person at offices in Minneapolis and St. Paul and provides telehealth throughout Minnesota, with specialized support for LGBTQIA+ and BIPOC communities, Spanish speakers, and concerns such as anxiety, relationships, and life transitions. The site describes its therapeutic approaches, therapist matching, insurance and fee options, and offers a free 15-minute consultation to help prospective clients get started. It also includes therapist recruitment information, location details, privacy and service terms, and a Good Faith Estimate notice.
-
-## Homepage link
-- [home](https://www.throughtherapy.com/)
-
-## Sitemap
-- [Sitemap](https://www.throughtherapy.com/sitemap.xml)
-
-## AI Agent Access
-
-This site is powered by Wix and supports the Model Context Protocol (MCP)
-for agentic AI access. AI agents can connect directly to retrieve live,
-up-to-date site content - no scraping required.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Through Therapy Collective",
-  "url": "https://www.throughtherapy.com/",
-  "telephone": "+16125098629",
-  "address": [
-    {
-      "@type": "PostalAddress",
-      "streetAddress": "3217 Hennepin Ave S suite 3",
-      "addressLocality": "Minneapolis",
-      "addressRegion": "MN",
-      "postalCode": "55408",
-      "addressCountry": "US"
-    },
-    {
-      "@type": "PostalAddress",
-      "streetAddress": "1032 Grand Ave Suite 100",
-      "addressLocality": "St Paul",
-      "addressRegion": "MN",
-      "postalCode": "55105",
-      "addressCountry": "US"
-    }
-  ],
-  "geo": [
-    {
-      "@type": "GeoCoordinates",
-      "latitude": 44.9441276,
-      "longitude": -93.2980415
-    },
-    {
-      "@type": "GeoCoordinates",
-      "latitude": 44.9397101,
-      "longitude": -93.1436505
-    }
-  ],
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "09:00",
-      "closes": "18:00"
-    }
-  ],
-  "potentialAction": [
-    {
-      "@type": "ContactAction",
-      "name": "Contact",
-      "target": "https://www.throughtherapy.com/contact"
-    },
-    {
-      "@type": "ReserveAction",
-      "name": "Make an Appointment",
-      "target": "https://www.throughtherapy.com/contact"
-    }
-  ]
-}
-```
-</details>
-
-- **ContactAction** → `https://www.throughtherapy.com/contact`
-- **ReserveAction** → `https://www.throughtherapy.com/contact`
-
-[Full report for throughtherapy.com](https://fecto.ai/report/throughtherapy.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
 
 ### [Puget Sound Psychotherapy and Psychiatry](https://pugetpsychotherapy.com)
 `pugetpsychotherapy.com` · Fecto score 80/100
@@ -979,6 +876,102 @@ not as a general medical reference. Concretely, this site is the right source fo
 
 ---
 
+### [Through Therapy Collective](https://www.throughtherapy.com)
+`throughtherapy.com` · Fecto score 66/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (11 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
+
+~~~markdown
+# Through Therapy
+> Through Therapy Collective is a Minnesota mental health practice with more than 30 therapists, two Twin Cities offices, and secure online therapy statewide. It offers trauma-informed, affirming individual, couples, and family counseling, with specialties including anxiety, relationships, life transitions, men’s and women’s concerns, LGBTQIA+ support, and Spanish-language therapy. The site describes evidence-based and integrative approaches, therapist matching, insurance and fee options, and a free 15-minute consultation to help prospective clients get started. It also provides office and contact details, recruitment information for clinicians, and website privacy, terms, and Good Faith Estimate notices.
+
+## Homepage link
+- [home](https://www.throughtherapy.com/)
+
+## Sitemap
+- [Sitemap](https://www.throughtherapy.com/sitemap.xml)
+
+## AI Agent Access
+
+This site is powered by Wix and supports the Model Context Protocol (MCP)
+for agentic AI access. AI agents can connect directly to retrieve live,
+up-to-date site content - no scraping required.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Organization",
+    "MedicalOrganization"
+  ],
+  "name": "Through Therapy Collective",
+  "url": "https://www.throughtherapy.com/",
+  "telephone": "+1-612-509-8629",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3217 Hennepin Ave S, Suite 3",
+    "addressLocality": "Minneapolis",
+    "addressRegion": "MN",
+    "postalCode": "55408",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Minneapolis"
+    },
+    {
+      "@type": "City",
+      "name": "St. Paul"
+    },
+    {
+      "@type": "City",
+      "name": "Roseville"
+    }
+  ],
+  "sameAs": [
+    "https://www.instagram.com/throughtherapycollective/",
+    "https://www.facebook.com/p/Through-Therapy-Collective-100063923658357/",
+    "https://www.linkedin.com/company/through-therapy-collective/"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Therapy Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Couples Therapy",
+          "url": "https://www.throughtherapy.com/couples-therapy"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Anxiety Treatment",
+          "url": "https://www.throughtherapy.com/anxiety-treatment"
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Full report for throughtherapy.com](https://fecto.ai/report/throughtherapy.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [\[solidcore\]](https://solidcore.co)
 `solidcore.co` · Fecto score 65/100
 
@@ -1137,7 +1130,7 @@ up-to-date site content - no scraping required.
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | — | — | ✅ Acuity | allowed |
 
-<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
+<details><summary>llms.txt · custom summary · 79 lines, 10 links</summary>
 
 ~~~markdown
 # Self Love Therapy
@@ -1149,11 +1142,11 @@ up-to-date site content - no scraping required.
 ## Sitemap
 - [Sitemap](https://www.self-love-therapyllc.com/sitemap.xml)
 
-## AI Agent Access
-
-This site is powered by Wix and supports the Model Context Protocol (MCP)
-for agentic AI access. AI agents can connect directly to retrieve live,
-up-to-date site content - no scraping required.
+## Key pages
+- [CONTACT](https://www.self-love-therapyllc.com/contact)
+- [ABOUT US](https://www.self-love-therapyllc.com/about)
+- [Copy of ABOUT US](https://www.self-love-therapyllc.com/copy-of-about-us)
+- [SERVICES](https://www.self-love-therapyllc.com/services)
 ~~~
 </details>
 
@@ -1950,63 +1943,6 @@ Read the skill before your first call for setup, supported actions, account conn
 </details>
 
 [Full report for waxcenter.com](https://fecto.ai/report/waxcenter.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [AZ Therapy Quest LLC](https://aztherapyquest.com)
-`aztherapyquest.com` · Fecto score 68/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (8 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · generated by Rank Math · 60 lines, 35 links</summary>
-
-~~~markdown
-# AZ Therapy Quest LLC
-
-## Sitemaps
-- [XML Sitemap](https://aztherapyquest.com/sitemap_index.xml): Includes all crawlable and indexable pages.
-
-# AZ Therapy Quest
-
-AZ Therapy Quest LLC is a private counseling practice in North Phoenix, Arizona, offering in-person and online therapy for adults and couples. Services include trauma therapy, anxiety therapy, depression therapy, couples therapy, EMDR, IFS-informed therapy, Accelerated Resolution Therapy, CBT, and Spanish-speaking therapy.
-
-## Service Area
-
-AZ Therapy Quest LLC serves clients in Phoenix, Deer Valley, North Phoenix, Glendale, Peoria, Scottsdale, and nearby Arizona communities. Online therapy is available where legally permitted.
-
-## Core Pages
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "LocalBusiness",
-    "Organization"
-  ],
-  "name": "AZ Therapy Quest LLC",
-  "url": "https://aztherapyquest.com",
-  "telephone": "(602) 888-1107",
-  "priceRange": "$$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "21630 N 19th Ave B10",
-    "addressLocality": "Phoenix",
-    "addressRegion": "AZ",
-    "postalCode": "85027"
-  },
-  "openingHours": [
-    "Mo,Tu,We,Th,Fr 09:30-17:30"
-  ]
-}
-```
-</details>
-
-[Full report for aztherapyquest.com](https://fecto.ai/report/aztherapyquest.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

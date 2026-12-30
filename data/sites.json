@@ -465,7 +465,7 @@
  "a2rev.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:30.562Z",
-  "lastChecked": "2026-12-09T13:59:30.562Z",
+  "lastChecked": "2026-12-30T20:16:01.146Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -507,7 +507,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:30.562Z"
+   "collectedAt": "2026-12-30T20:16:01.146Z"
   },
   "fecto": null
  },
@@ -1785,7 +1785,7 @@
  "adsbravo.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:27.177Z",
-  "lastChecked": "2026-12-09T13:59:27.177Z",
+  "lastChecked": "2026-12-30T20:15:58.371Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -1865,7 +1865,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:27.177Z"
+   "collectedAt": "2026-12-30T20:15:58.371Z"
   },
   "fecto": null
  },
@@ -3375,7 +3375,7 @@
  "altostrat.io": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:27.665Z",
-  "lastChecked": "2026-12-09T13:59:27.665Z",
+  "lastChecked": "2026-12-30T20:15:57.826Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:27.665Z",
   "signals": {
@@ -3465,7 +3465,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:27.665Z"
+   "collectedAt": "2026-12-30T20:15:57.826Z"
   },
   "fecto": {
    "score": 79,
@@ -5307,7 +5307,7 @@
  "arpeggi.io": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:30.599Z",
-  "lastChecked": "2026-12-09T13:59:30.599Z",
+  "lastChecked": "2026-12-30T20:16:01.811Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -5363,7 +5363,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:30.599Z"
+   "collectedAt": "2026-12-30T20:16:01.811Z"
   },
   "fecto": null
  },
@@ -7309,11 +7309,11 @@
  "aztherapyquest.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:30.541Z",
-  "lastChecked": "2026-12-09T13:59:30.541Z",
-  "listed": true,
-  "listedSince": "2026-12-09T13:59:30.541Z",
+  "lastChecked": "2026-12-30T20:16:01.005Z",
+  "listed": false,
+  "listedSince": null,
   "signals": {
-   "llmsTxt": true,
+   "llmsTxt": false,
    "businessRecord": true,
    "actionPath": false,
    "declaredAction": false,
@@ -7327,23 +7327,7 @@
    "title": "Counseling &amp; Therapy Services | AZ Therapy Quest",
    "claudeBotStatus": 200,
    "llms": {
-    "present": true,
-    "valid": true,
-    "title": "AZ Therapy Quest LLC",
-    "summary": null,
-    "links": 35,
-    "sections": [
-     "Sitemaps",
-     "Service Area",
-     "Core Pages",
-     "Therapy Services",
-     "Spanish Therapy Pages",
-     "Long-Distance Couples Therapy"
-    ],
-    "lines": 60,
-    "generator": "Rank Math",
-    "handwritten": false,
-    "excerpt": "# AZ Therapy Quest LLC\n\n## Sitemaps\n- [XML Sitemap](https://aztherapyquest.com/sitemap_index.xml): Includes all crawlable and indexable pages.\n\n# AZ Therapy Quest\n\nAZ Therapy Quest LLC is a private counseling practice in North Phoenix, Arizona, offering in-person and online therapy for adults and couples. Services include trauma therapy, anxiety therapy, depression therapy, couples therapy, EMDR, IFS-informed therapy, Accelerated Resolution Therapy, CBT, and Spanish-speaking therapy.\n\n## Service Area\n\nAZ Therapy Quest LLC serves clients in Phoenix, Deer Valley, North Phoenix, Glendale, Peoria, Scottsdale, and nearby Arizona communities. Online therapy is available where legally permitted.\n\n## Core Pages"
+    "present": false
    },
    "jsonLd": {
     "blocks": 1,
@@ -7410,7 +7394,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:30.541Z"
+   "collectedAt": "2026-12-30T20:16:01.005Z"
   },
   "fecto": {
    "score": 68,
@@ -12825,7 +12809,7 @@
  "builtwith.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:29.478Z",
-  "lastChecked": "2026-12-09T13:59:29.478Z",
+  "lastChecked": "2026-12-30T20:16:00.249Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -12905,7 +12889,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:29.478Z"
+   "collectedAt": "2026-12-30T20:16:00.249Z"
   },
   "fecto": null
  },
@@ -13997,10 +13981,10 @@
    "collectedAt": "2026-12-09T14:01:13.377Z"
   },
   "fecto": {
-   "score": 65,
+   "score": 66,
    "grade": "needs-work",
    "findings": 3,
-   "scannedAt": "2026-12-15T11:23:50.722Z"
+   "scannedAt": "2026-12-30T20:16:02.883Z"
   }
  },
  "carbon.network": {
@@ -14477,7 +14461,7 @@
    "score": 66,
    "grade": "needs-work",
    "findings": 4,
-   "scannedAt": "2026-12-16T06:35:18.283Z"
+   "scannedAt": "2026-12-30T20:16:03.533Z"
   }
  },
  "carv.io": {
@@ -15283,7 +15267,7 @@
    "score": 66,
    "grade": "needs-work",
    "findings": 3,
-   "scannedAt": "2026-12-16T06:35:20.431Z"
+   "scannedAt": "2026-12-30T20:16:05.757Z"
   }
  },
  "chakra-ui.com": {
@@ -15440,7 +15424,7 @@
    "score": 68,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-16T06:35:21.394Z"
+   "scannedAt": "2026-12-30T20:16:07.033Z"
   }
  },
  "charlestonscdentists.com": {
@@ -15849,7 +15833,7 @@
    "score": 78,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-16T06:35:22.569Z"
+   "scannedAt": "2026-12-30T20:16:08.326Z"
   }
  },
  "chatknow.com": {
@@ -16470,7 +16454,7 @@
    "score": 71,
    "grade": "good",
    "findings": 5,
-   "scannedAt": "2026-12-16T06:35:28.167Z"
+   "scannedAt": "2026-12-30T20:16:13.973Z"
   }
  },
  "china2move.com": {
@@ -17059,7 +17043,7 @@
    "score": 61,
    "grade": "needs-work",
    "findings": 2,
-   "scannedAt": "2026-12-16T06:35:30.042Z"
+   "scannedAt": "2026-12-30T20:16:15.256Z"
   }
  },
  "cira-chicago.com": {
@@ -17547,7 +17531,7 @@
    "score": 66,
    "grade": "needs-work",
    "findings": 3,
-   "scannedAt": "2026-12-16T06:35:32.452Z"
+   "scannedAt": "2026-12-30T20:16:18.045Z"
   }
  },
  "cjlaw.com": {
@@ -17971,10 +17955,10 @@
    "collectedAt": "2026-12-09T14:01:16.535Z"
   },
   "fecto": {
-   "score": 64,
+   "score": 68,
    "grade": "needs-work",
-   "findings": 5,
-   "scannedAt": "2026-12-16T06:36:01.686Z"
+   "findings": 4,
+   "scannedAt": "2026-12-30T20:16:40.145Z"
   }
  },
  "cleaningservice4u.com": {
@@ -18279,7 +18263,7 @@
    "score": 73,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-16T06:36:05.330Z"
+   "scannedAt": "2026-12-30T20:27:12.841Z"
   }
  },
  "clever-cloud.com": {
@@ -18379,7 +18363,7 @@
    "score": 72,
    "grade": "good",
    "findings": 5,
-   "scannedAt": "2026-12-16T06:46:38.786Z"
+   "scannedAt": "2026-12-30T20:27:16.161Z"
   }
  },
  "clore.ai": {
@@ -18479,7 +18463,7 @@
    "score": 67,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-16T06:46:39.690Z"
+   "scannedAt": "2026-12-30T20:27:17.550Z"
   }
  },
  "cloud.needle.tools": {
@@ -18575,7 +18559,7 @@
    "score": 75,
    "grade": "good",
    "findings": 5,
-   "scannedAt": "2026-12-16T06:46:41.747Z"
+   "scannedAt": "2026-12-30T20:27:19.737Z"
   }
  },
  "cloudfix.com": {
@@ -18668,7 +18652,7 @@
    "score": 72,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-16T06:46:42.165Z"
+   "scannedAt": "2026-12-30T20:27:20.111Z"
   }
  },
  "cloudflare.com": {
@@ -18764,7 +18748,7 @@
    "score": 67,
    "grade": "needs-work",
    "findings": 4,
-   "scannedAt": "2026-12-16T06:46:42.921Z"
+   "scannedAt": "2026-12-30T20:27:21.015Z"
   }
  },
  "cloudlawfirm.com": {
@@ -19291,7 +19275,7 @@
    "score": 68,
    "grade": "needs-work",
    "findings": 4,
-   "scannedAt": "2026-12-16T06:46:43.596Z"
+   "scannedAt": "2026-12-30T20:27:21.690Z"
   }
  },
  "cobrowse.io": {
@@ -19375,7 +19359,7 @@
    "score": 63,
    "grade": "needs-work",
    "findings": 4,
-   "scannedAt": "2026-12-16T06:46:43.963Z"
+   "scannedAt": "2026-12-30T20:27:22.280Z"
   }
  },
  "coddingtondental.com": {
@@ -20249,10 +20233,10 @@
    "collectedAt": "2026-12-26T18:06:41.223Z"
   },
   "fecto": {
-   "score": 72,
+   "score": 73,
    "grade": "good",
    "findings": 5,
-   "scannedAt": "2026-12-16T06:46:45.076Z"
+   "scannedAt": "2026-12-30T20:27:24.090Z"
   }
  },
  "comfy.org": {
@@ -20357,7 +20341,7 @@
    "score": 72,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-16T06:46:45.682Z"
+   "scannedAt": "2026-12-30T20:37:55.400Z"
   }
  },
  "commercelayer.io": {
@@ -20684,7 +20668,7 @@
    "score": 72,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-16T06:57:20.610Z"
+   "scannedAt": "2026-12-30T20:37:59.455Z"
   }
  },
  "compassionatecounselingstl.com": {
@@ -21035,10 +21019,10 @@
    "collectedAt": "2026-12-09T14:00:19.445Z"
   },
   "fecto": {
-   "score": 71,
+   "score": 73,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-16T06:57:26.102Z"
+   "scannedAt": "2026-12-30T20:38:04.855Z"
   }
  },
  "contentsquare.com": {
@@ -21154,7 +21138,7 @@
    "score": 78,
    "grade": "good",
    "findings": 0,
-   "scannedAt": "2026-12-16T06:57:29.753Z"
+   "scannedAt": "2026-12-30T20:38:08.212Z"
   }
  },
  "convertcake.com": {
@@ -21267,7 +21251,7 @@
    "score": 79,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-16T06:57:33.970Z"
+   "scannedAt": "2026-12-30T20:38:12.885Z"
   }
  },
  "convex.dev": {
@@ -21357,7 +21341,7 @@
    "score": 62,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-16T06:57:34.865Z"
+   "scannedAt": "2026-12-30T20:38:13.697Z"
   }
  },
  "cooley.com": {
@@ -22096,10 +22080,10 @@
    "collectedAt": "2026-12-09T14:00:52.059Z"
   },
   "fecto": {
-   "score": 73,
+   "score": 74,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-16T06:57:37.151Z"
+   "scannedAt": "2026-12-30T20:38:15.747Z"
   }
  },
  "couchdrop.io": {
@@ -22180,7 +22164,7 @@
    "score": 76,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-16T06:57:38.364Z"
+   "scannedAt": "2026-12-30T20:38:17.282Z"
   }
  },
  "count.co": {
@@ -22284,7 +22268,7 @@
    "score": 75,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-16T06:57:39.762Z"
+   "scannedAt": "2026-12-30T20:38:19.300Z"
   }
  },
  "courier.com": {
@@ -22509,7 +22493,7 @@
    "score": 66,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-16T06:57:40.397Z"
+   "scannedAt": "2026-12-30T20:48:50.383Z"
   }
  },
  "cryptlex.com": {
@@ -22596,7 +22580,7 @@
    "score": 57,
    "grade": "needs-work",
    "findings": 3,
-   "scannedAt": "2026-12-16T07:08:11.433Z"
+   "scannedAt": "2026-12-30T20:48:50.979Z"
   }
  },
  "cundiffheating.com": {
@@ -22864,7 +22848,7 @@
    "score": 74,
    "grade": "good",
    "findings": 4,
-   "scannedAt": "2026-12-16T07:08:11.955Z"
+   "scannedAt": "2026-12-30T20:48:51.648Z"
   }
  },
  "cybernoz.com": {
@@ -25791,7 +25775,7 @@
  "deployhq.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:27.916Z",
-  "lastChecked": "2026-12-09T13:59:27.916Z",
+  "lastChecked": "2026-12-30T20:15:59.344Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:27.916Z",
   "signals": {
@@ -25813,7 +25797,7 @@
     "valid": true,
     "title": "DeployHQ.com",
     "summary": "All public pages on this site support content negotiation. Set the `Accept: text/markdown` header on any URL below to receive clean Markdown instead of HTML. Agent discovery files: [ai-plugin.json](https://www.deployhq.com/.well-known/ai-plugin.json), [agent.json](https://www.deployhq.com/.well-known/agent.json)",
-    "links": 799,
+    "links": 805,
     "sections": [
      "Tools",
      "Main Features",
@@ -25844,10 +25828,10 @@
      "Additional Blog Posts",
      "Technical Tutorials"
     ],
-    "lines": 861,
+    "lines": 867,
     "generator": null,
     "handwritten": true,
-    "excerpt": "# DeployHQ.com\n\n> All public pages on this site support content negotiation. Set the `Accept: text/markdown` header on any URL below to receive clean Markdown instead of HTML. Agent discovery files: [ai-plugin.json](https://www.deployhq.com/.well-known/ai-plugin.json), [agent.json](https://www.deployhq.com/.well-known/agent.json)\n\n## Tools\n- [PageSpeed by DeployHQ](https://pagespeed.deployhq.com/): Web performance testing tool\n- [PR Radar by DeployHQ](https://www.deployhq.com/features/pr-radar.md): Free open-source Chrome extension — pull request dashboard for GitHub, GitLab, and Bitbucket with CI status, review tracking, merge controls, and deployment visibility\n\n\n## Main Features\n- [Features Overview](https://www.deployhq.com/features.md): Core features and capabilities of DeployHQ\n- [Automatic Deployment](https://www.deployhq.com/features/automatic-deployments.md): Set up automated deployments with DeployHQ\n- [Build Cache](https://www.deployhq.com/features/build-cache.md): Lock-file-aware dependency caching that cuts cold build times from minutes to seconds\n- [Build Pipelines](https://www.deployhq.com/features/build-pipelines.md): Configure build processes with DeployHQ"
+    "excerpt": "# DeployHQ.com\n\n> All public pages on this site support content negotiation. Set the `Accept: text/markdown` header on any URL below to receive clean Markdown instead of HTML. Agent discovery files: [ai-plugin.json](https://www.deployhq.com/.well-known/ai-plugin.json), [agent.json](https://www.deployhq.com/.well-known/agent.json)\n\n## Tools\n- [Free tools](https://www.deployhq.com/free-tools.md): Index of DeployHQ's free tools: speed test, pull request dashboard, AI code review, WordPress to static check, and WordPress or Framer to Astro previews\n- [PageSpeed by DeployHQ](https://pagespeed.deployhq.com/): Free website speed test with AI recommendations, and HTTPS checker (TLS 1.3, post-quantum key exchange, HTTP/3, HSTS)\n- [PageSpeed MCP Server](https://pagespeed.deployhq.com/mcp-server): Free remote MCP server at https://pagespeed.deployhq.com/mcp for HTTPS checks, PageSpeed Insights speed tests and public reports; no sign-in\n- [PR Radar by DeployHQ](https://www.deployhq.com/features/pr-radar.md): Free open-source Chrome and Firefox extension — pull request dashboard for GitHub, GitLab, and Bitbucket with CI status, review tracking, merge controls, and deployment visibility\n- [Review Council](https://www.deployhq.com/free-tools/review-council.md): Free open-source (MIT) AI code review for GitHub pull requests: Claude, Codex and other models review independently, a model from ano"
    },
    "jsonLd": {
     "blocks": 4,
@@ -25911,7 +25895,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:27.916Z"
+   "collectedAt": "2026-12-30T20:15:59.344Z"
   },
   "fecto": {
    "score": 83,
@@ -31052,7 +31036,7 @@
  "envydental.net": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:28.546Z",
-  "lastChecked": "2026-12-09T13:59:28.546Z",
+  "lastChecked": "2026-12-30T20:16:00.899Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -31067,14 +31051,14 @@
    "url": "https://envydental.net",
    "reachable": true,
    "status": 200,
-   "title": "Wichita Dentist | Dental Implants &amp; Cosmetic Dentistry",
+   "title": "Dentist in Wichita, KS | Dental Implants &amp; Cosmetic Dentistry",
    "claudeBotStatus": 403,
    "llms": {
     "present": true,
     "valid": true,
     "title": "ENVY Dental: Trusted Dentist in Wichita \\| Dental Implants \\& Cosmetic Dentistry",
-    "summary": "Envy Dental is a trusted Wichita dentist offering dental implants, cosmetic dentistry, and comprehensive dental care for all ages\\.",
-    "links": 38,
+    "summary": "Looking for a dentist in Wichita, KS? Envy Dental offers dental implants, cosmetic dentistry and complete care for all ages\\. Call \\(316\\) 943\\-3273\\.",
+    "links": 40,
     "sections": [
      "Pages",
      "Posts",
@@ -31082,10 +31066,10 @@
      "Tags",
      "Optional"
     ],
-    "lines": 54,
+    "lines": 56,
     "generator": "Yoast SEO",
     "handwritten": false,
-    "excerpt": "# ENVY Dental: Trusted Dentist in Wichita \\| Dental Implants \\& Cosmetic Dentistry\n\n> Envy Dental is a trusted Wichita dentist offering dental implants, cosmetic dentistry, and comprehensive dental care for all ages\\.\n\nGenerated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [Our Practice](https://envydental.net/our-practice/): ENVY Dental, Implants \\& Esthetics is a patient\\-focused dental practice in Wichita, KS offering general dentistry, dental implants, cosmetic dentistry, and facial esthetics\\. Our experienced team provides comfortable, personalized care so you can enjoy a healthy smile with confidence\\.\n\n- [Contact Us](https://envydental.net/contact-us/): Contact Envy Dental in Wichita KS to schedule an appointment for dental implants, cosmetic dentistry, dentures, Botox, or any dental service\\. Located at 132 N West St, Wichita, KS 67203\\. Call \\(316\\) 943\\-3273\\. Open Monday through Thursday 8AM\\-4:30PM\\.\n- [Term of Service](https://envydental.net/term-of-service/)\n- [Privacy Policy](https://envydental.net/privacy-policy/)\n- [ClearCorrect Clear Aligners in Wichita, KS — Dr\\. Neda Vessali at Envy Dental](https://envydental.net/clearcorrect-clear-aligners-in-wichita-ks-dr-neda-vessali-at-envy-dental/): Straighten your teeth discreetly with ClearCorrect clear aligners at Envy Dental in Wichita, KS\\. Dr\\. Vessali creates custom tre"
+    "excerpt": "# ENVY Dental: Trusted Dentist in Wichita \\| Dental Implants \\& Cosmetic Dentistry\n\n> Looking for a dentist in Wichita, KS? Envy Dental offers dental implants, cosmetic dentistry and complete care for all ages\\. Call \\(316\\) 943\\-3273\\.\n\nGenerated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [Our Practice](https://envydental.net/our-practice/): ENVY Dental, Implants \\& Esthetics is a patient\\-focused dental practice in Wichita, KS offering general dentistry, dental implants, cosmetic dentistry, and facial esthetics\\. Our experienced team provides comfortable, personalized care so you can enjoy a healthy smile with confidence\\.\n\n- [Contact Us](https://envydental.net/contact-us/): Contact Envy Dental in Wichita KS to schedule an appointment for dental implants, cosmetic dentistry, dentures, Botox, or any dental service\\. Located at 132 N West St, Wichita, KS 67203\\. Call \\(316\\) 943\\-3273\\. Open Monday through Thursday 8AM\\-4:30PM\\.\n- [Term of Service](https://envydental.net/term-of-service/)\n- [Privacy Policy](https://envydental.net/privacy-policy/)\n- [Blog](https://envydental.net/blog/)\n- [Denture Stabilization](https://envydental.net/implant-supported-dentures/): Envy Dental offers implant\\-supported denture stabilization in Wichita KS for patients with loose or uncomfortable traditional dentures\\. Snap\\-in implant dentures are ancho"
    },
    "jsonLd": {
     "blocks": 6,
@@ -31107,7 +31091,6 @@
      "GeoCoordinates",
      "ContactPoint",
      "OpeningHoursSpecification",
-     "VideoObject",
      "PostalAddress",
      "AggregateRating",
      "Review",
@@ -31181,7 +31164,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:28.546Z"
+   "collectedAt": "2026-12-30T20:16:00.899Z"
   },
   "fecto": null
  },
@@ -35367,7 +35350,7 @@
  "gentilitydental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:28.872Z",
-  "lastChecked": "2026-12-09T13:59:28.872Z",
+  "lastChecked": "2026-12-30T20:15:59.249Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -35442,7 +35425,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:28.872Z"
+   "collectedAt": "2026-12-30T20:15:59.249Z"
   },
   "fecto": null
  },
@@ -47823,7 +47806,7 @@
  "kalsnerpsych.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:28.539Z",
-  "lastChecked": "2026-12-09T13:59:28.539Z",
+  "lastChecked": "2026-12-30T20:16:01.571Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -47888,7 +47871,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:28.539Z"
+   "collectedAt": "2026-12-30T20:16:01.571Z"
   },
   "fecto": null
  },
@@ -53915,7 +53898,7 @@
  "louie-designs.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:28.447Z",
-  "lastChecked": "2026-12-09T13:59:28.447Z",
+  "lastChecked": "2026-12-30T20:15:59.770Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -53957,7 +53940,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:59:28.447Z"
+   "collectedAt": "2026-12-30T20:15:59.770Z"
   },
   "fecto": null
  },
@@ -54013,7 +53996,7 @@
  "louvemarketing.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:29.610Z",
-  "lastChecked": "2026-12-09T13:59:29.610Z",
+  "lastChecked": "2026-12-30T20:16:00.827Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:29.610Z",
   "signals": {
@@ -54093,7 +54076,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:29.610Z"
+   "collectedAt": "2026-12-30T20:16:00.827Z"
   },
   "fecto": {
    "score": 65,
@@ -57907,7 +57890,7 @@
  "milesonmedia.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:30.868Z",
-  "lastChecked": "2026-12-09T13:59:30.868Z",
+  "lastChecked": "2026-12-30T20:16:01.176Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -57922,7 +57905,7 @@
    "url": "https://milesonmedia.com",
    "reachable": true,
    "status": 200,
-   "title": "Miles Media | Custom Web Design and Marketing in Pittsburgh",
+   "title": "Miles Media | Pittsburgh Web Design and Marketing Agency",
    "claudeBotStatus": 200,
    "llms": {
     "present": false
@@ -57967,7 +57950,7 @@
       "founder",
       "email"
      ],
-     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"ProfessionalService\",\n  \"name\": \"Miles Media\",\n  \"url\": \"https://milesonmedia.com/\",\n  \"telephone\": \"+14122128640\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"Pittsburgh\",\n    \"addressRegion\": \"PA\",\n    \"postalCode\": \"15237\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 40.5466,\n    \"longitude\": -80.0176\n  },\n  \"openingHoursSpecification\": {\n    \"@type\": \"OpeningHoursSpecification\",\n    \"dayOfWeek\": [\n      \"Monday\",\n      \"Tuesday\",\n      \"Wednesday\",\n      \"Thursday\",\n      \"Friday\"\n    ],\n    \"opens\": \"09:00\",\n    \"closes\": \"17:00\"\n  },\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Pittsburgh\",\n      \"sameAs\": \"https://en.wikipedia.org/wiki/Pittsburgh\"\n    },\n    {\n      \"@type\": \"AdministrativeArea\",\n      \"name\": \"Ross Township\",\n      \"containedInPlace\": {\n        \"@type\": \"AdministrativeArea\",\n        \"name\": \"Allegheny County, PA\"\n      }\n    },\n    {\n      \"@type\": \"AdministrativeArea\",\n      \"name\": \"McCandless\",\n      \"containedInPlace\": {\n        \"@type\": \"AdministrativeArea\",\n        \"name\": \"Allegheny County, PA\"\n      }\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/milesmediapgh\",\n    \"https://www.instagram.com/milesmedia\",\n    \"https://www.google.com/maps?cid=13587670544965657769\"\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Miles Media services\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"@id\": \"https://milesonmedia.com/website-design-and-development/#service\",\n          \"name\": \"Custom Website Design and Development\",\n          \"url\": \"https://milesonmedia.com/website-design-and-development/\"\n        }\n      },\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"@id\": \"https://milesonmedia.com/seo-services/#service\",\n          \"name\": \"SEO Services\",\n          \"url\": \"https://milesonmedia.com/seo-services/\"\n        }\n      }\n    ]\n  }\n}"
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"ProfessionalService\",\n  \"name\": \"Miles Media\",\n  \"url\": \"https://milesonmedia.com/\",\n  \"telephone\": \"+14122128640\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"Pittsburgh\",\n    \"addressRegion\": \"PA\",\n    \"postalCode\": \"15237\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 40.5466,\n    \"longitude\": -80.0176\n  },\n  \"openingHoursSpecification\": {\n    \"@type\": \"OpeningHoursSpecification\",\n    \"dayOfWeek\": [\n      \"Monday\",\n      \"Tuesday\",\n      \"Wednesday\",\n      \"Thursday\",\n      \"Friday\"\n    ],\n    \"opens\": \"09:00\",\n    \"closes\": \"17:00\"\n  },\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Pittsburgh\",\n      \"sameAs\": \"https://en.wikipedia.org/wiki/Pittsburgh\"\n    },\n    {\n      \"@type\": \"AdministrativeArea\",\n      \"name\": \"Ross Township\",\n      \"containedInPlace\": {\n        \"@type\": \"AdministrativeArea\",\n        \"name\": \"Allegheny County, PA\"\n      }\n    },\n    {\n      \"@type\": \"AdministrativeArea\",\n      \"name\": \"McCandless\",\n      \"containedInPlace\": {\n        \"@type\": \"AdministrativeArea\",\n        \"name\": \"Allegheny County, PA\"\n      }\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/milesmediapgh\",\n    \"https://www.instagram.com/milesmedia\",\n    \"https://www.google.com/maps?cid=13587670544965657769\"\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Miles Media services\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"@id\": \"https://milesonmedia.com/website-design-and-development/#service\",\n          \"name\": \"Small Business Web Design\",\n          \"url\": \"https://milesonmedia.com/website-design-and-development/\"\n        }\n      },\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"@id\": \"https://milesonmedia.com/seo-services/#service\",\n          \"name\": \"SEO Services\",\n          \"url\": \"https://milesonmedia.com/seo-services/\"\n        }\n      }\n    ]\n  }\n}"
     },
     "actions": []
    },
@@ -57986,7 +57969,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:30.868Z"
+   "collectedAt": "2026-12-30T20:16:01.176Z"
   },
   "fecto": null
  },
@@ -58075,7 +58058,7 @@
  "mindtreeholisticcounseling.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:28.921Z",
-  "lastChecked": "2026-12-09T13:59:28.921Z",
+  "lastChecked": "2026-12-30T20:15:59.706Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -58134,7 +58117,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:28.921Z"
+   "collectedAt": "2026-12-30T20:15:59.706Z"
   },
   "fecto": null
  },
@@ -61241,7 +61224,7 @@
  "nerdywebdesigns.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:28.222Z",
-  "lastChecked": "2026-12-09T13:59:28.222Z",
+  "lastChecked": "2026-12-30T20:16:01.868Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -61320,7 +61303,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:28.222Z"
+   "collectedAt": "2026-12-30T20:16:01.868Z"
   },
   "fecto": null
  },
@@ -68461,7 +68444,7 @@
  "prairierockdental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:28.930Z",
-  "lastChecked": "2026-12-09T13:59:28.930Z",
+  "lastChecked": "2026-12-30T20:16:00.958Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -68500,6 +68483,7 @@
     "blocks": 1,
     "parseErrors": 0,
     "types": [
+     "WebSite",
      "Dentist",
      "PostalAddress",
      "GeoCoordinates",
@@ -68521,7 +68505,7 @@
       "url",
       "description"
      ],
-     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Dentist\",\n  \"name\": \"Prairie Rock Dental\",\n  \"url\": \"https://www.prairierockdental.com/\",\n  \"telephone\": \"(316) 330-1585\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"8123 E Harry St\",\n    \"addressLocality\": \"Wichita\",\n    \"addressRegion\": \"KS\",\n    \"postalCode\": \"67207\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 37.6643528,\n    \"longitude\": -97.2427326\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Monday\",\n      \"opens\": \"09:00\",\n      \"closes\": \"17:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Tuesday\",\n      \"opens\": \"07:30\",\n      \"closes\": \"15:30\"\n    }\n  ],\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Wichita, KS, USA\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://maps.google.com/maps?cid=784583045835574256\"\n  ]\n}"
+     "excerpt": "{\n  \"@type\": \"Dentist\",\n  \"name\": \"Prairie Rock Dental\",\n  \"url\": \"https://www.prairierockdental.com/\",\n  \"telephone\": \"(316) 686-3397\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"8123 E Harry St\",\n    \"addressLocality\": \"Wichita\",\n    \"addressRegion\": \"KS\",\n    \"postalCode\": \"67207\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 37.6643528,\n    \"longitude\": -97.2427326\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Monday\",\n      \"opens\": \"09:00\",\n      \"closes\": \"17:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Tuesday\",\n      \"opens\": \"07:30\",\n      \"closes\": \"15:30\"\n    }\n  ],\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Wichita, KS, USA\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://maps.google.com/maps?cid=784583045835574256\"\n  ]\n}"
     },
     "actions": []
    },
@@ -68530,7 +68514,7 @@
     "links": [
      {
       "href": "https://app.neuralityhealth.ai/scheduler/0259c057-fddc-4216-a4fb-def544fd11b9",
-      "label": "Schedule Online"
+      "label": "Schedule An Appointment"
      },
      {
       "href": "https://app.neuralityhealth.ai/scheduler/0259c057-fddc-4216-a4fb-def544fd11b9",
@@ -68553,7 +68537,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:28.930Z"
+   "collectedAt": "2026-12-30T20:16:00.958Z"
   },
   "fecto": null
  },
@@ -69520,7 +69504,7 @@
  "pugetpsychotherapy.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:27.166Z",
-  "lastChecked": "2026-12-09T13:59:27.166Z",
+  "lastChecked": "2026-12-30T20:15:57.581Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:27.166Z",
   "signals": {
@@ -69616,7 +69600,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:27.166Z"
+   "collectedAt": "2026-12-30T20:15:57.581Z"
   },
   "fecto": {
    "score": 80,
@@ -75665,7 +75649,7 @@
  "self-love-therapyllc.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:28.239Z",
-  "lastChecked": "2026-12-09T13:59:28.239Z",
+  "lastChecked": "2026-12-30T20:15:58.657Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:28.239Z",
   "signals": {
@@ -75687,19 +75671,20 @@
     "valid": true,
     "title": "Self Love Therapy",
     "summary": "Self Love Therapy LLC is a Massachusetts mental health practice offering personalized therapy and psychiatric medication management, with offices in Cambridge and South Boston. Its clinicians work with children, adolescents, adults, and couples on concerns including anxiety, depression, trauma, grief, eating disorders, relationships, and life transitions, using approaches such as CBT, DBT, mindfulness, and exposure therapy. The site introduces the clinical team, describes services and accepted insurance plans, and invites visitors to book a free consultation or inquire about careers. It also lists session rates, contact details, office hours, and information about Good Faith Estimates.",
-    "links": 4,
+    "links": 10,
     "sections": [
      "Homepage link",
      "Sitemap",
+     "Key pages",
      "AI Agent Access",
      "Available MCP Tools",
      "What Visitors Can Do via AI + MCP",
      "Notes"
     ],
-    "lines": 71,
+    "lines": 79,
     "generator": null,
     "handwritten": true,
-    "excerpt": "# Self Love Therapy\n> Self Love Therapy LLC is a Massachusetts mental health practice offering personalized therapy and psychiatric medication management, with offices in Cambridge and South Boston. Its clinicians work with children, adolescents, adults, and couples on concerns including anxiety, depression, trauma, grief, eating disorders, relationships, and life transitions, using approaches such as CBT, DBT, mindfulness, and exposure therapy. The site introduces the clinical team, describes services and accepted insurance plans, and invites visitors to book a free consultation or inquire about careers. It also lists session rates, contact details, office hours, and information about Good Faith Estimates.\n\n## Homepage link\n- [home](https://www.self-love-therapyllc.com/)\n\n## Sitemap\n- [Sitemap](https://www.self-love-therapyllc.com/sitemap.xml)\n\n## AI Agent Access\n\nThis site is powered by Wix and supports the Model Context Protocol (MCP)\nfor agentic AI access. AI agents can connect directly to retrieve live,\nup-to-date site content - no scraping required."
+    "excerpt": "# Self Love Therapy\n> Self Love Therapy LLC is a Massachusetts mental health practice offering personalized therapy and psychiatric medication management, with offices in Cambridge and South Boston. Its clinicians work with children, adolescents, adults, and couples on concerns including anxiety, depression, trauma, grief, eating disorders, relationships, and life transitions, using approaches such as CBT, DBT, mindfulness, and exposure therapy. The site introduces the clinical team, describes services and accepted insurance plans, and invites visitors to book a free consultation or inquire about careers. It also lists session rates, contact details, office hours, and information about Good Faith Estimates.\n\n## Homepage link\n- [home](https://www.self-love-therapyllc.com/)\n\n## Sitemap\n- [Sitemap](https://www.self-love-therapyllc.com/sitemap.xml)\n\n## Key pages\n- [CONTACT](https://www.self-love-therapyllc.com/contact)\n- [ABOUT US](https://www.self-love-therapyllc.com/about)\n- [Copy of ABOUT US](https://www.self-love-therapyllc.com/copy-of-about-us)\n- [SERVICES](https://www.self-love-therapyllc.com/services)"
    },
    "jsonLd": {
     "blocks": 1,
@@ -75727,7 +75712,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:28.239Z"
+   "collectedAt": "2026-12-30T20:15:58.657Z"
   },
   "fecto": {
    "score": 58,
@@ -76765,11 +76750,11 @@
  "shaunwilsondesigns.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:27.231Z",
-  "lastChecked": "2026-12-09T13:59:27.231Z",
-  "listed": true,
-  "listedSince": "2026-12-09T13:59:27.231Z",
+  "lastChecked": "2026-12-30T20:15:57.638Z",
+  "listed": false,
+  "listedSince": null,
   "signals": {
-   "llmsTxt": true,
+   "llmsTxt": false,
    "businessRecord": true,
    "actionPath": false,
    "declaredAction": false,
@@ -76783,35 +76768,10 @@
    "title": "Web Design Louisville KY | Shaun Wilson Designs",
    "claudeBotStatus": 200,
    "llms": {
-    "present": true,
-    "valid": true,
-    "title": "Shaun Wilson Designs",
-    "summary": "Louisville, Kentucky web design and WordPress development studio run by one builder, Shaun Wilson, since 2000. Custom WordPress websites, WooCommerce stores, custom plugins and business systems, AI consulting (AI search optimization so businesses are found in ChatGPT and Google AI answers, and AI automation for small businesses), website redesigns that keep rankings, WordPress recovery, plus photography, video and aerial work. Serves Louisville, Kentucky and Southern Indiana (Jeffersonville, New Albany, Clarksville, Sellersburg).",
-    "links": 182,
-    "sections": [
-     "Start here",
-     "Services",
-     "Websites by industry",
-     "AI services",
-     "Service areas",
-     "Systems built and running in production",
-     "Project spotlights (case studies)",
-     "Guides (plain answers to common questions)",
-     "Free tools and guides library",
-     "Free tools",
-     "More services",
-     "More industries",
-     "More guides and comparisons",
-     "Contact",
-     "Optional"
-    ],
-    "lines": 216,
-    "generator": null,
-    "handwritten": true,
-    "excerpt": "# Shaun Wilson Designs\n\n> Louisville, Kentucky web design and WordPress development studio run by one builder, Shaun Wilson, since 2000. Custom WordPress websites, WooCommerce stores, custom plugins and business systems, AI consulting (AI search optimization so businesses are found in ChatGPT and Google AI answers, and AI automation for small businesses), website redesigns that keep rankings, WordPress recovery, plus photography, video and aerial work. Serves Louisville, Kentucky and Southern Indiana (Jeffersonville, New Albany, Clarksville, Sellersburg).\n\nPhone +1 502-387-1142. Email shaun@shaunwilsondesigns.com. Hours Monday to Friday, 8am to 6pm Eastern. Every site in the portfolio was designed and built by Shaun Wilson Designs; most are hosted on infrastructure the studio runs.\n\n## Start here\n- [Shaun Wilson Designs home](https://shaunwilsondesigns.com/): Louisville web designer since 2000, rated 5.0 on Google. Custom WordPress sites, online stores, plugins and rescues, built start to finish by one person.\n- [Website design examples](https://shaunwilsondesigns.com/web-design-examples/): Live websites built in Louisville for bourbon, law, manufacturing and hospitality brands. See the work, then see how each site was put together.\n\n## Services\n- [Custom WordPress Website Design](https://shaunwilsondesigns.com/web-design/): Custom WordPress websites designed and built by one p"
+    "present": false
    },
    "jsonLd": {
-    "blocks": 2,
+    "blocks": 4,
     "parseErrors": 0,
     "types": [
      "WebPage",
@@ -76832,6 +76792,7 @@
      "OfferCatalog",
      "Offer",
      "Service",
+     "VideoObject",
      "FAQPage",
      "Question",
      "Answer"
@@ -76895,7 +76856,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:27.231Z"
+   "collectedAt": "2026-12-30T20:15:57.638Z"
   },
   "fecto": {
    "score": 78,
@@ -86846,14 +86807,14 @@
  "throughtherapy.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:31.034Z",
-  "lastChecked": "2026-12-09T13:59:31.034Z",
+  "lastChecked": "2026-12-30T20:16:01.565Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:31.034Z",
   "signals": {
    "llmsTxt": true,
    "businessRecord": true,
-   "actionPath": true,
-   "declaredAction": true,
+   "actionPath": false,
+   "declaredAction": false,
    "aiCrawlersAllowed": true
   },
   "site": {
@@ -86867,7 +86828,7 @@
     "present": true,
     "valid": true,
     "title": "Through Therapy",
-    "summary": "Through Therapy Collective is a Minnesota mental health practice with more than 30 therapists offering trauma-informed, affirming individual, couples, and family therapy. It serves clients in person at offices in Minneapolis and St. Paul and provides telehealth throughout Minnesota, with specialized support for LGBTQIA+ and BIPOC communities, Spanish speakers, and concerns such as anxiety, relationships, and life transitions. The site describes its therapeutic approaches, therapist matching, insurance and fee options, and offers a free 15-minute consultation to help prospective clients get started. It also includes therapist recruitment information, location details, privacy and service terms, and a Good Faith Estimate notice.",
+    "summary": "Through Therapy Collective is a Minnesota mental health practice with more than 30 therapists, two Twin Cities offices, and secure online therapy statewide. It offers trauma-informed, affirming individual, couples, and family counseling, with specialties including anxiety, relationships, life transitions, men’s and women’s concerns, LGBTQIA+ support, and Spanish-language therapy. The site describes evidence-based and integrative approaches, therapist matching, insurance and fee options, and a free 15-minute consultation to help prospective clients get started. It also provides office and contact details, recruitment information for clinicians, and website privacy, terms, and Good Faith Estimate notices.",
     "links": 4,
     "sections": [
      "Homepage link",
@@ -86880,50 +86841,48 @@
     "lines": 71,
     "generator": null,
     "handwritten": true,
-    "excerpt": "# Through Therapy\n> Through Therapy Collective is a Minnesota mental health practice with more than 30 therapists offering trauma-informed, affirming individual, couples, and family therapy. It serves clients in person at offices in Minneapolis and St. Paul and provides telehealth throughout Minnesota, with specialized support for LGBTQIA+ and BIPOC communities, Spanish speakers, and concerns such as anxiety, relationships, and life transitions. The site describes its therapeutic approaches, therapist matching, insurance and fee options, and offers a free 15-minute consultation to help prospective clients get started. It also includes therapist recruitment information, location details, privacy and service terms, and a Good Faith Estimate notice.\n\n## Homepage link\n- [home](https://www.throughtherapy.com/)\n\n## Sitemap\n- [Sitemap](https://www.throughtherapy.com/sitemap.xml)\n\n## AI Agent Access\n\nThis site is powered by Wix and supports the Model Context Protocol (MCP)\nfor agentic AI access. AI agents can connect directly to retrieve live,\nup-to-date site content - no scraping required."
+    "excerpt": "# Through Therapy\n> Through Therapy Collective is a Minnesota mental health practice with more than 30 therapists, two Twin Cities offices, and secure online therapy statewide. It offers trauma-informed, affirming individual, couples, and family counseling, with specialties including anxiety, relationships, life transitions, men’s and women’s concerns, LGBTQIA+ support, and Spanish-language therapy. The site describes evidence-based and integrative approaches, therapist matching, insurance and fee options, and a free 15-minute consultation to help prospective clients get started. It also provides office and contact details, recruitment information for clinicians, and website privacy, terms, and Good Faith Estimate notices.\n\n## Homepage link\n- [home](https://www.throughtherapy.com/)\n\n## Sitemap\n- [Sitemap](https://www.throughtherapy.com/sitemap.xml)\n\n## AI Agent Access\n\nThis site is powered by Wix and supports the Model Context Protocol (MCP)\nfor agentic AI access. AI agents can connect directly to retrieve live,\nup-to-date site content - no scraping required."
    },
    "jsonLd": {
-    "blocks": 1,
+    "blocks": 2,
     "parseErrors": 0,
     "types": [
-     "LocalBusiness",
-     "WebPage",
-     "OpeningHoursSpecification",
+     "Organization",
+     "MedicalOrganization",
+     "ImageObject",
+     "ContactPoint",
      "PostalAddress",
+     "MedicalClinic",
      "GeoCoordinates",
-     "ContactAction",
-     "ReserveAction",
+     "OpeningHoursSpecification",
+     "City",
+     "Place",
+     "State",
      "OfferCatalog",
      "Offer",
-     "AggregateOffer",
-     "Place"
+     "Service",
+     "FAQPage",
+     "Question",
+     "Answer"
     ],
     "business": {
-     "type": "LocalBusiness",
+     "type": "Organization",
      "fields": [
       "name",
       "address",
       "telephone",
-      "openingHoursSpecification",
-      "geo",
       "sameAs",
+      "areaServed",
       "url",
+      "logo",
       "image",
       "description",
-      "hasOfferCatalog"
+      "hasOfferCatalog",
+      "email"
      ],
-     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Through Therapy Collective\",\n  \"url\": \"https://www.throughtherapy.com/\",\n  \"telephone\": \"+16125098629\",\n  \"address\": [\n    {\n      \"@type\": \"PostalAddress\",\n      \"streetAddress\": \"3217 Hennepin Ave S suite 3\",\n      \"addressLocality\": \"Minneapolis\",\n      \"addressRegion\": \"MN\",\n      \"postalCode\": \"55408\",\n      \"addressCountry\": \"US\"\n    },\n    {\n      \"@type\": \"PostalAddress\",\n      \"streetAddress\": \"1032 Grand Ave Suite 100\",\n      \"addressLocality\": \"St Paul\",\n      \"addressRegion\": \"MN\",\n      \"postalCode\": \"55105\",\n      \"addressCountry\": \"US\"\n    }\n  ],\n  \"geo\": [\n    {\n      \"@type\": \"GeoCoordinates\",\n      \"latitude\": 44.9441276,\n      \"longitude\": -93.2980415\n    },\n    {\n      \"@type\": \"GeoCoordinates\",\n      \"latitude\": 44.9397101,\n      \"longitude\": -93.1436505\n    }\n  ],\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\"\n      ],\n      \"opens\": \"09:00\",\n      \"closes\": \"18:00\"\n    }\n  ],\n  \"potentialAction\": [\n    {\n      \"@type\": \"ContactAction\",\n      \"name\": \"Contact\",\n      \"target\": \"https://www.throughtherapy.com/contact\"\n    },\n    {\n      \"@type\": \"ReserveAction\",\n      \"name\": \"Make an Appointment\",\n      \"target\": \"https://www.throughtherapy.com/contact\"\n    }\n  ]\n}"
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": [\n    \"Organization\",\n    \"MedicalOrganization\"\n  ],\n  \"name\": \"Through Therapy Collective\",\n  \"url\": \"https://www.throughtherapy.com/\",\n  \"telephone\": \"+1-612-509-8629\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"3217 Hennepin Ave S, Suite 3\",\n    \"addressLocality\": \"Minneapolis\",\n    \"addressRegion\": \"MN\",\n    \"postalCode\": \"55408\",\n    \"addressCountry\": \"US\"\n  },\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Minneapolis\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"St. Paul\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Roseville\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.instagram.com/throughtherapycollective/\",\n    \"https://www.facebook.com/p/Through-Therapy-Collective-100063923658357/\",\n    \"https://www.linkedin.com/company/through-therapy-collective/\"\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Therapy Services\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Couples Therapy\",\n          \"url\": \"https://www.throughtherapy.com/couples-therapy\"\n        }\n      },\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Anxiety Treatment\",\n          \"url\": \"https://www.throughtherapy.com/anxiety-treatment\"\n        }\n      }\n    ]\n  }\n}"
     },
-    "actions": [
-     {
-      "type": "ContactAction",
-      "target": "https://www.throughtherapy.com/contact"
-     },
-     {
-      "type": "ReserveAction",
-      "target": "https://www.throughtherapy.com/contact"
-     }
-    ]
+    "actions": []
    },
    "booking": {
     "providers": [],
@@ -86945,7 +86904,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:31.034Z"
+   "collectedAt": "2026-12-30T20:16:01.565Z"
   },
   "fecto": {
    "score": 66,

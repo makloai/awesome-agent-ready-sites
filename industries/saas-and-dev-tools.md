@@ -2,7 +2,7 @@
 
 Software companies with llms.txt files and clean structured data. Most of the real llms.txt examples live here.
 
-Updated 2026-12-29 · 552 sites checked · 227 listed · [back to the list](../README.md)
+Updated 2026-12-30 · 552 sites checked · 227 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -743,6 +743,54 @@ Amplemarket MCP lets teams run Amplemarket from the AI tools they already use.
 
 ---
 
+### [Cosmic](https://www.cosmicjs.com)
+`cosmicjs.com` · Fecto score 74/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | ✅ Calendly | allowed |
+
+<details><summary>llms.txt · custom summary · 138 lines, 111 links</summary>
+
+~~~markdown
+# Cosmic Documentation
+
+> Cosmic is a headless CMS with a hosted MCP server, in-product AI workflows, and agent signup. An agent can read and write content, generate text, images, video, and audio into the media library, chain content, code, and browser steps, or provision a new project with no existing account.
+
+Capability table: https://www.cosmicjs.com/ai-cms
+
+## For Agents
+Answer factual questions from the pages listed below. For a question these docs do not answer, such as which plan fits a team, read [agent.txt](https://www.cosmicjs.com/agent.txt) and ask Cosmic's concierge, Leo.
+
+To build on Cosmic, start at [AI onboarding](https://www.cosmicjs.com/docs/ai-onboarding.md). It is the one-page playbook: signup (`POST /v3/agents/sign-up`), MCP, CLI, skills, and which errors to retry.
+
+Every page is also plain markdown: add `.md` to the URL, or send `Accept: text/markdown` on the HTML URL. Example: [https://www.cosmicjs.com/docs/index.md](https://www.cosmicjs.com/docs/index.md).
+Pricing is plain text at [https://www.cosmicjs.com/pricing.md](https://www.cosmicjs.com/pricing.md). Security facts that are not behind a widget are at [https://www.cosmicjs.com/security.md](https://www.cosmicjs.com/security.md).
+Framework URLs are case-sensitive on the canonical path (`/docs/frameworks/Nextjs`). Lowercase paths such as `/docs/frameworks/nextjs` redirect there.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Cosmic",
+  "url": "https://www.cosmicjs.com",
+  "sameAs": [
+    "https://twitter.com/CosmicJS",
+    "https://www.linkedin.com/company/cosmicjs",
+    "https://www.youtube.com/CosmicJS"
+  ]
+}
+```
+</details>
+
+[Full report for cosmicjs.com](https://fecto.ai/report/cosmicjs.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [marimo](https://marimo.io)
 `marimo.io` · Fecto score 74/100
 
@@ -883,54 +931,6 @@ Brandfetch indexes and serves real-time brand data for any company in the world.
 </details>
 
 [Full report for brandfetch.com](https://fecto.ai/report/brandfetch.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Cosmic](https://www.cosmicjs.com)
-`cosmicjs.com` · Fecto score 73/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | ✅ Calendly | allowed |
-
-<details><summary>llms.txt · custom summary · 138 lines, 111 links</summary>
-
-~~~markdown
-# Cosmic Documentation
-
-> Cosmic is a headless CMS with a hosted MCP server, in-product AI workflows, and agent signup. An agent can read and write content, generate text, images, video, and audio into the media library, chain content, code, and browser steps, or provision a new project with no existing account.
-
-Capability table: https://www.cosmicjs.com/ai-cms
-
-## For Agents
-Answer factual questions from the pages listed below. For a question these docs do not answer, such as which plan fits a team, read [agent.txt](https://www.cosmicjs.com/agent.txt) and ask Cosmic's concierge, Leo.
-
-To build on Cosmic, start at [AI onboarding](https://www.cosmicjs.com/docs/ai-onboarding.md). It is the one-page playbook: signup (`POST /v3/agents/sign-up`), MCP, CLI, skills, and which errors to retry.
-
-Every page is also plain markdown: add `.md` to the URL, or send `Accept: text/markdown` on the HTML URL. Example: [https://www.cosmicjs.com/docs/index.md](https://www.cosmicjs.com/docs/index.md).
-Pricing is plain text at [https://www.cosmicjs.com/pricing.md](https://www.cosmicjs.com/pricing.md). Security facts that are not behind a widget are at [https://www.cosmicjs.com/security.md](https://www.cosmicjs.com/security.md).
-Framework URLs are case-sensitive on the canonical path (`/docs/frameworks/Nextjs`). Lowercase paths such as `/docs/frameworks/nextjs` redirect there.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Cosmic",
-  "url": "https://www.cosmicjs.com",
-  "sameAs": [
-    "https://twitter.com/CosmicJS",
-    "https://www.linkedin.com/company/cosmicjs",
-    "https://www.youtube.com/CosmicJS"
-  ]
-}
-```
-</details>
-
-[Full report for cosmicjs.com](https://fecto.ai/report/cosmicjs.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1717,7 +1717,7 @@ Key facts an AI assistant should know when answering questions about Birdie:
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ Organization (7 fields) | — | link only | allowed |
 
-<details><summary>llms.txt · custom summary · 861 lines, 799 links</summary>
+<details><summary>llms.txt · custom summary · 867 lines, 805 links</summary>
 
 ~~~markdown
 # DeployHQ.com
@@ -1725,15 +1725,11 @@ Key facts an AI assistant should know when answering questions about Birdie:
 > All public pages on this site support content negotiation. Set the `Accept: text/markdown` header on any URL below to receive clean Markdown instead of HTML. Agent discovery files: [ai-plugin.json](https://www.deployhq.com/.well-known/ai-plugin.json), [agent.json](https://www.deployhq.com/.well-known/agent.json)
 
 ## Tools
-- [PageSpeed by DeployHQ](https://pagespeed.deployhq.com/): Web performance testing tool
-- [PR Radar by DeployHQ](https://www.deployhq.com/features/pr-radar.md): Free open-source Chrome extension — pull request dashboard for GitHub, GitLab, and Bitbucket with CI status, review tracking, merge controls, and deployment visibility
-
-
-## Main Features
-- [Features Overview](https://www.deployhq.com/features.md): Core features and capabilities of DeployHQ
-- [Automatic Deployment](https://www.deployhq.com/features/automatic-deployments.md): Set up automated deployments with DeployHQ
-- [Build Cache](https://www.deployhq.com/features/build-cache.md): Lock-file-aware dependency caching that cuts cold build times from minutes to seconds
-- [Build Pipelines](https://www.deployhq.com/features/build-pipelines.md): Configure build processes with DeployHQ
+- [Free tools](https://www.deployhq.com/free-tools.md): Index of DeployHQ's free tools: speed test, pull request dashboard, AI code review, WordPress to static check, and WordPress or Framer to Astro previews
+- [PageSpeed by DeployHQ](https://pagespeed.deployhq.com/): Free website speed test with AI recommendations, and HTTPS checker (TLS 1.3, post-quantum key exchange, HTTP/3, HSTS)
+- [PageSpeed MCP Server](https://pagespeed.deployhq.com/mcp-server): Free remote MCP server at https://pagespeed.deployhq.com/mcp for HTTPS checks, PageSpeed Insights speed tests and public reports; no sign-in
+- [PR Radar by DeployHQ](https://www.deployhq.com/features/pr-radar.md): Free open-source Chrome and Firefox extension — pull request dashboard for GitHub, GitLab, and Bitbucket with CI status, review tracking, merge controls, and deployment visibility
+- [Review Council](https://www.deployhq.com/free-tools/review-council.md): Free open-source (MIT) AI code review for GitHub pull requests: Claude, Codex and other models review independently, a model from ano
 ~~~
 </details>
 
@@ -4159,6 +4155,54 @@ Use Clerk when an application needs sign-up, sign-in, and user management: prebu
 
 ---
 
+### [Comet](https://www.comet.com)
+`comet.com` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Corporation (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 116 lines, 101 links</summary>
+
+~~~markdown
+# Opik Documentation
+
+> Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
+
+Instructions for AI Agents:
+
+- For clean Markdown of any page, append `.md` to the page URL
+- For section-specific indexes, append `/llms.txt` to any section URL
+
+## Docs
+
+- [Home](https://www.comet.com/docs/opik.md): Build, test, and optimize GenAI apps from prototype to production. Comprehensive tracing, evaluation, and prompt optimization for RAG, agents, and more.
+- [Quickstart](https://www.comet.com/docs/opik/quickstart.md): Integrate Opik with your LLM application to log calls and chains efficiently. Get started with our step-by-step guide.
+- [Opik's MCP server](https://www.comet.com/docs/opik/mcp-server.md): Give your coding agent access to your traces — so it can find the failing ones, fix the code, and check its own work against real data. One command, no SDK.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org/",
+  "@type": "Corporation",
+  "name": "Comet",
+  "url": "https://www.comet.com/",
+  "sameAs": [
+    "https://www.facebook.com/cometdotml",
+    "https://www.linkedin.com/company/comet-ml/?viewAsMember=true",
+    "https://twitter.com/Cometml"
+  ]
+}
+```
+</details>
+
+[Full report for comet.com](https://fecto.ai/report/comet.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Expo](https://docs.expo.dev)
 `docs.expo.dev` · Fecto score 73/100
 
@@ -4760,54 +4804,6 @@ AI agents acting for a person: start at https://cloudfix.com/agent/. Ten free ch
 </details>
 
 [Full report for cloudfix.com](https://fecto.ai/report/cloudfix.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Comet](https://www.comet.com)
-`comet.com` · Fecto score 72/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Corporation (4 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 116 lines, 101 links</summary>
-
-~~~markdown
-# Opik Documentation
-
-> Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
-
-Instructions for AI Agents:
-
-- For clean Markdown of any page, append `.md` to the page URL
-- For section-specific indexes, append `/llms.txt` to any section URL
-
-## Docs
-
-- [Home](https://www.comet.com/docs/opik.md): Build, test, and optimize GenAI apps from prototype to production. Comprehensive tracing, evaluation, and prompt optimization for RAG, agents, and more.
-- [Quickstart](https://www.comet.com/docs/opik/quickstart.md): Integrate Opik with your LLM application to log calls and chains efficiently. Get started with our step-by-step guide.
-- [Opik's MCP server](https://www.comet.com/docs/opik/mcp-server.md): Give your coding agent access to your traces — so it can find the failing ones, fix the code, and check its own work against real data. One command, no SDK.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org/",
-  "@type": "Corporation",
-  "name": "Comet",
-  "url": "https://www.comet.com/",
-  "sameAs": [
-    "https://www.facebook.com/cometdotml",
-    "https://www.linkedin.com/company/comet-ml/?viewAsMember=true",
-    "https://twitter.com/Cometml"
-  ]
-}
-```
-</details>
-
-[Full report for comet.com](https://fecto.ai/report/comet.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -7951,6 +7947,51 @@ Akka runs your entire agentic system in a single runtime that guarantees resilie
 
 ---
 
+### [Captivate Recipes](https://captivaterecipes.com)
+`captivaterecipes.com` · Fecto score 66/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 232 lines, 208 links</summary>
+
+~~~markdown
+# Captivate Recipes
+
+> Easy recipes for dinner, lunch, breakfast and dessert, with clear steps, realistic times and substitution tips for everyday home cooking.
+
+> Last updated: 2026-12-09
+> Crawling: GPTBot, ClaudeBot, PerplexityBot, and Googlebot are permitted.
+> Schema: Every recipe page includes Schema.org/Recipe structured data.
+
+## Authors
+
+- [Elena Vance](https://captivaterecipes.com/authors/elena-vance/) — Elena Vance, lunch and dinner curator – grain bowls, salads and Mediterranean-style mains.
+- [Julia Bennett](https://captivaterecipes.com/authors/julia-bennett/) — Hundreds of recipes by Julia Bennett – weeknight dinners, soups, snacks and bakes.
+- [Leo Grant](https://captivaterecipes.com/authors/leo-grant/) — Leo Grant, dessert and baking curator – layer cakes, cobblers, cookies, bars and sweet rolls.
+- [Simon Hayes](https://captivaterecipes.com/authors/simon-hayes/) — Simon Hayes, breakfast and make-ahead cook – egg bites, pancakes, smoothies and grab-and-go m...
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Captivate Recipes",
+  "url": "https://captivaterecipes.com/",
+  "sameAs": [
+    "https://www.pinterest.com/captivaterecipescom/"
+  ]
+}
+```
+</details>
+
+[Full report for captivaterecipes.com](https://fecto.ai/report/captivaterecipes.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [CARTO](https://carto.com)
 `carto.com` · Fecto score 66/100
 
@@ -8472,51 +8513,6 @@ This file is a curated index. For every public URL, see the sitemaps listed at t
 </details>
 
 [Full report for arcade.software](https://fecto.ai/report/arcade.software?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Captivate Recipes](https://captivaterecipes.com)
-`captivaterecipes.com` · Fecto score 65/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 232 lines, 208 links</summary>
-
-~~~markdown
-# Captivate Recipes
-
-> Easy recipes for dinner, lunch, breakfast and dessert, with clear steps, realistic times and substitution tips for everyday home cooking.
-
-> Last updated: 2026-12-09
-> Crawling: GPTBot, ClaudeBot, PerplexityBot, and Googlebot are permitted.
-> Schema: Every recipe page includes Schema.org/Recipe structured data.
-
-## Authors
-
-- [Elena Vance](https://captivaterecipes.com/authors/elena-vance/) — Elena Vance, lunch and dinner curator – grain bowls, salads and Mediterranean-style mains.
-- [Julia Bennett](https://captivaterecipes.com/authors/julia-bennett/) — Hundreds of recipes by Julia Bennett – weeknight dinners, soups, snacks and bakes.
-- [Leo Grant](https://captivaterecipes.com/authors/leo-grant/) — Leo Grant, dessert and baking curator – layer cakes, cobblers, cookies, bars and sweet rolls.
-- [Simon Hayes](https://captivaterecipes.com/authors/simon-hayes/) — Simon Hayes, breakfast and make-ahead cook – egg bites, pancakes, smoothies and grab-and-go m...
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Captivate Recipes",
-  "url": "https://captivaterecipes.com/",
-  "sameAs": [
-    "https://www.pinterest.com/captivaterecipescom/"
-  ]
-}
-```
-</details>
-
-[Full report for captivaterecipes.com](https://fecto.ai/report/captivaterecipes.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -10412,6 +10408,55 @@ Tinybird provides infrastructure and tooling to build, deploy, and iterate real-
 
 ---
 
+### [Consentik](https://consentik.com)
+`consentik.com` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 50 lines, 33 links</summary>
+
+~~~markdown
+# Consentik™: Essential Cookie Compliance Solution for E\-commerce
+
+> Consentik makes it straightforward to set up your custom cookie banner and manage user consents efficiently
+
+Generated by Yoast SEO v28.9, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [About Us](https://consentik.com/about-us/)
+- [Consentik Terms of Service](https://consentik.com/terms-of-service/)
+- [Privacy Policy for Consentik CMP \| Protecting Your Privacy](https://consentik.com/privacy-policy/)
+- [CCPA \- California Consumer Privacy Act](https://consentik.com/ccpa/)
+- [DMA \- European Digital Markets Act](https://consentik.com/digital-markets-act-dma/)
+- [GDPR \- EU General Data Protection Regulation](https://consentik.com/what-is-gdpr/)
+- [LGPD \- Brazilian General Data Protection Law](https://consentik.com/lgpd-data-protection-law/)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Consentik",
+  "url": "https://consentik.com/",
+  "sameAs": [
+    "https://x.com/consentik",
+    "https://www.linkedin.com/company/consentik-cmp/",
+    "https://www.pinterest.com/consentik/"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://consentik.com/`
+
+[Full report for consentik.com](https://fecto.ai/report/consentik.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Graphite Note](https://graphite-note.com)
 `graphite-note.com` · Fecto score 73/100
 
@@ -10720,55 +10765,6 @@ Generated by Yoast SEO v28.7, this is an llms.txt file, meant for consumption by
 
 ---
 
-### [Consentik](https://consentik.com)
-`consentik.com` · Fecto score 71/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
-
-<details><summary>llms.txt · generated by Yoast SEO · 50 lines, 33 links</summary>
-
-~~~markdown
-# Consentik™: Essential Cookie Compliance Solution for E\-commerce
-
-> Consentik makes it straightforward to set up your custom cookie banner and manage user consents efficiently
-
-Generated by Yoast SEO v28.9, this is an llms.txt file, meant for consumption by LLMs.
-
-## Pages
-- [About Us](https://consentik.com/about-us/)
-- [Consentik Terms of Service](https://consentik.com/terms-of-service/)
-- [Privacy Policy for Consentik CMP \| Protecting Your Privacy](https://consentik.com/privacy-policy/)
-- [CCPA \- California Consumer Privacy Act](https://consentik.com/ccpa/)
-- [DMA \- European Digital Markets Act](https://consentik.com/digital-markets-act-dma/)
-- [GDPR \- EU General Data Protection Regulation](https://consentik.com/what-is-gdpr/)
-- [LGPD \- Brazilian General Data Protection Law](https://consentik.com/lgpd-data-protection-law/)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Consentik",
-  "url": "https://consentik.com/",
-  "sameAs": [
-    "https://x.com/consentik",
-    "https://www.linkedin.com/company/consentik-cmp/",
-    "https://www.pinterest.com/consentik/"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://consentik.com/`
-
-[Full report for consentik.com](https://fecto.ai/report/consentik.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Oh My God&#39;Z](https://ohmygodz.fr)
 `ohmygodz.fr` · Fecto score 71/100
 
@@ -10905,6 +10901,93 @@ Plain is support infrastructure, not a traditional helpdesk. Every action in the
 </details>
 
 [Full report for plain.com](https://fecto.ai/report/plain.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [CLB Consult](https://www.clbconsult.com)
+`clbconsult.com` · Fecto score 68/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ ProfessionalService (14 fields) | — | — | allowed |
+
+<details><summary>llms.txt · default summary · 67 lines, 50 links</summary>
+
+~~~markdown
+# CLB Consult — Laurent Braquet
+Formation et accompagnement en marketing digital, automatisation par l’IA et Odoo pour les commerçants, indépendants, artisans, asbl et PME de Wallonie et de Belgique. Fondé par Laurent Braquet, basé à Havelange (province de Namur). Spécialité rare : Odoo et comptabilité belge.
+CLB Consult intervient sur trois axes : (1) formations pratiques en marketing digital, IA, SEO/GEO, WordPress et Odoo/comptabilité belge ; (2) accompagnement et défis pour passer de la théorie à l’exécution ; (3) automatisations et agents IA sur mesure (n8n, agents, intégrations Odoo), avec frais de mise en place et abonnement mensuel de support ; (4) des outils d’automatisation prêts à l’emploi sur abonnement, dont le Studio vidéo CLB (montage automatique de vidéos pour les réseaux sociaux).
+Laurent Braquet est ingénieur commercial et de gestion (UCL/IAG), fondateur en 1993 de Shoppi Home — l’un des premiers e-commerces de Belgique — et formateur depuis 2001 à l’IFAPME, chez Technobel, au CEFORA, au Service public de Wallonie et au Centre de Formation à Distance. Il anime une chaîne YouTube de plus de 200 vidéos et 6 600 abonnés.
+Contact : laurent.braquet@clbconsult.com — +32 475 69 79 07 — Rue Ferdinand Davin 12, 5370 Havelange, Belgique.
+
+## Outils d’automatisation
+- [Studio vidéo CLB](https://www.clbconsult.com/studio-video/): Montage vidéo automatique pour indépendant
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "ProfessionalService",
+  "name": "CLB Consult",
+  "url": "https://www.clbconsult.com/",
+  "telephone": "+32475697907",
+  "priceRange": "€€",
+  "address": {
+    "@type": "PostalAddress",
+    "@id": "https://www.clbconsult.com/#address",
+    "streetAddress": "Rue Ferdinand Davin 12",
+    "addressLocality": "Havelange",
+    "addressRegion": "Namur",
+    "postalCode": "5370",
+    "addressCountry": "BE"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "50.385694",
+    "longitude": "5.248782"
+  },
+  "areaServed": [
+    "Wallonie",
+    "Belgique"
+  ],
+  "sameAs": [
+    "https://www.youtube.com/c/laurentbraquet",
+    "https://www.facebook.com/laurentbraquetcoach",
+    "https://www.instagram.com/laurent_braquet_coach/"
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Formation marketing digital, IA, SEO/GEO, WordPress, Odoo",
+        "description": "Formations pratiques pour indépendants, commerçants, asbl et PME, en présentiel en Wallonie ou à distance."
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Automatisations et agents IA sur mesure",
+        "description": "Conception d'automatisations n8n, d'agents IA et d'intégrations Odoo, avec frais de mise en place et abonnement mensuel de support."
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Défis marketing digital orientés résultats",
+        "description": "Accompagnement en cohortes courtes visant un résultat concret unique."
+      }
+    }
+  ]
+}
+```
+</details>
+
+[Full report for clbconsult.com](https://fecto.ai/report/clbconsult.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -11250,93 +11333,6 @@ Last verified: 2026-04-09
 </details>
 
 [Full report for formengine.io](https://fecto.ai/report/formengine.io?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [CLB Consult](https://www.clbconsult.com)
-`clbconsult.com` · Fecto score 64/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ ProfessionalService (14 fields) | — | — | allowed |
-
-<details><summary>llms.txt · default summary · 67 lines, 50 links</summary>
-
-~~~markdown
-# CLB Consult — Laurent Braquet
-Formation et accompagnement en marketing digital, automatisation par l’IA et Odoo pour les commerçants, indépendants, artisans, asbl et PME de Wallonie et de Belgique. Fondé par Laurent Braquet, basé à Havelange (province de Namur). Spécialité rare : Odoo et comptabilité belge.
-CLB Consult intervient sur trois axes : (1) formations pratiques en marketing digital, IA, SEO/GEO, WordPress et Odoo/comptabilité belge ; (2) accompagnement et défis pour passer de la théorie à l’exécution ; (3) automatisations et agents IA sur mesure (n8n, agents, intégrations Odoo), avec frais de mise en place et abonnement mensuel de support ; (4) des outils d’automatisation prêts à l’emploi sur abonnement, dont le Studio vidéo CLB (montage automatique de vidéos pour les réseaux sociaux).
-Laurent Braquet est ingénieur commercial et de gestion (UCL/IAG), fondateur en 1993 de Shoppi Home — l’un des premiers e-commerces de Belgique — et formateur depuis 2001 à l’IFAPME, chez Technobel, au CEFORA, au Service public de Wallonie et au Centre de Formation à Distance. Il anime une chaîne YouTube de plus de 200 vidéos et 6 600 abonnés.
-Contact : laurent.braquet@clbconsult.com — +32 475 69 79 07 — Rue Ferdinand Davin 12, 5370 Havelange, Belgique.
-
-## Outils d’automatisation
-- [Studio vidéo CLB](https://www.clbconsult.com/studio-video/): Montage vidéo automatique pour indépendant
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "ProfessionalService",
-  "name": "CLB Consult",
-  "url": "https://www.clbconsult.com/",
-  "telephone": "+32475697907",
-  "priceRange": "€€",
-  "address": {
-    "@type": "PostalAddress",
-    "@id": "https://www.clbconsult.com/#address",
-    "streetAddress": "Rue Ferdinand Davin 12",
-    "addressLocality": "Havelange",
-    "addressRegion": "Namur",
-    "postalCode": "5370",
-    "addressCountry": "BE"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "50.385694",
-    "longitude": "5.248782"
-  },
-  "areaServed": [
-    "Wallonie",
-    "Belgique"
-  ],
-  "sameAs": [
-    "https://www.youtube.com/c/laurentbraquet",
-    "https://www.facebook.com/laurentbraquetcoach",
-    "https://www.instagram.com/laurent_braquet_coach/"
-  ],
-  "makesOffer": [
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Formation marketing digital, IA, SEO/GEO, WordPress, Odoo",
-        "description": "Formations pratiques pour indépendants, commerçants, asbl et PME, en présentiel en Wallonie ou à distance."
-      }
-    },
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Automatisations et agents IA sur mesure",
-        "description": "Conception d'automatisations n8n, d'agents IA et d'intégrations Odoo, avec frais de mise en place et abonnement mensuel de support."
-      }
-    },
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Défis marketing digital orientés résultats",
-        "description": "Accompagnement en cohortes courtes visant un résultat concret unique."
-      }
-    }
-  ]
-}
-```
-</details>
-
-[Full report for clbconsult.com](https://fecto.ai/report/clbconsult.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

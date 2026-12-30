@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "repo": "https://github.com/makloai/awesome-agent-ready-sites",
  "total": {
   "checked": 1185,
   "reachable": 1068,
-  "listed": 423,
+  "listed": 421,
   "pct": {
    "businessRecord": 64,
    "declaredAction": 2,
@@ -19,11 +19,11 @@
   "counts": {
    "checked": 1185,
    "reachable": 1068,
-   "listed": 423,
-   "llmsTxt": 548,
-   "llmsGenerated": 152,
+   "listed": 421,
+   "llmsTxt": 546,
+   "llmsGenerated": 151,
    "businessRecord": 686,
-   "declaredAction": 26,
+   "declaredAction": 25,
    "bookingProvider": 139,
    "blocksAi": 107,
    "blockedByRobots": 31,
@@ -668,7 +668,7 @@
    "name": "Health and wellness",
    "checked": 139,
    "reachable": 126,
-   "listed": 35,
+   "listed": 34,
    "pct": {
     "businessRecord": 70,
     "declaredAction": 2,
@@ -676,18 +676,18 @@
     "blocksAi": 12,
     "blockedByRobots": 1,
     "blockedByServer": 12,
-    "llmsTxt": 30,
-    "llmsGenerated": 39,
+    "llmsTxt": 29,
+    "llmsGenerated": 38,
     "sitemap": 97
    },
    "counts": {
     "checked": 139,
     "reachable": 126,
-    "listed": 35,
-    "llmsTxt": 38,
-    "llmsGenerated": 15,
+    "listed": 34,
+    "llmsTxt": 37,
+    "llmsGenerated": 14,
     "businessRecord": 88,
-    "declaredAction": 3,
+    "declaredAction": 2,
     "bookingProvider": 7,
     "blocksAi": 15,
     "blockedByRobots": 1,
@@ -697,11 +697,11 @@
    "businessTypes": [
     [
      "Organization",
-     46
+     47
     ],
     [
      "LocalBusiness",
-     20
+     19
     ],
     [
      "MedicalBusiness",
@@ -731,11 +731,11 @@
     ],
     [
      "openingHours",
-     29
+     28
     ],
     [
      "geo",
-     20
+     19
     ],
     [
      "priceRange",
@@ -743,7 +743,7 @@
     ],
     [
      "areaServed",
-     24
+     25
     ],
     [
      "aggregateRating",
@@ -781,22 +781,6 @@
     ]
    ],
    "examples": [
-    {
-     "name": "Through Therapy Collective",
-     "domain": "throughtherapy.com",
-     "url": "https://www.throughtherapy.com",
-     "industry": "health-and-wellness",
-     "businessType": "LocalBusiness",
-     "fields": 10,
-     "actions": [
-      "ContactAction",
-      "ReserveAction"
-     ],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": 66,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#through-therapy-collective"
-    },
     {
      "name": "Puget Sound Psychotherapy and Psychiatry",
      "domain": "pugetpsychotherapy.com",
@@ -861,12 +845,25 @@
      "llmsTxt": true,
      "fectoScore": 72,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#orangetheory-fitness"
+    },
+    {
+     "name": "LynLake Centers for WellBeing",
+     "domain": "therapy-mn.com",
+     "url": "https://www.therapy-mn.com",
+     "industry": "health-and-wellness",
+     "businessType": "Organization",
+     "fields": 4,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 70,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#lynlake-centers-for-wellbeing"
     }
    ],
    "sampleJsonLd": {
-    "from": "Through Therapy Collective",
-    "domain": "throughtherapy.com",
-    "json": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Through Therapy Collective\",\n  \"url\": \"https://www.throughtherapy.com/\",\n  \"telephone\": \"+16125098629\",\n  \"address\": [\n    {\n      \"@type\": \"PostalAddress\",\n      \"streetAddress\": \"3217 Hennepin Ave S suite 3\",\n      \"addressLocality\": \"Minneapolis\",\n      \"addressRegion\": \"MN\",\n      \"postalCode\": \"55408\",\n      \"addressCountry\": \"US\"\n    },\n    {\n      \"@type\": \"PostalAddress\",\n      \"streetAddress\": \"1032 Grand Ave Suite 100\",\n      \"addressLocality\": \"St Paul\",\n      \"addressRegion\": \"MN\",\n      \"postalCode\": \"55105\",\n      \"addressCountry\": \"US\"\n    }\n  ],\n  \"geo\": [\n    {\n      \"@type\": \"GeoCoordinates\",\n      \"latitude\": 44.9441276,\n      \"longitude\": -93.2980415\n    },\n    {\n      \"@type\": \"GeoCoordinates\",\n      \"latitude\": 44.9397101,\n      \"longitude\": -93.1436505\n    }\n  ],\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\"\n      ],\n      \"opens\": \"09:00\",\n      \"closes\": \"18:00\"\n    }\n  ],\n  \"potentialAction\": [\n    {\n      \"@type\": \"ContactAction\",\n      \"name\": \"Contact\",\n      \"target\": \"https://www.throughtherapy.com/contact\"\n    },\n    {\n      \"@type\": \"ReserveAction\",\n      \"name\": \"Make an Appointment\",\n      \"target\": \"https://www.throughtherapy.com/contact\"\n    }\n  ]\n}"
+    "from": "Puget Sound Psychotherapy and Psychiatry",
+    "domain": "pugetpsychotherapy.com",
+    "json": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"MedicalBusiness\",\n  \"name\": \"Puget Sound Psychotherapy and Psychiatry\",\n  \"url\": \"https://pugetpsychotherapy.com/\",\n  \"telephone\": \"+12066694336\",\n  \"priceRange\": \"$165–$300 individual counseling; $300–$400 psychiatric evaluation\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"3300 E. Union St\",\n    \"addressLocality\": \"Seattle\",\n    \"addressRegion\": \"WA\",\n    \"postalCode\": \"98112\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHoursSpecification\": {\n    \"@type\": \"OpeningHoursSpecification\",\n    \"dayOfWeek\": [\n      \"Monday\",\n      \"Tuesday\",\n      \"Wednesday\",\n      \"Thursday\",\n      \"Friday\"\n    ],\n    \"opens\": \"09:00\",\n    \"closes\": \"18:00\"\n  },\n  \"areaServed\": \"Seattle, WA\",\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": \"5\",\n    \"reviewCount\": \"3\",\n    \"bestRating\": \"5\",\n    \"worstRating\": \"1\"\n  },\n  \"sameAs\": [\n    \"https://www.facebook.com/PSPseattle\",\n    \"https://instagram.com/PSPseattle/\",\n    \"https://www.linkedin.com/company/pspseattle\"\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Counseling and Psychiatric Services\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Individual Counseling\",\n          \"url\": \"https://pugetpsychotherapy.com/individual-counseling/\"\n        }\n      },\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Relationship Counseling\",\n          \"url\": \"https://pugetpsychotherapy.com/relationship-counseling/\"\n        }\n      }\n    ]\n  }\n}"
    }
   },
   "restaurants-and-hospitality": {
@@ -1091,7 +1088,7 @@
    "name": "Agencies and consultants",
    "checked": 127,
    "reachable": 118,
-   "listed": 39,
+   "listed": 38,
    "pct": {
     "businessRecord": 80,
     "declaredAction": 0,
@@ -1099,15 +1096,15 @@
     "blocksAi": 17,
     "blockedByRobots": 6,
     "blockedByServer": 15,
-    "llmsTxt": 41,
-    "llmsGenerated": 46,
+    "llmsTxt": 40,
+    "llmsGenerated": 47,
     "sitemap": 97
    },
    "counts": {
     "checked": 127,
     "reachable": 118,
-    "listed": 39,
-    "llmsTxt": 48,
+    "listed": 38,
+    "llmsTxt": 47,
     "llmsGenerated": 22,
     "businessRecord": 94,
     "declaredAction": 0,
@@ -1242,19 +1239,6 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#volume-nine"
     },
     {
-     "name": "Shaun Wilson Designs",
-     "domain": "shaunwilsondesigns.com",
-     "url": "https://shaunwilsondesigns.com",
-     "industry": "agencies-and-consultants",
-     "businessType": "Organization",
-     "fields": 14,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": 78,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#shaun-wilson-designs"
-    },
-    {
      "name": "Next Wave Services",
      "domain": "nextwaveservices.com",
      "url": "https://www.nextwaveservices.com",
@@ -1281,6 +1265,19 @@
      "llmsTxt": true,
      "fectoScore": 77,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#prime-web-design"
+    },
+    {
+     "name": "Fixmywebs",
+     "domain": "fixmywebs.com",
+     "url": "https://fixmywebs.com",
+     "industry": "agencies-and-consultants",
+     "businessType": "LocalBusiness",
+     "fields": 10,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 75,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#fixmywebs"
     }
    ],
    "sampleJsonLd": {
@@ -1710,6 +1707,21 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#loops"
     },
     {
+     "name": "Cosmic",
+     "domain": "cosmicjs.com",
+     "url": "https://www.cosmicjs.com",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [
+      "Calendly"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 74,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#cosmic"
+    },
+    {
      "name": "Brandfetch",
      "domain": "brandfetch.com",
      "url": "https://brandfetch.com",
@@ -1723,21 +1735,6 @@
      "llmsTxt": true,
      "fectoScore": 73,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#brandfetch"
-    },
-    {
-     "name": "Cosmic",
-     "domain": "cosmicjs.com",
-     "url": "https://www.cosmicjs.com",
-     "industry": "saas-and-dev-tools",
-     "businessType": "Organization",
-     "fields": 5,
-     "actions": [],
-     "providers": [
-      "Calendly"
-     ],
-     "llmsTxt": true,
-     "fectoScore": 73,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#cosmic"
     }
    ]
   },
@@ -4669,6 +4666,95 @@
      "blockedByServer": 15,
      "llmsTxt": 41,
      "llmsGenerated": 46,
+     "sitemap": 97
+    },
+    "saas-and-dev-tools": {
+     "reachable": 506,
+     "businessRecord": 56,
+     "declaredAction": 2,
+     "bookingProvider": 9,
+     "blocksAi": 6,
+     "blockedByRobots": 3,
+     "blockedByServer": 4,
+     "llmsTxt": 71,
+     "llmsGenerated": 19,
+     "sitemap": 90
+    }
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "industries": {
+    "dental": {
+     "reachable": 120,
+     "businessRecord": 75,
+     "declaredAction": 3,
+     "bookingProvider": 13,
+     "blocksAi": 22,
+     "blockedByRobots": 5,
+     "blockedByServer": 22,
+     "llmsTxt": 30,
+     "llmsGenerated": 50,
+     "sitemap": 90
+    },
+    "legal": {
+     "reachable": 68,
+     "businessRecord": 84,
+     "declaredAction": 1,
+     "bookingProvider": 6,
+     "blocksAi": 13,
+     "blockedByRobots": 1,
+     "blockedByServer": 13,
+     "llmsTxt": 43,
+     "llmsGenerated": 52,
+     "sitemap": 99
+    },
+    "home-services": {
+     "reachable": 70,
+     "businessRecord": 69,
+     "declaredAction": 1,
+     "bookingProvider": 40,
+     "blocksAi": 7,
+     "blockedByRobots": 0,
+     "blockedByServer": 7,
+     "llmsTxt": 46,
+     "llmsGenerated": 41,
+     "sitemap": 97
+    },
+    "health-and-wellness": {
+     "reachable": 126,
+     "businessRecord": 70,
+     "declaredAction": 2,
+     "bookingProvider": 6,
+     "blocksAi": 12,
+     "blockedByRobots": 1,
+     "blockedByServer": 12,
+     "llmsTxt": 29,
+     "llmsGenerated": 38,
+     "sitemap": 97
+    },
+    "restaurants-and-hospitality": {
+     "reachable": 60,
+     "businessRecord": 45,
+     "declaredAction": 10,
+     "bookingProvider": 45,
+     "blocksAi": 5,
+     "blockedByRobots": 0,
+     "blockedByServer": 5,
+     "llmsTxt": 12,
+     "llmsGenerated": 0,
+     "sitemap": 88
+    },
+    "agencies-and-consultants": {
+     "reachable": 118,
+     "businessRecord": 80,
+     "declaredAction": 0,
+     "bookingProvider": 12,
+     "blocksAi": 17,
+     "blockedByRobots": 6,
+     "blockedByServer": 15,
+     "llmsTxt": 40,
+     "llmsGenerated": 47,
      "sitemap": 97
     },
     "saas-and-dev-tools": {
