@@ -416,7 +416,7 @@
  "4everland.org": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:31.503Z",
-  "lastChecked": "2026-12-09T13:59:31.503Z",
+  "lastChecked": "2026-12-31T20:33:34.080Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -458,7 +458,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:59:31.503Z"
+   "collectedAt": "2026-12-31T20:33:34.080Z"
   },
   "fecto": null
  },
@@ -831,7 +831,7 @@
  "abs.xyz": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:31.893Z",
-  "lastChecked": "2026-12-09T13:59:31.893Z",
+  "lastChecked": "2026-12-31T20:33:33.116Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -903,7 +903,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:31.893Z"
+   "collectedAt": "2026-12-31T20:33:33.116Z"
   },
   "fecto": null
  },
@@ -1219,7 +1219,7 @@
  "acrcloud.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:33.621Z",
-  "lastChecked": "2026-12-09T13:59:33.621Z",
+  "lastChecked": "2026-12-31T20:33:34.127Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:33.621Z",
   "signals": {
@@ -1296,7 +1296,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:33.621Z"
+   "collectedAt": "2026-12-31T20:33:34.127Z"
   },
   "fecto": {
    "score": 64,
@@ -1308,7 +1308,7 @@
  "across.to": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:33.433Z",
-  "lastChecked": "2026-12-09T13:59:33.433Z",
+  "lastChecked": "2026-12-31T20:33:34.061Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -1367,7 +1367,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:33.433Z"
+   "collectedAt": "2026-12-31T20:33:34.061Z"
   },
   "fecto": null
  },
@@ -1687,7 +1687,7 @@
  "adnuntius.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:33.829Z",
-  "lastChecked": "2026-12-09T13:59:33.829Z",
+  "lastChecked": "2026-12-31T20:33:34.669Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -1695,15 +1695,15 @@
    "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
-   "aiCrawlersAllowed": false
+   "aiCrawlersAllowed": true
   },
   "site": {
    "domain": "adnuntius.com",
    "url": "https://adnuntius.com",
-   "reachable": false,
-   "status": 0,
-   "title": null,
-   "claudeBotStatus": 0,
+   "reachable": true,
+   "status": 200,
+   "title": "Adnuntius - Advertising Infrastructure for Advertisers &amp; Retail Media",
+   "claudeBotStatus": 200,
    "llms": {
     "present": false
    },
@@ -1728,15 +1728,15 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": false,
-   "collectedAt": "2026-12-09T13:59:33.829Z"
+   "sitemap": true,
+   "collectedAt": "2026-12-31T20:33:34.669Z"
   },
   "fecto": null
  },
  "adpies.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:34.483Z",
-  "lastChecked": "2026-12-09T13:59:34.483Z",
+  "lastChecked": "2026-12-31T20:33:36.778Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -1744,15 +1744,15 @@
    "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
-   "aiCrawlersAllowed": false
+   "aiCrawlersAllowed": true
   },
   "site": {
    "domain": "adpies.com",
-   "url": "https://adpies.com",
-   "reachable": false,
-   "status": 0,
-   "title": null,
-   "claudeBotStatus": 0,
+   "url": "https://www.adpies.com",
+   "reachable": true,
+   "status": 200,
+   "title": "ADPIE, Bake Monetize Adpie",
+   "claudeBotStatus": 200,
    "llms": {
     "present": false
    },
@@ -1778,7 +1778,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:59:34.483Z"
+   "collectedAt": "2026-12-31T20:33:36.778Z"
   },
   "fecto": null
  },
@@ -8162,7 +8162,7 @@
  "behavioralhealthdallas.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:34.136Z",
-  "lastChecked": "2026-12-09T13:59:34.136Z",
+  "lastChecked": "2026-12-31T20:33:34.874Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -8183,22 +8183,25 @@
     "present": false
    },
    "jsonLd": {
-    "blocks": 3,
+    "blocks": 2,
     "parseErrors": 0,
     "types": [
      "WebSite",
-     "Organization",
      "LocalBusiness"
     ],
     "business": {
-     "type": "Organization",
+     "type": "LocalBusiness",
      "fields": [
+      "name",
       "address",
       "telephone",
       "sameAs",
+      "url",
+      "logo",
+      "image",
       "email"
      ],
-     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"telephone\": \"(214) 383-8145\",\n  \"address\": \"7557 Rambler Road\\nDallas, TX, 75231\\nUnited States\",\n  \"sameAs\": [\n    \"https://www.instagram.com/behavioralhealthdallas/\",\n    \"https://www.linkedin.com/company/behavioral-health-dallas-pllc/\",\n    \"https://www.facebook.com/psychologydallas/\"\n  ]\n}"
+     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Behavioral Health Dallas, PLLC\",\n  \"url\": \"https://behavioralhealthdallas.com\",\n  \"telephone\": \"(214) 383-8145\",\n  \"address\": \"7557 Rambler Road\\nDallas, TX, 75231\\nUnited States\",\n  \"sameAs\": [\n    \"https://www.instagram.com/behavioralhealthdallas/\",\n    \"https://www.linkedin.com/company/behavioral-health-dallas-pllc/\",\n    \"https://www.facebook.com/psychologydallas/\"\n  ]\n}"
     },
     "actions": []
    },
@@ -8217,7 +8220,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:34.136Z"
+   "collectedAt": "2026-12-31T20:33:34.874Z"
   },
   "fecto": null
  },
@@ -15430,7 +15433,7 @@
  "charlestonscdentists.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:33.809Z",
-  "lastChecked": "2026-12-09T13:59:33.809Z",
+  "lastChecked": "2026-12-31T20:33:34.917Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -15497,7 +15500,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:33.809Z"
+   "collectedAt": "2026-12-31T20:33:34.917Z"
   },
   "fecto": null
  },
@@ -21605,7 +21608,7 @@
  "core-psychotherapy.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:32.282Z",
-  "lastChecked": "2026-12-09T13:59:32.282Z",
+  "lastChecked": "2026-12-31T20:33:33.568Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -21631,17 +21634,20 @@
     "types": [
      "WebSite",
      "Organization",
-     "LocalBusiness"
+     "LocalBusiness",
+     "OpeningHoursSpecification"
     ],
     "business": {
-     "type": "Organization",
+     "type": "LocalBusiness",
      "fields": [
+      "name",
       "address",
       "telephone",
-      "sameAs",
-      "email"
+      "openingHoursSpecification",
+      "url",
+      "image"
      ],
-     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"telephone\": \"612-293-9332\",\n  \"address\": \"2012 Bryant Avenue South\\nMinneapolis, MN, 55405\\nUnited States\",\n  \"sameAs\": []\n}"
+     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Core Psychotherapy\",\n  \"url\": \"https://core-psychotherapy.com\",\n  \"telephone\": \"612-293-9332\",\n  \"address\": \"2012 Bryant Avenue South\\nMinneapolis, MN, 55405\\nUnited States\",\n  \"openingHoursSpecification\": [\n    {\n      \"dayOfWeek\": \"https://schema.org/Monday\",\n      \"opens\": \"10:00\",\n      \"closes\": \"18:30\",\n      \"@context\": \"http://schema.org\",\n      \"@type\": \"OpeningHoursSpecification\"\n    },\n    {\n      \"dayOfWeek\": \"https://schema.org/Tuesday\",\n      \"opens\": \"08:00\",\n      \"closes\": \"18:30\",\n      \"@context\": \"http://schema.org\",\n      \"@type\": \"OpeningHoursSpecification\"\n    }\n  ]\n}"
     },
     "actions": []
    },
@@ -21673,7 +21679,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:32.282Z"
+   "collectedAt": "2026-12-31T20:33:33.568Z"
   },
   "fecto": null
  },
@@ -23158,7 +23164,7 @@
    "score": 65,
    "grade": "needs-work",
    "findings": 4,
-   "scannedAt": "2026-12-16T07:08:16.439Z"
+   "scannedAt": "2026-12-31T20:33:42.140Z"
   }
  },
  "dandalaw.com": {
@@ -23725,10 +23731,10 @@
    "collectedAt": "2026-12-09T14:00:03.874Z"
   },
   "fecto": {
-   "score": 72,
+   "score": 70,
    "grade": "good",
    "findings": 5,
-   "scannedAt": "2026-12-16T21:46:38.868Z"
+   "scannedAt": "2026-12-31T20:33:43.478Z"
   }
  },
  "datastax.com": {
@@ -23809,13 +23815,13 @@
    "score": 64,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-16T21:46:40.207Z"
+   "scannedAt": "2026-12-31T20:33:44.915Z"
   }
  },
  "davidsonfamilydentistry.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:31.316Z",
-  "lastChecked": "2026-12-09T13:59:31.316Z",
+  "lastChecked": "2026-12-31T20:33:35.077Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -23843,7 +23849,6 @@
      "ListItem",
      "Organization",
      "WebPage",
-     "ImageObject",
      "WebSite",
      "SiteNavigationElement",
      "Dentist",
@@ -23886,7 +23891,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:31.316Z"
+   "collectedAt": "2026-12-31T20:33:35.077Z"
   },
   "fecto": null
  },
@@ -25446,7 +25451,7 @@
  "dentistinlittlerockar.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:32.708Z",
-  "lastChecked": "2026-12-09T13:59:32.708Z",
+  "lastChecked": "2026-12-31T20:33:34.632Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -25537,7 +25542,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:32.708Z"
+   "collectedAt": "2026-12-31T20:33:34.632Z"
   },
   "fecto": null
  },
@@ -25901,7 +25906,7 @@
    "score": 83,
    "grade": "good",
    "findings": 1,
-   "scannedAt": "2026-12-16T21:46:42.247Z"
+   "scannedAt": "2026-12-31T20:33:46.608Z"
   }
  },
  "desertmountaindental.com": {
@@ -26708,7 +26713,7 @@
    "score": 61,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-16T21:46:43.127Z"
+   "scannedAt": "2026-12-31T20:33:47.225Z"
   }
  },
  "digitalrabbitkc.com": {
@@ -27795,7 +27800,7 @@
    "score": 73,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-16T21:46:43.855Z"
+   "scannedAt": "2026-12-31T20:33:47.685Z"
   }
  },
  "docs.pingcap.com": {
@@ -28757,7 +28762,7 @@
    "score": 63,
    "grade": "needs-work",
    "findings": 4,
-   "scannedAt": "2026-12-16T21:46:44.430Z"
+   "scannedAt": "2026-12-31T20:33:48.052Z"
   }
  },
  "driftwooddentalclinic.com": {
@@ -29253,7 +29258,7 @@
  "dsmcosmeticdentist.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:33.657Z",
-  "lastChecked": "2026-12-09T13:59:33.657Z",
+  "lastChecked": "2026-12-31T20:33:34.989Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -29339,7 +29344,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:33.657Z"
+   "collectedAt": "2026-12-31T20:33:34.989Z"
   },
   "fecto": null
  },
@@ -29437,7 +29442,7 @@
    "score": 77,
    "grade": "good",
    "findings": 5,
-   "scannedAt": "2026-12-16T21:46:46.528Z"
+   "scannedAt": "2026-12-31T20:33:50.471Z"
   }
  },
  "dubrink.com": {
@@ -29534,10 +29539,10 @@
    "collectedAt": "2026-12-09T14:00:55.231Z"
   },
   "fecto": {
-   "score": 64,
-   "grade": "needs-work",
-   "findings": 5,
-   "scannedAt": "2026-12-16T21:46:47.169Z"
+   "score": 70,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-31T20:44:21.457Z"
   }
  },
  "duckdb.org": {
@@ -30283,10 +30288,10 @@
    "collectedAt": "2026-12-11T06:38:15.150Z"
   },
   "fecto": {
-   "score": 78,
+   "score": 77,
    "grade": "good",
-   "findings": 4,
-   "scannedAt": "2026-12-16T21:46:48.116Z"
+   "findings": 5,
+   "scannedAt": "2026-12-31T20:44:22.566Z"
   }
  },
  "elreycourt.com": {
@@ -30439,7 +30444,7 @@
    "score": 58,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-16T21:57:20.468Z"
+   "scannedAt": "2026-12-31T20:44:24.126Z"
   }
  },
  "emberlaw.com": {
@@ -30902,7 +30907,7 @@
    "score": 71,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-16T21:57:22.771Z"
+   "scannedAt": "2026-12-31T20:44:26.785Z"
   }
  },
  "enlightenedowl.com": {
@@ -31488,7 +31493,7 @@
    "score": 64,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-16T21:57:26.020Z"
+   "scannedAt": "2026-12-31T20:44:28.939Z"
   }
  },
  "etherscan.io": {
@@ -31797,7 +31802,7 @@
    "score": 72,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-16T21:57:26.933Z"
+   "scannedAt": "2026-12-31T20:44:29.456Z"
   }
  },
  "eventideoysterco.com": {
@@ -32001,7 +32006,7 @@
    "score": 68,
    "grade": "needs-work",
    "findings": 2,
-   "scannedAt": "2026-12-16T21:57:32.710Z"
+   "scannedAt": "2026-12-31T20:44:35.131Z"
   }
  },
  "excellenceindentistry.com": {
@@ -32573,7 +32578,7 @@
    "score": 72,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-16T21:57:33.423Z"
+   "scannedAt": "2026-12-31T20:44:36.242Z"
   }
  },
  "familydentalcenter.org": {
@@ -33090,7 +33095,7 @@
    "score": 65,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-16T21:57:35.610Z"
+   "scannedAt": "2026-12-31T20:44:38.516Z"
   }
  },
  "figma.com": {
@@ -33235,8 +33240,8 @@
   "fecto": {
    "score": 68,
    "grade": "needs-work",
-   "findings": 5,
-   "scannedAt": "2026-12-16T21:57:37.845Z"
+   "findings": 4,
+   "scannedAt": "2026-12-31T20:55:10.930Z"
   }
  },
  "firmly.ai": {
@@ -34017,7 +34022,7 @@
    "score": 65,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-16T21:57:39.060Z"
+   "scannedAt": "2026-12-31T20:55:12.125Z"
   }
  },
  "formo.so": {
@@ -34124,10 +34129,10 @@
    "collectedAt": "2026-12-09T14:01:01.579Z"
   },
   "fecto": {
-   "score": 77,
+   "score": 78,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-16T22:08:10.233Z"
+   "scannedAt": "2026-12-31T20:55:12.634Z"
   }
  },
  "formwerk.dev": {
@@ -34197,7 +34202,7 @@
  "fortdesmoinesdental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:33.425Z",
-  "lastChecked": "2026-12-09T13:59:33.425Z",
+  "lastChecked": "2026-12-31T20:33:34.528Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -34239,7 +34244,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:59:33.425Z"
+   "collectedAt": "2026-12-31T20:33:34.528Z"
   },
   "fecto": null
  },
@@ -34742,10 +34747,10 @@
    "collectedAt": "2026-12-09T14:00:57.835Z"
   },
   "fecto": {
-   "score": 67,
+   "score": 68,
    "grade": "needs-work",
    "findings": 3,
-   "scannedAt": "2026-12-16T22:08:13.705Z"
+   "scannedAt": "2026-12-31T20:55:15.369Z"
   }
  },
  "framer.com": {
@@ -34832,7 +34837,7 @@
    "score": 59,
    "grade": "needs-work",
    "findings": 3,
-   "scannedAt": "2026-12-16T22:08:14.239Z"
+   "scannedAt": "2026-12-31T20:55:16.037Z"
   }
  },
  "franklinbbq.com": {
@@ -35234,7 +35239,7 @@
    "score": 75,
    "grade": "good",
    "findings": 1,
-   "scannedAt": "2026-12-16T22:08:15.900Z"
+   "scannedAt": "2026-12-31T20:55:17.592Z"
   }
  },
  "generatedesign.com": {
@@ -36047,7 +36052,7 @@
    "score": 81,
    "grade": "good",
    "findings": 2,
-   "scannedAt": "2026-12-16T22:08:16.705Z"
+   "scannedAt": "2026-12-31T20:55:18.297Z"
   }
  },
  "getmaxim.ai": {
@@ -36144,10 +36149,10 @@
    "collectedAt": "2026-12-09T14:00:56.145Z"
   },
   "fecto": {
-   "score": 77,
+   "score": 78,
    "grade": "good",
-   "findings": 4,
-   "scannedAt": "2026-12-16T22:08:19.637Z"
+   "findings": 3,
+   "scannedAt": "2026-12-31T20:55:22.071Z"
   }
  },
  "getswipe.in": {
@@ -36235,10 +36240,10 @@
    "collectedAt": "2026-12-09T14:01:08.313Z"
   },
   "fecto": {
-   "score": 61,
+   "score": 63,
    "grade": "needs-work",
    "findings": 5,
-   "scannedAt": "2026-12-16T22:08:20.868Z"
+   "scannedAt": "2026-12-31T20:55:23.627Z"
   }
  },
  "getzschman.com": {
@@ -36720,10 +36725,10 @@
    "collectedAt": "2026-12-09T14:01:21.965Z"
   },
   "fecto": {
-   "score": 71,
+   "score": 70,
    "grade": "good",
-   "findings": 3,
-   "scannedAt": "2026-12-16T22:08:21.528Z"
+   "findings": 4,
+   "scannedAt": "2026-12-31T21:05:54.387Z"
   }
  },
  "glood.ai": {
@@ -36834,7 +36839,7 @@
    "score": 76,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-16T22:08:21.944Z"
+   "scannedAt": "2026-12-31T21:05:54.982Z"
   }
  },
  "gnosischain.com": {
@@ -37219,7 +37224,7 @@
    "score": 72,
    "grade": "good",
    "findings": 3,
-   "scannedAt": "2026-12-16T22:18:53.868Z"
+   "scannedAt": "2026-12-31T21:05:55.947Z"
   }
  },
  "gomindstorm.com": {
@@ -52420,7 +52425,7 @@
  "littlerockelitedental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:31.889Z",
-  "lastChecked": "2026-12-09T13:59:31.889Z",
+  "lastChecked": "2026-12-31T20:33:33.882Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -52435,7 +52440,7 @@
    "url": "https://www.littlerockelitedental.com",
    "reachable": true,
    "status": 200,
-   "title": "Dentist in Little Rock, AR | Elite Dental",
+   "title": "Elite Dental | Dentist in Little Rock, AR",
    "claudeBotStatus": 200,
    "llms": {
     "present": false
@@ -52508,7 +52513,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:31.889Z"
+   "collectedAt": "2026-12-31T20:33:33.882Z"
   },
   "fecto": null
  },
@@ -67130,7 +67135,7 @@
  "phxcounselingcollective.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:31.896Z",
-  "lastChecked": "2026-12-09T13:59:31.896Z",
+  "lastChecked": "2026-12-31T20:33:33.609Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -67172,7 +67177,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:31.896Z"
+   "collectedAt": "2026-12-31T20:33:33.609Z"
   },
   "fecto": null
  },
@@ -67597,7 +67602,7 @@
  "pittsburghseoservices.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:31.222Z",
-  "lastChecked": "2026-12-09T13:59:31.222Z",
+  "lastChecked": "2026-12-31T20:33:32.950Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:31.222Z",
   "signals": {
@@ -67612,34 +67617,26 @@
    "url": "https://pittsburghseoservices.com",
    "reachable": true,
    "status": 200,
-   "title": "Pittsburgh SEO Agency &amp; SEO Company | Pittsburgh SEO Services",
+   "title": "Pittsburgh SEO Company &amp; Agency Since 2001 | Pittsburgh SEO Services",
    "claudeBotStatus": 200,
    "llms": {
     "present": true,
     "valid": true,
-    "title": "Pittsburgh SEO Services: Your local Pittsburgh SEO, website design, and digital advertising agency\\.",
-    "summary": "Family\\-owned Pittsburgh SEO agency since 2001\\. 500\\+ websites built\\. SEO, local SEO, web design, Google Ads and AI search optimization\\. No long\\-term contracts\\.",
-    "links": 61,
+    "title": "Pittsburgh SEO Services LLC",
+    "summary": "Family-owned Pittsburgh SEO agency founded in 2001 by Jonathan Crain. We help small and local businesses get found on Google, Google Maps and AI search tools (Google AI Overviews, ChatGPT, Perplexity) with SEO, local SEO, AI search optimization, web design and Google Ads. 1,000+ websites built. No long-term contracts: we ask for 90 days to prove results.",
+    "links": 35,
     "sections": [
-     "Pages",
-     "Posts",
-     "Downloads",
-     "Products",
-     "Job Openings",
-     "Download Pdf Ebook Free",
-     "Radius Portfolio",
-     "Categories",
-     "Download Categories",
-     "Product categories",
-     "Product tags",
-     "Ebook Types",
-     "Categories",
-     "Optional"
+     "Key facts",
+     "Core services",
+     "Pricing",
+     "Case studies and reviews",
+     "About and contact",
+     "Free tools"
     ],
-    "lines": 102,
-    "generator": "Yoast SEO",
-    "handwritten": false,
-    "excerpt": "# Pittsburgh SEO Services: Your local Pittsburgh SEO, website design, and digital advertising agency\\.\n\n> Family\\-owned Pittsburgh SEO agency since 2001\\. 500\\+ websites built\\. SEO, local SEO, web design, Google Ads and AI search optimization\\. No long\\-term contracts\\.\n\nGenerated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [About Us](https://pittsburghseoservices.com/about-us/)\n- [Contact Us](https://pittsburghseoservices.com/contact-us/)\n- [Jonathan Crain](https://pittsburghseoservices.com/jonathan-crain/)\n- [Pittsburgh Local SEO Services](https://pittsburghseoservices.com/services/pittsburgh-local-seo-services/)\n- [Pittsburgh Search Engine Optimization](https://pittsburghseoservices.com/services/pittsburgh-search-engine-optimization/)\n- [Generative Engine Optimization \\(GEO\\) Services in Pittsburgh](https://pittsburghseoservices.com/generative-engine-optimization-geo-services-in-pittsburgh/)\n- [Pittsburgh Web Design Services](https://pittsburghseoservices.com/services/pittsburgh-web-design-services/)"
+    "lines": 54,
+    "generator": null,
+    "handwritten": true,
+    "excerpt": "# Pittsburgh SEO Services LLC\n\n> Family-owned Pittsburgh SEO agency founded in 2001 by Jonathan Crain. We help small and local businesses get found on Google, Google Maps and AI search tools (Google AI Overviews, ChatGPT, Perplexity) with SEO, local SEO, AI search optimization, web design and Google Ads. 1,000+ websites built. No long-term contracts: we ask for 90 days to prove results.\n\n## Key facts\n- Business name: Pittsburgh SEO Services LLC\n- Founder: Jonathan (Jon) Crain\n- Founded: 2001\n- Based in: Moon Township / Coraopolis, PA 15108 (no public office; we meet clients at their business, nearby, or by phone and video)\n- Service area: Greater Pittsburgh, Western Pennsylvania, Ohio and West Virginia\n- Phone: 412-250-7965\n- Email: pghseoservices@gmail.com\n- Hours: Monday to Friday, 7 AM to 5 PM\n- Credentials: Google Ads Certified; Moz Local Certified Partner; Yext Certified Partner; GoDaddy Partner"
    },
    "jsonLd": {
     "blocks": 3,
@@ -67656,7 +67653,6 @@
      "PropertyValueSpecification",
      "Organization",
      "ProfessionalService",
-     "AggregateRating",
      "PostalAddress",
      "City",
      "AdministrativeArea",
@@ -67678,7 +67674,6 @@
       "openingHoursSpecification",
       "priceRange",
       "sameAs",
-      "aggregateRating",
       "areaServed",
       "url",
       "logo",
@@ -67686,7 +67681,7 @@
       "description",
       "founder"
      ],
-     "excerpt": "{\n  \"@type\": [\n    \"Organization\",\n    \"ProfessionalService\"\n  ],\n  \"name\": \"Pittsburgh SEO Services LLC\",\n  \"url\": \"https://pittsburghseoservices.com/\",\n  \"telephone\": \"+1-412-250-7965\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"198 Win Ridge Dr\",\n    \"addressLocality\": \"Coraopolis\",\n    \"addressRegion\": \"PA\",\n    \"postalCode\": \"15108\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHoursSpecification\": {\n    \"@type\": \"OpeningHoursSpecification\",\n    \"dayOfWeek\": [\n      \"Monday\",\n      \"Tuesday\",\n      \"Wednesday\",\n      \"Thursday\",\n      \"Friday\"\n    ],\n    \"opens\": \"07:00\",\n    \"closes\": \"17:00\"\n  },\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Pittsburgh\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Moon Township\",\n      \"url\": \"https://pittsburghseoservices.com/seo-company-moon-township-pa/\",\n      \"containedInPlace\": {\n        \"@type\": \"AdministrativeArea\",\n        \"name\": \"Allegheny County, Pennsylvania\"\n      }\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Cranberry Township\",\n      \"url\": \"https://pittsburghseoservices.com/seo-company-cranberry-township-pa/\",\n      \"containedInPlace\": {\n        \"@type\": \"AdministrativeArea\",\n        \"name\": \"Butler County, Pennsylvania\"\n      }\n    }\n  ],\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": \"4.8\",\n    \"reviewCount\": \"51\",\n    \"bestRating\": \"5\",\n    \"worstRating\": \"1\"\n  },\n  \"sameAs\": [\n    \"https://www.facebook.com/pittsburghseoservice/\",\n    \"https://x.com/pghseoservices\",\n    \"https://www.instagram.com/pghseoservices/\"\n  ]\n}"
+     "excerpt": "{\n  \"@type\": [\n    \"Organization\",\n    \"ProfessionalService\"\n  ],\n  \"name\": \"Pittsburgh SEO Services LLC\",\n  \"url\": \"https://pittsburghseoservices.com/\",\n  \"telephone\": \"+1-412-250-7965\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"198 Win Ridge Dr\",\n    \"addressLocality\": \"Coraopolis\",\n    \"addressRegion\": \"PA\",\n    \"postalCode\": \"15108\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHoursSpecification\": {\n    \"@type\": \"OpeningHoursSpecification\",\n    \"dayOfWeek\": [\n      \"Monday\",\n      \"Tuesday\",\n      \"Wednesday\",\n      \"Thursday\",\n      \"Friday\"\n    ],\n    \"opens\": \"07:00\",\n    \"closes\": \"17:00\"\n  },\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Pittsburgh\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Moon Township\",\n      \"url\": \"https://pittsburghseoservices.com/seo-company-moon-township-pa/\",\n      \"containedInPlace\": {\n        \"@type\": \"AdministrativeArea\",\n        \"name\": \"Allegheny County, Pennsylvania\"\n      }\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Cranberry Township\",\n      \"url\": \"https://pittsburghseoservices.com/seo-company-cranberry-township-pa/\",\n      \"containedInPlace\": {\n        \"@type\": \"AdministrativeArea\",\n        \"name\": \"Butler County, Pennsylvania\"\n      }\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/pittsburghseoservice/\",\n    \"https://x.com/pghseoservices\",\n    \"https://www.instagram.com/pghseoservices/\"\n  ]\n}"
     },
     "actions": [
      {
@@ -67703,8 +67698,16 @@
     "providers": [],
     "links": [
      {
+      "href": "/contact-us/",
+      "label": "Free Quote"
+     },
+     {
       "href": "https://pittsburghseoservices.com/download-seo-ebook/",
       "label": "Free Download SEO E-Book"
+     },
+     {
+      "href": "/contact-us/",
+      "label": "Free Quote"
      }
     ]
    },
@@ -67719,7 +67722,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:31.222Z"
+   "collectedAt": "2026-12-31T20:33:32.950Z"
   },
   "fecto": {
    "score": 80,
@@ -67731,7 +67734,7 @@
  "pittsburghwebdevelopment.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:31.213Z",
-  "lastChecked": "2026-12-09T13:59:31.213Z",
+  "lastChecked": "2026-12-31T20:33:32.636Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -67830,7 +67833,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:31.213Z"
+   "collectedAt": "2026-12-31T20:33:32.636Z"
   },
   "fecto": null
  },
@@ -69715,11 +69718,11 @@
  "pwebd.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:34.552Z",
-  "lastChecked": "2026-12-09T13:59:34.552Z",
-  "listed": false,
-  "listedSince": null,
+  "lastChecked": "2026-12-31T20:33:35.805Z",
+  "listed": true,
+  "listedSince": "2026-12-31T20:33:35.805Z",
   "signals": {
-   "llmsTxt": false,
+   "llmsTxt": true,
    "businessRecord": true,
    "actionPath": false,
    "declaredAction": false,
@@ -69730,41 +69733,54 @@
    "url": "https://www.pwebd.com",
    "reachable": true,
    "status": 200,
-   "title": "Pittsburgh Web Designs | Custom Website Design, SEO & AEO",
+   "title": "Pittsburgh Web Designs | Custom Website Design, SEO &amp; AEO",
    "claudeBotStatus": 200,
    "llms": {
-    "present": false
+    "present": true,
+    "valid": true,
+    "title": "Pittsburgh Web Designs",
+    "summary": "Pittsburgh Web Designs, LLC is a custom website design, coding, SEO, and AEO company in Pittsburgh, PA. For over 25 years, Pittsburgh Web Designs has designed and custom-coded fast, search-engine-friendly websites built around each client's business goals—never generic templates.",
+    "links": 11,
+    "sections": [
+     "Pages",
+     "Contact",
+     "Profiles"
+    ],
+    "lines": 28,
+    "generator": null,
+    "handwritten": true,
+    "excerpt": "# Pittsburgh Web Designs\n\n> Pittsburgh Web Designs, LLC is a custom website design, coding, SEO, and AEO company in Pittsburgh, PA. For over 25 years, Pittsburgh Web Designs has designed and custom-coded fast, search-engine-friendly websites built around each client's business goals—never generic templates.\n\nEvery website is custom-coded from the ground up with hand-coded HTML, CSS, and JavaScript, and custom SEO and AEO are built directly into the structure from the beginning rather than added as an afterthought. Pittsburgh Web Designs serves businesses in Pittsburgh, PA and across the United States.\n\n## Pages\n\n- [Home](https://www.pwebd.com/): Pittsburgh Web Designs | Custom Website Design, SEO & AEO. Custom-coded websites with SEO and AEO built in from the start.\n- [Custom Website Design](https://www.pwebd.com/custom-website-design): Custom website design, coding, and development. Every website is custom-coded from the ground up around your business, brand, and goals.\n- [Search Engine Optimization](https://www.pwebd.com/search-engine-optimization): Custom SEO and AEO services that build search visibility into your site's code and content from day one.\n- [Portfolio](https://www.pwebd.com/portfolio): Custom-coded websites designed and developed by Pittsburgh Web Designs for businesses across Pittsburgh and nationwide.\n- [About](https://www.pwebd.com/about): For over 25 years, "
    },
    "jsonLd": {
-    "blocks": 3,
+    "blocks": 1,
     "parseErrors": 0,
     "types": [
-     "Organization",
-     "ContactPoint",
+     "ProfessionalService",
+     "City",
+     "Country",
+     "OfferCatalog",
+     "Offer",
+     "Service",
      "WebSite",
-     "SearchAction",
-     "EntryPoint",
-     "ItemList",
-     "SiteNavigationElement"
+     "WebPage"
     ],
     "business": {
-     "type": "Organization",
+     "type": "ProfessionalService",
      "fields": [
       "name",
+      "telephone",
       "sameAs",
+      "areaServed",
       "url",
       "logo",
       "image",
-      "description"
+      "description",
+      "hasOfferCatalog",
+      "email"
      ],
-     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"Pittsburgh Web Designs\",\n  \"url\": \"https://www.pwebd.com/\",\n  \"sameAs\": [\n    \"https://www.facebook.com/PghWebDesigns\"\n  ]\n}"
+     "excerpt": "{\n  \"@type\": \"ProfessionalService\",\n  \"name\": \"Pittsburgh Web Designs, LLC\",\n  \"url\": \"https://www.pwebd.com/\",\n  \"telephone\": \"+1-724-333-4181\",\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Pittsburgh\"\n    },\n    {\n      \"@type\": \"Country\",\n      \"name\": \"United States\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/PghWebDesigns\"\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Custom Website Design, SEO & AEO Services\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Custom-Coded Website Design & Development\",\n          \"url\": \"https://www.pwebd.com/custom-website-design\",\n          \"description\": \"Ground-up custom HTML, CSS, and JavaScript websites tailored to your brand, audience, and workflow—without generic templates.\"\n        }\n      },\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Custom SEO & AEO Services\",\n          \"url\": \"https://www.pwebd.com/search-engine-optimization\",\n          \"description\": \"Search Engine Optimization and Answer Engine Optimization built directly into your site's code, headings, structure, and content from day one.\"\n        }\n      }\n    ]\n  }\n}"
     },
-    "actions": [
-     {
-      "type": "SearchAction",
-      "target": "https://www.pwebd.com/?q={search_term_string}"
-     }
-    ]
+    "actions": []
    },
    "booking": {
     "providers": [],
@@ -69781,9 +69797,14 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:34.552Z"
+   "collectedAt": "2026-12-31T20:33:35.805Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 2,
+   "scannedAt": "2026-12-31T20:33:38.083Z"
+  }
  },
  "python.langchain.com": {
   "industry": "saas-and-dev-tools",
@@ -77060,12 +77081,12 @@
  "shoshanashea.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:33.942Z",
-  "lastChecked": "2026-12-09T13:59:33.942Z",
+  "lastChecked": "2026-12-31T20:33:34.882Z",
   "listed": false,
   "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": false,
+   "businessRecord": true,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": true
@@ -77081,21 +77102,22 @@
     "present": false
    },
    "jsonLd": {
-    "blocks": 3,
+    "blocks": 2,
     "parseErrors": 0,
     "types": [
      "WebSite",
-     "Organization",
      "LocalBusiness"
     ],
     "business": {
-     "type": "Organization",
+     "type": "LocalBusiness",
      "fields": [
+      "name",
       "address",
       "telephone",
-      "sameAs"
+      "sameAs",
+      "url"
      ],
-     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"telephone\": \"(619) 269 2377\",\n  \"address\": \"3821 Front Street\\nSan Diego, CA, 92103\",\n  \"sameAs\": [\n    \"https://www.facebook.com/sdpsychotherapy\",\n    \"https://www.instagram.com/sandiegopsychotherapyinc/\"\n  ]\n}"
+     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"San Diego Psychotherapy, Inc. \",\n  \"url\": \"https://www.shoshanashea.com\",\n  \"telephone\": \"(619) 269 2377\",\n  \"address\": \"3821 Front Street\\nSan Diego, CA, 92103\",\n  \"sameAs\": [\n    \"https://www.facebook.com/sdpsychotherapy\",\n    \"https://www.instagram.com/sandiegopsychotherapyinc/\"\n  ]\n}"
     },
     "actions": []
    },
@@ -77114,7 +77136,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:33.942Z"
+   "collectedAt": "2026-12-31T20:33:34.882Z"
   },
   "fecto": null
  },
@@ -85510,7 +85532,7 @@
  "therapy-mn.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:34.462Z",
-  "lastChecked": "2026-12-09T13:59:34.462Z",
+  "lastChecked": "2026-12-31T20:33:35.446Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:34.462Z",
   "signals": {
@@ -85532,14 +85554,14 @@
     "valid": true,
     "title": "LynLake Centers for WellBeing | Explore & Expand Your Whole Self",
     "summary": "LynLake offers therapy, counseling and wellness services in Minneapolis-St. Paul to help you explore and expand your whole self.",
-    "links": 300,
+    "links": 302,
     "sections": [
      "Main Site Navigation",
      "Our Medical Team",
      "Latest News & Medical Blog",
      "Technical Metadata"
     ],
-    "lines": 325,
+    "lines": 327,
     "generator": null,
     "handwritten": true,
     "excerpt": "# LynLake Centers for WellBeing | Explore & Expand Your Whole Self \n> LynLake offers therapy, counseling and wellness services in Minneapolis-St. Paul to help you explore and expand your whole self.\n\n---\n\n## Main Site Navigation\n \n* [Contact Us](https://www.therapy-mn.com/contact/)  \n* [Appointments](https://www.therapy-mn.com/appointments/)  \n* [Therapy Counseling](https://www.therapy-mn.com/appointments/therapy-counseling/)  \n* [Wellness Services](https://www.therapy-mn.com/appointments/wellness/)  \n* [Careers](https://www.therapy-mn.com/about-us/careers/)  \n* [Therapy & Wellness Blog](https://www.therapy-mn.com/blog/)  \n* [Internships at LynLake](https://www.therapy-mn.com/about-us/internships/)  "
@@ -85580,7 +85602,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:34.462Z"
+   "collectedAt": "2026-12-31T20:33:35.446Z"
   },
   "fecto": {
    "score": 70,

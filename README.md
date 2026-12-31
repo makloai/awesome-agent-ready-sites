@@ -4,7 +4,7 @@ Real websites that AI assistants can read, understand and act on, sorted by indu
 
 A bot re-checks the list every day, so entries come and go as sites change.
 
-**Updated 2026-12-30 · 1185 sites checked · 421 listed**
+**Updated 2026-12-31 · 1185 sites checked · 422 listed**
 
 People now ask ChatGPT, Claude, Gemini and Perplexity to find a dentist, a lawyer or a plumber, and more and more often to book one. The assistant can only recommend what it can read, and can only book what it can find a way to book. Most advice on this is abstract. This list is the concrete version: what the sites that get it right actually publish.
 
@@ -29,11 +29,11 @@ A site is listed when it lets AI crawlers in and shows at least two of the first
 | [Dental](industries/dental.md) | 137 | 35 | 30% | 50% | 75% | 3% | 13% | 22% |
 | [Legal](industries/legal.md) | 76 | 26 | 43% | 52% | 84% | 1% | 6% | 13% |
 | [Home services](industries/home-services.md) | 78 | 40 | 46% | 41% | 69% | 1% | 40% | 7% |
-| [Health and wellness](industries/health-and-wellness.md) | 139 | 34 | 29% | 38% | 70% | 2% | 6% | 12% |
+| [Health and wellness](industries/health-and-wellness.md) | 139 | 34 | 29% | 38% | 71% | 2% | 6% | 12% |
 | [Restaurants and hospitality](industries/restaurants-and-hospitality.md) | 76 | 21 | 12% | 0% | 45% | 10% | 45% | 5% |
-| [Agencies and consultants](industries/agencies-and-consultants.md) | 127 | 38 | 40% | 47% | 80% | 0% | 12% | 17% |
-| [SaaS and developer tools](industries/saas-and-dev-tools.md) | 552 | 227 | 71% | 19% | 56% | 2% | 9% | 6% |
-| **All** | 1185 | 421 | 51% | 28% | 64% | 2% | 13% | 10% |
+| [Agencies and consultants](industries/agencies-and-consultants.md) | 127 | 39 | 41% | 44% | 80% | 0% | 12% | 17% |
+| [SaaS and developer tools](industries/saas-and-dev-tools.md) | 552 | 227 | 70% | 19% | 56% | 2% | 9% | 6% |
+| **All** | 1185 | 422 | 51% | 27% | 64% | 2% | 13% | 10% |
 
 These are the sites in [`data/candidates`](data/candidates), not a random sample. Dental and agency sites are mostly independent businesses in mid-size US cities; SaaS sites come largely from an llms.txt directory, so their llms.txt share runs high. *Auto-generated* is the share of llms.txt files signed by an SEO plugin (Rank Math, Yoast, AIOSEO) or still carrying a default summary.
 
@@ -56,6 +56,7 @@ These are the sites in [`data/candidates`](data/candidates), not a random sample
 
 ## Newly listed
 
+- [Pittsburgh Web Designs, LLC](industries/agencies-and-consultants.md#pittsburgh-web-designs-llc) · Agencies and consultants · 2026-12-31
 - [Webrecorder](industries/saas-and-dev-tools.md#webrecorder) · SaaS and developer tools · 2026-12-29
 - [Clay](industries/saas-and-dev-tools.md#clay) · SaaS and developer tools · 2026-12-24
 - [Wilson Ratledge, PLLC](industries/legal.md#wilson-ratledge-pllc) · Legal · 2026-12-20
@@ -63,7 +64,6 @@ These are the sites in [`data/candidates`](data/candidates), not a random sample
 - [Santacafe](industries/restaurants-and-hospitality.md#santacafe) · Restaurants and hospitality · 2026-12-20
 - [Madison](industries/home-services.md#madison) · Home services · 2026-12-20
 - [Soderlin Plumbing, Heating & Air Conditioning](industries/home-services.md#soderlin-plumbing-heating--air-conditioning) · Home services · 2026-12-20
-- [Paloma](industries/restaurants-and-hospitality.md#paloma) · Restaurants and hospitality · 2026-12-20
 
 ## Guides
 

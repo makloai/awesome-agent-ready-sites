@@ -2,11 +2,11 @@
 
 Marketing agencies, coaches and consultants that make their offer and their intro call readable to assistants.
 
-Updated 2026-12-30 · 127 sites checked · 38 listed · [back to the list](../README.md)
+Updated 2026-12-31 · 127 sites checked · 39 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Agencies and consultants | 127 | 38 | 40% | 47% | 80% | 0% | 12% | 17% |
+| Agencies and consultants | 127 | 39 | 41% | 44% | 80% | 0% | 12% | 17% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -168,6 +168,104 @@ Informations d'interprétation :
 </details>
 
 [Full report for nxtgenweb.com](https://fecto.ai/report/nxtgenweb.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Pittsburgh SEO Services LLC](https://pittsburghseoservices.com)
+`pittsburghseoservices.com` · Fecto score 80/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (12 fields) | ✅ ReadAction | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 54 lines, 35 links</summary>
+
+~~~markdown
+# Pittsburgh SEO Services LLC
+
+> Family-owned Pittsburgh SEO agency founded in 2001 by Jonathan Crain. We help small and local businesses get found on Google, Google Maps and AI search tools (Google AI Overviews, ChatGPT, Perplexity) with SEO, local SEO, AI search optimization, web design and Google Ads. 1,000+ websites built. No long-term contracts: we ask for 90 days to prove results.
+
+## Key facts
+- Business name: Pittsburgh SEO Services LLC
+- Founder: Jonathan (Jon) Crain
+- Founded: 2001
+- Based in: Moon Township / Coraopolis, PA 15108 (no public office; we meet clients at their business, nearby, or by phone and video)
+- Service area: Greater Pittsburgh, Western Pennsylvania, Ohio and West Virginia
+- Phone: 412-250-7965
+- Email: pghseoservices@gmail.com
+- Hours: Monday to Friday, 7 AM to 5 PM
+- Credentials: Google Ads Certified; Moz Local Certified Partner; Yext Certified Partner; GoDaddy Partner
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "Organization",
+    "ProfessionalService"
+  ],
+  "name": "Pittsburgh SEO Services LLC",
+  "url": "https://pittsburghseoservices.com/",
+  "telephone": "+1-412-250-7965",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "198 Win Ridge Dr",
+    "addressLocality": "Coraopolis",
+    "addressRegion": "PA",
+    "postalCode": "15108",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "opens": "07:00",
+    "closes": "17:00"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Pittsburgh"
+    },
+    {
+      "@type": "City",
+      "name": "Moon Township",
+      "url": "https://pittsburghseoservices.com/seo-company-moon-township-pa/",
+      "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "Allegheny County, Pennsylvania"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Cranberry Township",
+      "url": "https://pittsburghseoservices.com/seo-company-cranberry-township-pa/",
+      "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "Butler County, Pennsylvania"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/pittsburghseoservice/",
+    "https://x.com/pghseoservices",
+    "https://www.instagram.com/pghseoservices/"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://pittsburghseoservices.com/`
+
+[Full report for pittsburghseoservices.com](https://fecto.ai/report/pittsburghseoservices.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1091,6 +1189,85 @@ Founded in 2015. Combined team experience: 50+ years.
 
 ---
 
+### [Pittsburgh Web Designs, LLC](https://www.pwebd.com)
+`pwebd.com` · Fecto score 69/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ ProfessionalService (10 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 28 lines, 11 links</summary>
+
+~~~markdown
+# Pittsburgh Web Designs
+
+> Pittsburgh Web Designs, LLC is a custom website design, coding, SEO, and AEO company in Pittsburgh, PA. For over 25 years, Pittsburgh Web Designs has designed and custom-coded fast, search-engine-friendly websites built around each client's business goals—never generic templates.
+
+Every website is custom-coded from the ground up with hand-coded HTML, CSS, and JavaScript, and custom SEO and AEO are built directly into the structure from the beginning rather than added as an afterthought. Pittsburgh Web Designs serves businesses in Pittsburgh, PA and across the United States.
+
+## Pages
+
+- [Home](https://www.pwebd.com/): Pittsburgh Web Designs | Custom Website Design, SEO & AEO. Custom-coded websites with SEO and AEO built in from the start.
+- [Custom Website Design](https://www.pwebd.com/custom-website-design): Custom website design, coding, and development. Every website is custom-coded from the ground up around your business, brand, and goals.
+- [Search Engine Optimization](https://www.pwebd.com/search-engine-optimization): Custom SEO and AEO services that build search visibility into your site's code and content from day one.
+- [Portfolio](https://www.pwebd.com/portfolio): Custom-coded websites designed and developed by Pittsburgh Web Designs for businesses across Pittsburgh and nationwide.
+- [About](https://www.pwebd.com/about): For over 25 years, 
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "ProfessionalService",
+  "name": "Pittsburgh Web Designs, LLC",
+  "url": "https://www.pwebd.com/",
+  "telephone": "+1-724-333-4181",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Pittsburgh"
+    },
+    {
+      "@type": "Country",
+      "name": "United States"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/PghWebDesigns"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Custom Website Design, SEO & AEO Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Custom-Coded Website Design & Development",
+          "url": "https://www.pwebd.com/custom-website-design",
+          "description": "Ground-up custom HTML, CSS, and JavaScript websites tailored to your brand, audience, and workflow—without generic templates."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Custom SEO & AEO Services",
+          "url": "https://www.pwebd.com/search-engine-optimization",
+          "description": "Search Engine Optimization and Answer Engine Optimization built directly into your site's code, headings, structure, and content from day one."
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Full report for pwebd.com](https://fecto.ai/report/pwebd.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Graphic Gato](https://graphicgato.com)
 `graphicgato.com` · Fecto score 68/100
 
@@ -1538,111 +1715,6 @@ Sitemap: https://michellejonescreative.com/sitemaps.xml
 </details>
 
 [Full report for michellejonescreative.com](https://fecto.ai/report/michellejonescreative.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Pittsburgh SEO Services LLC](https://pittsburghseoservices.com)
-`pittsburghseoservices.com` · Fecto score 80/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (13 fields) | ✅ ReadAction | link only | allowed |
-
-<details><summary>llms.txt · generated by Yoast SEO · 102 lines, 61 links</summary>
-
-~~~markdown
-# Pittsburgh SEO Services: Your local Pittsburgh SEO, website design, and digital advertising agency\.
-
-> Family\-owned Pittsburgh SEO agency since 2001\. 500\+ websites built\. SEO, local SEO, web design, Google Ads and AI search optimization\. No long\-term contracts\.
-
-Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
-
-## Pages
-- [About Us](https://pittsburghseoservices.com/about-us/)
-- [Contact Us](https://pittsburghseoservices.com/contact-us/)
-- [Jonathan Crain](https://pittsburghseoservices.com/jonathan-crain/)
-- [Pittsburgh Local SEO Services](https://pittsburghseoservices.com/services/pittsburgh-local-seo-services/)
-- [Pittsburgh Search Engine Optimization](https://pittsburghseoservices.com/services/pittsburgh-search-engine-optimization/)
-- [Generative Engine Optimization \(GEO\) Services in Pittsburgh](https://pittsburghseoservices.com/generative-engine-optimization-geo-services-in-pittsburgh/)
-- [Pittsburgh Web Design Services](https://pittsburghseoservices.com/services/pittsburgh-web-design-services/)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "Organization",
-    "ProfessionalService"
-  ],
-  "name": "Pittsburgh SEO Services LLC",
-  "url": "https://pittsburghseoservices.com/",
-  "telephone": "+1-412-250-7965",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "198 Win Ridge Dr",
-    "addressLocality": "Coraopolis",
-    "addressRegion": "PA",
-    "postalCode": "15108",
-    "addressCountry": "US"
-  },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-    ],
-    "opens": "07:00",
-    "closes": "17:00"
-  },
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Pittsburgh"
-    },
-    {
-      "@type": "City",
-      "name": "Moon Township",
-      "url": "https://pittsburghseoservices.com/seo-company-moon-township-pa/",
-      "containedInPlace": {
-        "@type": "AdministrativeArea",
-        "name": "Allegheny County, Pennsylvania"
-      }
-    },
-    {
-      "@type": "City",
-      "name": "Cranberry Township",
-      "url": "https://pittsburghseoservices.com/seo-company-cranberry-township-pa/",
-      "containedInPlace": {
-        "@type": "AdministrativeArea",
-        "name": "Butler County, Pennsylvania"
-      }
-    }
-  ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "51",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
-  "sameAs": [
-    "https://www.facebook.com/pittsburghseoservice/",
-    "https://x.com/pghseoservices",
-    "https://www.instagram.com/pghseoservices/"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://pittsburghseoservices.com/`
-
-[Full report for pittsburghseoservices.com](https://fecto.ai/report/pittsburghseoservices.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

@@ -2,11 +2,11 @@
 
 Clinics, therapists, med spas, studios and vets that expose services and booking to assistants.
 
-Updated 2026-12-30 · 139 sites checked · 34 listed · [back to the list](../README.md)
+Updated 2026-12-31 · 139 sites checked · 34 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Health and wellness | 139 | 34 | 29% | 38% | 70% | 2% | 6% | 12% |
+| Health and wellness | 139 | 34 | 29% | 38% | 71% | 2% | 6% | 12% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -413,7 +413,7 @@ up-to-date site content - no scraping required.
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ Organization (4 fields) | — | — | allowed |
 
-<details><summary>llms.txt · custom summary · 325 lines, 300 links</summary>
+<details><summary>llms.txt · custom summary · 327 lines, 302 links</summary>
 
 ~~~markdown
 # LynLake Centers for WellBeing | Explore & Expand Your Whole Self 
