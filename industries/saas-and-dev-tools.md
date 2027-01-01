@@ -2,11 +2,11 @@
 
 Software companies with llms.txt files and clean structured data. Most of the real llms.txt examples live here.
 
-Updated 2026-12-31 · 552 sites checked · 227 listed · [back to the list](../README.md)
+Updated 2027-01-01 · 552 sites checked · 227 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| SaaS and developer tools | 552 | 227 | 70% | 19% | 56% | 2% | 9% | 6% |
+| SaaS and developer tools | 552 | 227 | 70% | 19% | 55% | 2% | 9% | 6% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -3757,6 +3757,61 @@ Add the programming language you want code examples in to the `Accept-Language` 
 
 ---
 
+### [ImagineArt](https://www.imagine.art)
+`imagine.art` · Fecto score 74/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (8 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 185 lines, 143 links</summary>
+
+~~~markdown
+# ImagineArt
+
+> ImagineArt is a multi-model AI creative platform for image generation, video generation, image editing, audio and music generation, lipsync, and end-to-end creative production. It exposes many third-party and first-party generation models behind one workspace, plus purpose-built studios for film, advertising, and fashion work.
+
+Model availability is configuration-driven and changes frequently. The model, mode, and tool sections below are generated from live platform configuration, so they always reflect what is currently shipping. Workspace routes require a signed-in account; they are listed because they describe what the product does, not because they are publicly crawlable.
+
+## Core Products
+
+- [ImagineArt Home](https://www.imagine.art/home)
+- [AI Image Generator](https://www.imagine.art/image)
+- [AI Video Generator](https://www.imagine.art/video)
+- [AI Image Editor](https://www.imagine.art/edit): Inpaint, outpaint, upscale
+- [Audio Studio](https://www.imagine.art/audio-studio)
+- [All Tools](https://www.imagine.art/all-tools): Full tool and model directory
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "ImagineArt",
+  "url": "https://www.imagine.art",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "45 Belden Place",
+    "addressLocality": "San Francisco",
+    "addressRegion": "CA",
+    "postalCode": "94104",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/imagineartai",
+    "https://x.com/Imagineart_x",
+    "https://www.instagram.com/imagineartofficial"
+  ]
+}
+```
+</details>
+
+[Full report for imagine.art](https://fecto.ai/report/imagine.art?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Linktree](https://linktr.ee)
 `linktr.ee` · Fecto score 74/100
 
@@ -5063,61 +5118,6 @@ This file is a directory. Each section below has its own llms.txt with detailed 
 
 ---
 
-### [ImagineArt](https://www.imagine.art)
-`imagine.art` · Fecto score 72/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (8 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 185 lines, 143 links</summary>
-
-~~~markdown
-# ImagineArt
-
-> ImagineArt is a multi-model AI creative platform for image generation, video generation, image editing, audio and music generation, lipsync, and end-to-end creative production. It exposes many third-party and first-party generation models behind one workspace, plus purpose-built studios for film, advertising, and fashion work.
-
-Model availability is configuration-driven and changes frequently. The model, mode, and tool sections below are generated from live platform configuration, so they always reflect what is currently shipping. Workspace routes require a signed-in account; they are listed because they describe what the product does, not because they are publicly crawlable.
-
-## Core Products
-
-- [ImagineArt Home](https://www.imagine.art/home)
-- [AI Image Generator](https://www.imagine.art/image)
-- [AI Video Generator](https://www.imagine.art/video)
-- [AI Image Editor](https://www.imagine.art/edit): Inpaint, outpaint, upscale
-- [Audio Studio](https://www.imagine.art/audio-studio)
-- [All Tools](https://www.imagine.art/all-tools): Full tool and model directory
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "ImagineArt",
-  "url": "https://www.imagine.art",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "45 Belden Place",
-    "addressLocality": "San Francisco",
-    "addressRegion": "CA",
-    "postalCode": "94104",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://www.linkedin.com/company/imagineartai",
-    "https://x.com/Imagineart_x",
-    "https://www.instagram.com/imagineartofficial"
-  ]
-}
-```
-</details>
-
-[Full report for imagine.art](https://fecto.ai/report/imagine.art?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Nash](https://www.nash.ai)
 `usenash.com` · Fecto score 72/100
 
@@ -5505,6 +5505,55 @@ QRco.au helps users create static and dynamic QR codes, generate barcodes, build
 </details>
 
 [Full report for qrco.au](https://fecto.ai/report/qrco.au?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Gumlet](https://www.gumlet.com)
+`gumlet.com` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (8 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 212 lines, 25 links</summary>
+
+~~~markdown
+# Gumlet
+
+> Gumlet is an all-in-one video hosting platform for video management and streaming. It lets creators, e-commerce brands, SaaS apps, and enterprises upload, organize, secure, and stream video at scale.. It pairs an ad-free, fully brandable player and adaptive HLS streaming (360p to 4K HDR) with studio-level video protection, AI subtitles, live streaming, deep analytics, and developer-first APIs. Video security includes one-click, no-code DRM (Widevine and FairPlay) you can set up in minutes, with no requests to Apple or other vendorsl; and DRM is free for up to 5 videos on every plan. Gumlet also offers an image optimization product that compresses and auto-delivers modern formats to speed up websites and apps. Gumlet uses cost-efficient minute-based video pricing, helps boost SEO and web performance, and can reduce CDN costs by up to 30% while lowering visitor bounce rates.
+
+Gumlet is built for a video-first world: everything needed to go from raw upload to a polished, secure, globally delivered viewing experience lives in one platform. The sections below describe each capability in detail, list documentation links, and provide complete, current pricing for every Gumlet Video plan.
+
+## Core Documentation
+- [Video Overview](https://www.gumlet.com/video-overview/) - Video optimization, hosting, and delivery solutions.
+- [Video Library / CMS](https://www.gumlet.com/vide
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Gumlet",
+  "url": "https://www.gumlet.com/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "20A, Tanjong Pagar Road",
+    "addressLocality": "Singapore",
+    "addressCountry": "SG",
+    "postalCode": "088443"
+  },
+  "sameAs": [
+    "https://www.facebook.com/gumlethq/",
+    "https://twitter.com/gumlethq",
+    "https://www.linkedin.com/company/gumlet/"
+  ]
+}
+```
+</details>
+
+[Full report for gumlet.com](https://fecto.ai/report/gumlet.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -6026,55 +6075,6 @@ To see what Glama's health checks and tool-quality ratings see, open the endpoin
 </details>
 
 [Full report for glama.ai](https://fecto.ai/report/glama.ai?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Gumlet](https://www.gumlet.com)
-`gumlet.com` · Fecto score 70/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (8 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 212 lines, 25 links</summary>
-
-~~~markdown
-# Gumlet
-
-> Gumlet is an all-in-one video hosting platform for video management and streaming. It lets creators, e-commerce brands, SaaS apps, and enterprises upload, organize, secure, and stream video at scale.. It pairs an ad-free, fully brandable player and adaptive HLS streaming (360p to 4K HDR) with studio-level video protection, AI subtitles, live streaming, deep analytics, and developer-first APIs. Video security includes one-click, no-code DRM (Widevine and FairPlay) you can set up in minutes, with no requests to Apple or other vendorsl; and DRM is free for up to 5 videos on every plan. Gumlet also offers an image optimization product that compresses and auto-delivers modern formats to speed up websites and apps. Gumlet uses cost-efficient minute-based video pricing, helps boost SEO and web performance, and can reduce CDN costs by up to 30% while lowering visitor bounce rates.
-
-Gumlet is built for a video-first world: everything needed to go from raw upload to a polished, secure, globally delivered viewing experience lives in one platform. The sections below describe each capability in detail, list documentation links, and provide complete, current pricing for every Gumlet Video plan.
-
-## Core Documentation
-- [Video Overview](https://www.gumlet.com/video-overview/) - Video optimization, hosting, and delivery solutions.
-- [Video Library / CMS](https://www.gumlet.com/vide
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Gumlet",
-  "url": "https://www.gumlet.com/",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "20A, Tanjong Pagar Road",
-    "addressLocality": "Singapore",
-    "addressCountry": "SG",
-    "postalCode": "088443"
-  },
-  "sameAs": [
-    "https://www.facebook.com/gumlethq/",
-    "https://twitter.com/gumlethq",
-    "https://www.linkedin.com/company/gumlet/"
-  ]
-}
-```
-</details>
-
-[Full report for gumlet.com](https://fecto.ai/report/gumlet.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -8652,6 +8652,53 @@ Key terms: No-code, Work OS, Workflow Automation, Product Development, Knowledge
 
 ---
 
+### [Inngest](https://www.inngest.com)
+`inngest.com` · Fecto score 65/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 449 lines, 366 links</summary>
+
+~~~markdown
+# Inngest
+
+> Inngest is the durable workflow engine for AI applications. It provides step-level retries, event coordination, throttling, concurrency controls, and human-in-the-loop patterns. Write reliable background jobs and multi-step AI pipelines as regular code, with built-in observability and zero infrastructure to manage.
+
+- [Documentation](https://www.inngest.com/docs-markdown/)
+- [Full documentation as single file](https://www.inngest.com/llms-full.txt)
+- [LLM integration context](https://www.inngest.com/llm-context.md)
+- [Blog index](https://www.inngest.com/blog.txt)
+
+## Documentation
+
+- Introduction
+  - [Overview](https://www.inngest.com/docs-markdown)
+  - [What is Inngest?](https://www.inngest.com/docs-markdown/platform-overview)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Inngest",
+  "url": "https://www.inngest.com",
+  "sameAs": [
+    "https://twitter.com/inngest",
+    "https://github.com/inngest",
+    "https://www.linkedin.com/company/inngest"
+  ]
+}
+```
+</details>
+
+[Full report for inngest.com](https://fecto.ai/report/inngest.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [miibo Designer　岡大徳](https://daitoku0110.net)
 `daitoku0110.net` · Fecto score 65/100
 
@@ -8942,53 +8989,6 @@ Design, test, and deploy powerful AI solutions to production with Langflow’s A
 </details>
 
 [Full report for datastax.com](https://fecto.ai/report/datastax.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Inngest](https://www.inngest.com)
-`inngest.com` · Fecto score 64/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 449 lines, 366 links</summary>
-
-~~~markdown
-# Inngest
-
-> Inngest is the durable workflow engine for AI applications. It provides step-level retries, event coordination, throttling, concurrency controls, and human-in-the-loop patterns. Write reliable background jobs and multi-step AI pipelines as regular code, with built-in observability and zero infrastructure to manage.
-
-- [Documentation](https://www.inngest.com/docs-markdown/)
-- [Full documentation as single file](https://www.inngest.com/llms-full.txt)
-- [LLM integration context](https://www.inngest.com/llm-context.md)
-- [Blog index](https://www.inngest.com/blog.txt)
-
-## Documentation
-
-- Introduction
-  - [Overview](https://www.inngest.com/docs-markdown)
-  - [What is Inngest?](https://www.inngest.com/docs-markdown/platform-overview)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Inngest",
-  "url": "https://www.inngest.com",
-  "sameAs": [
-    "https://twitter.com/inngest",
-    "https://github.com/inngest",
-    "https://www.linkedin.com/company/inngest"
-  ]
-}
-```
-</details>
-
-[Full report for inngest.com](https://fecto.ai/report/inngest.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -11187,6 +11187,56 @@ User-agent: *
 
 ---
 
+### [IKANGAI](https://www.ikangai.com)
+`ikangai.com` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (8 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 27 lines, 16 links</summary>
+
+~~~markdown
+# IKANGAI: AI workshops, strategic consulting, and custom AI projects\. IKANGAI helps teams move from AI basics to real business results\.
+
+Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [KI Projekte](https://www.ikangai.com/ki-projekte/)
+- [KI\-Tool und Plattform\-Auswahl](https://www.ikangai.com/ki-tool-und-plattform-auswahl/)
+- [KI\-Strategie Beratung](https://www.ikangai.com/ki-strategie-beratung/)
+- [AI Projects](https://www.ikangai.com/ai-projects/)
+- [AI Tool and Platform Selection](https://www.ikangai.com/ai-tool-and-platform-selection/)
+
+## Posts
+- [The case for \.\.\. 'dumb' cities instead of 'smart' ones](https://www.ikangai.com/the-case-for-making-low-tech-dumb-cities-instead-of-smart-ones-cities-the-guardian/): We’ve participated in SCEWC in Barcelona last year\. The amount of technology that is supposed to makes a city smart is staggering\.
+- [Progressive Web Apps](https://www.ikangai.com/progressive-web-apps/): The Internet is a remarkable invention\. As user, you can use all kinds of devices to access services, stay in touch with your friends and family, listen…
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "IKANGAI",
+  "url": "https://www.ikangai.com/",
+  "telephone": "+4369917308210",
+  "sameAs": [
+    "https://x.com/ikangai",
+    "https://www.linkedin.com/company/ikangai-solutions",
+    "https://www.github.com/ikangai"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://www.ikangai.com/`
+
+[Full report for ikangai.com](https://fecto.ai/report/ikangai.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [StudyFetch](https://www.studyfetch.com)
 `studyfetch.com` · Fecto score 67/100
 
@@ -11235,56 +11285,6 @@ User-agent: *
 </details>
 
 [Full report for studyfetch.com](https://fecto.ai/report/studyfetch.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [IKANGAI](https://www.ikangai.com)
-`ikangai.com` · Fecto score 65/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (8 fields) | ✅ ReadAction | — | allowed |
-
-<details><summary>llms.txt · generated by Yoast SEO · 27 lines, 16 links</summary>
-
-~~~markdown
-# IKANGAI: AI workshops, strategic consulting, and custom AI projects\. IKANGAI helps teams move from AI basics to real business results\.
-
-Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
-
-## Pages
-- [KI Projekte](https://www.ikangai.com/ki-projekte/)
-- [KI\-Tool und Plattform\-Auswahl](https://www.ikangai.com/ki-tool-und-plattform-auswahl/)
-- [KI\-Strategie Beratung](https://www.ikangai.com/ki-strategie-beratung/)
-- [AI Projects](https://www.ikangai.com/ai-projects/)
-- [AI Tool and Platform Selection](https://www.ikangai.com/ai-tool-and-platform-selection/)
-
-## Posts
-- [The case for \.\.\. 'dumb' cities instead of 'smart' ones](https://www.ikangai.com/the-case-for-making-low-tech-dumb-cities-instead-of-smart-ones-cities-the-guardian/): We’ve participated in SCEWC in Barcelona last year\. The amount of technology that is supposed to makes a city smart is staggering\.
-- [Progressive Web Apps](https://www.ikangai.com/progressive-web-apps/): The Internet is a remarkable invention\. As user, you can use all kinds of devices to access services, stay in touch with your friends and family, listen…
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "IKANGAI",
-  "url": "https://www.ikangai.com/",
-  "telephone": "+4369917308210",
-  "sameAs": [
-    "https://x.com/ikangai",
-    "https://www.linkedin.com/company/ikangai-solutions",
-    "https://www.github.com/ikangai"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://www.ikangai.com/`
-
-[Full report for ikangai.com](https://fecto.ai/report/ikangai.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

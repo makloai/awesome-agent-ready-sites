@@ -2,11 +2,11 @@
 
 Marketing agencies, coaches and consultants that make their offer and their intro call readable to assistants.
 
-Updated 2026-12-31 · 127 sites checked · 39 listed · [back to the list](../README.md)
+Updated 2027-01-01 · 127 sites checked · 40 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Agencies and consultants | 127 | 39 | 41% | 44% | 80% | 0% | 12% | 17% |
+| Agencies and consultants | 127 | 40 | 41% | 42% | 79% | 0% | 12% | 16% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -1073,6 +1073,120 @@ WebFX has driven over $10 billion in client revenue, delivers data-driven strate
 </details>
 
 [Full report for thevasolutions.com](https://fecto.ai/report/thevasolutions.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [City of Trees Tech](https://www.cityoftreestech.com)
+`cityoftreestech.com` · Fecto score 69/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ ProfessionalService (14 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 55 lines, 29 links</summary>
+
+~~~markdown
+# City of Trees Tech
+
+> Sacramento web design, mobile app development, and SaaS studio. Veteran-owned, DVBE-certified, based in Sacramento, California since 2019. Also serves Oceanside, Carlsbad, and North County San Diego.
+
+## About
+
+City of Trees Tech LLC, Sacramento, CA. Phone: (916) 471-9668. Email: drewbuckner@cityoftreestech.com. Founder: Andrew (Drew) Buckner, CEO. Founded in 2019. 32 Google reviews at 4.9 stars. Published pricing: websites Starter $5,000, Growth $7,500, Signature $12,000+. Performance guarantee: if a new site isn't faster and more mobile-friendly at launch, the client skips the unpaid balance. Builds WordPress and custom code.
+
+## Founder
+
+- Andrew (Drew) Buckner on LinkedIn: https://www.linkedin.com/in/andrew-buckner-5176499b/
+- Drew Buckner founder profile (Bold Journey): https://boldjourney.com/meet-drew-buckner/
+- drewthatcoder on GitHub: https://github.com/drewthatcoder
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "City of Trees Tech",
+  "url": "https://www.cityoftreestech.com",
+  "telephone": "+1-916-471-9668",
+  "priceRange": "$5,000 - $12,000+",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Sacramento",
+    "addressRegion": "CA",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Sacramento",
+      "sameAs": "https://en.wikipedia.org/wiki/Sacramento,_California"
+    },
+    {
+      "@type": "City",
+      "name": "Elk Grove"
+    },
+    {
+      "@type": "City",
+      "name": "Roseville"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "32",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "sameAs": [
+    "https://www.google.com/maps/place/City+Of+Trees+Tech/data=!4m2!3m1!1s0x0:0xc1219c545dff4d22",
+    "https://www.bing.com/maps?q=City+of+Trees+Tech+Sacramento",
+    "https://www.facebook.com/cityoftreestech"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Web & Digital Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Web Design & Development",
+          "description": "Custom responsive website design and development for Sacramento businesses"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Mobile App Development",
+          "description": "iOS and Android mobile application development"
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Full report for cityoftreestech.com](https://fecto.ai/report/cityoftreestech.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
